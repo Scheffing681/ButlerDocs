@@ -2325,3 +2325,18 @@
 2324	Własne, utworzone teczki
 2325	Utwórz nową teczkę
 2326	dok.
+2327	Sprawdź nowe dokumenty
+2328	Szukaj w %k …
+2329	Sortuj i filtruj
+2330	Sortowanie
+2331	Filtr
+2332	Najnowsze najpierw
+2333	Najstarsze najpierw
+2334	Według nazwy
+2335	Przypisz istniejący dokument
+2336	Oryginał pozostaje jeden
+2337	Główny obszar
+2338	Pokaż też w
+2339	też w
+2340	Obszar Zdrowie jest chroniony kodem.
+2341	Otwórz kodem

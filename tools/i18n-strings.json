@@ -546,7 +546,8 @@
   "files": [
    "akte.js",
    "dokumente-butler.js",
-   "screens-glas.js"
+   "screens-glas.js",
+   "start-2.js"
   ]
  },
  "%n deadlines": {
@@ -681,7 +682,8 @@
   "files": [
    "akte.js",
    "finanzen2.js",
-   "mappen.js"
+   "mappen.js",
+   "zentrale.js"
   ]
  },
  "Save": {
@@ -907,7 +909,8 @@
    "search-places.js",
    "start.js",
    "ueberblick.js",
-   "werkzeuge.js"
+   "werkzeuge.js",
+   "zentrale.js"
   ]
  },
  "Spending since January": {
@@ -2067,7 +2070,8 @@
   "files": [
    "behoerden-briefe.js",
    "dokumente-butler.js",
-   "kontakte-post.js"
+   "kontakte-post.js",
+   "start-2.js"
   ]
  },
  "Template": {
@@ -3035,7 +3039,8 @@
    "ordnen.js",
    "reliability.js",
    "seiten.js",
-   "start-glas.js"
+   "start-glas.js",
+   "zentrale.js"
   ]
  },
  "Restore": {
@@ -6296,6 +6301,7 @@
    "notizen.js",
    "scan-glas.js",
    "screens-glas.js",
+   "start-2.js",
    "start.js"
   ]
  },
@@ -6683,6 +6689,7 @@
    "eingang-fristen.js",
    "nav-edit.js",
    "search-places.js",
+   "start-2.js",
    "start-glas.js"
   ]
  },
@@ -6959,7 +6966,8 @@
   "de": "Ordner",
   "files": [
    "eingang-smart.js",
-   "notizen.js"
+   "notizen.js",
+   "start-2.js"
   ]
  },
  "change": {
@@ -10227,7 +10235,8 @@
   "ru": "Быстрые действия",
   "de": "Schnellaktionen",
   "files": [
-   "layout-docs.js"
+   "layout-docs.js",
+   "start-2.js"
   ]
  },
  "Reset layout": {
@@ -13743,6 +13752,13 @@
    "smaragd.js"
   ]
  },
+ "Check new documents": {
+  "ru": "Проверить новые документы",
+  "de": "Neue Dokumente prüfen",
+  "files": [
+   "start-2.js"
+  ]
+ },
  "Remind tomorrow": {
   "ru": "Завтра напомнить",
   "de": "Morgen erinnern",
@@ -13916,7 +13932,8 @@
   "ru": "Добавить документ",
   "de": "Dokument erfassen",
   "files": [
-   "start.js"
+   "start.js",
+   "zentrale.js"
   ]
  },
  "Scan with the camera": {
@@ -16736,6 +16753,104 @@
  "(from Documents)": {
   "ru": "(из «Документов»)",
   "de": "(aus Dokumente)",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "Search in %k …": {
+  "ru": "Поиск в «%k» …",
+  "de": "In %k suchen …",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "Sort & filter": {
+  "ru": "Сортировка и фильтр",
+  "de": "Sortieren & filtern",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "Sort": {
+  "ru": "Сортировка",
+  "de": "Sortierung",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "Filter": {
+  "ru": "Фильтр",
+  "de": "Filter",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "Newest first": {
+  "ru": "Сначала новые",
+  "de": "Neueste zuerst",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "Oldest first": {
+  "ru": "Сначала старые",
+  "de": "Älteste zuerst",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "By name": {
+  "ru": "По названию",
+  "de": "Nach Name",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "Link an existing document": {
+  "ru": "Связать имеющийся документ",
+  "de": "Vorhandenes Dokument zuordnen",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "The original stays one": {
+  "ru": "Оригинал остаётся один",
+  "de": "Das Original bleibt eines",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "Main area": {
+  "ru": "Основной раздел",
+  "de": "Hauptbereich",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "Also show in": {
+  "ru": "Показывать также в",
+  "de": "Auch zeigen in",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "also in": {
+  "ru": "также в",
+  "de": "auch in",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "The health area is protected by a code.": {
+  "ru": "Раздел «Здоровье» защищён кодом.",
+  "de": "Der Bereich Gesundheit ist mit Code geschützt.",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "Open with code": {
+  "ru": "Открыть кодом",
+  "de": "Mit Code öffnen",
   "files": [
    "zentrale.js"
   ]

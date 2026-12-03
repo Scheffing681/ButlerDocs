@@ -52,12 +52,11 @@ function ddScreen(){const D=Vi(),bk=ddBk(),q=(m.ddq||'').trim().toLowerCase();
  const F=stFull().slice(0,3);
  const go3=D.length<3?`<div class="dhcard ddgo"><h3>${i(ddt('go3'))}</h3><p>${i(ddt('go3S'))}</p>${F.map(x=>`<div class="strow ${x.ok?'ok':''}"><span class="stck">${x.ok?'✓':''}</span><span><b>${i(stt('k_'+x.k))}</b></span>${x.ok?'':`<button type="button" class="stsc" data-act="ddscan">${i(stt('fScan'))}</button>`}</div>`).join('')}</div>`:'';
  return`<div class="screen dhome ddw"><div class="sub-hdr"><button class="iconbtn" data-act="odback" aria-label="back">${_('back')}</button><div class="ttl"><h2>${i(we('title'))}</h2></div><button type="button" class="iconbtn" data-act="ddmore" aria-label="${i(ddt('more'))}">⋯</button></div>
- <button type="button" class="ddbk ${bk.ok?'ok':'no'}" data-act="${bk.ok?'ddnop':'bkrgo'}"><b>${bk.ok?'✓':'⚠'} ${i(bk.t)}</b><span>${i(ddt('nDocs',{n:D.length}))}</span></button>
  <div class="ddq">${_('search')}<input id="ddq" type="search" autocomplete="off" placeholder="${i(ddt('q'))}" value="${i(m.ddq||'')}"><button type="button" class="ddqs" data-act="go" data-to="sc9" aria-label="${i(ddt('qa_scan'))}">${dhi('scan')}</button></div>
  <div id="ddres">${q.length>=2?u8(q):''}</div>
  <div class="ddbody"${q.length>=2?' hidden':''}>
  <div class="ddqa"><button type="button" class="on" data-act="go" data-to="sc9">${dhi('scan')}<span>${i(ddt('qa_scan'))}</span></button><button type="button" data-act="ddfile">${sti('file')}<span>${i(ddt('qa_file'))}</span></button><button type="button" data-act="mlnew">${_('mail')}<span>${i(ddt('qa_letter'))}</span></button><button type="button" data-act="go" data-to="mpx">${sti('mpx')}<span>${i(ddt('qa_mpx'))}</span></button></div>
- ${go3||soon}
+ ${go3}
  ${typeof zlBody==='function'?zlBody():`<div class="ddg">${ddFold()}</div>`}</div></div>`}
 Hooks.on('screen',h=>{try{if(m.route==='archive'&&stOn()&&(m.dcTab||'docs')==='docs')return ddScreen()}catch(e){Hooks.err('ddscreen',e)}return h});
 Hooks.act('ddnop',()=>{});

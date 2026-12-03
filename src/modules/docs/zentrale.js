@@ -21,7 +21,7 @@ const ZL_S={
  k_ctr:['Договор','Vertrag','Contract'],k_bsv:['Ведомство','Behörde','Office'],k_ast:['Имущество','Vermögen','Asset'],k_vors:['Распоряжение','Verfügung','Directive'],k_ins:['Указание','Anweisung','Instruction'],
  k_ges:['Здоровье','Gesundheit','Health'],k_kauf:['Покупка','Kauf','Purchase'],k_mp:['Папка-подборка','Mappe','Folder set'],k_car:['Всё об автомобиле','Alles zum Auto','All about the car'],k_home:['Всё о жилье','Alles zur Wohnung','All about the home'],k_vg:['Дело','Vorgang','Case'],
  linkedDocs:['Связанные документы','Verknüpfte Dokumente','Linked documents'],fromDok:['(из «Документов»)','(aus Dokumente)','(from Documents)'],
- nL:['связей: %n','%n Verknüpfungen','%n links'],mine:['Мои папки','Meine Mappen','My folders'],mineS:['Свои подборки документов','Eigene, selbst erstellte Ordner','Your own folders'],newMp:['Новая папка','Neue Mappe erstellen','Create a new folder'],dok:['док.','Dok.','docs'],post:['Почта','Post','Mail'],today:['сегодня','heute','today']};
+ t_doc:['Документы','Dokumente','Documents'],qIn:['Поиск в «%k» …','In %k suchen …','Search in %k …'],sortT:['Сортировка и фильтр','Sortieren & filtern','Sort & filter'],sort:['Сортировка','Sortierung','Sort'],filter:['Фильтр','Filter','Filter'],s_new:['Сначала новые','Neueste zuerst','Newest first'],s_old:['Сначала старые','Älteste zuerst','Oldest first'],s_name:['По названию','Nach Name','By name'],add:['Добавить документ','Dokument hinzufügen','Add a document'],linkEx:['Связать имеющийся документ','Vorhandenes Dokument zuordnen','Link an existing document'],linkExS:['Оригинал остаётся один','Das Original bleibt eines','The original stays one'],main:['Основной раздел','Hauptbereich','Main area'],also:['Показывать также в','Auch zeigen in','Also show in'],alsoS:['также в','auch in','also in'],done:['Готово','Fertig','Done'],allDocs:['Все документы','Alle Dokumente','All documents'],locked:['Раздел «Здоровье» защищён кодом.','Der Bereich Gesundheit ist mit Code geschützt.','The health area is protected by a code.'],unlock:['Открыть кодом','Mit Code öffnen','Open with code'],nL:['связей: %n','%n Verknüpfungen','%n links'],mine:['Мои папки','Meine Mappen','My folders'],mineS:['Свои подборки документов','Eigene, selbst erstellte Ordner','Your own folders'],newMp:['Новая папка','Neue Mappe erstellen','Create a new folder'],dok:['док.','Dok.','docs'],post:['Почта','Post','Mail'],today:['сегодня','heute','today']};
 const zlt=(k,o)=>{let s=cv5n(ZL_S[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
 const zlL=t=>t.split(' ').map(z=>z.split('|'));
 const ZL_A=zlL('pers|id|#4A84D6 ges|heart|#D65A69 arb|brief|#E3873A fin|euro|#4E9E5F steu|coins|#E0A92E vers|shield|#8B6FD0 vtr|pen|#E3873A immo|house|#3F9FA3 fz|car|#4A84D6 fam|ppl|#E0A92E beh|amt|#5B7BB5 vors|dove|#4E9E5F bild|cap|#8B6FD0 son|grid|#8A93A0');
@@ -73,35 +73,63 @@ function zlMappen(){let L=[];try{L=mpxD().list}catch{}const n=x=>{try{return[].c
 function zlGrid(){const c={},w={},t0=zlToday(),t30=new Date(Date.now()+30*864e5).toISOString().slice(0,10);zlDocs().forEach(d=>{const k=zlArea(d);c[k]=(c[k]||0)+1;const e=zlEnd(d);if(e&&e<=t30)w[k]=(w[k]||0)+1});
  const tile=(k,ic,col,lab,n,act)=>`<button type="button" class="zlt" data-zk="${k}" ${act}>${w[k]?`<em class="zlw">⚠ ${w[k]}</em>`:''}${iknF(ic,col,'m')}<b>${i(lab)}</b><small>${n} ${i(zlt('dok'))}</small></button>`;
  return`<div class="zlgrid">${ZL_A.map(([k,ic,col])=>tile(k,ic,col,zlt('a_'+k),c[k]||0,`data-act="zlopen" data-k="${k}"`)).join('')}${(()=>{let n=0;try{n=(g.post&&g.post.items||[]).length}catch{}return tile('post','mail','#3F9FA3',zlt('post'),n,'data-act="go" data-to="post"')})()}</div><p class="dnnote zlorig">🔒 ${i(zlt('orig'))}</p>`}
-function zlBody(){const v=m.zlV||'ord';if(v==='ord')return zlTabs()+zlMappen();if(v==='ber')return zlTabs()+zlGrid();return zlTabs()+zlView()}
+function zlBody(){const c={};zlDocs().forEach(d=>{const ks=new Set([zlArea(d),...(d.zlx||[])]);ks.forEach(k=>c[k]=(c[k]||0)+1)});const t30=new Date(Date.now()+30*864e5).toISOString().slice(0,10),w={};zlDocs().forEach(d=>{const e=zlEnd(d);if(e&&e<=t30){const k=zlArea(d);w[k]=(w[k]||0)+1}});
+ return`<h3 class="odh zlah">${i(zlt('allDocs'))}</h3><div class="dhcard odl zlcats">${ZL_A.map(([k])=>`<button type="button" class="odr zlr" data-act="zlopen" data-k="${k}">${zlIco(k,'s')}<span><b>${i(zlt('a_'+k))}</b></span>${w[k]?`<em class="zlw2">⚠ ${w[k]}</em>`:''}<em class="zln2">${c[k]||0}</em>${dhi('chev','sm')}</button>`).join('')}</div>`}
 Hooks.act('zlv',d=>{m.zlV=d.k;v()});
 
 /* --- one area --- */
-let zlSel='pers',zlF='all';
-function zlScr(){const k=zlSel,t0=zlToday(),A=zlDocs().filter(d=>zlArea(d)===k).sort((a,b)=>(b.ts||0)-(a.ts||0)),wk=Date.now()-14*864e5;
- const F={all:A,new:A.filter(d=>(d.ts||0)>=wk),act:A.filter(d=>{const e=zlEnd(d);return!e||e>=t0}),exp:A.filter(d=>{const e=zlEnd(d);return e&&e<t0}),lnk:A.filter(zlLinked)};const L=F[zlF]||A;
+let zlSel='pers',zlF='all',zlT='doc',zlQ='',zlSort='new';
+const zlIn=(d,k)=>zlArea(d)===k||(Array.isArray(d.zlx)&&d.zlx.includes(k));
+const zlLocked=k=>{try{return k==='ges'&&kgG().pin&&!kgUnlocked}catch{return false}};
+function zlScr(){const k=zlSel,t0=zlToday(),A0=zlDocs().filter(d=>zlIn(d,k));
+ if(zlLocked(k))return`<div class="screen dhome zl">${bsvHdr(zlt('a_'+k),'bsvback')}<div class="bkxhd">${zlIco(k)}<div><h3>${i(zlt('a_'+k))}</h3><small>${i(ddt('nDok',{n:A0.length}))}</small></div></div>
+  <div class="dhcard"><p class="dhnone">🔒 ${i(zlt('locked'))}</p><button type="button" class="dcadd gold" data-act="go" data-to="ges">${i(zlt('unlock'))}</button></div></div>`;
+ const q=zlQ.trim().toLowerCase();let A=A0.filter(d=>!q||zlTxt(d).toLowerCase().includes(q));
+ if(zlF==='act')A=A.filter(d=>{const e=zlEnd(d);return!e||e>=t0});else if(zlF==='exp')A=A.filter(d=>{const e=zlEnd(d);return e&&e<t0});
+ const srt={new:(a,b)=>(b.ts||0)-(a.ts||0),old:(a,b)=>(a.ts||0)-(b.ts||0),name:(a,b)=>String(a.title||'').localeCompare(String(b.title||''),he())}[zlSort];
+ let L=zlT==='lnk'?A.filter(zlLinked):A;L=zlT==='hist'?A.slice().sort((a,b)=>(b.ts||0)-(a.ts||0)).slice(0,40):L.slice().sort(srt);
+ const tab=(id,lab,n)=>`<button type="button" class="${zlT===id?'on':''}" data-act="zlt" data-k="${id}">${i(lab)}${n!=null?' '+n:''}</button>`;
+ const fOn=zlF!=='all'||zlSort!=='new';
  return`<div class="screen dhome zl">${bsvHdr(zlt('a_'+k),'bsvback')}
- <div class="bkxhd">${zlIco(k)}<div><h3>${i(zlt('a_'+k))}</h3><small>${i(ddt('nDok',{n:A.length}))}</small></div></div>
- <div class="zlchips">${['all','new','act','exp','lnk'].map(f=>`<button type="button" class="${zlF===f?'on':''}" data-act="zlf" data-k="${f}">${i(zlt('f_'+f))} ${F[f].length}</button>`).join('')}</div>
- ${L.length?`<div class="dhcard odl">${L.map(d=>zlRowDoc(d,'')).join('')}</div>`:`<div class="dhcard"><p class="dhnone">${i(A.length?zlt('noneF'):zlt('none'))}</p></div>`}
- <p class="dnnote">🔒 ${i(zlt('orig'))}</p></div>`}
-Hooks.act('zlopen',d=>{zlSel=d.k||'son';zlF='all';R('zla')});
+ <div class="bkxhd">${zlIco(k)}<div><h3>${i(zlt('a_'+k))}</h3><small>${i(ddt('nDok',{n:A0.length}))}</small></div></div>
+ <div class="bkxtabs">${tab('doc',zlt('t_doc'))}${tab('lnk',zlt('f_lnk'),A0.filter(zlLinked).length)}${tab('hist',zlt('v_hist'))}</div>
+ <div class="zlsr">${_('search')}<input type="search" data-zlq placeholder="${i(zlt('qIn',{k:zlt('a_'+k)}))}" value="${i(zlQ)}" autocomplete="off"><button type="button" class="zlfb${fOn?' on':''}" data-act="zlfs" aria-label="${i(zlt('sortT'))}">${dhi('layers')}</button></div>
+ ${L.length?`<div class="dhcard odl zllist">${L.map(d=>zlRowDoc(d,'')).join('')}</div>`:`<div class="dhcard"><p class="dhnone">${i(A0.length?zlt('noneF'):zlt('none'))}</p></div>`}
+ <p class="dnnote">🔒 ${i(zlt('orig'))}</p>
+ <button type="button" class="zlfab" data-act="zladd" aria-label="${i(zlt('add'))}">＋</button></div>`}
+Hooks.act('zlopen',d=>{if(zlSel!==d.k){zlQ='';zlF='all';zlSort='new'}zlSel=d.k||'son';zlT='doc';R('zla')});
 Hooks.act('zlf',d=>{zlF=d.k;v()});
+Hooks.act('zlt',d=>{zlT=d.k;v()});
+document.addEventListener('input',e=>{const t=e.target;if(!t||!t.matches||!t.matches('[data-zlq]'))return;zlQ=t.value;const L=document.querySelector('.zl .zllist');const q=zlQ.trim().toLowerCase();
+ if(L)L.querySelectorAll('.zlr').forEach(r=>{r.hidden=!!q&&!r.textContent.toLowerCase().includes(q)})},!0);
+Hooks.act('zlfs',()=>H(zlt('sortT'),`<div class="bsvys"><label class="bsvl">${i(zlt('sort'))}</label><div class="zlchips">${['new','old','name'].map(k=>`<button type="button" class="${zlSort===k?'on':''}" data-zs="${k}">${i(zlt('s_'+k))}</button>`).join('')}</div>
+ <label class="bsvl">${i(zlt('filter'))}</label><div class="zlchips">${['all','act','exp'].map(k=>`<button type="button" class="${zlF===k?'on':''}" data-zf="${k}">${i(zlt('f_'+k))}</button>`).join('')}</div></div>`,
+ el=>{el.classList.add('bsvsh');el.addEventListener('click',e=>{const a=e.target.closest('[data-zs]'),b=e.target.closest('[data-zf]');if(a)zlSort=a.dataset.zs;if(b)zlF=b.dataset.zf;if(a||b){el.remove();v()}})}));
+Hooks.act('zladd',()=>{const k=zlSel;H(zlt('add'),`<div class="dhcard odl"><button type="button" class="odr zlr" data-za="scan">${iknF('camera','#4E9E5F','s')}<span><b>${i(ddt('qa_scan'))}</b></span>${dhi('chev','sm')}</button>
+ <button type="button" class="odr zlr" data-za="file">${iknF('doc','#4A84D6','s')}<span><b>${i(ddt('qa_file'))}</b></span>${dhi('chev','sm')}</button>
+ <button type="button" class="odr zlr" data-za="link">${iknF('link',zlA(k)[2],'s')}<span><b>${i(zlt('linkEx'))}</b><small>${i(zlt('linkExS'))}</small></span>${dhi('chev','sm')}</button></div>`,
+ el=>{el.classList.add('bsvsh');el.addEventListener('click',e=>{const b=e.target.closest('[data-za]');if(!b)return;el.remove();const a=b.dataset.za;
+  if(a==='scan')return R('sc9');if(a==='file'){try{stPick('.sc9fi')}catch{R('sc9')}return}
+  const D=zlDocs().filter(d=>!zlIn(d,k));vnxPickDocs([],'',ids=>{ids.forEach(id=>{const d=zlDocs().find(z=>z.id===id);if(d){d.zlx=Array.isArray(d.zlx)?d.zlx:[];if(!d.zlx.includes(k))d.zlx.push(k)}});$();v()});void D})})});
 
 /* --- on every document: area + «Verknüpft mit» --- */
 function zlCard(){try{if(m.route!=='bdoc')return;const sc=document.querySelector('.screen');if(!sc)return;const d=zlDocs().find(z=>z.id===m.bdid);if(!d)return;
- const L=zlLinks(d),k=zlArea(d),key=d.id+'|'+k+'|'+L.map(x=>x.k+x.t).join(',');const ex=sc.querySelector('.zlcard');if(ex&&ex.dataset.k===key)return;
- const html=`<div class="dhcard zlcard" data-k="${i(key)}"><button type="button" class="odr zlr" data-act="zlset" data-id="${i(d.id)}">${zlIco(k,'s')}<span><small>${i(zlt('area'))}</small><b>${i(zlt('a_'+k))}</b>${d.zl?'':`<small>${i(zlt('areaAuto'))}</small>`}</span>${dhi('chev','sm')}</button>
+ const L=zlLinks(d),k=zlArea(d),key=d.id+'|'+k+'|'+(d.zlx||[]).join(',')+'|'+L.map(x=>x.k+x.t).join(',');const ex=sc.querySelector('.zlcard');if(ex&&ex.dataset.k===key)return;
+ const html=`<div class="dhcard zlcard" data-k="${i(key)}"><button type="button" class="odr zlr" data-act="zlset" data-id="${i(d.id)}">${zlIco(k,'s')}<span><small>${i(zlt('area'))}</small><b>${i(zlt('a_'+k))}</b>${(d.zlx||[]).length?`<small>${i(zlt('alsoS'))}: ${i(d.zlx.map(x=>zlt('a_'+x)).join(', '))}</small>`:''}${d.zl?'':`<small>${i(zlt('areaAuto'))}</small>`}</span>${dhi('chev','sm')}</button>
  <div class="zllh">${i(zlt('lnkT'))}</div>${L.length?`<div class="zlchips zll">${L.map(x=>`<button type="button" ${x.act}><b>${i(zlt('k_'+x.k))}</b>${x.t?' · '+i(x.t):''} ›</button>`).join('')}</div>`:`<small class="zlno">${i(zlt('lnkNo'))}</small>`}</div>`;
  const w=document.createElement('div');w.innerHTML=html;const el=w.firstElementChild;if(ex){ex.replaceWith(el);return}
  const after=sc.querySelector('.bsvlb')||sc.querySelector('.sub-hdr');if(after)after.after(el);else sc.prepend(el)}catch(e){Hooks.err('zlcard',e)}}
 Hooks.on('render',()=>{zlCard();setTimeout(zlCard,120)});
-Hooks.act('zlset',d=>{const doc=zlDocs().find(z=>z.id===d.id);if(!doc)return;const cur=zlArea(doc);
- H(zlt('areaQ'),`<div class="dhcard odl">${ZL_A.map(([k])=>`<button type="button" class="odr zlr${k===cur?' on':''}" data-zk="${k}">${zlIco(k,'s')}<span><b>${i(zlt('a_'+k))}</b></span>${k===cur?bsvi('ok'):''}</button>`).join('')}</div>`,
- el=>{el.classList.add('bsvsh');el.addEventListener('click',e=>{const b=e.target.closest('[data-zk]');if(!b)return;doc.zl=b.dataset.zk;$();el.remove();const c=document.querySelector('.zlcard');if(c)c.dataset.k='';zlCard()})})});
+Hooks.act('zlset',d=>{const doc=zlDocs().find(z=>z.id===d.id);if(!doc)return;let cur=zlArea(doc);const X=new Set(doc.zlx||[]);
+ const draw=()=>`<div class="bsvys"><label class="bsvl">${i(zlt('main'))}</label><div class="dhcard odl">${ZL_A.map(([k])=>`<button type="button" class="odr zlr${k===cur?' on':''}" data-zk="${k}">${zlIco(k,'s')}<span><b>${i(zlt('a_'+k))}</b></span>${k===cur?bsvi('ok'):''}</button>`).join('')}</div>
+ <label class="bsvl">${i(zlt('also'))}</label>${ZL_A.filter(([k])=>k!==cur).map(([k])=>`<label class="bsvtog"><input type="checkbox" data-zx="${k}" ${X.has(k)?'checked':''}><span>${i(zlt('a_'+k))}</span></label>`).join('')}
+ <button type="button" class="dcadd gold" data-zdone>${i(zlt('done'))}</button></div>`;
+ H(zlt('areaQ'),draw(),el=>{el.classList.add('bsvsh');el.addEventListener('change',e=>{const c=e.target.closest('[data-zx]');if(c){c.checked?X.add(c.dataset.zx):X.delete(c.dataset.zx)}});
+  el.addEventListener('click',e=>{const b=e.target.closest('[data-zk]');if(b){cur=b.dataset.zk;X.delete(cur);const box=el.querySelector('.bsvys');if(box)box.outerHTML=draw();return}
+   if(e.target.closest('[data-zdone]')){doc.zl=cur;doc.zlx=[...X].filter(k=>k!==cur);$();el.remove();const c=document.querySelector('.zlcard');if(c)c.dataset.k='';zlCard()}})})});
 
 /* --- Gesundheit & Vorsorge: «Verknüpfte Dokumente (aus Dokumente)» --- */
-const zlFrom=k=>{const n=zlDocs().filter(d=>zlArea(d)===k).length;return`<button type="button" class="dhcard odr zlr zlfrom" data-act="zlopen" data-k="${k}">${iknF('fld',zlA(k)[2],'s')}<span><b>${i(zlt('linkedDocs'))}</b><small>${i(zlt('fromDok'))}</small></span><em class="zln">${n}</em>${dhi('chev','sm')}</button>`};
+const zlFrom=k=>{const n=zlDocs().filter(d=>zlIn(d,k)).length;return`<button type="button" class="dhcard odr zlr zlfrom" data-act="zlopen" data-k="${k}">${iknF('fld',zlA(k)[2],'s')}<span><b>${i(zlt('linkedDocs'))}</b><small>${i(zlt('fromDok'))}</small></span><em class="zln">${n}</em>${dhi('chev','sm')}</button>`};
 Hooks.on('screen',h=>{try{if(typeof h!=='string')return h;if(m.route==='ges'&&h.includes('kgw')&&!(kgG().pin&&!kgUnlocked)&&!h.includes('zlfrom'))return h.replace(/<\/div>\s*$/,zlFrom('ges')+'</div>');
  if(m.route==='dnach'&&h.includes('vnxrows')&&!h.includes('zlfrom')&&(g.dnach||{}).tab!=='a')return h.replace('<button type="button" class="dhcard vnxst"',zlFrom('vors')+'<button type="button" class="dhcard vnxst"')}catch(e){Hooks.err('zlfrom',e)}return h});
 
@@ -117,4 +145,8 @@ Hooks.css('docs-zentrale',`.zltabs{display:flex;background:var(--card,#fff);bord
 .zlgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:0 0 10px}.zlt{background:var(--card,#fff);border:0;border-radius:16px;padding:6px 3px 9px;display:flex;flex-direction:column;align-items:center;gap:1px;color:inherit;box-shadow:0 3px 10px rgba(0,0,0,.05)}.zlt b{font-size:11.5px;line-height:1.15;text-align:center;font-weight:600;hyphens:auto}.zlt small{font-size:10.5px;opacity:.55}
 .zlt{position:relative}.zlw{position:absolute;top:4px;right:4px;font-style:normal;font-size:10px;font-weight:700;color:#a5562a;background:#fbeee4;border-radius:8px;padding:1px 5px}
 .zlmph{pointer-events:none}.zlnew{width:100%;border:0;border-radius:14px;background:color-mix(in srgb,var(--green) 10%,transparent);color:var(--green);font-weight:700;padding:12px;margin-top:6px}
+.zlsr{display:flex;align-items:center;gap:8px;background:var(--card,#fff);border-radius:16px;padding:4px 6px 4px 14px;margin:0 0 10px;box-shadow:0 3px 10px rgba(0,0,0,.04)}.zlsr svg{width:18px;height:18px;opacity:.55}.zlsr input{flex:1;border:0;background:none;font:inherit;padding:10px 0;outline:none;min-width:0}
+.zlfb{width:40px;height:40px;border:0;border-radius:12px;background:color-mix(in srgb,var(--green) 10%,transparent);color:var(--green);display:grid;place-items:center}.zlfb.on{background:var(--green);color:#fff}.zlfb svg{opacity:1}
+.zlfab{position:fixed;right:20px;bottom:calc(96px + env(safe-area-inset-bottom));width:56px;height:56px;border-radius:50%;border:0;background:var(--green);color:#fff;font-size:28px;box-shadow:0 8px 22px rgba(30,80,50,.3);z-index:30}
+.zln2{font-style:normal;font-weight:600;font-size:14px;opacity:.7;margin-right:4px}.zlw2{font-style:normal;font-size:11px;font-weight:700;color:#a5562a;background:#fbeee4;border-radius:8px;padding:1px 6px}.zlah{margin-top:14px}
 .zlfrom{border:0;text-align:left;color:inherit;margin:10px 0}.zlorig{margin:0 0 8px}`);

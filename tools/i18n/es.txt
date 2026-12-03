@@ -2325,3 +2325,18 @@
 2324	Sus propias carpetas
 2325	Crear carpeta nueva
 2326	doc.
+2327	Revisar documentos nuevos
+2328	Buscar en %k …
+2329	Ordenar y filtrar
+2330	Orden
+2331	Filtro
+2332	Más nuevos primero
+2333	Más antiguos primero
+2334	Por nombre
+2335	Vincular un documento existente
+2336	El original sigue siendo uno
+2337	Área principal
+2338	Mostrar también en
+2339	también en
+2340	El área Salud está protegida con código.
+2341	Abrir con código

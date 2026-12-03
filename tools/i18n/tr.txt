@@ -2325,3 +2325,18 @@
 2324	Kendi oluşturduğunuz klasörler
 2325	Yeni klasör oluştur
 2326	belge
+2327	Yeni belgeleri kontrol et
+2328	%k içinde ara …
+2329	Sırala ve filtrele
+2330	Sıralama
+2331	Filtre
+2332	Önce en yeni
+2333	Önce en eski
+2334	Ada göre
+2335	Mevcut belgeyi bağla
+2336	Asıl tek kalır
+2337	Ana alan
+2338	Ayrıca göster
+2339	ayrıca
+2340	Sağlık alanı kodla korunuyor.
+2341	Kodla aç

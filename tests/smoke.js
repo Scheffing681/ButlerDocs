@@ -771,11 +771,11 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  where='dokumente butler';{await T(()=>{document.querySelectorAll('.dtsheet,.lnqbar,.ndbar').forEach(x=>x.remove());const W=window.__T,G=W.g();G.st50Off=0;G.dhOff=0;W.m().dcTab='docs';W.m().ddq='';
   const d=n=>{const x=new Date();x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};W.Ke().items.push({id:'dd1',title:'Reisepass Ddtest',dtype:'passport',kind:'other',files:[],pages:[],folder:'f1',f:{},who:'me',ts:Date.now()-9e9,end:d(20),ok:1});['dd2','dd3'].forEach(id=>W.Ke().items.push({id,title:'Beleg '+id,kind:'other',files:[],pages:[],folder:'f1',f:{},who:'me',ts:Date.now()-9e9,ok:1}));
   W.m().zlV='ber';W.save();W.R('archive')});await p.waitForTimeout(500);
- const a1=await T(()=>({w:!!document.querySelector('.screen.ddw'),f:document.querySelectorAll('.zlgrid .zlt').length,qa:document.querySelectorAll('.ddqa button').length,soon:[...document.querySelectorAll('.ddsoon .ddsr b')].map(x=>x.textContent),chip:[...document.querySelectorAll('.zlt em')].map(x=>x.textContent).length,bk:!!document.querySelector('.ddbk')}));
- check('Dokumente D: backup line, search, 4 quick ways, «Bald fällig», one grid of 15 areas with a warning chip',a1.w&&a1.f===15&&a1.qa===4&&a1.soon.length>0&&a1.chip>=1&&a1.bk,JSON.stringify(a1));
+ const a1=await T(()=>({w:!!document.querySelector('.screen.ddw'),f:document.querySelectorAll('.zlcats .zlr').length,qa:document.querySelectorAll('.ddqa button').length,soon:document.querySelectorAll('.ddsoon').length,chip:document.querySelectorAll('.zlcats .zlw2').length,bk:document.querySelectorAll('.ddbk,.sglring').length}));
+ check('Dokumente 2.0: search, 4 quick ways, «Alle Dokumente» = 14 categories with a warning chip, no backup line/ring/«Bald fällig»',a1.w&&a1.f===14&&a1.qa===4&&a1.soon===0&&a1.chip>=1&&a1.bk===0,JSON.stringify(a1));
  await p.fill('#ddq','ddtest');await p.waitForTimeout(900);check('search finds the document as you type, folders step aside',await T(()=>!!document.querySelector('#ddres [data-id=dd1]')&&document.querySelector('.ddbody').hidden));
  await p.fill('#ddq','');await p.waitForTimeout(600);check('…empty search brings the folders back',await T(()=>!document.querySelector('.ddbody').hidden));
- await T(()=>document.querySelector('.zlgrid .zlt[data-zk=pers]').click());await p.waitForTimeout(400);check('an area opens its documents',await T(()=>window.__T.m().route)==='zla');
+ await T(()=>document.querySelector('.zlcats [data-act=zlopen][data-k=pers]').click());await p.waitForTimeout(400);check('an area opens its documents',await T(()=>window.__T.m().route)==='zla');
  await T(()=>{const b=document.createElement('button');b.dataset.act='dccat';b.dataset.v='personal';document.querySelector('.screen').appendChild(b);b.click()});await p.waitForTimeout(400);
  await T(()=>window.__T.R('archive'));await p.waitForTimeout(300);await T(()=>document.querySelector('[data-act=ddmore]').click());await p.waitForTimeout(300);
  check('«⋯» keeps letters, tax, contracts, deadlines, folders',await T(()=>[...document.querySelectorAll('.dtsheet [data-ddm]')].map(b=>b.dataset.ddm).join(','))==='mllist,taxopen,fzkost,ddalldl,dcold');
@@ -914,10 +914,10 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  await T(()=>document.querySelector('.sglday.on').click());await p.waitForTimeout(300);
  check('…tap on today lists that day\'s deadlines',await T(()=>[...document.querySelectorAll('.dtsheet .sgm button')].some(b=>b.textContent.includes('SL heute'))));
  await T(()=>{document.querySelectorAll('.dtsheet').forEach(x=>x.remove());const G=window.__T.g();G.tasks=G.tasks.filter(t=>t.id!=='sl1');window.__T.R('archive')});await p.waitForTimeout(400);
- const d1=await T(()=>{const sc=document.querySelector('.screen.ddw');return{ring:!!sc.querySelector('.sglring[data-act=stfull] .sglr'),t:!!sc.querySelector('.bgtitle'),more:!!sc.querySelector('.bghd [data-act=ddmore]')}});
- check('Glas Dokumente: the «Wichtige Papiere» ring moved here, ⋯ kept',d1.ring&&d1.t&&d1.more,JSON.stringify(d1));
- await T(()=>document.querySelector('.sglring').click());await p.waitForTimeout(300);
- check('…the ring opens the list of key papers',await T(()=>!!document.querySelector('.dtsheet .strow')));
+ const d1=await T(()=>{const sc=document.querySelector('.screen.ddw');return{ring:!sc.querySelector('.sglring'),t:!!sc.querySelector('.bgtitle'),more:!!sc.querySelector('.bghd [data-act=ddmore]')}});
+ check('Glas Dokumente: no ring any more (less noise), ⋯ kept',d1.ring&&d1.t&&d1.more,JSON.stringify(d1));
+ await T(()=>{const b=document.createElement('button');b.dataset.act='stfull';document.querySelector('.screen').appendChild(b);b.click()});await p.waitForTimeout(300);
+ check('…the list of key papers still opens',await T(()=>!!document.querySelector('.dtsheet .strow')));
  await T(()=>{document.querySelectorAll('.dtsheet').forEach(x=>x.remove());window.__T.R('eing')});await p.waitForTimeout(400);
  const e1=await T(()=>{const sc=document.querySelector('.screen.egw');return{cap:sc.querySelectorAll('.sglcap [data-sglc]').length,more:!!sc.querySelector('.sglcap [data-act=stcap]'),home:(document.querySelector('.nav.bdnav .on')||{}).dataset}});
  check('Glas Eingang: Scannen · Fotos · Post · Mehr on top of the inbox',e1.cap===2&&e1.more,JSON.stringify(e1));
@@ -1328,8 +1328,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  where='v95 one central store';{
   check('a document gets its area from what it is',(await T(()=>[{title:'Lohnsteuerbescheinigung 2025'},{title:'Befund Labor'},{title:'Kfz-Zulassung'},{title:'Mietvertrag Wohnung'},{title:'Testament'},{title:'Irgendwas',zl:'fam'}].map(o=>window.__T.zl.area(o)).join(',')))==='steu,ges,fz,vtr,vors,fam');
   await T(()=>{const G=window.__T.g();const K=window.__T.Ke();K.items=K.items.filter(d=>d.id!=='zld1');K.items.push({id:'zld1',title:'Kaufvertrag Testhaus',files:[],pages:[],ts:Date.now()});G.fin=G.fin||{};G.fin.assets=(G.fin.assets||[]).filter(a=>a.id!=='zla1');G.fin.assets.push({id:'zla1',name:'Testhaus',type:'property',value:0,cur:'EUR',docs:['zld1']});window.__T.save();window.__T.m().zlV='ber';window.__T.R('archive')});await p.waitForTimeout(500);
-  check('Dokumente shows four views, one area grid and no second folder grid',await T(()=>document.querySelectorAll('.zltabs button').length===4&&document.querySelectorAll('.zlgrid .zlt').length===15&&!document.querySelector('.ddg')));
-  await T(()=>{window.__T.m().zlV='ord';window.__T.v()});await p.waitForTimeout(300);check('«Ordner» shows the own Mappen with «Neue Mappe»',await T(()=>!!document.querySelector('.zlmp [data-act=mpxnew]')&&!document.querySelector('.ddg')));
+  check('Dokumente shows one list of 14 categories and no second folder grid',await T(()=>document.querySelectorAll('.zlcats .zlr').length===14&&!document.querySelector('.ddg')&&!document.querySelector('.zltabs')));
   check('a link from an asset shows up on the document (both ways)',(await T(()=>window.__T.zl.links('zld1')))==='ast');
   await T(()=>{window.__T.m().bdid='zld1';window.__T.R('bdoc')});await p.waitForTimeout(600);
   check('the document card shows its area and «Verknüpft mit»',await T(()=>{const c=document.querySelector('.zlcard');return!!c&&/Testhaus/.test(c.textContent)}));
@@ -1359,6 +1358,16 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   await T(()=>document.querySelector('[data-act=fzgsell]').click());await p.waitForTimeout(200);
   check('a sold vehicle is kept and marked',await T(()=>!!window.__T.g().fin.assets.find(z=>z.id==='fzt1').sold));
   await T(()=>{const G=window.__T.g();G.fin.assets=G.fin.assets.filter(a=>a.id!=='fzt1');G.events=(G.events||[]).filter(e=>!(e.vnx||'').startsWith('fzt1'));window.__T.save()});
+ }
+
+ where='v99 butler 2.0 structure';{
+  await T(()=>{const K=window.__T.Ke();K.items=K.items.filter(d=>!/^v99/.test(d.id));K.items.push({id:'v99a',title:'Lohnsteuerbescheinigung Test99',files:[],pages:[],ts:Date.now()},{id:'v99b',title:'Arbeitsvertrag Test99',files:[],pages:[],ts:Date.now()-1000});window.__T.save();window.__T.R('home')});await p.waitForTimeout(500);
+  check('Start: Schnellaktionen (4) and the Eingang row instead of the old pair',await T(()=>document.querySelectorAll('.wkxq .ddqa button').length===4&&!!document.querySelector('.wkxe')&&!document.querySelector('.sgtwo')));
+  await T(()=>{const b=document.createElement('button');b.dataset.act='zlopen';b.dataset.k='steu';document.querySelector('.screen').appendChild(b);b.click()});await p.waitForTimeout(400);
+  check('a category has Dokumente · Verknüpft · Verlauf, its own search, sort/filter and ＋',await T(()=>document.querySelectorAll('.zl .bkxtabs button').length===3&&!!document.querySelector('[data-zlq]')&&!!document.querySelector('[data-act=zlfs]')&&!!document.querySelector('.zlfab')));
+  await T(()=>{const d=window.__T.Ke().items.find(z=>z.id==='v99b');d.zlx=['steu'];window.__T.v()});await p.waitForTimeout(300);
+  check('a document linked to a second category shows there too (one original)',await T(()=>[...document.querySelectorAll('.zllist .zlr')].some(r=>/Arbeitsvertrag Test99/.test(r.textContent))&&window.__T.Ke().items.filter(d=>/Test99/.test(d.title)).length===2));
+  await T(()=>{const K=window.__T.Ke();K.items=K.items.filter(d=>!/^v99/.test(d.id));window.__T.save()});
  }
 
  where='end';check('no errors in the app',!errs.length,errs.slice(0,8).join(' || '));

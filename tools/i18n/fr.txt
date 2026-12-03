@@ -2325,3 +2325,18 @@
 2324	Vos propres dossiers
 2325	Créer un nouveau dossier
 2326	doc.
+2327	Vérifier les nouveaux documents
+2328	Rechercher dans %k …
+2329	Trier et filtrer
+2330	Tri
+2331	Filtre
+2332	Plus récents d’abord
+2333	Plus anciens d’abord
+2334	Par nom
+2335	Lier un document existant
+2336	L’original reste unique
+2337	Domaine principal
+2338	Afficher aussi dans
+2339	aussi dans
+2340	Le domaine Santé est protégé par un code.
+2341	Ouvrir avec le code

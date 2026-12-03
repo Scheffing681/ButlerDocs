@@ -21,7 +21,7 @@ const ZL_S={
  k_ctr:['Договор','Vertrag','Contract'],k_bsv:['Ведомство','Behörde','Office'],k_ast:['Имущество','Vermögen','Asset'],k_vors:['Распоряжение','Verfügung','Directive'],k_ins:['Указание','Anweisung','Instruction'],
  k_ges:['Здоровье','Gesundheit','Health'],k_kauf:['Покупка','Kauf','Purchase'],k_mp:['Папка-подборка','Mappe','Folder set'],k_car:['Всё об автомобиле','Alles zum Auto','All about the car'],k_home:['Всё о жилье','Alles zur Wohnung','All about the home'],k_vg:['Дело','Vorgang','Case'],
  linkedDocs:['Связанные документы','Verknüpfte Dokumente','Linked documents'],fromDok:['(из «Документов»)','(aus Dokumente)','(from Documents)'],
- nL:['связей: %n','%n Verknüpfungen','%n links'],today:['сегодня','heute','today']};
+ nL:['связей: %n','%n Verknüpfungen','%n links'],mine:['Мои папки','Meine Mappen','My folders'],mineS:['Свои подборки документов','Eigene, selbst erstellte Ordner','Your own folders'],newMp:['Новая папка','Neue Mappe erstellen','Create a new folder'],dok:['док.','Dok.','docs'],post:['Почта','Post','Mail'],today:['сегодня','heute','today']};
 const zlt=(k,o)=>{let s=cv5n(ZL_S[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
 const zlL=t=>t.split(' ').map(z=>z.split('|'));
 const ZL_A=zlL('pers|id|#4A84D6 ges|heart|#D65A69 arb|brief|#E3873A fin|euro|#4E9E5F steu|coins|#E0A92E vers|shield|#8B6FD0 vtr|pen|#E3873A immo|house|#3F9FA3 fz|car|#4A84D6 fam|ppl|#E0A92E beh|amt|#5B7BB5 vors|dove|#4E9E5F bild|cap|#8B6FD0 son|grid|#8A93A0');
@@ -64,8 +64,16 @@ function zlView(){const v=m.zlV||'ord',D=zlDocs();if(v==='ord')return'';
  if(v==='ver'){const L=D.filter(zlLinked).sort((a,b)=>zlLinks(b).length-zlLinks(a).length);return L.length?`<div class="dhcard odl">${L.slice(0,60).map(d=>zlRowDoc(d)).join('')}</div>`:`<div class="dhcard"><p class="dhnone">${i(zlt('lnkNo'))}</p></div>`}
  const L=D.slice().sort((a,b)=>(b.ts||0)-(a.ts||0)).slice(0,30);return L.length?`<div class="dhcard odl">${L.map(d=>zlRowDoc(d)).join('')}</div>`:`<div class="dhcard"><p class="dhnone">${i(zlt('none'))}</p></div>`}
 const zlTabs=()=>`<div class="zltabs">${['ord','ber','ver','hist'].map(k=>`<button type="button" class="${(m.zlV||'ord')===k?'on':''}" data-act="zlv" data-k="${k}">${i(zlt('v_'+k))}</button>`).join('')}</div>`;
-Hooks.on('screen',h=>{try{if(m.route!=='archive'||typeof h!=='string'||!h.includes('<div class="ddg">'))return h;const v=m.zlV||'ord';
- h=h.replace('<div class="ddg">',zlTabs()+(v==='ord'?'<div class="ddg">':zlView()+'<div class="ddg" hidden>'))}catch(e){Hooks.err('zlscreen',e)}return h});
+/* the body under the tabs: Ordner = own Mappen · Bereiche = one grid of areas · Verknüpft · Verlauf (no second grid) */
+const ZL_MC=['#E0A92E','#3F9FA3','#8B6FD0','#4E9E5F','#E3873A','#4A84D6','#D65A69'];
+function zlMappen(){let L=[];try{L=mpxD().list}catch{}const n=x=>{try{return[].concat(...Object.values(x.pk||{}),x.extra||[]).length}catch{return 0}};
+ return`<div class="dhcard odl zlmp"><div class="odr zlr zlmph">${iknF('fld','#3E8E63','s')}<span><b>${i(zlt('mine'))}</b><small>${i(zlt('mineS'))}</small></span></div>
+ ${L.map((x,j)=>`<button type="button" class="odr zlr" data-act="mpxopen" data-id="${i(x.id)}">${iknF('fld',ZL_MC[j%ZL_MC.length],'s')}<span><b>${i(x.name||'—')}</b>${n(x)?`<small>${i(ddt('nDok',{n:n(x)}))}</small>`:''}</span>${dhi('chev','sm')}</button>`).join('')}
+ <button type="button" class="zlnew" data-act="mpxnew">＋ ${i(zlt('newMp'))}</button></div>`}
+function zlGrid(){const c={},w={},t0=zlToday(),t30=new Date(Date.now()+30*864e5).toISOString().slice(0,10);zlDocs().forEach(d=>{const k=zlArea(d);c[k]=(c[k]||0)+1;const e=zlEnd(d);if(e&&e<=t30)w[k]=(w[k]||0)+1});
+ const tile=(k,ic,col,lab,n,act)=>`<button type="button" class="zlt" data-zk="${k}" ${act}>${w[k]?`<em class="zlw">⚠ ${w[k]}</em>`:''}${iknF(ic,col,'m')}<b>${i(lab)}</b><small>${n} ${i(zlt('dok'))}</small></button>`;
+ return`<div class="zlgrid">${ZL_A.map(([k,ic,col])=>tile(k,ic,col,zlt('a_'+k),c[k]||0,`data-act="zlopen" data-k="${k}"`)).join('')}${(()=>{let n=0;try{n=(g.post&&g.post.items||[]).length}catch{}return tile('post','mail','#3F9FA3',zlt('post'),n,'data-act="go" data-to="post"')})()}</div><p class="dnnote zlorig">🔒 ${i(zlt('orig'))}</p>`}
+function zlBody(){const v=m.zlV||'ord';if(v==='ord')return zlTabs()+zlMappen();if(v==='ber')return zlTabs()+zlGrid();return zlTabs()+zlView()}
 Hooks.act('zlv',d=>{m.zlV=d.k;v()});
 
 /* --- one area --- */
@@ -106,4 +114,7 @@ Hooks.css('docs-zentrale',`.zltabs{display:flex;background:var(--card,#fff);bord
 .zlr{display:flex!important;align-items:center;gap:12px;width:100%}.zlr>span{flex:1;display:flex;flex-direction:column;min-width:0}.zlr small{opacity:.62;font-size:12.5px}.zln{font-style:normal;font-weight:700;font-size:13px;color:var(--green);background:color-mix(in srgb,var(--green) 13%,transparent);padding:2px 9px;border-radius:12px}
 .zlchips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.zlchips button{border:1px solid var(--line);background:var(--card,#fff);border-radius:18px;padding:6px 11px;font-size:13px;color:inherit}.zlchips button.on{background:var(--green);border-color:var(--green);color:#fff}
 .zlcard{margin:8px 0 12px}.zllh{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;opacity:.55;margin:10px 0 6px}.zll button{background:color-mix(in srgb,var(--green) 8%,var(--card,#fff))}.zlno{opacity:.6}
+.zlgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:0 0 10px}.zlt{background:var(--card,#fff);border:0;border-radius:16px;padding:6px 3px 9px;display:flex;flex-direction:column;align-items:center;gap:1px;color:inherit;box-shadow:0 3px 10px rgba(0,0,0,.05)}.zlt b{font-size:11.5px;line-height:1.15;text-align:center;font-weight:600;hyphens:auto}.zlt small{font-size:10.5px;opacity:.55}
+.zlt{position:relative}.zlw{position:absolute;top:4px;right:4px;font-style:normal;font-size:10px;font-weight:700;color:#a5562a;background:#fbeee4;border-radius:8px;padding:1px 5px}
+.zlmph{pointer-events:none}.zlnew{width:100%;border:0;border-radius:14px;background:color-mix(in srgb,var(--green) 10%,transparent);color:var(--green);font-weight:700;padding:12px;margin-top:6px}
 .zlfrom{border:0;text-align:left;color:inherit;margin:10px 0}.zlorig{margin:0 0 8px}`);

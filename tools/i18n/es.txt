@@ -2321,3 +2321,7 @@
 2320	Combustible / motor
 2321	Estado
 2322	N.º de registro
+2323	Mis carpetas
+2324	Sus propias carpetas
+2325	Crear carpeta nueva
+2326	doc.

@@ -2321,3 +2321,7 @@
 2320	Paliwo / napęd
 2321	Stan
 2322	Nr rejestru
+2323	Moje teczki
+2324	Własne, utworzone teczki
+2325	Utwórz nową teczkę
+2326	dok.

@@ -7579,7 +7579,8 @@
    "kalender-nz.js",
    "nav-edit.js",
    "post.js",
-   "scan-glas.js"
+   "scan-glas.js",
+   "zentrale.js"
   ]
  },
  "Write and receive letters": {
@@ -16742,6 +16743,34 @@
  "%n links": {
   "ru": "связей: %n",
   "de": "%n Verknüpfungen",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "My folders": {
+  "ru": "Мои папки",
+  "de": "Meine Mappen",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "Your own folders": {
+  "ru": "Свои подборки документов",
+  "de": "Eigene, selbst erstellte Ordner",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "Create a new folder": {
+  "ru": "Новая папка",
+  "de": "Neue Mappe erstellen",
+  "files": [
+   "zentrale.js"
+  ]
+ },
+ "docs": {
+  "ru": "док.",
+  "de": "Dok.",
   "files": [
    "zentrale.js"
   ]

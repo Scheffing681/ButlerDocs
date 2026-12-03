@@ -2321,3 +2321,7 @@
 2320	Yakıt / motor
 2321	Durum
 2322	Ticaret sicil no.
+2323	Klasörlerim
+2324	Kendi oluşturduğunuz klasörler
+2325	Yeni klasör oluştur
+2326	belge

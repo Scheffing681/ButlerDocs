@@ -58,7 +58,7 @@ function ddScreen(){const D=Vi(),bk=ddBk(),q=(m.ddq||'').trim().toLowerCase();
  <div class="ddbody"${q.length>=2?' hidden':''}>
  <div class="ddqa"><button type="button" class="on" data-act="go" data-to="sc9">${dhi('scan')}<span>${i(ddt('qa_scan'))}</span></button><button type="button" data-act="ddfile">${sti('file')}<span>${i(ddt('qa_file'))}</span></button><button type="button" data-act="mlnew">${_('mail')}<span>${i(ddt('qa_letter'))}</span></button><button type="button" data-act="go" data-to="mpx">${sti('mpx')}<span>${i(ddt('qa_mpx'))}</span></button></div>
  ${go3||soon}
- <div class="ddg">${ddFold()}</div></div></div>`}
+ ${typeof zlBody==='function'?zlBody():`<div class="ddg">${ddFold()}</div>`}</div></div>`}
 Hooks.on('screen',h=>{try{if(m.route==='archive'&&stOn()&&(m.dcTab||'docs')==='docs')return ddScreen()}catch(e){Hooks.err('ddscreen',e)}return h});
 Hooks.act('ddnop',()=>{});
 Hooks.act('ddscan',()=>stPick(null));Hooks.act('ddfile',()=>stPick('.sc9fi'));

@@ -1417,6 +1417,15 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   await T(()=>{window.__T.R('home')});await p.waitForTimeout(300);
   check('the Butler button shows the golden B with sound waves',await T(()=>{const o=document.querySelector('.bdorb .bdob');return !!o&&/svg/.test(getComputedStyle(o,'::after').backgroundImage)}));
  }
+ where='v105 butler fan';{
+  await T(()=>{window.__T.R('home')});await p.waitForTimeout(300);
+  await T(()=>{const o=document.querySelector('.bdorb');o.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,clientX:200,clientY:800,isPrimary:true}))});await p.waitForTimeout(900);
+  check('holding Butler opens the fan with four quick actions',await T(()=>document.querySelectorAll('.bkn .bkfi').length===4));
+  check('…and no longer jumps to the bottom-bar editor',await T(()=>window.__T.m().route==='home'));
+  await T(()=>{document.dispatchEvent(new PointerEvent('pointerup',{bubbles:true}));document.querySelector('.bkfi[data-k=mappe]').click()});await p.waitForTimeout(300);
+  check('a fan item opens its target',await T(()=>window.__T.m().route==='mpx'&&!document.querySelector('.bkn')));
+  await T(()=>{window.__T.R('home')});await p.waitForTimeout(200);
+ }
  where='end';check('no errors in the app',!errs.length,errs.slice(0,8).join(' || '));
  const he=await T(()=>window.__T.Hooks.errors);check('no errors inside hooks',!he.length,JSON.stringify(he).slice(0,300));
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});

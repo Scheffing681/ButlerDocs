@@ -648,6 +648,7 @@
    "akte.js",
    "arbeit-zeit.js",
    "behoerden.js",
+   "butler-knopf.js",
    "finanzen2.js",
    "kauf-gesund.js",
    "kontakte-post.js",
@@ -5901,6 +5902,53 @@
    "butler-glas.js"
   ]
  },
+ "Scan": {
+  "ru": "Сканировать",
+  "de": "Scannen",
+  "files": [
+   "butler-knopf.js",
+   "butler-stimme.js",
+   "design.js",
+   "dokumente-butler.js",
+   "kacheln.js",
+   "notizen.js",
+   "scan-glas.js",
+   "screens-glas.js",
+   "start-2.js",
+   "start.js"
+  ]
+ },
+ "Folder": {
+  "ru": "Папка",
+  "de": "Mappe",
+  "files": [
+   "butler-knopf.js",
+   "eingang-smart.js",
+   "notizen.js",
+   "start-2.js"
+  ]
+ },
+ "Deadline": {
+  "ru": "Срок",
+  "de": "Frist",
+  "files": [
+   "butler-knopf.js"
+  ]
+ },
+ "Slide to one or tap": {
+  "ru": "Проведите к нужному или нажмите",
+  "de": "Zum Ziel ziehen oder tippen",
+  "files": [
+   "butler-knopf.js"
+  ]
+ },
+ "Close": {
+  "ru": "Закрыть",
+  "de": "Schließen",
+  "files": [
+   "butler-knopf.js"
+  ]
+ },
  "Butler: access & history": {
   "ru": "Батлер: доступ и история",
   "de": "Butler: Rechte & Verlauf",
@@ -6089,21 +6137,6 @@
   "files": [
    "butler-stimme.js",
    "nachlass-plus.js"
-  ]
- },
- "Scan": {
-  "ru": "Сканировать",
-  "de": "Scannen",
-  "files": [
-   "butler-stimme.js",
-   "design.js",
-   "dokumente-butler.js",
-   "kacheln.js",
-   "notizen.js",
-   "scan-glas.js",
-   "screens-glas.js",
-   "start-2.js",
-   "start.js"
   ]
  },
  "Speak or type …": {
@@ -6461,9 +6494,9 @@
    "design.js"
   ]
  },
- "Tap: ask or add. Hold: scan right away.": {
-  "ru": "Нажмите — спросить или добавить. Удерживайте — сразу скан.",
-  "de": "Tippen: fragen oder erfassen. Gedrückt halten: sofort scannen.",
+ "Tap: ask or add. Hold: quick actions.": {
+  "ru": "Нажмите — спросить или добавить. Удерживайте — быстрые действия.",
+  "de": "Tippen: fragen oder erfassen. Gedrückt halten: Schnellaktionen.",
   "files": [
    "design.js"
   ]
@@ -7072,15 +7105,6 @@
   "de": "= Vertrag „%n“ ✓",
   "files": [
    "eingang-smart.js"
-  ]
- },
- "Folder": {
-  "ru": "Папка",
-  "de": "Ordner",
-  "files": [
-   "eingang-smart.js",
-   "notizen.js",
-   "start-2.js"
   ]
  },
  "change": {

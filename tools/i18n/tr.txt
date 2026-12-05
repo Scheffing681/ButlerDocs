@@ -2458,3 +2458,7 @@
 2457	Tüm belgelerde arıyorum
 2458	Klasör oluşturuluyor
 2459	Anlayamadım. Tekrar deneyin veya yazın.
+2460	Son tarih
+2461	Birine kaydırın veya dokunun
+2462	Kapat
+2463	Dokunun: sorun veya ekleyin. Basılı tutun: hızlı işlemler.

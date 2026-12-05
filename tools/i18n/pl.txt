@@ -2458,3 +2458,7 @@
 2457	Szukam we wszystkich dokumentach
 2458	Tworzę teczkę
 2459	Nie zrozumiałem. Spróbuj ponownie lub napisz.
+2460	Termin
+2461	Przesuń do wybranego lub dotknij
+2462	Zamknij
+2463	Dotknij: zapytaj lub dodaj. Przytrzymaj: szybkie akcje.

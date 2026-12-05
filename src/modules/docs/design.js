@@ -11,7 +11,7 @@ const bdS={
  more:['Ещё','Mehr','More'],butler:['Батлер','Butler','Butler'],
  o_talk:['Сказать','Sprechen','Speak'],o_scan:['Сканировать','Scannen','Scan'],o_dl:['Срок / заметка','Frist / Notiz','Deadline / note'],o_letter:['Объяснить письмо','Brief erklären','Explain a letter'],
  ask:['Спросите Батлера…','Fragen Sie Butler…','Ask Butler…'],send:['Отправить','Senden','Send'],sug:['Например','Zum Beispiel','For example'],
- tipT:['Это Батлер','Das ist Butler','This is Butler'],tipB:['Нажмите — спросить или добавить. Удерживайте — сразу скан.','Tippen: fragen oder erfassen. Gedrückt halten: sofort scannen.','Tap: ask or add. Hold: scan right away.'],ok:['Понятно','Verstanden','Got it']};
+ tipT:['Это Батлер','Das ist Butler','This is Butler'],tipB:['Нажмите — спросить или добавить. Удерживайте — быстрые действия.','Tippen: fragen oder erfassen. Gedrückt halten: Schnellaktionen.','Tap: ask or add. Hold: quick actions.'],ok:['Понятно','Verstanden','Got it']};
 const bdt=k=>cv5n(bdS[k]||[k]);
 const BD_ACC={tuerkis:['#23806E','#5FE0C4'],gruen:['#2E7D4F','#6FD69A'],blau:['#2F62C8','#86AEFF'],gold:['#9A7430','#E2B962']};
 const bdOn=()=>{try{return!!(m.logged&&!g.bd57Off)}catch{return!1}};
@@ -39,7 +39,7 @@ j0=function(){if(!bdOn())return bdJ0.apply(this,arguments);
 /* hold the orb = scanner at once */
 let bdLPt=0,bdLPdone=0;
 document.addEventListener('pointerdown',e=>{const o=e.target.closest&&e.target.closest('.bdorb');if(!o)return;bdLPdone=0;clearTimeout(bdLPt);
- bdLPt=setTimeout(()=>{bdLPdone=Date.now();g.bdOrbSeen=1;$();try{navigator.vibrate&&navigator.vibrate(15)}catch{}document.querySelectorAll('.dtsheet,.bdtip').forEach(x=>x.remove());stPick(null)},480)},!0);
+ bdLPt=setTimeout(()=>{bdLPdone=Date.now();g.bdOrbSeen=1;$();try{navigator.vibrate&&navigator.vibrate(15)}catch{}document.querySelectorAll('.dtsheet,.bdtip').forEach(x=>x.remove());typeof bknFan==='function'?bknFan(o):stPick(null)},420)},!0);
 ['pointerup','pointercancel','pointerleave'].forEach(t=>document.addEventListener(t,()=>clearTimeout(bdLPt),!0));
 document.addEventListener('contextmenu',e=>{if(e.target.closest&&e.target.closest('.bdorb'))e.preventDefault()},!0);
 /* tap = the Butler sheet */

@@ -2458,3 +2458,7 @@
 2457	Buscando en todos los documentos
 2458	Creando la carpeta
 2459	No le entendí. Inténtelo de nuevo o escriba.
+2460	Plazo
+2461	Desliza hacia una o toca
+2462	Cerrar
+2463	Toca: pregunta o añade. Mantén pulsado: acciones rápidas.

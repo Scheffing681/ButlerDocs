@@ -2458,3 +2458,7 @@
 2457	Recherche dans tous les documents
 2458	Création du dossier
 2459	Pas compris. Réessayez ou tapez.
+2460	Échéance
+2461	Glissez vers une action ou touchez
+2462	Fermer
+2463	Touchez : demander ou ajouter. Maintenez : actions rapides.

@@ -2435,3 +2435,19 @@
 2434	%n · %k belge – aç
 2435	yeni
 2436	Klasör %d
+2437	banka için
+2438	resmi kurum için
+2439	ev sahibi için
+2440	işveren için
+2441	Resmi kurum
+2442	Ev sahibi
+2443	“%n” klasörü %p kaydedildi. PDF konusunda yazacak.
+2444	PDF → Dosyalar, iCloud, AirDrop
+2445	🔒 “Sağlık”ta %n – alan kodla kilitli, alınmadı
+2446	Klasör oluşturuldu
+2447	Eklendi
+2448	Çıkarıldı
+2449	Yeniden adlandırıldı
+2450	Amaç
+2451	Klasör kaldırıldı
+2452	Belge seçildi

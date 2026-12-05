@@ -20,7 +20,17 @@ const BXM_S={
  rPdf:['Собираю один PDF из «%n».','Ich erstelle ein PDF aus „%n“.','Making one PDF from “%n”.'],rSend:['Перед отправкой проверьте получателя и вложения.','Vor dem Senden prüfen Sie Empfänger und Anlagen.','Check recipient and attachments before sending.'],
  rNoLast:['Сначала соберите подборку: «собери папку с …».','Zuerst eine Mappe sammeln: „sammle eine Mappe mit …“.','First collect a folder: “collect a folder with …”.'],rNF:['Не нашёл: %l.','Nicht gefunden: %l.','Not found: %l.'],
  newM:['Новая подборка','Neue Mappe','New folder'],newS:['%n · %k док. — открыть','%n · %k Dokumente – öffnen','%n · %k documents – open'],mine:['Мои подборки','Meine Mappen','My folders'],neu:['новая','neu','new'],
- defName:['Подборка %d','Mappe %d','Folder %d']};
+ defName:['Подборка %d','Mappe %d','Folder %d'],
+ p_bank:['для банка','für die Bank','for the bank'],p_amt:['для ведомства','für die Behörde','for the authority'],p_verm:['для арендодателя','für den Vermieter','for the landlord'],p_arb:['для работодателя','für den Arbeitgeber','for the employer'],
+ to_bank:['Банк','Bank','Bank'],to_amt:['Ведомство','Behörde','Authority'],to_verm:['Арендодатель','Vermieter','Landlord'],to_arb:['Работодатель','Arbeitgeber','Employer'],
+ rFor:['Подборка «%n» сохранена %p. В PDF это будет в теме письма.','Mappe „%n“ gespeichert %p. Im PDF steht es im Betreff.','Folder “%n” saved %p. The PDF subject will say so.'],
+ share:['Поделиться','Teilen','Share'],shareS:['PDF → Файлы, iCloud, AirDrop','PDF → Dateien, iCloud, AirDrop','PDF → Files, iCloud, AirDrop'],
+ locked:['🔒 %n в «Здоровье» — раздел закрыт кодом, не взял','🔒 %n in „Gesundheit“ – der Bereich ist mit Code geschützt, nicht übernommen','🔒 %n in “Health” – the area is locked with a code, not taken'],
+ unlock:['Открыть кодом','Mit Code öffnen','Open with code'],
+ lg_new:['Подборка создана','Mappe erstellt','Folder created'],lg_add:['Добавлено','Hinzugefügt','Added'],lg_rm:['Убрано','Entfernt','Removed'],lg_ren:['Переименовано','Umbenannt','Renamed'],lg_for:['Назначение','Zweck','Purpose'],lg_undo:['Подборка удалена','Mappe entfernt','Folder removed'],lg_pick:['Выбран документ','Dokument gewählt','Document chosen']};
+const BXM_P=[['bank',/bank|банк/i],['amt',/behörde|\bamt\b|ведомств|authorit/i],['verm',/vermiet|арендодат|landlord/i],['arb',/arbeitgeber|bewerbung|работодат|employer/i]];
+const bxmPurp=t=>{const m0=String(t).match(/(?:für|fuer|для|for)\s+(?:die\s+|den\s+|das\s+|the\s+)?(\S+(?:\s+\S+)?)/i);if(!m0)return null;const w=m0[1];const f=BXM_P.find(([k,rx])=>rx.test(w));return f?f[0]:null};
+const bxmLog=(k,t)=>{try{tlxLog('mappe',bxmt('lg_'+k)+': '+t)}catch{}};
 const bxmt=(k,o)=>{let s=cv5n(BXM_S[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
 /* spoken names → words in the document titles (German papers, asked in any language) */
 const BXM_SYN=[[/geburtsurkunde|свидетельств\S* о рождении|birth certificate|рождени/i,'geburtsurkunde|geburt'],[/heiratsurkunde|eheurkunde|свидетельств\S* о браке|marriage|брак/i,'heiratsurkunde|eheurkunde|heirat'],
@@ -35,27 +45,30 @@ const bxmLow=s=>String(s||'').toLowerCase();
 function bxmTerms(t){let s=String(t).replace(BXM_NAME,' ');const mm=s.match(/\b(?:mit|aus|from|with|containing)\b\s+(.*)$|(?:\sс|\sиз|\sпро)\s+(.*)$/i);s=mm?(mm[1]||mm[2]):s;
  return s.split(/\s*(?:,|\bund\b|\bsowie\b|\band\b|\sи\s|\sи$|\+|;)\s*/i).map(x=>x.replace(/\b(meine[nmrs]?|mein|die|der|das|den|dem|my|the|bitte|please)\b/gi,' ').replace(/(^|\s)(мо[йеюиёя]\S*|мне|пожалуйста)(?=\s|$)/gi,' ').replace(/\s+/g,' ').trim()).filter(x=>x.length>=3)}
 function bxmRx(term){for(const[rx,w]of BXM_SYN)if(rx.test(term))return new RegExp(w,'i');const W=bxmLow(term).split(/\s+/).filter(w=>w.length>=4).map(w=>w.slice(0,Math.max(4,w.length-2)).replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));return W.length?new RegExp(W.join('.*'),'i'):null}
-function bxmFind(term){const rx=bxmRx(term);if(!rx)return[];let D=[];try{D=zlDocs()}catch{}return D.filter(d=>rx.test([d.title,d.dtype,d.kind,d.snip].filter(Boolean).join(' '))).sort((a,b)=>(b.ts||0)-(a.ts||0))}
+let bxmLk=0;
+function bxmFind(term){bxmLk=0;const rx=bxmRx(term);if(!rx)return[];let D=[];try{D=zlDocs()}catch{}const lock=(()=>{try{return zlLocked('ges')}catch{return false}})();
+ return D.filter(d=>{if(!rx.test([d.title,d.dtype,d.kind,d.snip].filter(Boolean).join(' ')))return false;if(lock&&zlIn(d,'ges')){bxmLk++;return false}return true}).sort((a,b)=>(b.ts||0)-(a.ts||0))}
 const bxmM=id=>{try{return mpxD().list.find(x=>x.id===id)}catch{return null}};
 const bxmLastM=()=>bxmM(g.bxLast);
 const bxmNiceTerm=t=>t.charAt(0).toUpperCase()+t.slice(1);
-function bxmCreate(text){const terms=bxmTerms(text),nm=(text.match(BXM_NAME)||[])[1];const q=terms.map(term=>{const L=bxmFind(term);return{term:bxmNiceTerm(term),ids:L.slice(0,6).map(d=>d.id),pick:L[0]?L[0].id:''}});
+function bxmCreate(text){const terms=bxmTerms(text),nm=(text.match(BXM_NAME)||[])[1];const q=terms.map(term=>{const L=bxmFind(term);return{term:bxmNiceTerm(term),ids:L.slice(0,6).map(d=>d.id),pick:L[0]?L[0].id:'',lk:bxmLk}});
  const extra=[...new Set(q.map(x=>x.pick).filter(Boolean))];let d='';try{d=new Date().toLocaleDateString(he(),{day:'2-digit',month:'2-digit'})}catch{}
- const M={id:V(),tpl:'',name:(nm||'').trim()||bxmt('defName',{d}),e:'📁',pk:{},skip:{},extra,ord:[],ts:Date.now(),sent:[],bx:{ts:Date.now(),q}};mpxD().list.unshift(M);g.bxLast=M.id;
- try{tlxLog('mappe',M.name)}catch{}$();return M}
+ const M={id:V(),tpl:'',name:(nm||'').trim()||bxmt('defName',{d}),e:'📁',pk:{},skip:{},extra,ord:[],ts:Date.now(),sent:[],bx:{ts:Date.now(),q,for:bxmPurp(text.replace(BXM_NAME,' '))||''}};mpxD().list.unshift(M);g.bxLast=M.id;
+ bxmLog('new',M.name+' ('+extra.length+')');$();return M}
 function bxmCmd(t){const lt=bxmLow(t);
  if(BXM_CMD.test(lt)&&!/(напомн|erinner|remind)/.test(lt)){const M=bxmCreate(t),miss=M.bx.q.filter(x=>!x.pick).map(x=>x.term),n=M.extra.length;
   const msg=!n&&M.bx.q.length?bxmt('rNone',{l:miss.join(', '),n:M.name}):bxmt('rDone',{n:M.name,k:n,m:miss.length?bxmt('rMiss',{l:miss.join(', ')}):''});return{msg,run:()=>{bxmSel=M.id;R('bxm')}}}
+ {const pk=bxmPurp(t);const M0=bxmLastM();if(pk&&/(сохран|speicher|save|leg|bewahr|для|für|for)/.test(lt)&&/(подборк|папк|mappe|ordner|folder|это|diese|this|сохрани|speicher|save)/.test(lt)){if(!M0)return{msg:bxmt('rNoLast')};M0.bx=M0.bx||{ts:Date.now(),q:[]};M0.bx.for=pk;bxmLog('for',M0.name+' – '+bxmt('p_'+pk));$();return{msg:bxmt('rFor',{n:M0.name,p:bxmt('p_'+pk)}),run:()=>{bxmSel=M0.id;R('bxm')}}}}
  const M=bxmLastM(),follow=/(füg|hinzu|dazu|добав|add\b|nimm .*raus|entfern|убер|удали из|remove|benenn|umbenenn|переимен|rename|pdf|send|schick|отправ|перешли)/.test(lt)&&/(mappe|ordner|папк|подборк|folder|pdf|hinzu|добав|raus|убер|переимен|benenn|send|отправ|schick)/.test(lt);
  if(!follow)return null;if(!M)return{msg:bxmt('rNoLast')};
- if(/(benenn|umbenenn|переимен|rename)/.test(lt)){const nn=(t.match(/\s(?:in|to|в|на)\s+[„"«']?([^"“”»']+)$/i)||[])[1];if(nn){M.name=nn.trim().replace(/[.!]+$/,'');$();return{msg:bxmt('rRen',{n:M.name}),run:()=>{bxmSel=M.id;R('bxm')}}}}
- if(/(pdf)/.test(lt)&&!/(send|schick|отправ)/.test(lt))return{msg:bxmt('rPdf',{n:M.name}),run:()=>{try{mpxPdfSheet(M)}catch(e){Hooks.err('bxmpdf',e)}}};
- if(/(send|schick|отправ|перешли)/.test(lt))return{msg:bxmt('rSend'),run:()=>{try{mpxPdfSheet(M)}catch(e){Hooks.err('bxmsend',e)}}};
+ if(/(benenn|umbenenn|переимен|rename)/.test(lt)){const nn=(t.match(/\s(?:in|to|в|на)\s+[„"«']?([^"“”»']+)$/i)||[])[1];if(nn){const old=M.name;M.name=nn.trim().replace(/[.!]+$/,'');bxmLog('ren',old+' → '+M.name);$();return{msg:bxmt('rRen',{n:M.name}),run:()=>{bxmSel=M.id;R('bxm')}}}}
+ if(/(pdf)/.test(lt)&&!/(send|schick|отправ)/.test(lt))return{msg:bxmt('rPdf',{n:M.name}),run:()=>bxmPdf(M)};
+ if(/(send|schick|отправ|перешли)/.test(lt))return{msg:bxmt('rSend'),run:()=>bxmPdf(M)};
  const rm=/(nimm|entfern|убер|удали|remove)/.test(lt),terms=bxmTerms(t.replace(/^.*?\b(hinzu|dazu|raus|добавь|убери|удали|add|remove|füge|nimm)\b/i,m0=>' mit ').replace(/\b(hinzu|dazu|raus|noch|ещё|еще|сюда|отсюда|aus der mappe|from it)\b/gi,' '));
  if(!terms.length)return null;const done=[],nf=[];M.bx=M.bx||{ts:Date.now(),q:[]};
  terms.forEach(term=>{const L=bxmFind(term);if(rm){const before=M.extra.length;M.extra=M.extra.filter(id=>!L.some(d=>d.id===id));M.bx.q=M.bx.q.filter(x=>!(x.pick&&L.some(d=>d.id===x.pick)));if(M.extra.length<before)done.push(bxmNiceTerm(term));else nf.push(bxmNiceTerm(term))}
   else{M.bx.q.push({term:bxmNiceTerm(term),ids:L.slice(0,6).map(d=>d.id),pick:L[0]?L[0].id:''});if(L[0]){if(!M.extra.includes(L[0].id))M.extra.push(L[0].id);done.push(bxmNiceTerm(term))}else nf.push(bxmNiceTerm(term))}});
- $();const msg=(done.length?bxmt(rm?'rRm':'rAdd',{n:M.name,l:done.join(', ')}):'')+(nf.length?(done.length?' ':'')+bxmt('rNF',{l:nf.join(', ')}):'');return{msg:msg||bxmt('rNF',{l:terms.join(', ')}),run:()=>{bxmSel=M.id;R('bxm')}}}
+ if(done.length)bxmLog(rm?'rm':'add',M.name+': '+done.join(', '));$();const msg=(done.length?bxmt(rm?'rRm':'rAdd',{n:M.name,l:done.join(', ')}):'')+(nf.length?(done.length?' ':'')+bxmt('rNF',{l:nf.join(', ')}):'');return{msg:msg||bxmt('rNF',{l:terms.join(', ')}),run:()=>{bxmSel=M.id;R('bxm')}}}
 try{const _bxmCmd=td9cmd;td9cmd=function(text){try{const r=bxmCmd(String(text||'').trim().replace(/[.!]+$/,''));if(r)return r}catch(e){Hooks.err('bxmcmd',e)}return _bxmCmd.apply(this,arguments)}}catch(e){Hooks.err('bxmwrap',e)}
 
 /* --- the result screen --- */
@@ -70,16 +83,17 @@ function bxmScr(){const M=bxmM(bxmSel);if(!M)return`<div class="screen"></div>`;
  const n=M.extra.filter(by).length;
  return`<div class="screen dhome bxm">${bsvHdr(bxmt('ready'),'bsvback')}
  <p class="bxmok">✓ ${i(bxmt('readyS'))}</p>
- <div class="dhcard odl"><button type="button" class="odr zlr bxmhead" data-act="mpxopen" data-id="${i(M.id)}">${iknF('fld','#E0A92E','m')}<span><b>${i(M.name)}</b><small>${i(bxmt('nDoc',{n}))}</small></span>${dhi('chev','sm')}</button>${rows.join('')}
+ <div class="dhcard odl"><button type="button" class="odr zlr bxmhead" data-act="mpxopen" data-id="${i(M.id)}">${iknF('fld','#E0A92E','m')}<span><b>${i(M.name)}</b><small>${i(bxmt('nDoc',{n}))}</small>${M.bx&&M.bx.for?`<em class="bxmfor">${i(bxmt('p_'+M.bx.for))}</em>`:''}</span>${dhi('chev','sm')}</button>${rows.join('')}${(()=>{const lk=q.reduce((a,x)=>a+(x.lk||0),0);return lk?`<div class="odr zlr bxmr bxmmiss">${iknF('lock','#D65A69','s')}<span><small>${i(bxmt('locked',{n:lk}))}</small><span class="bxmacts"><button type="button" class="bxmchip" data-act="go" data-to="ges">${i(bxmt('unlock'))}</button></span></span></div>`:''})()}
   <button type="button" class="bsvplus" data-act="bxmpick" data-j="-1">＋ ${i(bxmt('pick'))}</button></div>
  <button type="button" class="dcadd gold" data-act="bxmsend">${i(bxmt('send'))}</button>
- <div class="bxmg"><button type="button" data-act="mpxopen" data-id="${i(M.id)}">${iknF('fld','#3F9FA3','s')}<span>${i(bxmt('open'))}</span></button><button type="button" data-act="bxmsend">${iknF('doc','#D65A69','s')}<span>${i(bxmt('pdf'))}</span></button><button type="button" data-act="bxmundo">${iknF('repeat','#8A93A0','s')}<span>${i(bxmt('undo'))}</span></button></div>
+ <div class="bxmg"><button type="button" data-act="mpxopen" data-id="${i(M.id)}">${iknF('fld','#3F9FA3','s')}<span>${i(bxmt('open'))}</span></button><button type="button" data-act="bxmsend">${iknF('doc','#D65A69','s')}<span>${i(bxmt('pdf'))}</span></button><button type="button" data-act="bxmsend">${iknF('link','#4A84D6','s')}<span>${i(bxmt('share'))}</span><small>${i(bxmt('shareS'))}</small></button><button type="button" data-act="bxmundo">${iknF('repeat','#8A93A0','s')}<span>${i(bxmt('undo'))}</span></button></div>
  <p class="dnnote">📍 ${i(bxmt('where'))}</p><p class="dnnote">🎙 ${i(bxmt('more'))}</p></div>`}
-Hooks.act('bxmsend',()=>{const M=bxmM(bxmSel);if(M)try{mpxPdfSheet(M)}catch(e){Hooks.err('bxmsend',e)}});
-Hooks.act('bxmundo',()=>{const L=mpxD().list,j=L.findIndex(x=>x.id===bxmSel);if(j>=0)L.splice(j,1);if(g.bxLast===bxmSel)delete g.bxLast;$();T(bxmt('undone'));R('home')});
+function bxmPdf(M){try{mpxPdfSheet(M);const p=M.bx&&M.bx.for;if(p)setTimeout(()=>{const f=document.querySelector('.mpxpk');if(!f)return;if(f.to&&!f.to.value)f.to.value=BXM_S['to_'+p][1];if(f.sub)f.sub.value=M.name+' – Unterlagen '+BXM_S['p_'+p][1]},60)}catch(e){Hooks.err('bxmpdf',e)}}
+Hooks.act('bxmsend',()=>{const M=bxmM(bxmSel);if(M)bxmPdf(M)});
+Hooks.act('bxmundo',()=>{const L=mpxD().list,j=L.findIndex(x=>x.id===bxmSel);if(j>=0){bxmLog('undo',L[j].name);L.splice(j,1)}if(g.bxLast===bxmSel)delete g.bxLast;$();T(bxmt('undone'));R('home')});
 Hooks.act('bxmwhich',d=>{const M=bxmM(bxmSel);if(!M)return;const x=M.bx.q[+d.j];if(!x)return;let D=[];try{D=zlDocs()}catch{}
  H(bxmt('which'),`<div class="dhcard odl">${x.ids.map(id=>D.find(z=>z.id===id)).filter(Boolean).map(z=>`<button type="button" class="odr zlr${z.id===x.pick?' on':''}" data-bw="${i(z.id)}">${zlIco(zlArea(z),'s')}<span><b>${i(z.title||'—')}</b><small>${i(zlt('a_'+zlArea(z)))}</small></span>${z.id===x.pick?bsvi('ok'):''}</button>`).join('')}</div>`,
- el=>{el.classList.add('bsvsh');el.addEventListener('click',e=>{const b=e.target.closest('[data-bw]');if(!b)return;M.extra=M.extra.filter(id=>id!==x.pick);x.pick=b.dataset.bw;if(!M.extra.includes(x.pick))M.extra.push(x.pick);$();el.remove();v()})})});
+ el=>{el.classList.add('bsvsh');el.addEventListener('click',e=>{const b=e.target.closest('[data-bw]');if(!b)return;M.extra=M.extra.filter(id=>id!==x.pick);x.pick=b.dataset.bw;if(!M.extra.includes(x.pick))M.extra.push(x.pick);bxmLog('pick',M.name+': '+x.term);$();el.remove();v()})})});
 Hooks.act('bxmpick',d=>{const M=bxmM(bxmSel);if(!M)return;const j=+d.j;vnxPickDocs(M.extra.slice(),j>=0?M.bx.q[j].term:'',ids=>{M.extra=ids;if(j>=0){const x=M.bx.q[j];const nw=ids.find(id=>!x.ids.includes(id))||ids[ids.length-1];if(nw){x.pick=nw;x.ids.unshift(nw)}}$();v()})});
 
 /* --- where it shows up: Start (7 days) and Dokumente (on top) --- */
@@ -96,6 +110,7 @@ try{OD_OK.add('bxm');Te.includes('bxm')||Te.push('bxm');AG_R.includes('bxm')||AG
 Hooks.css('docs-mappe-butler',`.bxmok{margin:-2px 0 12px;font-size:13.5px;color:var(--green);font-weight:600}.bxmhead .ddf{width:44px!important;height:34px!important;flex:none!important;margin:4px 0 0!important}
 .bxmhead{background:color-mix(in srgb,#E0A92E 9%,transparent);border-radius:12px;padding:8px!important}.bxmhead b{font-size:16px}.bxmr>span{gap:2px}.bxmeye{flex:none;width:34px;height:34px}
 .bxmchip{align-self:flex-start;border:0;border-radius:10px;padding:3px 9px;font-size:12px;font-weight:600;background:#fbeedc;color:#8a5a20;margin-top:3px}.bxmacts{display:flex;gap:6px;flex-wrap:wrap}.bxmmiss b{opacity:.75}
-.bxmg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 10px}.bxmg button{background:var(--card,#fff);border:0;border-radius:14px;padding:8px 4px;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:inherit;box-shadow:0 3px 10px rgba(0,0,0,.05)}
+.bxmg{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:6px 0 10px}.bxmg button{background:var(--card,#fff);border:0;border-radius:14px;padding:8px 4px;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:inherit;box-shadow:0 3px 10px rgba(0,0,0,.05)}
 .bxmstart{display:flex!important;align-items:center;gap:12px;width:100%;border:0;text-align:left;color:inherit;margin:0 0 10px;background:color-mix(in srgb,#E0A92E 8%,var(--card,#fff))!important}.bxmstart>span{flex:1;display:flex;flex-direction:column}.bxmstart small{opacity:.7;font-size:12.5px}
+.bxmg small{font-size:10.5px;opacity:.6;font-weight:400}.bxmfor{align-self:flex-start;font-style:normal;font-size:11.5px;font-weight:700;color:#fff;background:#3F9FA3;border-radius:8px;padding:1px 8px;margin-top:3px}
 .bxmdok{margin:10px 0 0}.bxmnew{font-style:normal;font-size:11px;font-weight:700;color:#fff;background:#E0A92E;border-radius:8px;padding:1px 7px;margin-right:4px}`);

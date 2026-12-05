@@ -2435,3 +2435,19 @@
 2434	%n · %k dok. – otwórz
 2435	nowa
 2436	Teczka %d
+2437	dla banku
+2438	dla urzędu
+2439	dla wynajmującego
+2440	dla pracodawcy
+2441	Urząd
+2442	Wynajmujący
+2443	Teczka „%n” zapisana %p. W PDF będzie to w temacie.
+2444	PDF → Pliki, iCloud, AirDrop
+2445	🔒 %n w „Zdrowiu” – obszar zablokowany kodem, nie pobrano
+2446	Teczka utworzona
+2447	Dodano
+2448	Usunięto
+2449	Zmieniono nazwę
+2450	Cel
+2451	Teczka usunięta
+2452	Wybrano dokument

@@ -1826,7 +1826,8 @@
   "de": "Arbeitgeber",
   "files": [
    "areas-glas.js",
-   "linkup.js"
+   "linkup.js",
+   "mappe-butler.js"
   ]
  },
  "Name and since when": {
@@ -4935,6 +4936,7 @@
   "de": "Bank",
   "files": [
    "business.js",
+   "mappe-butler.js",
    "steuer-plus.js"
   ]
  },
@@ -10629,6 +10631,134 @@
    "mappe-butler.js"
   ]
  },
+ "for the bank": {
+  "ru": "для банка",
+  "de": "für die Bank",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "for the authority": {
+  "ru": "для ведомства",
+  "de": "für die Behörde",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "for the landlord": {
+  "ru": "для арендодателя",
+  "de": "für den Vermieter",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "for the employer": {
+  "ru": "для работодателя",
+  "de": "für den Arbeitgeber",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Authority": {
+  "ru": "Ведомство",
+  "de": "Behörde",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Landlord": {
+  "ru": "Арендодатель",
+  "de": "Vermieter",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Folder “%n” saved %p. The PDF subject will say so.": {
+  "ru": "Подборка «%n» сохранена %p. В PDF это будет в теме письма.",
+  "de": "Mappe „%n“ gespeichert %p. Im PDF steht es im Betreff.",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Share": {
+  "ru": "Поделиться",
+  "de": "Teilen",
+  "files": [
+   "mappe-butler.js",
+   "notizen.js"
+  ]
+ },
+ "PDF → Files, iCloud, AirDrop": {
+  "ru": "PDF → Файлы, iCloud, AirDrop",
+  "de": "PDF → Dateien, iCloud, AirDrop",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "🔒 %n in “Health” – the area is locked with a code, not taken": {
+  "ru": "🔒 %n в «Здоровье» — раздел закрыт кодом, не взял",
+  "de": "🔒 %n in „Gesundheit“ – der Bereich ist mit Code geschützt, nicht übernommen",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Open with code": {
+  "ru": "Открыть кодом",
+  "de": "Mit Code öffnen",
+  "files": [
+   "mappe-butler.js",
+   "zentrale.js"
+  ]
+ },
+ "Folder created": {
+  "ru": "Подборка создана",
+  "de": "Mappe erstellt",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Added": {
+  "ru": "Добавлено",
+  "de": "Hinzugefügt",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Removed": {
+  "ru": "Убрано",
+  "de": "Entfernt",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Renamed": {
+  "ru": "Переименовано",
+  "de": "Umbenannt",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Purpose": {
+  "ru": "Назначение",
+  "de": "Zweck",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Folder removed": {
+  "ru": "Подборка удалена",
+  "de": "Mappe entfernt",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Document chosen": {
+  "ru": "Выбран документ",
+  "de": "Dokument gewählt",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
  "My document sets": {
   "ru": "Мои подборки",
   "de": "Meine Mappen",
@@ -12986,13 +13116,6 @@
  "In the bin ✓": {
   "ru": "В корзине ✓",
   "de": "Im Papierkorb ✓",
-  "files": [
-   "notizen.js"
-  ]
- },
- "Share": {
-  "ru": "Поделиться",
-  "de": "Teilen",
   "files": [
    "notizen.js"
   ]
@@ -17535,13 +17658,6 @@
  "The health area is protected by a code.": {
   "ru": "Раздел «Здоровье» защищён кодом.",
   "de": "Der Bereich Gesundheit ist mit Code geschützt.",
-  "files": [
-   "zentrale.js"
-  ]
- },
- "Open with code": {
-  "ru": "Открыть кодом",
-  "de": "Mit Code öffnen",
   "files": [
    "zentrale.js"
   ]

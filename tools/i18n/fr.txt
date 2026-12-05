@@ -2435,3 +2435,19 @@
 2434	%n · %k documents – ouvrir
 2435	nouveau
 2436	Dossier %d
+2437	pour la banque
+2438	pour l’administration
+2439	pour le bailleur
+2440	pour l’employeur
+2441	Administration
+2442	Bailleur
+2443	Dossier « %n » enregistré %p. L’objet du PDF l’indiquera.
+2444	PDF → Fichiers, iCloud, AirDrop
+2445	🔒 %n dans « Santé » – domaine verrouillé par code, non repris
+2446	Dossier créé
+2447	Ajouté
+2448	Retiré
+2449	Renommé
+2450	Objet
+2451	Dossier supprimé
+2452	Document choisi

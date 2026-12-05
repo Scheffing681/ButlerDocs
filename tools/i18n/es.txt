@@ -2435,3 +2435,19 @@
 2434	%n · %k documentos: abrir
 2435	nueva
 2436	Carpeta %d
+2437	para el banco
+2438	para la administración
+2439	para el casero
+2440	para el empleador
+2441	Administración
+2442	Casero
+2443	Carpeta «%n» guardada %p. El asunto del PDF lo indicará.
+2444	PDF → Archivos, iCloud, AirDrop
+2445	🔒 %n en «Salud»: el área está bloqueada con código, no se tomó
+2446	Carpeta creada
+2447	Añadido
+2448	Quitado
+2449	Renombrado
+2450	Finalidad
+2451	Carpeta eliminada
+2452	Documento elegido

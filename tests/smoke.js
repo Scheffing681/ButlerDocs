@@ -1394,6 +1394,8 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   check('a follow-up adds to the same Mappe',(await T(()=>window.__T.bxm.last().n))===3,r2);
   await T(()=>window.__T.bxm.cmd('собери папку с паспортом и свидетельством о рождении'));await p.waitForTimeout(300);
   check('it understands Russian too',(await T(()=>window.__T.bxm.last().n))===2);
+  const r3=await T(()=>window.__T.bxm.cmd('Сохрани эту подборку для банка'));check('«für die Bank» is kept on the Mappe',await T(()=>{const G=window.__T.g();const M=G.mpx.list.find(x=>x.id===G.bxLast);return M&&M.bx.for==='bank'}),r3);
+  check('every step is in the security log',await T(()=>(window.__T.g().secLog||[]).filter(x=>x.k==='mappe').length>=3));
   await T(()=>window.__T.R('home'));await p.waitForTimeout(400);check('Start shows the new Mappe',await T(()=>!!document.querySelector('.bxmstart')));
   await T(()=>{const b=document.createElement('button');b.dataset.act='bxmundo';document.querySelector('.screen').appendChild(b);window.__T.m();});
   await T(()=>{const G=window.__T.g();G.mpx.list=G.mpx.list.filter(x=>!x.bx);delete G.bxLast;const K=window.__T.Ke();K.items=K.items.filter(d=>!/^bxm/.test(d.id));window.__T.save()});

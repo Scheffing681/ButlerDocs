@@ -1413,6 +1413,10 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   await T(()=>{const G=window.__T.g();G.mpx.list=G.mpx.list.filter(x=>x.name!=='Stimmtest');delete G.bxLast;const K=window.__T.Ke();K.items=K.items.filter(d=>!/^bxv/.test(d.id));window.__T.save()});
  }
 
+ where='v104 butler button';{
+  await T(()=>{window.__T.R('home')});await p.waitForTimeout(300);
+  check('the Butler button shows the golden B with sound waves',await T(()=>{const o=document.querySelector('.bdorb .bdob');return !!o&&/svg/.test(getComputedStyle(o,'::after').backgroundImage)}));
+ }
  where='end';check('no errors in the app',!errs.length,errs.slice(0,8).join(' || '));
  const he=await T(()=>window.__T.Hooks.errors);check('no errors inside hooks',!he.length,JSON.stringify(he).slice(0,300));
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});

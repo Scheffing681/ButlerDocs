@@ -2340,3 +2340,70 @@
 2339	ayrıca
 2340	Sağlık alanı kodla korunuyor.
 2341	Kodla aç
+2342	Güvenlik
+2343	Hepsi tek yerde – verileriniz bu telefonda kalır.
+2344	Kod
+2345	Depolama
+2346	korumalı
+2347	onaylanmadı
+2348	henüz yok
+2349	ERİŞİM
+2350	TELEFONDAN ÇIKANLAR
+2351	KONTROL
+2352	Uygulama kodu
+2353	başlangıçta sorulur
+2354	Kod belirle
+2355	iPhone izin verirse – kod yedek olarak kalır
+2356	Bu cihazda web uygulamaları için Face ID kullanılamıyor.
+2357	Otomatik kilit
+2358	%n dakika kullanılmayınca
+2359	çıkınca hemen
+2360	Sağlık aynı kodla
+2361	ayrı PIN yerine
+2362	Kasa – kendi şifresi
+2363	kasayı şifreler – bu yüzden ayrı
+2364	open-meteo.com · yer, IP adresi
+2365	Döviz kurları
+2366	frankfurter.dev, er-api.com, coingecko.com · IP adresi
+2367	Adres arama
+2368	OpenStreetMap, komoot · arama metni, IP
+2369	Sesli okuma (Google)
+2370	texttospeech.googleapis.com · metin
+2371	PDF görüntüleyici
+2372	PDF açılınca cdnjs’ten (Cloudflare) yüklenir · IP
+2373	gerekli
+2374	şifreli dosya
+2375	son olaylar
+2376	Henüz boş.
+2377	Butler neler yapabilir
+2378	alanlar açık / kapalı
+2379	Tüm verileri sil
+2380	çift onayla
+2381	Bu telefondaki tüm belgeler, süreler ve ayarlar silinecek. Bu geri alınamaz.
+2382	Önce yedek kaydet
+2383	Onay için LÖSCHEN yazın
+2384	Gizlilik politikası
+2385	test sürümü · %d itibarıyla
+2386	Yeni kod (4–8 rakam)
+2387	Tekrar
+2388	4–8 rakam
+2389	Kodlar eşleşmiyor
+2390	Mevcut kod
+2391	Kodu kapat
+2392	Kod açık
+2393	Kod kapalı
+2394	Kodu girin
+2395	Kodu mu unuttunuz?
+2396	Kod olmadan veriler açılamaz. Yalnızca her şeyi silip yedekten geri yükleyebilirsiniz.
+2397	Kod meraklı bakışlara karşı korur. Verileri iPhone kilidi korur; yalnızca kasa şifrelidir.
+2398	Gizlilik politikası güncellendi
+2399	Nelerin değiştiğini okuyun (test sürümü).
+2400	Kısaca: her şey telefonda kalır. Tamamını oku ›
+2401	Sorumlu
+2402	Bilgileri düzenle
+2403	“Güvenlik → Telefondan çıkanlar”da kapatıldı
+2404	1 dk
+2405	5 dk
+2406	15 dk
+2407	hemen
+2408	kod, Face ID, telefondan çıkanlar, silme

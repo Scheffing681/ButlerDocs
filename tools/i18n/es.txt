@@ -2340,3 +2340,70 @@
 2339	también en
 2340	El área Salud está protegida con código.
 2341	Abrir con código
+2342	Seguridad
+2343	Todo en un sitio: sus datos se quedan en este teléfono.
+2344	Código
+2345	Almacenamiento
+2346	protegido
+2347	no confirmado
+2348	ninguna aún
+2349	ACCESO
+2350	LO QUE SALE DEL TELÉFONO
+2351	CONTROL
+2352	Código de la app
+2353	se pide al abrir
+2354	Establecer código
+2355	si el iPhone lo permite; el código queda de respaldo
+2356	Face ID no está disponible para apps web en este dispositivo.
+2357	Bloqueo automático
+2358	tras %n min sin uso
+2359	al salir
+2360	Salud con el mismo código
+2361	en lugar de un PIN propio
+2362	Caja fuerte: contraseña propia
+2363	cifra la caja fuerte; por eso va aparte
+2364	open-meteo.com · lugar, dirección IP
+2365	Tipos de cambio
+2366	frankfurter.dev, er-api.com, coingecko.com · dirección IP
+2367	Búsqueda de dirección
+2368	OpenStreetMap, komoot · texto buscado, IP
+2369	Lectura en voz alta (Google)
+2370	texttospeech.googleapis.com · texto
+2371	Visor de PDF
+2372	se carga desde cdnjs (Cloudflare) al abrir un PDF · IP
+2373	necesario
+2374	archivo cifrado
+2375	eventos recientes
+2376	Vacío por ahora.
+2377	Qué puede hacer Butler
+2378	áreas sí / no
+2379	Borrar todos los datos
+2380	con doble confirmación
+2381	Se borrarán todos los documentos, plazos y ajustes de este teléfono. No se puede deshacer.
+2382	Primero guardar una copia
+2383	Escriba LÖSCHEN para confirmar
+2384	Política de privacidad
+2385	versión de prueba · a %d
+2386	Nuevo código (4–8 dígitos)
+2387	Otra vez
+2388	4–8 dígitos
+2389	Los códigos no coinciden
+2390	Código actual
+2391	Desactivar código
+2392	Código activado
+2393	Código desactivado
+2394	Introduzca el código
+2395	¿Olvidó el código?
+2396	Sin el código no se pueden abrir los datos. Solo puede borrarlo todo y restaurar una copia.
+2397	El código protege de miradas ajenas. Los datos los protege el bloqueo del iPhone; solo la caja fuerte está cifrada.
+2398	Política de privacidad actualizada
+2399	Lea qué ha cambiado (versión de prueba).
+2400	En breve: todo se queda en el teléfono. Leer todo ›
+2401	Responsable
+2402	Editar datos
+2403	Desactivado en «Seguridad → Lo que sale del teléfono»
+2404	1 min
+2405	5 min
+2406	15 min
+2407	al instante
+2408	código, Face ID, lo que sale del teléfono, borrado

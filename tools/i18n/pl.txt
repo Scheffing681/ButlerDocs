@@ -2340,3 +2340,70 @@
 2339	też w
 2340	Obszar Zdrowie jest chroniony kodem.
 2341	Otwórz kodem
+2342	Bezpieczeństwo
+2343	Wszystko w jednym miejscu – dane zostają na tym telefonie.
+2344	Kod
+2345	Pamięć
+2346	chronione
+2347	niepotwierdzone
+2348	jeszcze brak
+2349	DOSTĘP
+2350	CO OPUSZCZA TELEFON
+2351	KONTROLA
+2352	Kod aplikacji
+2353	pytany przy starcie
+2354	Ustaw kod
+2355	jeśli iPhone pozwala – kod zostaje zapasowy
+2356	Face ID nie jest dostępny dla aplikacji webowych na tym urządzeniu.
+2357	Automatyczna blokada
+2358	po %n min bezczynności
+2359	od razu po wyjściu
+2360	Zdrowie tym samym kodem
+2361	zamiast osobnego PIN
+2362	Sejf – własne hasło
+2363	szyfruje sejf – dlatego osobno
+2364	open-meteo.com · miejsce, adres IP
+2365	Kursy walut
+2366	frankfurter.dev, er-api.com, coingecko.com · adres IP
+2367	Wyszukiwanie adresu
+2368	OpenStreetMap, komoot · tekst wyszukiwania, IP
+2369	Czytanie na głos (Google)
+2370	texttospeech.googleapis.com · tekst
+2371	Podgląd PDF
+2372	ładowany z cdnjs (Cloudflare) przy otwarciu PDF · IP
+2373	potrzebne
+2374	zaszyfrowany plik
+2375	ostatnie zdarzenia
+2376	Na razie pusto.
+2377	Co może Butler
+2378	obszary wł. / wył.
+2379	Usuń wszystkie dane
+2380	z podwójnym potwierdzeniem
+2381	Wszystkie dokumenty, terminy i ustawienia na tym telefonie zostaną usunięte. Nie da się tego cofnąć.
+2382	Najpierw zapisz kopię
+2383	Aby potwierdzić, wpisz LÖSCHEN
+2384	Polityka prywatności
+2385	wersja testowa · stan na %d
+2386	Nowy kod (4–8 cyfr)
+2387	Jeszcze raz
+2388	4–8 cyfr
+2389	Kody nie są zgodne
+2390	Obecny kod
+2391	Wyłącz kod
+2392	Kod włączony
+2393	Kod wyłączony
+2394	Wpisz kod
+2395	Zapomniany kod?
+2396	Bez kodu danych nie da się otworzyć. Można tylko wszystko usunąć i przywrócić z kopii.
+2397	Kod chroni przed ciekawskimi. Same dane chroni blokada iPhone’a; zaszyfrowany jest tylko sejf.
+2398	Polityka prywatności zaktualizowana
+2399	Przeczytaj, co się zmieniło (wersja testowa).
+2400	Krótko: wszystko zostaje na telefonie. Czytaj całość ›
+2401	Administrator
+2402	Edytuj dane
+2403	Wyłączone w „Bezpieczeństwo → Co opuszcza telefon”
+2404	1 min
+2405	5 min
+2406	15 min
+2407	od razu
+2408	kod, Face ID, co opuszcza telefon, usuwanie

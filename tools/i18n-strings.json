@@ -372,7 +372,8 @@
   "de": "Sicherung",
   "files": [
    "abschluss.js",
-   "reliability.js"
+   "reliability.js",
+   "sicherheit.js"
   ]
  },
  "Save a backup now": {
@@ -380,7 +381,8 @@
   "de": "Jetzt Sicherung speichern",
   "files": [
    "abschluss.js",
-   "move-phone.js"
+   "move-phone.js",
+   "sicherheit.js"
   ]
  },
  "encrypted file – to iCloud Drive, USB or “Files”": {
@@ -705,6 +707,7 @@
    "mappen.js",
    "nachlass-plus.js",
    "nav-edit.js",
+   "sicherheit.js",
    "steuer-plus.js",
    "vertraege-abos.js",
    "vorsorge.js",
@@ -1238,7 +1241,8 @@
   "de": "frei",
   "files": [
    "arbeit-zeit.js",
-   "butler-glas.js"
+   "butler-glas.js",
+   "sicherheit.js"
   ]
  },
  "planned": {
@@ -1748,6 +1752,7 @@
    "arbeit-zeit.js",
    "behoerden-termine.js",
    "behoerden.js",
+   "sicherheit.js",
    "start-glas.js",
    "start.js",
    "suche-smart.js",
@@ -3109,6 +3114,7 @@
    "kontakte-post.js",
    "nachlass-plus.js",
    "reliability.js",
+   "sicherheit.js",
    "start-glas.js"
   ]
  },
@@ -3523,7 +3529,8 @@
    "behoerden.js",
    "business.js",
    "kontakte-post.js",
-   "nachlass-plus.js"
+   "nachlass-plus.js",
+   "sicherheit.js"
   ]
  },
  "Opening hours": {
@@ -3572,7 +3579,8 @@
    "mappen.js",
    "nachlass-plus.js",
    "notizen.js",
-   "seiten.js"
+   "seiten.js",
+   "sicherheit.js"
   ]
  },
  "e.g. Ausländerbehörde": {
@@ -4934,7 +4942,8 @@
   "de": "E-Mail",
   "files": [
    "business.js",
-   "kontakte-post.js"
+   "kontakte-post.js",
+   "sicherheit.js"
   ]
  },
  "Invoice number prefix": {
@@ -5869,7 +5878,8 @@
   "ru": "вкл.",
   "de": "an",
   "files": [
-   "butler-glas.js"
+   "butler-glas.js",
+   "sicherheit.js"
   ]
  },
  "Clear conversation": {
@@ -8455,7 +8465,8 @@
   "ru": "Прочитано",
   "de": "Gelesen",
   "files": [
-   "kalender-nz.js"
+   "kalender-nz.js",
+   "sicherheit.js"
   ]
  },
  "Snoozed": {
@@ -9647,7 +9658,8 @@
   "ru": "Неверный код",
   "de": "Falscher Code",
   "files": [
-   "kauf-gesund.js"
+   "kauf-gesund.js",
+   "sicherheit.js"
   ]
  },
  "Vaccination due: %n": {
@@ -10095,6 +10107,7 @@
   "de": "vor %n Tagen",
   "files": [
    "kontakte-post.js",
+   "sicherheit.js",
    "suche-smart.js"
   ]
  },
@@ -10221,7 +10234,8 @@
   "ru": "Погода",
   "de": "Wetter",
   "files": [
-   "layout-docs.js"
+   "layout-docs.js",
+   "sicherheit.js"
   ]
  },
  "Offices (appointments, deadlines)": {
@@ -12745,7 +12759,8 @@
   "ru": "Удалить навсегда",
   "de": "Endgültig löschen",
   "files": [
-   "notizen.js"
+   "notizen.js",
+   "sicherheit.js"
   ]
  },
  "Empty the bin": {
@@ -13582,6 +13597,483 @@
   "de": "Für Scans und Fotos. Fertige PDF-Dateien zerteilen – später.",
   "files": [
    "seiten.js"
+  ]
+ },
+ "Security": {
+  "ru": "Безопасность",
+  "de": "Sicherheit",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "All in one place – your data stays on this phone.": {
+  "ru": "Всё в одном месте — данные остаются на этом телефоне.",
+  "de": "Alles an einem Ort – Ihre Daten bleiben auf diesem Telefon.",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Code": {
+  "ru": "Код",
+  "de": "Code",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Storage": {
+  "ru": "Хранилище",
+  "de": "Speicher",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "protected": {
+  "ru": "защищено",
+  "de": "geschützt",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "not confirmed": {
+  "ru": "не подтверждено",
+  "de": "nicht bestätigt",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "none yet": {
+  "ru": "ещё нет",
+  "de": "noch keine",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "ACCESS": {
+  "ru": "ДОСТУП",
+  "de": "ZUGANG",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "WHAT LEAVES THE PHONE": {
+  "ru": "ЧТО УХОДИТ С ТЕЛЕФОНА",
+  "de": "WAS DAS TELEFON VERLÄSST",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "CONTROL": {
+  "ru": "КОНТРОЛЬ",
+  "de": "KONTROLLE",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "App code": {
+  "ru": "Код приложения",
+  "de": "App-Code",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "asked when the app starts": {
+  "ru": "спрашивается при запуске",
+  "de": "wird beim Start abgefragt",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Set a code": {
+  "ru": "Задать код",
+  "de": "Code festlegen",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "if the iPhone allows it – the code stays as fallback": {
+  "ru": "если iPhone позволяет — код остаётся запасным",
+  "de": "wenn das iPhone es erlaubt – der Code bleibt als Ersatz",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Face ID is not available for web apps on this device.": {
+  "ru": "На этом устройстве Face ID для веб-приложения недоступен.",
+  "de": "Face ID ist für Web-Apps auf diesem Gerät nicht verfügbar.",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Auto-lock": {
+  "ru": "Автоблокировка",
+  "de": "Automatisch sperren",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "after %n minutes idle": {
+  "ru": "через %n мин без действий",
+  "de": "nach %n Minuten ohne Nutzung",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "right when leaving": {
+  "ru": "сразу при выходе",
+  "de": "sofort beim Verlassen",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Health with the same code": {
+  "ru": "Здоровье тем же кодом",
+  "de": "Gesundheit mit demselben Code",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "instead of its own PIN": {
+  "ru": "вместо отдельного PIN",
+  "de": "statt einer eigenen PIN",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Safe – own password": {
+  "ru": "Tresor — свой пароль",
+  "de": "Tresor – eigenes Passwort",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "it encrypts the safe – so it stays separate": {
+  "ru": "им шифруется сейф, поэтому он отдельный",
+  "de": "damit ist der Tresor verschlüsselt – daher getrennt",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "open-meteo.com · place, IP address": {
+  "ru": "open-meteo.com · место, IP-адрес",
+  "de": "open-meteo.com · Ort, IP-Adresse",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Exchange rates": {
+  "ru": "Курсы валют",
+  "de": "Wechselkurse",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "frankfurter.dev, er-api.com, coingecko.com · IP address": {
+  "ru": "frankfurter.dev, er-api.com, coingecko.com · IP-адрес",
+  "de": "frankfurter.dev, er-api.com, coingecko.com · IP-Adresse",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Address search": {
+  "ru": "Поиск адреса",
+  "de": "Adresssuche",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "OpenStreetMap, komoot · search text, IP": {
+  "ru": "OpenStreetMap, komoot · текст поиска, IP",
+  "de": "OpenStreetMap, komoot · Suchtext, IP",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Read aloud (Google)": {
+  "ru": "Чтение вслух (Google)",
+  "de": "Vorlesen (Google)",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "texttospeech.googleapis.com · text": {
+  "ru": "texttospeech.googleapis.com · текст",
+  "de": "texttospeech.googleapis.com · Text",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "PDF viewer": {
+  "ru": "Просмотр PDF",
+  "de": "PDF-Anzeige",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "loaded from cdnjs (Cloudflare) when a PDF is opened · IP": {
+  "ru": "программа грузится с cdnjs (Cloudflare) при открытии PDF · IP",
+  "de": "Programm wird beim Öffnen eines PDF von cdnjs (Cloudflare) geladen · IP",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "needed": {
+  "ru": "нужно",
+  "de": "nötig",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "encrypted file": {
+  "ru": "зашифрованный файл",
+  "de": "verschlüsselte Datei",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Security log": {
+  "ru": "Журнал безопасности",
+  "de": "Sicherheitsprotokoll",
+  "files": [
+   "sicherheit.js",
+   "werkzeuge.js"
+  ]
+ },
+ "recent events": {
+  "ru": "последние события",
+  "de": "letzte Ereignisse",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Empty so far.": {
+  "ru": "Пока пусто.",
+  "de": "Noch leer.",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "What Butler may do": {
+  "ru": "Что можно Butler",
+  "de": "Was Butler darf",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "areas on / off": {
+  "ru": "разделы вкл / выкл",
+  "de": "Bereiche ein / aus",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Delete all data": {
+  "ru": "Удалить все данные",
+  "de": "Alle Daten löschen",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "with double confirmation": {
+  "ru": "с двойным подтверждением",
+  "de": "mit doppelter Bestätigung",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "All documents, deadlines and settings on this phone will be deleted. This cannot be undone.": {
+  "ru": "Все документы, сроки и настройки на этом телефоне будут удалены. Это нельзя отменить.",
+  "de": "Alle Dokumente, Fristen und Einstellungen auf diesem Telefon werden gelöscht. Das lässt sich nicht rückgängig machen.",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Save a backup first": {
+  "ru": "Сначала сохранить копию",
+  "de": "Erst eine Sicherung speichern",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Type LÖSCHEN to confirm": {
+  "ru": "Для подтверждения введите LÖSCHEN",
+  "de": "Zur Bestätigung LÖSCHEN eingeben",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Privacy policy": {
+  "ru": "Политика конфиденциальности",
+  "de": "Datenschutzerklärung",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "test version · as of %d": {
+  "ru": "тестовая версия · %d",
+  "de": "Testversion · Stand %d",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "New code (4–8 digits)": {
+  "ru": "Новый код (4–8 цифр)",
+  "de": "Neuer Code (4–8 Ziffern)",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Again": {
+  "ru": "Ещё раз",
+  "de": "Noch einmal",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "4–8 digits": {
+  "ru": "4–8 цифр",
+  "de": "4–8 Ziffern",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "The codes do not match": {
+  "ru": "Коды не совпадают",
+  "de": "Die Codes stimmen nicht überein",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Current code": {
+  "ru": "Текущий код",
+  "de": "Aktueller Code",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Turn the code off": {
+  "ru": "Выключить код",
+  "de": "Code ausschalten",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Code on": {
+  "ru": "Код включён",
+  "de": "Code aktiv",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Code off": {
+  "ru": "Код выключен",
+  "de": "Code aus",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Enter code": {
+  "ru": "Введите код",
+  "de": "Code eingeben",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Forgot the code?": {
+  "ru": "Забыли код?",
+  "de": "Code vergessen?",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Without the code the data cannot be opened. You can only delete everything and restore from a backup.": {
+  "ru": "Без кода данные открыть нельзя. Можно только удалить всё и восстановить из резервной копии.",
+  "de": "Ohne Code lassen sich die Daten nicht öffnen. Möglich ist nur: alles löschen und aus einer Sicherung wiederherstellen.",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "The code protects against prying eyes. The data itself is protected by the iPhone lock; only the safe is encrypted.": {
+  "ru": "Код защищает от посторонних глаз. Сами данные защищает блокировка iPhone; зашифрован только Tresor.",
+  "de": "Der Code schützt vor fremden Blicken. Die Daten selbst schützt die Sperre des iPhones; verschlüsselt ist nur der Tresor.",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Privacy policy updated": {
+  "ru": "Политика конфиденциальности обновлена",
+  "de": "Datenschutzerklärung aktualisiert",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Please read what changed (test version).": {
+  "ru": "Прочитайте, что изменилось (тестовая версия).",
+  "de": "Bitte lesen Sie, was sich geändert hat (Testversion).",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "In short: everything stays on the phone. Read it all ›": {
+  "ru": "Коротко: всё остаётся на телефоне. Прочитать полностью ›",
+  "de": "Kurz: alles bleibt auf dem Telefon. Ganz lesen ›",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Controller": {
+  "ru": "Ответственный",
+  "de": "Verantwortlicher",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Edit details": {
+  "ru": "Изменить данные",
+  "de": "Angaben ändern",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "code, Face ID, what leaves the phone, deletion": {
+  "ru": "код, Face ID, что уходит с телефона, удаление",
+  "de": "Code, Face ID, was das Telefon verlässt, Löschen",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "Switched off in “Security → What leaves the phone”": {
+  "ru": "Выключено в «Безопасность → Что уходит с телефона»",
+  "de": "In „Sicherheit → Was das Telefon verlässt“ ausgeschaltet",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "1 min": {
+  "ru": "1 мин",
+  "de": "1 Min.",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "5 min": {
+  "ru": "5 мин",
+  "de": "5 Min.",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "15 min": {
+  "ru": "15 мин",
+  "de": "15 Min.",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "at once": {
+  "ru": "сразу",
+  "de": "sofort",
+  "files": [
+   "sicherheit.js"
   ]
  },
  "Protect your backup": {
@@ -16242,13 +16734,6 @@
  "Empty – nothing to export": {
   "ru": "Пусто — нечего выгружать",
   "de": "Leer – nichts zu exportieren",
-  "files": [
-   "werkzeuge.js"
-  ]
- },
- "Security log": {
-  "ru": "Журнал безопасности",
-  "de": "Sicherheitsprotokoll",
   "files": [
    "werkzeuge.js"
   ]

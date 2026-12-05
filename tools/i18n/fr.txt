@@ -2340,3 +2340,70 @@
 2339	aussi dans
 2340	Le domaine Santé est protégé par un code.
 2341	Ouvrir avec le code
+2342	Sécurité
+2343	Tout au même endroit – vos données restent sur ce téléphone.
+2344	Code
+2345	Stockage
+2346	protégé
+2347	non confirmé
+2348	aucune
+2349	ACCÈS
+2350	CE QUI QUITTE LE TÉLÉPHONE
+2351	CONTRÔLE
+2352	Code de l’app
+2353	demandé au démarrage
+2354	Définir un code
+2355	si l’iPhone le permet – le code reste en secours
+2356	Face ID n’est pas disponible pour les web-apps sur cet appareil.
+2357	Verrouillage auto
+2358	après %n min d’inactivité
+2359	dès la sortie
+2360	Santé avec le même code
+2361	au lieu d’un PIN séparé
+2362	Coffre – mot de passe propre
+2363	il chiffre le coffre – donc séparé
+2364	open-meteo.com · lieu, adresse IP
+2365	Taux de change
+2366	frankfurter.dev, er-api.com, coingecko.com · adresse IP
+2367	Recherche d’adresse
+2368	OpenStreetMap, komoot · texte recherché, IP
+2369	Lecture à voix haute (Google)
+2370	texttospeech.googleapis.com · texte
+2371	Lecteur PDF
+2372	chargé depuis cdnjs (Cloudflare) à l’ouverture d’un PDF · IP
+2373	nécessaire
+2374	fichier chiffré
+2375	événements récents
+2376	Vide pour l’instant.
+2377	Ce que Butler peut faire
+2378	domaines activés / désactivés
+2379	Supprimer toutes les données
+2380	avec double confirmation
+2381	Tous les documents, échéances et réglages de ce téléphone seront supprimés. Irréversible.
+2382	D’abord sauvegarder
+2383	Tapez LÖSCHEN pour confirmer
+2384	Politique de confidentialité
+2385	version test · état au %d
+2386	Nouveau code (4–8 chiffres)
+2387	Encore une fois
+2388	4–8 chiffres
+2389	Les codes ne correspondent pas
+2390	Code actuel
+2391	Désactiver le code
+2392	Code activé
+2393	Code désactivé
+2394	Saisir le code
+2395	Code oublié ?
+2396	Sans le code, les données ne s’ouvrent pas. Seule option : tout supprimer et restaurer une sauvegarde.
+2397	Le code protège des regards. Les données sont protégées par le verrouillage de l’iPhone ; seul le coffre est chiffré.
+2398	Politique de confidentialité mise à jour
+2399	Lisez ce qui a changé (version test).
+2400	En bref : tout reste sur le téléphone. Tout lire ›
+2401	Responsable
+2402	Modifier les données
+2403	Désactivé dans « Sécurité → Ce qui quitte le téléphone »
+2404	1 min
+2405	5 min
+2406	15 min
+2407	immédiatement
+2408	code, Face ID, ce qui quitte le téléphone, suppression

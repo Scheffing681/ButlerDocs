@@ -2451,3 +2451,10 @@
 2450	Amaç
 2451	Klasör kaldırıldı
 2452	Belge seçildi
+2453	Dinliyorum …
+2454	Örneğin: “Pasaport ve doğum belgesiyle bir klasör topla”
+2455	Konuşun veya yazın …
+2456	Ses tanıma burada kullanılamıyor – klavyenin mikrofonuna dokunup konuşun.
+2457	Tüm belgelerde arıyorum
+2458	Klasör oluşturuluyor
+2459	Anlayamadım. Tekrar deneyin veya yazın.

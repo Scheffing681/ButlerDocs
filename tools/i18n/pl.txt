@@ -2451,3 +2451,10 @@
 2450	Cel
 2451	Teczka usunięta
 2452	Wybrano dokument
+2453	Słucham …
+2454	Powiedz np.: „Zbierz teczkę z paszportem i aktem urodzenia”
+2455	Mów lub pisz …
+2456	Rozpoznawanie mowy nie jest tu dostępne – dotknij mikrofonu na klawiaturze i mów.
+2457	Szukam we wszystkich dokumentach
+2458	Tworzę teczkę
+2459	Nie zrozumiałem. Spróbuj ponownie lub napisz.

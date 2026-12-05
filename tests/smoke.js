@@ -863,7 +863,9 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  check('Glas: default bar Start · Dokumente · Butler orb · Fristen · Mehr',d1.keys==='home,archive,fristen,mehr'&&d1.orb&&d1.on==='home',JSON.stringify(d1));
  await T(()=>{window.__T.g().nav6=['home','search','stats','profile'];window.__T.v()});await p.waitForTimeout(200);
  check('…a saved old bar does not change it',await T(()=>[...document.querySelectorAll('.nav.bdnav [data-act=ly6go]')].map(b=>b.dataset.k).join(',')==='home,archive,fristen,mehr'));
- await T(()=>document.querySelector('.bdorb').click());await p.waitForTimeout(300);
+ await T(()=>{window.__bxvNoSR=1;document.querySelector('.bdorb').click()});await p.waitForTimeout(300);
+ check('Tap on the orb: Butler listens (full green screen, typing as fallback, «Mehr» for the sheet)',await T(()=>!!document.querySelector('.bxv .bxvorb')&&!document.querySelector('.bxv .bxvin[hidden]')&&!!document.querySelector('.bxv [data-v=more]')));
+ await T(()=>document.querySelector('.bxv [data-v=more]').click());await p.waitForTimeout(300);
  check('Tap on the orb opens the Butler sheet (4 actions, suggestions, input)',await T(()=>{const s=document.querySelector('.bdsheet');return!!s&&s.querySelectorAll('[data-bq]').length===4&&s.querySelectorAll('[data-bk]').length===4&&!!s.querySelector('.bdin input')}));
  await T(()=>{const s=document.querySelector('.bdsheet');s.querySelector('[data-bk=dl]').click()});await p.waitForTimeout(500);
  check('…a suggestion goes to the Butler conversation',await T(()=>window.__T.m().route==='concierge'&&!document.querySelector('.bdsheet')&&!!document.querySelector('.nav.bdnav .bdorb.on')));
@@ -1399,6 +1401,16 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   await T(()=>window.__T.R('home'));await p.waitForTimeout(400);check('Start shows the new Mappe',await T(()=>!!document.querySelector('.bxmstart')));
   await T(()=>{const b=document.createElement('button');b.dataset.act='bxmundo';document.querySelector('.screen').appendChild(b);window.__T.m();});
   await T(()=>{const G=window.__T.g();G.mpx.list=G.mpx.list.filter(x=>!x.bx);delete G.bxLast;const K=window.__T.Ke();K.items=K.items.filter(d=>!/^bxm/.test(d.id));window.__T.save()});
+ }
+
+ where='v103 butler listens';{
+  await T(()=>{const K=window.__T.Ke();K.items=K.items.filter(d=>!/^bxv/.test(d.id));K.items.push({id:'bxv1',title:'Geburtsurkunde Testkind',files:[],pages:[],ts:Date.now()});window.__T.save();window.__T.R('home')});await p.waitForTimeout(400);
+  await T(()=>{window.__bxvNoSR=1;document.querySelector('.bdorb').click()});await p.waitForTimeout(300);
+  await T(()=>{const f=document.querySelector('.bxvin');f.querySelector('input').value='Sammle eine Mappe mit der Geburtsurkunde, nenne sie Stimmtest';f.querySelector('button').click()});await p.waitForTimeout(400);
+  check('the spoken or typed command shows its steps',await T(()=>document.querySelectorAll('.bxv .bxvs').length>=3));
+  await p.waitForTimeout(2200);
+  check('…and the result opens by itself',await T(()=>window.__T.m().route==='bxm'&&!document.querySelector('.bxv')&&/Stimmtest/.test(document.querySelector('.bxm').textContent)));
+  await T(()=>{const G=window.__T.g();G.mpx.list=G.mpx.list.filter(x=>x.name!=='Stimmtest');delete G.bxLast;const K=window.__T.Ke();K.items=K.items.filter(d=>!/^bxv/.test(d.id));window.__T.save()});
  }
 
  where='end';check('no errors in the app',!errs.length,errs.slice(0,8).join(' || '));

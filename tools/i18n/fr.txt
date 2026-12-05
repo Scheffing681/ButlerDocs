@@ -2451,3 +2451,10 @@
 2450	Objet
 2451	Dossier supprimé
 2452	Document choisi
+2453	J’écoute …
+2454	Dites par ex. : « Rassemble un dossier avec mon passeport et mon acte de naissance »
+2455	Parlez ou tapez …
+2456	La reconnaissance vocale n’est pas disponible ici – touchez le micro du clavier et parlez.
+2457	Recherche dans tous les documents
+2458	Création du dossier
+2459	Pas compris. Réessayez ou tapez.

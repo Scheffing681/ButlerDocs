@@ -3037,6 +3037,7 @@
   "files": [
    "behoerden-termine.js",
    "behoerden.js",
+   "butler-stimme.js",
    "eingang-smart.js",
    "kacheln.js",
    "kontakte-post.js",
@@ -4230,6 +4231,7 @@
   "de": "Weitere",
   "files": [
    "bereiche.js",
+   "butler-stimme.js",
    "design.js",
    "dokumente-butler.js",
    "kacheln.js",
@@ -6067,6 +6069,118 @@
    "butler-rechte.js"
   ]
  },
+ "Listening …": {
+  "ru": "Слушаю …",
+  "de": "Ich höre zu …",
+  "files": [
+   "butler-stimme.js"
+  ]
+ },
+ "Say e.g.: “Collect a folder with my passport and birth certificate”": {
+  "ru": "Скажите, например: «Собери папку с паспортом и свидетельством о рождении»",
+  "de": "Sagen Sie z. B.: „Sammle mir eine Mappe mit Pass und Geburtsurkunde“",
+  "files": [
+   "butler-stimme.js"
+  ]
+ },
+ "Type": {
+  "ru": "Написать",
+  "de": "Tippen",
+  "files": [
+   "butler-stimme.js",
+   "nachlass-plus.js"
+  ]
+ },
+ "Scan": {
+  "ru": "Сканировать",
+  "de": "Scannen",
+  "files": [
+   "butler-stimme.js",
+   "design.js",
+   "dokumente-butler.js",
+   "kacheln.js",
+   "notizen.js",
+   "scan-glas.js",
+   "screens-glas.js",
+   "start-2.js",
+   "start.js"
+  ]
+ },
+ "Speak or type …": {
+  "ru": "Скажите или напишите …",
+  "de": "Sprechen oder tippen …",
+  "files": [
+   "butler-stimme.js"
+  ]
+ },
+ "Speech recognition is not available here – tap the keyboard’s microphone and speak.": {
+  "ru": "Распознавание речи здесь недоступно — нажмите микрофон на клавиатуре и говорите.",
+  "de": "Spracherkennung ist hier nicht verfügbar – tippen Sie auf das Mikrofon der Tastatur und sprechen Sie.",
+  "files": [
+   "butler-stimme.js"
+  ]
+ },
+ "Again": {
+  "ru": "Ещё раз",
+  "de": "Nochmal",
+  "files": [
+   "butler-stimme.js",
+   "sicherheit.js"
+  ]
+ },
+ "One moment …": {
+  "ru": "Минуточку …",
+  "de": "Bitte einen Moment …",
+  "files": [
+   "butler-stimme.js",
+   "seiten.js"
+  ]
+ },
+ "Searching all documents": {
+  "ru": "Ищу во всех документах",
+  "de": "Suche in allen Dokumenten",
+  "files": [
+   "butler-stimme.js"
+  ]
+ },
+ "found": {
+  "ru": "найдено",
+  "de": "gefunden",
+  "files": [
+   "butler-stimme.js",
+   "mappe-butler.js"
+  ]
+ },
+ "not found": {
+  "ru": "не найдено",
+  "de": "nicht gefunden",
+  "files": [
+   "butler-stimme.js",
+   "mappe-butler.js"
+  ]
+ },
+ "Making the folder": {
+  "ru": "Создаю подборку",
+  "de": "Mappe wird erstellt",
+  "files": [
+   "butler-stimme.js"
+  ]
+ },
+ "Folder is ready": {
+  "ru": "Подборка готова",
+  "de": "Mappe ist bereit",
+  "files": [
+   "butler-stimme.js",
+   "mappe-butler.js"
+  ]
+ },
+ "Didn’t catch that. Try again or type.": {
+  "ru": "Не расслышал. Попробуйте ещё раз или напишите.",
+  "de": "Nicht verstanden. Nochmal versuchen oder tippen.",
+  "files": [
+   "butler-stimme.js"
+  ]
+ },
  "Chip checked": {
   "ru": "Чип проверен",
   "de": "Chip geprüft",
@@ -6302,20 +6416,6 @@
   "files": [
    "design.js",
    "suche-smart.js"
-  ]
- },
- "Scan": {
-  "ru": "Сканировать",
-  "de": "Scannen",
-  "files": [
-   "design.js",
-   "dokumente-butler.js",
-   "kacheln.js",
-   "notizen.js",
-   "scan-glas.js",
-   "screens-glas.js",
-   "start-2.js",
-   "start.js"
   ]
  },
  "Deadline / note": {
@@ -10427,13 +10527,6 @@
    "linkup.js"
   ]
  },
- "Folder is ready": {
-  "ru": "Подборка готова",
-  "de": "Mappe ist bereit",
-  "files": [
-   "mappe-butler.js"
-  ]
- },
  "Links only – the originals stay where they are.": {
   "ru": "Только ссылки — оригиналы остаются на своих местах.",
   "de": "Nur Verknüpfungen – die Originale bleiben, wo sie sind.",
@@ -10455,23 +10548,9 @@
    "mappe-butler.js"
   ]
  },
- "found": {
-  "ru": "найдено",
-  "de": "gefunden",
-  "files": [
-   "mappe-butler.js"
-  ]
- },
  "%n found – which one?": {
   "ru": "найдено %n — какой?",
   "de": "%n gefunden – welche?",
-  "files": [
-   "mappe-butler.js"
-  ]
- },
- "not found": {
-  "ru": "не найдено",
-  "de": "nicht gefunden",
   "files": [
    "mappe-butler.js"
   ]
@@ -12155,13 +12234,6 @@
  "Where papers/original are": {
   "ru": "Где лежат документы/оригинал",
   "de": "Wo liegen Papiere/Original",
-  "files": [
-   "nachlass-plus.js"
-  ]
- },
- "Type": {
-  "ru": "Тип",
-  "de": "Art",
   "files": [
    "nachlass-plus.js"
   ]
@@ -13914,13 +13986,6 @@
    "seiten.js"
   ]
  },
- "One moment …": {
-  "ru": "Подождите …",
-  "de": "Einen Moment …",
-  "files": [
-   "seiten.js"
-  ]
- },
  "For scans and photos. Cutting finished PDF files – later.": {
   "ru": "Для сканов и фото. Резать готовые PDF-файлы — позже.",
   "de": "Für Scans und Fotos. Fertige PDF-Dateien zerteilen – später.",
@@ -14247,13 +14312,6 @@
  "New code (4–8 digits)": {
   "ru": "Новый код (4–8 цифр)",
   "de": "Neuer Code (4–8 Ziffern)",
-  "files": [
-   "sicherheit.js"
-  ]
- },
- "Again": {
-  "ru": "Ещё раз",
-  "de": "Noch einmal",
   "files": [
    "sicherheit.js"
   ]

@@ -2451,3 +2451,10 @@
 2450	Finalidad
 2451	Carpeta eliminada
 2452	Documento elegido
+2453	Le escucho …
+2454	Diga p. ej.: «Reúne una carpeta con mi pasaporte y mi partida de nacimiento»
+2455	Hable o escriba …
+2456	El reconocimiento de voz no está disponible aquí: toque el micrófono del teclado y hable.
+2457	Buscando en todos los documentos
+2458	Creando la carpeta
+2459	No le entendí. Inténtelo de nuevo o escriba.

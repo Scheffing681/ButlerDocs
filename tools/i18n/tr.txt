@@ -2407,3 +2407,31 @@
 2406	15 dk
 2407	hemen
 2408	kod, Face ID, telefondan çıkanlar, silme
+2409	Klasör hazır
+2410	Yalnızca bağlantılar – asıllar yerinde kalır.
+2411	%n belge · az önce
+2412	Nerede: Belgeler → Mappen (üstte) ve Başlangıç’ta.
+2413	bulundu
+2414	%n bulundu – hangisi?
+2415	bulunamadı
+2416	Şimdi tara
+2417	Mevcut olanı seç
+2418	Hangi belge?
+2419	Tek PDF
+2420	Gönder …
+2421	Klasör kaldırıldı – belgeler yerinde
+2422	Sonra örneğin: “pasaportu ekle”, “… çıkar”, “… olarak yeniden adlandır”, “PDF yap”.
+2423	Tamam: “%n” klasörü, %k belge.%m Açıyorum.
+2424	 Bulunamadı: %l.
+2425	Belgelerden hiçbiri bulunamadı (%l). “%n” klasörü yine de oluşturuldu – tarayarak veya listeden ekleyin.
+2426	“%n” klasörüne eklendi: %l.
+2427	“%n” klasöründen çıkarıldı: %l.
+2428	“%n” olarak yeniden adlandırıldı.
+2429	“%n” klasöründen tek PDF hazırlıyorum.
+2430	Göndermeden önce alıcıyı ve ekleri kontrol edin.
+2431	Önce bir klasör toplayın: “… ile bir klasör topla”.
+2432	Bulunamadı: %l.
+2433	Yeni klasör
+2434	%n · %k belge – aç
+2435	yeni
+2436	Klasör %d

@@ -3112,6 +3112,7 @@
    "karriere2.js",
    "kauf-gesund.js",
    "kontakte-post.js",
+   "mappe-butler.js",
    "nachlass-plus.js",
    "reliability.js",
    "sicherheit.js",
@@ -7137,6 +7138,7 @@
   "files": [
    "eingang-smart.js",
    "linkup.js",
+   "mappe-butler.js",
    "notizen.js",
    "start-glas.js"
   ]
@@ -10421,6 +10423,210 @@
   "de": "Verknüpft: %n",
   "files": [
    "linkup.js"
+  ]
+ },
+ "Folder is ready": {
+  "ru": "Подборка готова",
+  "de": "Mappe ist bereit",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Links only – the originals stay where they are.": {
+  "ru": "Только ссылки — оригиналы остаются на своих местах.",
+  "de": "Nur Verknüpfungen – die Originale bleiben, wo sie sind.",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "%n documents · just created": {
+  "ru": "%n док. · только что",
+  "de": "%n Dokumente · gerade erstellt",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Where: Documents → Mappen (on top) and on Start.": {
+  "ru": "Где найти: Документы → Mappen (вверху) и на Start.",
+  "de": "Zu finden: Dokumente → Mappen (oben) und auf Start.",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "found": {
+  "ru": "найдено",
+  "de": "gefunden",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "%n found – which one?": {
+  "ru": "найдено %n — какой?",
+  "de": "%n gefunden – welche?",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "not found": {
+  "ru": "не найдено",
+  "de": "nicht gefunden",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Scan now": {
+  "ru": "Сканировать",
+  "de": "Jetzt scannen",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Choose existing": {
+  "ru": "Выбрать имеющийся",
+  "de": "Vorhandenes wählen",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Which document?": {
+  "ru": "Какой документ?",
+  "de": "Welches Dokument?",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "One PDF": {
+  "ru": "Один PDF",
+  "de": "Ein PDF",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Send …": {
+  "ru": "Отправить …",
+  "de": "Senden …",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Folder removed – the documents stay": {
+  "ru": "Подборка удалена — документы на месте",
+  "de": "Mappe entfernt – die Dokumente bleiben",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Next you can say: “add my passport”, “remove …”, “rename to …”, “make a PDF”.": {
+  "ru": "Дальше можно сказать: «добавь паспорт», «убери …», «переименуй в …», «сделай PDF».",
+  "de": "Weiter geht z. B.: „füge den Pass hinzu“, „nimm … raus“, „benenne um in …“, „mach ein PDF“.",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Done: folder “%n” with %k documents.%m Opening it.": {
+  "ru": "Готово: подборка «%n» — %k док.%m Открываю.",
+  "de": "Fertig: Mappe „%n“ mit %k Dokumenten.%m Ich öffne sie.",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ " Not found: %l.": {
+  "ru": " Не нашёл: %l.",
+  "de": " Nicht gefunden: %l.",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "None of the documents found (%l). Folder “%n” is created anyway – add them by scan or from the list.": {
+  "ru": "Не нашёл ни одного из документов (%l). Подборку «%n» всё равно создал — добавьте их сканом или из списка.",
+  "de": "Keines der Dokumente gefunden (%l). Die Mappe „%n“ ist trotzdem angelegt – fügen Sie sie per Scan oder aus der Liste hinzu.",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Added to “%n”: %l.": {
+  "ru": "Добавил в «%n»: %l.",
+  "de": "Zu „%n“ hinzugefügt: %l.",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Removed from “%n”: %l.": {
+  "ru": "Убрал из «%n»: %l.",
+  "de": "Aus „%n“ entfernt: %l.",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Renamed to “%n”.": {
+  "ru": "Переименовал в «%n».",
+  "de": "Umbenannt in „%n“.",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Making one PDF from “%n”.": {
+  "ru": "Собираю один PDF из «%n».",
+  "de": "Ich erstelle ein PDF aus „%n“.",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Check recipient and attachments before sending.": {
+  "ru": "Перед отправкой проверьте получателя и вложения.",
+  "de": "Vor dem Senden prüfen Sie Empfänger und Anlagen.",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "First collect a folder: “collect a folder with …”.": {
+  "ru": "Сначала соберите подборку: «собери папку с …».",
+  "de": "Zuerst eine Mappe sammeln: „sammle eine Mappe mit …“.",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Not found: %l.": {
+  "ru": "Не нашёл: %l.",
+  "de": "Nicht gefunden: %l.",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "New folder": {
+  "ru": "Новая подборка",
+  "de": "Neue Mappe",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "%n · %k documents – open": {
+  "ru": "%n · %k док. — открыть",
+  "de": "%n · %k Dokumente – öffnen",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "My folders": {
+  "ru": "Мои подборки",
+  "de": "Meine Mappen",
+  "files": [
+   "mappe-butler.js",
+   "zentrale.js"
+  ]
+ },
+ "new": {
+  "ru": "новая",
+  "de": "neu",
+  "files": [
+   "mappe-butler.js"
+  ]
+ },
+ "Folder %d": {
+  "ru": "Подборка %d",
+  "de": "Mappe %d",
+  "files": [
+   "mappe-butler.js"
   ]
  },
  "My document sets": {
@@ -17343,13 +17549,6 @@
  "%n links": {
   "ru": "связей: %n",
   "de": "%n Verknüpfungen",
-  "files": [
-   "zentrale.js"
-  ]
- },
- "My folders": {
-  "ru": "Мои папки",
-  "de": "Meine Mappen",
   "files": [
    "zentrale.js"
   ]

@@ -124,3 +124,4 @@ docs/kacheln.js
 docs/fahrzeuge.js
 docs/start-2.js
 docs/sicherheit.js
+docs/mappe-butler.js

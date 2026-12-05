@@ -2407,3 +2407,31 @@
 2406	15 min
 2407	immédiatement
 2408	code, Face ID, ce qui quitte le téléphone, suppression
+2409	Le dossier est prêt
+2410	Seulement des liens – les originaux restent à leur place.
+2411	%n documents · à l’instant
+2412	Où : Documents → Mappen (en haut) et sur Start.
+2413	trouvé
+2414	%n trouvés – lequel ?
+2415	introuvable
+2416	Scanner
+2417	Choisir un existant
+2418	Quel document ?
+2419	Un seul PDF
+2420	Envoyer …
+2421	Dossier supprimé – les documents restent
+2422	Ensuite, par ex. : « ajoute le passeport », « retire … », « renomme en … », « fais un PDF ».
+2423	C’est fait : dossier « %n » avec %k documents.%m Je l’ouvre.
+2424	 Introuvable : %l.
+2425	Aucun document trouvé (%l). Le dossier « %n » est créé quand même – ajoutez-les par scan ou depuis la liste.
+2426	Ajouté à « %n » : %l.
+2427	Retiré de « %n » : %l.
+2428	Renommé en « %n ».
+2429	Je crée un PDF à partir de « %n ».
+2430	Vérifiez destinataire et pièces jointes avant l’envoi.
+2431	Commencez par un dossier : « rassemble un dossier avec … ».
+2432	Introuvable : %l.
+2433	Nouveau dossier
+2434	%n · %k documents – ouvrir
+2435	nouveau
+2436	Dossier %d

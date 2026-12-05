@@ -2407,3 +2407,31 @@
 2406	15 min
 2407	od razu
 2408	kod, Face ID, co opuszcza telefon, usuwanie
+2409	Teczka gotowa
+2410	Tylko odnośniki – oryginały zostają na miejscu.
+2411	%n dok. · przed chwilą
+2412	Gdzie: Dokumenty → Mappen (u góry) i na Start.
+2413	znaleziono
+2414	znaleziono %n – który?
+2415	nie znaleziono
+2416	Skanuj teraz
+2417	Wybierz istniejący
+2418	Który dokument?
+2419	Jeden PDF
+2420	Wyślij …
+2421	Teczka usunięta – dokumenty zostają
+2422	Dalej np.: „dodaj paszport”, „usuń …”, „zmień nazwę na …”, „zrób PDF”.
+2423	Gotowe: teczka „%n” z %k dok.%m Otwieram.
+2424	 Nie znaleziono: %l.
+2425	Nie znaleziono żadnego dokumentu (%l). Teczka „%n” i tak utworzona – dodaj skanem lub z listy.
+2426	Dodano do „%n”: %l.
+2427	Usunięto z „%n”: %l.
+2428	Zmieniono nazwę na „%n”.
+2429	Tworzę jeden PDF z „%n”.
+2430	Przed wysłaniem sprawdź odbiorcę i załączniki.
+2431	Najpierw zbierz teczkę: „zbierz teczkę z …”.
+2432	Nie znaleziono: %l.
+2433	Nowa teczka
+2434	%n · %k dok. – otwórz
+2435	nowa
+2436	Teczka %d

@@ -2407,3 +2407,31 @@
 2406	15 min
 2407	al instante
 2408	código, Face ID, lo que sale del teléfono, borrado
+2409	La carpeta está lista
+2410	Solo enlaces: los originales se quedan donde están.
+2411	%n documentos · ahora mismo
+2412	Dónde: Documentos → Mappen (arriba) y en Start.
+2413	encontrado
+2414	%n encontrados: ¿cuál?
+2415	no encontrado
+2416	Escanear ahora
+2417	Elegir uno existente
+2418	¿Qué documento?
+2419	Un PDF
+2420	Enviar …
+2421	Carpeta eliminada: los documentos siguen
+2422	Después puede decir: «añade el pasaporte», «quita …», «renombra a …», «haz un PDF».
+2423	Hecho: carpeta «%n» con %k documentos.%m La abro.
+2424	 No encontrado: %l.
+2425	No encontré ninguno (%l). La carpeta «%n» se ha creado igualmente: añádalos escaneando o desde la lista.
+2426	Añadido a «%n»: %l.
+2427	Quitado de «%n»: %l.
+2428	Renombrado a «%n».
+2429	Creo un PDF a partir de «%n».
+2430	Antes de enviar, revise destinatario y adjuntos.
+2431	Primero reúna una carpeta: «reúne una carpeta con …».
+2432	No encontrado: %l.
+2433	Carpeta nueva
+2434	%n · %k documentos: abrir
+2435	nueva
+2436	Carpeta %d

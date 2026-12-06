@@ -1426,6 +1426,13 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   check('a fan item opens its target',await T(()=>window.__T.m().route==='mpx'&&!document.querySelector('.bkn')));
   await T(()=>{window.__T.R('home')});await p.waitForTimeout(200);
  }
+ where='v106 big text';{
+  await T(()=>{const G=window.__T.g();G.look={fs:4};window.__T.R('home')});await p.waitForTimeout(400);
+  check('big text: the greeting may wrap instead of being cut',await T(()=>{const h=document.querySelector('.sggr');return !h||getComputedStyle(h).whiteSpace!=='nowrap'}));
+  await T(()=>{const o=document.querySelector('.bdorb');o.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,clientX:200,clientY:800,isPrimary:true}))});await p.waitForTimeout(900);
+  check('big text: the Butler fan sits outside the zoomed page, so it lands around the button',await T(()=>{const k=document.querySelector('.bkn');return !!k&&k.parentElement===document.documentElement}));
+  await T(()=>{document.dispatchEvent(new PointerEvent('pointerup',{bubbles:true}));const b=document.querySelector('.bknbg');b&&b.click();const G=window.__T.g();G.look={};window.__T.R('home')});await p.waitForTimeout(300);
+ }
  where='end';check('no errors in the app',!errs.length,errs.slice(0,8).join(' || '));
  const he=await T(()=>window.__T.Hooks.errors);check('no errors inside hooks',!he.length,JSON.stringify(he).slice(0,300));
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});

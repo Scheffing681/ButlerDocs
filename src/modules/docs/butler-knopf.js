@@ -24,7 +24,7 @@ function bknFan(o){bknClose();if(!o||!o.isConnected)o=document.querySelector('na
  w.innerHTML=`<button type="button" class="bknbg" aria-label="${i(bknt('close'))}"></button><p class="bknh" style="top:${Math.max(16,cy-R0-110)}px">${i(bknt('hint'))}</p>`+
   BKN_K.map((k,j)=>{const a=A[j]*Math.PI/180,x=cx+R0*Math.cos(a),y=cy-R0*Math.sin(a);return`<button type="button" class="bkfi" role="menuitem" data-k="${k}" style="left:${x}px;top:${y}px;--d:${j*35}ms"><i><svg viewBox="0 0 24 24" aria-hidden="true">${BKN_I[k]}</svg></i><span>${i(bknt(k))}</span></button>`}).join('')+
   `<span class="bknc" style="left:${cx}px;top:${cy}px"></span><span class="bknorb" style="left:${cx}px;top:${cy}px;width:${r.width}px;height:${r.height}px"></span>`;
- document.body.appendChild(w);bknEl=w;bknT0=Date.now();document.documentElement.classList.add('bknon');
+ (document.documentElement||document.body).appendChild(w);bknEl=w;bknT0=Date.now();document.documentElement.classList.add('bknon');
  w.querySelector('.bknbg').onclick=bknClose;w.querySelectorAll('.bkfi').forEach(b=>b.onclick=()=>bknRun(b.dataset.k));
  try{navigator.vibrate&&navigator.vibrate(15)}catch{}}
 function bknAt(x,y){if(!bknEl)return null;const el=document.elementFromPoint(x,y);const b=el&&el.closest&&el.closest('.bkfi');return b&&bknEl.contains(b)?b:null}
@@ -45,3 +45,9 @@ Hooks.css('docs-butler-facher',`.bkn{position:fixed;inset:0;z-index:8500}
 @keyframes bknpop{0%{opacity:0;transform:translate(-50%,-50%) scale(.3)}100%{opacity:1;transform:translate(-50%,-50%) scale(1)}}
 @keyframes bknfade{from{opacity:0}}
 @media (prefers-reduced-motion:reduce){.bkfi,.bknc,.bknbg{animation:none}}`);
+
+// v106 – große Schrift: Feinschliff, damit nichts abgeschnitten wird oder aus dem Bildschirm ragt
+Hooks.css('docs-grosse-schrift',`html.st17z .bdtip{width:min(320px,calc(86vw / var(--st17z,1)))}
+.sggr{white-space:normal!important;text-overflow:clip!important;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2}
+.agb{max-width:46%!important;text-overflow:clip!important}
+html.st17z .sga b{font-size:11.5px!important;letter-spacing:-.01em}`);

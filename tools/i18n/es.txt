@@ -2464,3 +2464,25 @@
 2463	Toca: pregunta o añade. Mantén pulsado: acciones rápidas.
 2464	El micrófono aún estaba ocupado. Toca el círculo otra vez – o escribe.
 2465	Más áreas
+2466	Lo más importante
+2467	A pagar
+2468	Pagar %a € antes del %d.
+2469	Revise la resolución. Puede recurrir hasta el %d.
+2470	Hacerlo antes del %d.
+2471	Nada que hacer: le devuelven %a €. Solo guárdelo.
+2472	Nada que hacer: solo archivar.
+2473	¡Es un recordatorio de pago! Pague pronto o contacte con el remitente.
+2474	Butler se lo recuerda a tiempo.
+2475	Cuenta para el impuesto de %y: aparece en la revisión fiscal.
+2476	%o le ha escrito.
+2477	Es una factura: debe pagar %a €.
+2478	Es una liquidación de impuestos: Hacienda ha calculado su impuesto.
+2479	Le devuelven %a €.
+2480	Debe pagar %a € más.
+2481	Importante: antes del %d.
+2482	Si cree que la resolución es errónea, puede recurrir hasta el %d.
+2483	Es un recordatorio: hay un pago anterior pendiente. Sin respuesta, puede haber recargos.
+2484	Si no se paga, suele llegar un recordatorio con recargos.
+2485	Butler no encontró plazo ni importe; normalmente basta con archivar la carta.
+2486	Butler solo lee el texto: compruebe el original.
+2487	Archivar y añadir plazo

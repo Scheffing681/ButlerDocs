@@ -2464,3 +2464,25 @@
 2463	Dotknij: zapytaj lub dodaj. Przytrzymaj: szybkie akcje.
 2464	Mikrofon był jeszcze zajęty. Dotknij koła jeszcze raz – lub napisz.
 2465	Więcej obszarów
+2466	Najważniejsze
+2467	Do zapłaty
+2468	Zapłać %a € do %d.
+2469	Sprawdź decyzję. Odwołanie jest możliwe do %d.
+2470	Załatw do %d.
+2471	Nic do zrobienia – wróci %a €. Wystarczy zachować.
+2472	Nic do zrobienia – wystarczy zapisać.
+2473	To jest upomnienie! Zapłać szybko lub skontaktuj się z nadawcą.
+2474	Butler przypomni Ci na czas.
+2475	Liczy się do podatku za %y – pojawi się w kontroli podatkowej.
+2476	%o napisał(a) do Ciebie.
+2477	To faktura: masz zapłacić %a €.
+2478	To decyzja podatkowa: urząd skarbowy obliczył Twój podatek.
+2479	Otrzymasz zwrot %a €.
+2480	Musisz dopłacić %a €.
+2481	Ważne: do %d.
+2482	Jeśli uważasz, że decyzja jest błędna, możesz się odwołać do %d.
+2483	To upomnienie: wcześniejsza płatność jest nieuregulowana. Bez odpowiedzi mogą dojść opłaty.
+2484	Brak zapłaty zwykle oznacza upomnienie z opłatami.
+2485	Butler nie znalazł terminu ani kwoty – zwykle wystarczy zapisać list.
+2486	Butler czyta tylko tekst – sprawdź oryginał.
+2487	Zapisz i dodaj termin

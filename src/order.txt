@@ -78,6 +78,7 @@ docs/linkup.js
 docs/mappen.js
 docs/chip.js
 docs/erkennung.js
+docs/scan-ergebnis.js
 docs/languages-start.js
 docs/start.js
 docs/eingang-fristen.js

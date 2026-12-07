@@ -346,7 +346,7 @@ function scClassify(text){const t=String(text||''),tl=t.toLowerCase(),lines=t.sp
  const typeName=Ye('t_'+type),title=[org&&org.length<48?org:'',typeName+(yr?' '+yr:'')].filter(Boolean).join(' · ').slice(0,90);
  const grp=(Ct[type]||[])[2];let folder='';try{const F=Ke().folders.filter(f2=>!f2.sp);const hit=F.find(f2=>(Eg[f2.id]||[]).includes(grp));folder=(hit||F[0]||{}).id||''}catch{}
  const f={};const want=(Ct[type]||[])[1]||[];const put=(k,v)=>{if(v&&want.includes(k))f[k]=v};put('issuer',org);put('vendor',org);put('bank',org);put('inst',org);put('number',num);put('issued',letter);put('date',letter);put('year',yr);put('amount',amt);
- const sure=type!=='cert'&&!!org;return{type,folder,title,f,due,dueK,sign,amt,letter,num,org,sure,remind:!!due}}
+ const sure=type!=='cert'&&!!org;const res={type,folder,title,f,due,dueK,sign,amt,letter,num,org,sure,remind:!!due};try{typeof ergEnrich==='function'&&ergEnrich(res,t)}catch{}return res}
 
 /* ---------- v243: straighten an old scan that is already a flat page ---------- */
 function scDeskew(cv){try{const k=Math.min(1,600/cv.width),A=scInk(cv,k),w=A.w,h=A.h;let best=0,bv=-1;
@@ -524,6 +524,7 @@ function scOpen(opt){const multi=!!opt.multi;let kind=opt.kind||(['doc','book','
    ov.innerHTML=`<div class="sc9top"><button type="button" class="sc9b" data-a="back">${scIco.back}</button><b>${i(sct('cardT'))}</b>${items?`<span class="sc9cnt">${ci+1}/${items.length}</span>`:'<span class="sc9b" style="visibility:hidden"></span>'}</div>
    <div class="sc9card">
     <div class="sc9und ${card.sure?'':'warn'}"><span>${(Ct[card.type]||['📄'])[0]}</span><div><b>${i(card.sure?sct('und'):sct('undQ'))}</b><small>${i([Ye('t_'+card.type),card.org].filter(Boolean).join(' · '))}</small></div></div>
+    ${typeof ergCard==='function'?ergCard(card):''}
     <label class="sc9f"><span>${i(sct('fTitle'))}</span><input data-k="title" value="${i(title)}" maxlength="100"></label>
     <div class="sc9f2"><label class="sc9f"><span>${i(sct('fFolder'))}</span><select data-k="folder">${F.map(f2=>`<option value="${i(f2.id)}" ${f2.id===card.folder?'selected':''}>${i(Ri(f2))}</option>`).join('')}</select></label>
     <label class="sc9f"><span>${i(sct('fType'))}</span><select data-k="type">${T4.map(k2=>`<option value="${k2}" ${k2===card.type?'selected':''}>${(Ct[k2]||[''])[0]} ${i(Ye('t_'+k2))}</option>`).join('')}</select></label></div>
@@ -533,9 +534,9 @@ function scOpen(opt){const multi=!!opt.multi;let kind=opt.kind||(['doc','book','
      <button type="button" class="sc9tg sc9tgs" data-a="remind" role="switch" aria-checked="${card.remind?'true':'false'}"><span><b>${i(sct('remind'))}</b><small>${i(card.dueK==='objection'?sct('dueObjS'):sct('remindS'))}</small></span><i class="${card.remind?'on':''}"></i></button></div>
     <p class="sc9warn">⚠︎ ${i(sct('cardChk'))}</p>
    </div>
-   <button type="button" class="sc9gold sc9go" data-a="saveA">${i(items?sct('saveOne'):sct('save'))}</button>`;
+   <button type="button" class="sc9gold sc9go" data-a="saveA">${i(items?sct('saveOne'):card.due&&card.remind&&typeof ergt==='function'?ergt('saveDl'):sct('save'))}</button>`;
    ov.querySelectorAll('.sc9card input,.sc9card select').forEach(el=>el.addEventListener(el.tagName==='SELECT'?'change':'input',()=>{const k2=el.dataset.k,fk=el.dataset.f;
-    if(fk){card.f[fk]=el.value;return}if(k2==='title'){title=el.value;return}if(k2==='due'){card.due=el.value;card.remind=!!el.value&&card.remind;return}
+    if(fk){card.f[fk]=el.value;return}if(k2==='title'){title=el.value;return}if(k2==='due'){card.due=el.value;card.remind=!!el.value&&card.remind;try{const bx=ov.querySelector('.ergbox');if(bx&&typeof ergCard==='function')bx.outerHTML=ergCard(card)}catch{}return}
     if(k2==='folder'){card.folder=el.value;const T5=types(card.folder);if(!T5.includes(card.type))card.type=T5.includes('cert')?'cert':T5[0]||'cert';refill();paint();return}
     if(k2==='type'){card.type=el.value;refill();paint()}}));
    ov.onclick=async e=>{const b=e.target.closest('[data-a]');if(!b||busy)return;const a=b.dataset.a;

@@ -2464,3 +2464,25 @@
 2463	Touchez : demander ou ajouter. Maintenez : actions rapides.
 2464	Le micro était encore occupé. Touchez à nouveau le cercle – ou écrivez.
 2465	Autres domaines
+2466	L’essentiel
+2467	À payer
+2468	Payer %a € avant le %d.
+2469	Vérifiez l’avis. Une réclamation est possible jusqu’au %d.
+2470	À faire avant le %d.
+2471	Rien à faire – %a € vous reviennent. À conserver.
+2472	Rien à faire – il suffit de classer.
+2473	C’est un rappel de paiement ! Payez vite ou contactez l’expéditeur.
+2474	Butler vous le rappelle à temps.
+2475	Compte pour l’impôt %y – apparaît dans le contrôle fiscal.
+2476	%o vous a écrit.
+2477	C’est une facture : vous devez payer %a €.
+2478	C’est un avis d’imposition : le centre des impôts a calculé votre impôt.
+2479	Vous récupérez %a €.
+2480	Vous devez payer %a € de plus.
+2481	Important : avant le %d.
+2482	Si vous pensez que l’avis est faux, vous pouvez contester jusqu’au %d.
+2483	C’est un rappel : un paiement précédent est en attente. Sans réponse, des frais peuvent s’ajouter.
+2484	Ne pas payer entraîne en général un rappel avec frais.
+2485	Butler n’a trouvé ni délai ni montant – en général, il suffit de classer la lettre.
+2486	Butler ne lit que le texte – vérifiez l’original.
+2487	Classer et ajouter le délai

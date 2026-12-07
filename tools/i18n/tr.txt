@@ -2464,3 +2464,25 @@
 2463	Dokunun: sorun veya ekleyin. Basılı tutun: hızlı işlemler.
 2464	Mikrofon hâlâ meşguldü. Daireye bir kez daha dokunun – ya da yazın.
 2465	Diğer alanlar
+2466	En önemlisi
+2467	Ödenecek
+2468	%d tarihine kadar %a € ödeyin.
+2469	Kararı kontrol edin. %d tarihine kadar itiraz edilebilir.
+2470	%d tarihine kadar halledin.
+2471	Yapılacak bir şey yok – %a € geri gelecek. Sadece saklayın.
+2472	Yapılacak bir şey yok – sadece kaydedin.
+2473	Bu bir ödeme ihtarı! Lütfen hemen ödeyin veya gönderenle iletişime geçin.
+2474	Butler size zamanında hatırlatır.
+2475	%y vergisi için sayılır – vergi kontrolünde görünür.
+2476	%o size yazdı.
+2477	Bu bir fatura: %a € ödemeniz isteniyor.
+2478	Bu bir vergi kararı: vergi dairesi vergini hesapladı.
+2479	%a € geri alıyorsunuz.
+2480	%a € ek ödeme yapmanız gerekiyor.
+2481	Önemli: %d tarihine kadar.
+2482	Kararın yanlış olduğunu düşünüyorsanız %d tarihine kadar itiraz edebilirsiniz.
+2483	Bu bir ihtar: önceki bir ödeme açık. Yanıt verilmezse ücret eklenebilir.
+2484	Ödenmezse genellikle ücretli bir ihtar gelir.
+2485	Butler ne bir süre ne de bir tutar buldu – genellikle mektubu kaydetmek yeterlidir.
+2486	Butler yalnızca metni okur – lütfen aslıyla karşılaştırın.
+2487	Kaydet ve süreyi ekle

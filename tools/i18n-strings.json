@@ -1293,7 +1293,8 @@
   "ru": "С",
   "de": "Von",
   "files": [
-   "arbeit-zeit.js"
+   "arbeit-zeit.js",
+   "scan-ergebnis.js"
   ]
  },
  "To": {
@@ -1753,6 +1754,7 @@
    "arbeit-zeit.js",
    "behoerden-termine.js",
    "behoerden.js",
+   "scan-ergebnis.js",
    "sicherheit.js",
    "start-glas.js",
    "start.js",
@@ -1767,6 +1769,7 @@
    "arbeit-zeit.js",
    "behoerden-termine.js",
    "behoerden.js",
+   "scan-ergebnis.js",
    "start-glas.js"
   ]
  },
@@ -2099,7 +2102,8 @@
   "ru": "Номер дела",
   "de": "Aktenzeichen",
   "files": [
-   "behoerden-briefe.js"
+   "behoerden-briefe.js",
+   "scan-ergebnis.js"
   ]
  },
  "Letter text": {
@@ -3074,6 +3078,7 @@
    "fahrzeuge.js",
    "kalender-nz.js",
    "kontakte-post.js",
+   "scan-ergebnis.js",
    "start-glas.js",
    "start.js",
    "suche-smart.js"
@@ -4852,6 +4857,7 @@
    "business.js",
    "fahrzeuge.js",
    "kalender-nz.js",
+   "scan-ergebnis.js",
    "start-glas.js",
    "start.js"
   ]
@@ -5932,7 +5938,8 @@
   "ru": "Срок",
   "de": "Frist",
   "files": [
-   "butler-knopf.js"
+   "butler-knopf.js",
+   "scan-ergebnis.js"
   ]
  },
  "Slide to one or tap": {
@@ -6470,7 +6477,8 @@
   "de": "Brief erklären",
   "files": [
    "design.js",
-   "dokumente-butler.js"
+   "dokumente-butler.js",
+   "scan-ergebnis.js"
   ]
  },
  "Ask Butler…": {
@@ -13737,6 +13745,168 @@
    "reliability.js"
   ]
  },
+ "The key points": {
+  "ru": "Главное",
+  "de": "Das Wichtigste",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "To pay": {
+  "ru": "К оплате",
+  "de": "Zu zahlen",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "Refund": {
+  "ru": "Возврат",
+  "de": "Erstattung",
+  "files": [
+   "scan-ergebnis.js",
+   "steuerzentrum.js"
+  ]
+ },
+ "Pay %a € by %d.": {
+  "ru": "Оплатить %a € до %d.",
+  "de": "Bis %d %a € überweisen.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "Check the notice. An objection is possible until %d.": {
+  "ru": "Проверьте решение. Обжаловать можно до %d.",
+  "de": "Bescheid prüfen. Einspruch ist bis %d möglich.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "Get it done by %d.": {
+  "ru": "Сделать до %d.",
+  "de": "Bis %d erledigen.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "Nothing to do – %a € come back. Just keep it.": {
+  "ru": "Ничего делать не нужно — придёт возврат %a €. Просто сохранить.",
+  "de": "Nichts zu tun – %a € kommen zurück. Nur aufbewahren.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "Nothing to do – just file it.": {
+  "ru": "Ничего делать не нужно — просто сохранить.",
+  "de": "Nichts zu tun – nur ablegen.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "This is a payment reminder! Please pay soon or contact the sender.": {
+  "ru": "Это напоминание об оплате! Оплатите быстро или свяжитесь с отправителем.",
+  "de": "Das ist eine Mahnung! Bitte schnell zahlen oder beim Absender melden.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "Butler reminds you in time.": {
+  "ru": "Батлер напомнит вовремя.",
+  "de": "Butler erinnert Sie rechtzeitig.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "Counts for the tax %y – shows in the tax check.": {
+  "ru": "Учитывается в налогах за %y — появится в налоговой проверке.",
+  "de": "Zählt für die Steuer %y – erscheint im Steuer-Check.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "%o has written to you.": {
+  "ru": "Вам написал(а): %o.",
+  "de": "%o hat Ihnen geschrieben.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "It is an invoice: you are asked to pay %a €.": {
+  "ru": "Это счёт: нужно заплатить %a €.",
+  "de": "Es ist eine Rechnung: Sie sollen %a € zahlen.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "It is a tax assessment: the tax office has worked out your tax.": {
+  "ru": "Это налоговое решение: финансовое ведомство рассчитало ваш налог.",
+  "de": "Es ist ein Steuerbescheid: das Finanzamt hat Ihre Steuer berechnet.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "You get %a € back.": {
+  "ru": "Вы получите обратно %a €.",
+  "de": "Sie bekommen %a € zurück.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "You have to pay %a € more.": {
+  "ru": "Нужно доплатить %a €.",
+  "de": "Sie müssen %a € nachzahlen.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "Important: by %d.": {
+  "ru": "Важно: до %d.",
+  "de": "Wichtig: bis %d.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "If you think the notice is wrong, you can object until %d.": {
+  "ru": "Если решение кажется неверным, до %d можно подать возражение (Einspruch).",
+  "de": "Wenn Sie den Bescheid für falsch halten, können Sie bis %d Einspruch einlegen.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "It is a reminder: an earlier payment is open. Without a reply, fees may follow.": {
+  "ru": "Это напоминание: прежний платёж не оплачен. Если не ответить, могут добавиться сборы.",
+  "de": "Es ist eine Mahnung: eine frühere Zahlung ist offen. Wer nicht reagiert, muss mit Gebühren rechnen.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "Not paying usually brings a reminder with fees.": {
+  "ru": "Если не оплатить, обычно приходит напоминание со сборами.",
+  "de": "Wer nicht zahlt, bekommt meist eine Mahnung mit Gebühren.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "Butler found no deadline and no amount – usually it is enough to file the letter.": {
+  "ru": "Батлер не нашёл ни срока, ни суммы — обычно письмо достаточно сохранить.",
+  "de": "Butler hat keine Frist und keinen Betrag gefunden – meist reicht es, den Brief abzulegen.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "Butler only reads the text – please check the original.": {
+  "ru": "Батлер читает только текст — сверьте с оригиналом.",
+  "de": "Butler liest nur den Text – bitte im Original prüfen.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "File & add deadline": {
+  "ru": "Сохранить и записать срок",
+  "de": "Ablegen & Frist eintragen",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
  "Edges & shadows gone, several pages → PDF": {
   "ru": "Края и тени уберутся, несколько страниц → PDF",
   "de": "Ränder & Schatten weg, mehrere Seiten → PDF",
@@ -15488,13 +15658,6 @@
  "Compared with %y": {
   "ru": "Сравнение с %y",
   "de": "Vergleich mit %y",
-  "files": [
-   "steuerzentrum.js"
-  ]
- },
- "Refund": {
-  "ru": "Возврат",
-  "de": "Erstattung",
   "files": [
    "steuerzentrum.js"
   ]

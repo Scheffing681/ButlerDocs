@@ -1022,7 +1022,11 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   await T(()=>{document.querySelectorAll('.sc9').forEach(x=>x.remove());document.documentElement.classList.remove('sc9on');window.__T.L.sc9home()});await p.waitForTimeout(400)}
  await T(()=>window.__T.R('home'))}
  where='forms glas';{await T(()=>{document.querySelectorAll('.dtsheet,.sheet-wrap').forEach(x=>x.remove());window.__T.R('dsrok')});await p.waitForTimeout(400);
- await T(()=>document.querySelector('[data-act=remnew]').click());await p.waitForTimeout(500);
+ check('Fristen: no «Frist oder Aufgabe» button under the list any more',await T(()=>!document.querySelector('.screen.frw [data-act=remnew]')));
+ await T(()=>document.querySelectorAll('.sglday')[1].click());await p.waitForTimeout(400);
+ const dk=await T(()=>document.querySelectorAll('.sglday')[1].dataset.k);
+ await T(()=>document.querySelector('.dtsheet .sgladd').click());await p.waitForTimeout(500);
+ check('…a tap on a day opens it, and «Frist oder Aufgabe» there starts a new one on that day',await T(k=>{const e=document.querySelector('form.fgx [name=due]');return!!e&&e.value===k},dk),dk);
  const f1=await T(()=>{const f=document.querySelector('form.fgx');if(!f)return{};const vis=n=>{const e=f.querySelector(`[name=${n}]`);return!!e&&e.offsetParent!==null};return{t:vis('t'),due:vis('due'),who:vis('who'),rep:vis('rep'),tog:!!f.querySelector('.fgtog')}});
  check('Neue Aufgabe: only «Was» and «Wann», the rest under «Weitere Angaben»',f1.t&&f1.due&&!f1.who&&!f1.rep&&f1.tog,JSON.stringify(f1));
  await T(()=>document.querySelector('form.fgx .fgtog').click());await p.waitForTimeout(200);

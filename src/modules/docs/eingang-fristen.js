@@ -60,8 +60,7 @@ function frScreen(){const A=stDlAll(),f=m.frF||'all',S=A.filter(t=>f==='all'||t.
  return`<div class="screen dhome frw"><div class="sub-hdr"><button class="iconbtn" data-act="odback" aria-label="back">${_('back')}</button><div class="ttl"><h2>${i(stt('a_dl'))}</h2></div><button type="button" class="iconbtn" data-act="go" data-to="mycal" aria-label="${i(egt('cal'))}">${dhi('cal')}</button></div>
  <p class="odin">${i(egt('fIn'))}</p>
  <div class="egtabs">${[['all',egt('all')],['doc',stt('a_docs')],['gov',stt('a_gov')],['task',egt('f_task')]].map(([k,l])=>`<button type="button" class="${f===k?'on':''}" data-act="frf" data-k="${k}">${i(l)} ${cnt(k)}</button>`).join('')}</div>
- ${S.length?grp('g_late',n=>n<0)+grp('g_week',n=>n>=0&&n<=toSun)+grp('g_month',n=>n>toSun&&n<=Math.max(dm,toSun))+grp('g_later',n=>n>Math.max(dm,toSun)):`<div class="dhcard"><p class="dhnone">${i(egt('none'))}</p></div>`}
- <button type="button" class="dhcard odadd" data-act="remnew">${dhi('add')}<span>${i(egt('add'))}</span></button></div>`}
+ ${S.length?grp('g_late',n=>n<0)+grp('g_week',n=>n>=0&&n<=toSun)+grp('g_month',n=>n>toSun&&n<=Math.max(dm,toSun))+grp('g_later',n=>n>Math.max(dm,toSun)):`<div class="dhcard"><p class="dhnone">${i(egt('none'))}</p></div>`}</div>`} /* v109: no «Frist oder Aufgabe» button here any more – a tap on a day of the week strip opens that day, and there it is added (screens-glas.js) */
 Hooks.act('frf',d=>{m.frF=d.k;v()});
 Hooks.act('frdone',d=>{const t=(g.tasks||[]).find(x=>String(x.id)===String(d.id));if(!t)return;t.done=!0;t.doneAt=Date.now();$();v();try{lnqBar(egt('tdone'),()=>{t.done=!1;delete t.doneAt;$();v()})}catch{T(egt('tdone'))}});
 Hooks.css('docs-eingang-fristen',`

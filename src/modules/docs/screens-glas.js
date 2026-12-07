@@ -6,7 +6,7 @@
    Coloured dots become signs: ⚠ overdue · ⏰ up to 7 days · ✓ later. */
 const sgl={papers:['Важные бумаги','Wichtige Papiere','Key papers'],ofN:['%a из %b','%a von %b','%a of %b'],
  scan:['Скан','Scannen','Scan'],pics:['Фото','Fotos','Photos'],file:['Файл','Datei','File'],more:['Ещё способы','Weitere Wege','More ways'],more2:['Ещё','Mehr','More'],
- day:['Сроки на %d','Fristen am %d','Deadlines on %d'],noDay:['В этот день сроков нет','An diesem Tag keine Fristen','No deadlines on this day']};
+ day:['Сроки на %d','Fristen am %d','Deadlines on %d'],add:['Срок или задача','Frist oder Aufgabe','Deadline or task'],noDay:['В этот день сроков нет','An diesem Tag keine Fristen','No deadlines on this day']};
 const sglt=(k,o)=>{let s=cv5n(sgl[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
 const SGL_R={archive:'ddw',dsrok:'frw',eing:'egw'};
 const sglSign=n=>n<0?'r':n<=7?'y':'g';
@@ -25,8 +25,10 @@ function sglWeek(){const A=(()=>{try{return stDlAll()}catch{return[]}})(),now=ne
  return`<div class="sglweek">${h}</div>`}
 Hooks.act('sglday',d=>{const A=(()=>{try{return stDlAll()}catch{return[]}})().filter(t=>t.k===d.k);m.sglD=A;
  const lab=(()=>{try{return new Date(d.k+'T12:00:00').toLocaleDateString(he(),{weekday:'long',day:'numeric',month:'long'})}catch{return d.k}})();
- const sh=H(sglt('day',{d:lab}),A.length?`<div class="sgm">${A.map((t,j)=>`<button type="button" data-j="${j}">${i(t.t)}<small>${i([t.w,stWhen(t.k)].filter(Boolean).join(' · '))}</small></button>`).join('')}</div>`:`<p class="sgnone">${i(sglt('noDay'))}</p>`);
- sh.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{const t=m.sglD[+b.dataset.j];sh.remove();try{sgOpen(t)}catch{}})});
+ const sh=H(sglt('day',{d:lab}),(A.length?`<div class="sgm">${A.map((t,j)=>`<button type="button" data-j="${j}">${i(t.t)}<small>${i([t.w,stWhen(t.k)].filter(Boolean).join(' · '))}</small></button>`).join('')}</div>`:`<p class="sgnone">${i(sglt('noDay'))}</p>`)+`<button type="button" class="sgladd">${dhi('add')}<span>${i(sglt('add'))}</span></button>`);
+ sh.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{const t=m.sglD[+b.dataset.j];sh.remove();try{sgOpen(t)}catch{}});
+ /* v109: add a deadline or task right here, already set to this day (the button under the list is gone) */
+ const ad=sh.querySelector('.sgladd');ad&&(ad.onclick=()=>{sh.remove();m.sheet={k:'task',due:d.k};v();setTimeout(()=>{const e=document.getElementById('t-t');e&&e.focus()},60)})});
 function sglRing(){let F=[];try{F=stFull()}catch{}if(!F.length)return'';const a=F.filter(x=>x.ok).length,p=Math.round(a/F.length*100);
  return`<button type="button" class="sglring" data-act="stfull"><span class="sglr" style="--p:${p}%"><b>${p}%</b></span><span><b>${i(sglt('papers'))}</b><small>${i(sglt('ofN',{a,b:F.length}))}</small></span><i>›</i></button>`}
 function sglCap(){const b=(a,ic,k)=>`<button type="button" data-sglc="${a}">${ic}<span>${i(sglt(k))}</span></button>`;
@@ -46,6 +48,10 @@ Hooks.css('docs-screens-glas',`
 .sglday{display:flex;flex-direction:column;align-items:center;gap:1px;border:1px solid var(--bd-edge,var(--line));border-radius:14px;background:var(--bd-glass,var(--surface));color:var(--ink);font:inherit;padding:7px 0 5px;cursor:pointer;min-width:0}
 .sglday small{font-size:12px;color:var(--muted)}.sglday b{font-size:18px;font-weight:600}.sglday i{width:6px;height:6px;border-radius:50%;margin-top:2px}
 .sglday i.a{background:var(--bd-acc,var(--green))}.sglday i.r{background:#d2492f}
+/* v109: cards and rows count their padding inside their width – with large text (zoom) on an iPhone 17 Pro Max they stuck out on the right */
+.screen .dhcard,.screen .strow,.screen .zlcats,.screen .odl{box-sizing:border-box;max-width:100%}
+.strow b{overflow-wrap:normal;word-break:normal;-webkit-hyphens:auto;hyphens:auto}html.st17z .strow{gap:10px}html.st17z .strow .stsc{flex:none;padding-left:12px;padding-right:12px}
+.sgladd{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;box-sizing:border-box;margin:14px 0 4px;padding:14px;border:1px dashed var(--bd-edge,var(--line));border-radius:16px;background:none;color:var(--bd-acc,var(--green));font:inherit;font-weight:600;cursor:pointer}.sgladd .dhi{width:20px;height:20px}
 .sglday.on{background:var(--bd-acc,var(--green));border-color:transparent;color:#fff}.sglday.on small{color:#ffffffd0}.sglday.on i.a,.sglday.on i.r{background:#fff}
 :root[data-bd="dunkel"] .sglday.on{color:#05201A}:root[data-bd="dunkel"] .sglday.on small{color:#05201Acc}:root[data-bd="dunkel"] .sglday.on i.a{background:#05201A}
 /* rows with signs instead of dots */

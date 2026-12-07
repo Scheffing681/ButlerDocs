@@ -2497,3 +2497,9 @@
 2496	%a de %b documentos
 2497	Ir
 2498	Aún no hay plazos. Escanee una carta: Butler encuentra el plazo y se lo recuerda.
+2499	«%t» caduca el %d: renuévelo a tiempo.
+2500	Subida de precio en %c: revise el derecho a rescindir.
+2501	¿Llegó el certificado de retenciones de %y? Escanéelo: va en la revisión fiscal.
+2502	Declaración de impuestos %y: plazo hasta el 31 de julio de %n (sin asesor).
+2503	Escanear una carta o un documento
+2504	Butler lee remitente, importe y plazo

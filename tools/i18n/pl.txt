@@ -2497,3 +2497,9 @@
 2496	%a z %b dokumentów
 2497	Dalej
 2498	Brak terminów. Zeskanuj list – Butler znajdzie termin i przypomni.
+2499	«%t» wygasa %d – przedłuż na czas.
+2500	Podwyżka ceny u %c – sprawdź prawo do wypowiedzenia.
+2501	Zaświadczenie o podatku od wynagrodzeń za %y już jest? Zeskanuj – należy do kontroli podatkowej.
+2502	Zeznanie podatkowe za %y: termin do 31 lipca %n (bez doradcy).
+2503	Zeskanuj list lub dokument
+2504	Butler odczyta nadawcę, kwotę i termin

@@ -2497,3 +2497,9 @@
 2496	%b belgeden %a
 2497	Başla
 2498	Henüz süre yok. Bir mektup tarayın – Butler süreyi bulur ve size hatırlatır.
+2499	«%t» %d tarihinde sona eriyor – zamanında yenileyin.
+2500	%c zam yaptı – özel fesih hakkını kontrol edin.
+2501	%y ücret vergisi belgesi geldi mi? Hemen tarayın – vergi kontrolüne aittir.
+2502	%y vergi beyannamesi: son gün 31 Temmuz %n (danışmansız).
+2503	Mektup veya belge tarayın
+2504	Butler göndereni, tutarı ve süreyi okur

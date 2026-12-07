@@ -2497,3 +2497,9 @@
 2496	%a sur %b documents
 2497	Go
 2498	Pas encore de délais. Scannez une lettre – Butler trouve le délai et vous le rappelle.
+2499	«%t» expire le %d – renouvelez à temps.
+2500	Hausse de prix chez %c – vérifiez le droit de résiliation.
+2501	Attestation fiscale de salaire %y reçue ? Scannez-la – elle sert au contrôle fiscal.
+2502	Déclaration d’impôts %y : à rendre avant le 31 juillet %n (sans conseiller).
+2503	Scanner une lettre ou un document
+2504	Butler lit l’expéditeur, le montant et le délai

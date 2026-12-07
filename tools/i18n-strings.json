@@ -3119,6 +3119,7 @@
   "de": "Öffnen",
   "files": [
    "behoerden-termine.js",
+   "butler-rat.js",
    "karriere2.js",
    "kauf-gesund.js",
    "kontakte-post.js",
@@ -5917,6 +5918,7 @@
   "de": "Scannen",
   "files": [
    "butler-knopf.js",
+   "butler-rat.js",
    "butler-stimme.js",
    "design.js",
    "dokumente-butler.js",
@@ -5958,6 +5960,69 @@
   "de": "Schließen",
   "files": [
    "butler-knopf.js"
+  ]
+ },
+ "Butler suggests": {
+  "ru": "Батлер советует",
+  "de": "Butler rät",
+  "files": [
+   "butler-rat.js",
+   "eingang-smart.js"
+  ]
+ },
+ "Later": {
+  "ru": "Позже",
+  "de": "Später",
+  "files": [
+   "butler-rat.js",
+   "eingang-fristen.js",
+   "linkup.js",
+   "move-phone.js",
+   "seiten.js",
+   "sicherung.js",
+   "start-glas.js"
+  ]
+ },
+ "«%t» runs out on %d – renew in time.": {
+  "ru": "«%t» истекает %d — продлите заранее.",
+  "de": "«%t» läuft am %d ab – rechtzeitig verlängern.",
+  "files": [
+   "butler-rat.js"
+  ]
+ },
+ "Price rise at %c – check the special right to cancel.": {
+  "ru": "Подорожание у %c — проверьте право на досрочное расторжение.",
+  "de": "Preiserhöhung bei %c – Sonderkündigung prüfen.",
+  "files": [
+   "butler-rat.js"
+  ]
+ },
+ "Wage tax certificate %y arrived? Scan it now – it belongs in the tax check.": {
+  "ru": "Справка о зарплатном налоге за %y пришла? Отсканируйте — она нужна для налогов.",
+  "de": "Lohnsteuerbescheinigung %y da? Jetzt scannen – sie gehört in den Steuer-Check.",
+  "files": [
+   "butler-rat.js"
+  ]
+ },
+ "Tax return %y: due by 31 July %n (without a tax adviser).": {
+  "ru": "Налоговая декларация за %y: срок подачи — 31 июля %n (без консультанта).",
+  "de": "Steuererklärung %y: Abgabe bis 31. Juli %n (ohne Steuerberater).",
+  "files": [
+   "butler-rat.js"
+  ]
+ },
+ "Scan a letter or document": {
+  "ru": "Сканировать письмо или документ",
+  "de": "Brief oder Dokument scannen",
+  "files": [
+   "butler-rat.js"
+  ]
+ },
+ "Butler reads sender, amount and deadline": {
+  "ru": "Батлер прочтёт отправителя, сумму и срок",
+  "de": "Butler liest Absender, Betrag und Frist",
+  "files": [
+   "butler-rat.js"
   ]
  },
  "Butler: access & history": {
@@ -6968,18 +7033,6 @@
    "eingang-fristen.js"
   ]
  },
- "Later": {
-  "ru": "Позже",
-  "de": "Später",
-  "files": [
-   "eingang-fristen.js",
-   "linkup.js",
-   "move-phone.js",
-   "seiten.js",
-   "sicherung.js",
-   "start-glas.js"
-  ]
- },
  "No deadlines": {
   "ru": "Сроков нет",
   "de": "Keine Fristen",
@@ -7148,13 +7201,6 @@
   "files": [
    "eingang-smart.js",
    "vertraege-abos.js"
-  ]
- },
- "Butler suggests": {
-  "ru": "Батлер предлагает",
-  "de": "Butler schlägt vor",
-  "files": [
-   "eingang-smart.js"
   ]
  },
  "Link with contract “%n”": {

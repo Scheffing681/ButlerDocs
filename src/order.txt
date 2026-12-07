@@ -129,3 +129,4 @@ docs/mappe-butler.js
 docs/butler-stimme.js
 docs/butler-knopf.js
 docs/startplan.js
+docs/butler-rat.js

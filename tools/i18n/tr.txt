@@ -2463,3 +2463,4 @@
 2462	Kapat
 2463	Dokunun: sorun veya ekleyin. Basılı tutun: hızlı işlemler.
 2464	Mikrofon hâlâ meşguldü. Daireye bir kez daha dokunun – ya da yazın.
+2465	Diğer alanlar

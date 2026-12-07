@@ -2463,3 +2463,4 @@
 2462	Zamknij
 2463	Dotknij: zapytaj lub dodaj. Przytrzymaj: szybkie akcje.
 2464	Mikrofon był jeszcze zajęty. Dotknij koła jeszcze raz – lub napisz.
+2465	Więcej obszarów

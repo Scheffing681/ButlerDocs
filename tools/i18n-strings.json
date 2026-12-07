@@ -17661,6 +17661,13 @@
    "zentrale.js"
   ]
  },
+ "More areas": {
+  "ru": "Другие разделы",
+  "de": "Weitere Bereiche",
+  "files": [
+   "zentrale.js"
+  ]
+ },
  "Search in %k …": {
   "ru": "Поиск в «%k» …",
   "de": "In %k suchen …",

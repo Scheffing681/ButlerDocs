@@ -45,6 +45,8 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  check('sign in',await T(()=>window.__T.m().logged));
  /* the older blocks test the previous look; the new look «Glas» has its own block at the end */
  await T(()=>{window.__T.g().bd57Off=1});
+ /* the older blocks test the usual eight tiles; the v110 focus (four tiles) has its own check at the end */
+ await T(()=>{window.__T.g().stTiles={f110:1,on:[],off:[]}});
 
  /* version numbers agree, so the «new version» banner cannot loop */
  const sw=fs.readFileSync(path.join(ROOT,'sw.js'),'utf8').match(/bdocs-v(\d+)/)[1],idx=fs.readFileSync(path.join(ROOT,'index.html'),'utf8').match(/app\.js\?v=(\d+)/)[1],nt=String(await T(()=>window.__T.NT)).split(' ')[0];
@@ -1439,6 +1441,14 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  }
  where='end';check('no errors in the app',!errs.length,errs.slice(0,8).join(' || '));
  const he=await T(()=>window.__T.Hooks.errors);check('no errors inside hooks',!he.length,JSON.stringify(he).slice(0,300));
+ where='focus v110';{await T(()=>{document.querySelectorAll('.dtsheet,.sheet-wrap,.bdtip').forEach(x=>x.remove());const G=window.__T.g();G.stTiles={};window.__T.R('home')});await p.waitForTimeout(500);
+ const k=await T(()=>[...document.querySelectorAll('.screen .sgar [data-k]')].map(b=>b.dataset.k).join(','));
+ check('Focus: a new Start shows four tiles – Post · Fristen · Behörden · Steuern',/^(docs|post),dl,gov,x_steu$/.test(k),k);
+ await T(()=>window.__T.R('archive'));await p.waitForTimeout(500);
+ const a=await T(()=>{const c=document.querySelector('.screen .zlcats'),d=document.querySelector('.screen details.zlmore');return{top:c?[...c.querySelectorAll('[data-k]')].map(b=>b.dataset.k):[],more:d?d.querySelectorAll('[data-k]').length:0,open:d?d.open:null}});
+ const nd=await T(()=>(window.__T.g().docs||[]).length);
+ check('Focus: Dokumente – Behörden, Persönliche, Steuern on top, empty areas folded under «Weitere Bereiche»',a.top.slice(0,3).join()==='beh,pers,steu'&&a.top.length+a.more===14&&a.open===false,JSON.stringify(a)+' docs '+nd);
+ await T(()=>{window.__T.g().stTiles={f110:1,on:[],off:[]};window.__T.R('home')})}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

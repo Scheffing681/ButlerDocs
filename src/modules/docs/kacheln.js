@@ -16,7 +16,10 @@ const SKX_X=[['kal','cal','#4A84D6','data-act="go" data-to="kal"'],['vtr','pen',
  ['fz','car','#4A84D6','data-act="vnxk" data-k="fz"'],['verm','diamond','#8B6FD0','data-act="skxverm"'],['tres','safe','#E3873A','data-act="dhvault"'],['anw','list','#4E9E5F','data-act="go" data-to="vnxa"'],
  ['kauf','bag','#E3873A','data-act="go" data-to="kauf"'],['mpx','fld','#3F9FA3','data-act="go" data-to="mpx"'],['bild','cap','#8B6FD0','data-act="zlopen" data-k="bild"'],
  ['scan','camera','#4E9E5F','data-act="go" data-to="sc9"'],['ber','grid','#8A93A0','data-act="skxber"']];
-const skxD=()=>{const o=g.stTiles=g.stTiles&&typeof g.stTiles==='object'?g.stTiles:{};if(!Array.isArray(o.on))o.on=[];if(!Array.isArray(o.off))o.off=[];return o};
+const skxD=()=>{const o=g.stTiles=g.stTiles&&typeof g.stTiles==='object'?g.stTiles:{};if(!Array.isArray(o.on))o.on=[];if(!Array.isArray(o.off))o.off=[];
+ /* v110 – focus «Behörden- und Fristen-Butler»: Start shows four tiles – Post · Fristen · Behörden · Steuern.
+    Done once, and only for a Start nobody has arranged yet; Finanzen, Arbeit, Gesundheit, Familie, Vorsorge stay one switch away in «＋ Kacheln». */
+ if(!o.f110){o.f110=1;if(!o.on.length&&!o.off.length){o.off=['fin','work','med','fam','vor'];o.on=['steu']}}return o};
 const skxTile=([k,gl,c,a])=>`<button type="button" class="sta sga skxt" data-k="x_${k}" data-act="skxgo" data-x="${k}">${iknF(gl,c)}<b>${i(skxt('x_'+k))}</b><small>&nbsp;</small></button>`;
 Hooks.on('screen',h=>{try{if(m.route!=='home'||typeof h!=='string'||!h.includes('class="star sgar"'))return h;const o=skxD();if(!o.on.length&&!o.off.length)return h;
  o.off.forEach(k=>{h=h.replace(new RegExp(`<button type="button" class="sta sga" data-k="${k}"[\\s\\S]*?</button>`),'')});

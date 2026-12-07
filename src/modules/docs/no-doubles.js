@@ -18,6 +18,6 @@ function ndBar(d,o){document.querySelectorAll('.ndbar').forEach(x=>x.remove());c
 Hooks.on('save',()=>{try{ndCheck()}catch(e){Hooks.err('ndcheck',e)}});
 Hooks.on('signin',()=>{try{Ke().items.forEach(d=>ndSeen.add(d.id))}catch{}});
 Hooks.css('docs-no-doubles',`.krdup b,.krdup small{display:block}.krdup small{margin:2px 0 8px;opacity:.75}.ndbar{font-family:inherit}
-.ndbar{position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:center;padding:12px 14px;border-radius:16px;background:var(--card,#fff);color:var(--ink,#1d2b22);box-shadow:0 8px 28px rgba(0,0,0,.18);border:1px solid rgba(190,150,70,.5)}
+.ndbar{position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:center;padding:12px 14px;border-radius:16px;background:var(--card,var(--surface,#fff));color:var(--ink,#1d2b22);box-shadow:0 8px 28px rgba(0,0,0,.18);border:1px solid rgba(190,150,70,.5)}
 .ndbar>span{font-size:20px}.ndbar b{font-size:14px;line-height:1.35}.ndbar>div{grid-column:1/-1;display:flex;gap:8px;justify-content:flex-end}
 .ndbar button{border:1px solid rgba(190,150,70,.6);background:transparent;color:inherit;border-radius:999px;padding:7px 14px;font:inherit;font-size:13px}.ndbar [data-ndl]{background:#c49a45;color:#fff;border-color:#c49a45}`);

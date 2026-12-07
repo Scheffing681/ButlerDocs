@@ -47,7 +47,7 @@ Hooks.css('docs-my-city',`
 .mcrow{display:flex;gap:8px;align-items:stretch}.mcrow .field{flex:1;min-width:0}
 .mcgo{flex:none;border:0;border-radius:16px;padding:0 18px;background:var(--green);color:#fff!important;font-weight:600;font-size:16px;cursor:pointer}
 .mcres{display:flex;flex-direction:column;gap:6px;margin-top:4px}
-.mchit{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:12px 14px;border-radius:16px;border:1px solid var(--line);background:var(--card,#fff);color:var(--ink)!important;font:inherit;cursor:pointer}
+.mchit{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:12px 14px;border-radius:16px;border:1px solid var(--line);background:var(--card,var(--surface,#fff));color:var(--ink)!important;font:inherit;cursor:pointer}
 .mchit b{font-weight:600}.mchit small{color:var(--muted);font-size:13px}
 .mcmsg{margin:4px 2px;color:var(--muted);font-size:14px}
 .mccur{margin:6px 2px 0;font-size:15px}.mccur small{color:var(--muted)}

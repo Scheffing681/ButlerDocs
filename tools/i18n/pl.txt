@@ -2486,3 +2486,14 @@
 2485	Butler nie znalazł terminu ani kwoty – zwykle wystarczy zapisać list.
 2486	Butler czyta tylko tekst – sprawdź oryginał.
 2487	Zapisz i dodaj termin
+2488	Twój plan startowy
+2489	Jesteś gotowy w %p %
+2490	Zeskanuj pierwszy list
+2491	Butler sam znajdzie termin i kwotę
+2492	Dokumenty na wypadek
+2493	Dodaj pierwszy termin
+2494	Albo z listu – samo
+2495	Podatek %y
+2496	%a z %b dokumentów
+2497	Dalej
+2498	Brak terminów. Zeskanuj list – Butler znajdzie termin i przypomni.

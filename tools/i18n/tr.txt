@@ -2486,3 +2486,14 @@
 2485	Butler ne bir süre ne de bir tutar buldu – genellikle mektubu kaydetmek yeterlidir.
 2486	Butler yalnızca metni okur – lütfen aslıyla karşılaştırın.
 2487	Kaydet ve süreyi ekle
+2488	Başlangıç planınız
+2489	%p % hazırsınız
+2490	İlk mektubu tarayın
+2491	Butler süreyi ve tutarı kendisi bulur
+2492	Acil durum belgeleri
+2493	İlk süreyi ekleyin
+2494	Ya da bir mektuptan – kendiliğinden
+2495	Vergi %y
+2496	%b belgeden %a
+2497	Başla
+2498	Henüz süre yok. Bir mektup tarayın – Butler süreyi bulur ve size hatırlatır.

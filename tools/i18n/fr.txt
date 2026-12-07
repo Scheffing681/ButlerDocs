@@ -2486,3 +2486,14 @@
 2485	Butler n’a trouvé ni délai ni montant – en général, il suffit de classer la lettre.
 2486	Butler ne lit que le texte – vérifiez l’original.
 2487	Classer et ajouter le délai
+2488	Votre plan de départ
+2489	Vous êtes prêt à %p %
+2490	Scanner la première lettre
+2491	Butler trouve seul le délai et le montant
+2492	Papiers d’urgence
+2493	Ajouter le premier délai
+2494	Ou depuis une lettre – tout seul
+2495	Impôts %y
+2496	%a sur %b documents
+2497	Go
+2498	Pas encore de délais. Scannez une lettre – Butler trouve le délai et vous le rappelle.

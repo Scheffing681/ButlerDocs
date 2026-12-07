@@ -2721,7 +2721,8 @@
   "de": "Schreiben scannen",
   "files": [
    "behoerden-kat.js",
-   "behoerden.js"
+   "behoerden.js",
+   "startplan.js"
   ]
  },
  "Services": {
@@ -3052,6 +3053,7 @@
    "reliability.js",
    "seiten.js",
    "start-glas.js",
+   "startplan.js",
    "zentrale.js"
   ]
  },
@@ -3145,7 +3147,8 @@
   "ru": "Скрыть",
   "de": "Ausblenden",
   "files": [
-   "behoerden-termine.js"
+   "behoerden-termine.js",
+   "startplan.js"
   ]
  },
  "Every year": {
@@ -5469,6 +5472,7 @@
    "karriere2.js",
    "mappen.js",
    "screens-glas.js",
+   "startplan.js",
    "steuer-plus.js",
    "vorsorge.js"
   ]
@@ -6980,7 +6984,8 @@
   "ru": "Сроков нет",
   "de": "Keine Fristen",
   "files": [
-   "eingang-fristen.js"
+   "eingang-fristen.js",
+   "startplan.js"
   ]
  },
  "Deadline or task": {
@@ -15099,6 +15104,83 @@
   "de": "Profil",
   "files": [
    "start.js"
+  ]
+ },
+ "Your start plan": {
+  "ru": "Ваш стартовый план",
+  "de": "Ihr Startplan",
+  "files": [
+   "startplan.js"
+  ]
+ },
+ "You are %p % set up": {
+  "ru": "Вы готовы на %p %",
+  "de": "Sie sind zu %p % startklar",
+  "files": [
+   "startplan.js"
+  ]
+ },
+ "Scan the first letter": {
+  "ru": "Отсканировать первое письмо",
+  "de": "Ersten Brief scannen",
+  "files": [
+   "startplan.js"
+  ]
+ },
+ "Butler finds deadline and amount itself": {
+  "ru": "Батлер сам найдёт срок и сумму",
+  "de": "Butler findet Frist und Betrag selbst",
+  "files": [
+   "startplan.js"
+  ]
+ },
+ "Emergency papers": {
+  "ru": "Документы на крайний случай",
+  "de": "Notfall-Unterlagen",
+  "files": [
+   "startplan.js"
+  ]
+ },
+ "Add the first deadline": {
+  "ru": "Записать первый срок",
+  "de": "Erste Frist eintragen",
+  "files": [
+   "startplan.js"
+  ]
+ },
+ "Or from a letter – by itself": {
+  "ru": "Или из письма — сам",
+  "de": "Oder aus einem Brief – von selbst",
+  "files": [
+   "startplan.js"
+  ]
+ },
+ "Tax %y": {
+  "ru": "Налоги %y",
+  "de": "Steuer %y",
+  "files": [
+   "startplan.js"
+  ]
+ },
+ "%a of %b papers": {
+  "ru": "%a из %b документов",
+  "de": "%a von %b Unterlagen",
+  "files": [
+   "startplan.js"
+  ]
+ },
+ "Go": {
+  "ru": "Начать",
+  "de": "Los",
+  "files": [
+   "startplan.js"
+  ]
+ },
+ "No deadlines yet. Scan a letter – Butler finds the deadline and reminds you.": {
+  "ru": "Сроков пока нет. Отсканируйте письмо — Батлер сам найдёт срок и напомнит.",
+  "de": "Noch keine Fristen. Scannen Sie einen Brief – Butler findet die Frist und erinnert Sie.",
+  "files": [
+   "startplan.js"
   ]
  },
  "--h236vh": {

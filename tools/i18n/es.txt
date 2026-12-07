@@ -2486,3 +2486,14 @@
 2485	Butler no encontró plazo ni importe; normalmente basta con archivar la carta.
 2486	Butler solo lee el texto: compruebe el original.
 2487	Archivar y añadir plazo
+2488	Su plan de inicio
+2489	Está listo al %p %
+2490	Escanear la primera carta
+2491	Butler encuentra solo el plazo y el importe
+2492	Documentos de emergencia
+2493	Añadir el primer plazo
+2494	O desde una carta, solo
+2495	Impuestos %y
+2496	%a de %b documentos
+2497	Ir
+2498	Aún no hay plazos. Escanee una carta: Butler encuentra el plazo y se lo recuerda.

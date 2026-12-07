@@ -6161,6 +6161,13 @@
    "sicherheit.js"
   ]
  },
+ "The microphone was still busy. Tap the circle again – or type.": {
+  "ru": "Микрофон ещё занят. Нажмите на круг ещё раз — или напишите.",
+  "de": "Das Mikrofon war noch belegt. Tippen Sie noch einmal auf den Kreis – oder schreiben Sie.",
+  "files": [
+   "butler-stimme.js"
+  ]
+ },
  "One moment …": {
   "ru": "Минуточку …",
   "de": "Bitte einen Moment …",

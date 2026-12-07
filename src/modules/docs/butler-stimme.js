@@ -7,13 +7,13 @@
 const BXV_S={listen:['Слушаю …','Ich höre zu …','Listening …'],hint:['Скажите, например: «Собери папку с паспортом и свидетельством о рождении»','Sagen Sie z. B.: „Sammle mir eine Mappe mit Pass und Geburtsurkunde“','Say e.g.: “Collect a folder with my passport and birth certificate”'],
  type:['Написать','Tippen','Type'],more:['Ещё','Mehr','More'],scan:['Сканировать','Scannen','Scan'],send:['Готово','Fertig','Done'],ph:['Скажите или напишите …','Sprechen oder tippen …','Speak or type …'],
  noSr:['Распознавание речи здесь недоступно — нажмите микрофон на клавиатуре и говорите.','Spracherkennung ist hier nicht verfügbar – tippen Sie auf das Mikrofon der Tastatur und sprechen Sie.','Speech recognition is not available here – tap the keyboard’s microphone and speak.'],
- again:['Ещё раз','Nochmal','Again'],wait:['Минуточку …','Bitte einen Moment …','One moment …'],search:['Ищу во всех документах','Suche in allen Dokumenten','Searching all documents'],
+ again:['Ещё раз','Nochmal','Again'],busy:['Микрофон ещё занят. Нажмите на круг ещё раз — или напишите.','Das Mikrofon war noch belegt. Tippen Sie noch einmal auf den Kreis – oder schreiben Sie.','The microphone was still busy. Tap the circle again – or type.'],wait:['Минуточку …','Bitte einen Moment …','One moment …'],search:['Ищу во всех документах','Suche in allen Dokumenten','Searching all documents'],
  found:['найдено','gefunden','found'],nf:['не найдено','nicht gefunden','not found'],make:['Создаю подборку','Mappe wird erstellt','Making the folder'],ready:['Подборка готова','Mappe ist bereit','Folder is ready'],
  heard:['Не расслышал. Попробуйте ещё раз или напишите.','Nicht verstanden. Nochmal versuchen oder tippen.','Didn’t catch that. Try again or type.']};
 const bxvt=k=>cv5n(BXV_S[k]||[k]);
 let bxvRec=null,bxvEl=null;
 const bxvLang=()=>{const l=he();return l.startsWith('ru')?'ru-RU':l.startsWith('en')?'en-US':l.startsWith('tr')?'tr-TR':l.startsWith('uk')?'uk-UA':l.startsWith('pl')?'pl-PL':l.startsWith('fr')?'fr-FR':l.startsWith('es')?'es-ES':'de-DE'};
-function bxvClose(){try{bxvRec&&bxvRec.abort()}catch{}bxvRec=null;if(bxvEl){bxvEl.remove();bxvEl=null}}
+function bxvClose(){try{bxvRec&&bxvRec.abort()}catch{}bxvRec=null;try{bxvClr()}catch{}if(bxvEl){bxvEl.remove();bxvEl=null}}
 function bxvOpen(){bxvClose();const w=document.createElement('div');w.className='bxv';bxvEl=w;
  w.innerHTML=`<div class="bxvtop"><button type="button" class="bxvx" data-v="x" aria-label="close">✕</button><span class="bxvwm">BUTLER</span><span style="width:40px"></span></div>
  <button type="button" class="bxvorb on" data-v="mic" aria-label="${i(bxvt('listen'))}"><i></i><i></i>${_('mic')}</button>
@@ -26,17 +26,37 @@ function bxvOpen(){bxvClose();const w=document.createElement('div');w.className=
  const showType=msg=>{f.hidden=!1;if(msg){w.querySelector('.bxvhint').textContent=msg}orb.classList.remove('on');h.textContent=bxvt('ph');setTimeout(()=>inp.focus(),60)};
  w.addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;const a=b.dataset.v;
   if(a==='x')return bxvClose();if(a==='scan'){bxvClose();try{stPick(null)}catch{R('sc9')}return}if(a==='more'){bxvClose();try{bdSheet()}catch{}return}
-  if(a==='type'){try{bxvRec&&bxvRec.abort()}catch{}return showType()}if(a==='mic')bxvListen()});
+  if(a==='type'){try{bxvRec&&bxvRec.abort()}catch{}bxvRec=null;bxvClr();return showType()}if(a==='mic'){if(bxvT3)return;bxvListen()}});
  f.onsubmit=ev=>{ev.preventDefault();const t=inp.value.trim();if(t)bxvGo(t)};
  bxvListen()}
-function bxvListen(){const w=bxvEl;if(!w)return;const SR=window.SpeechRecognition||window.webkitSpeechRecognition,q=w.querySelector('.bxvq'),orb=w.querySelector('.bxvorb'),h=w.querySelector('.bxvh');
- const noSr=()=>{const f=w.querySelector('.bxvin');f.hidden=!1;w.querySelector('.bxvhint').textContent=bxvt('noSr');orb.classList.remove('on');h.textContent=bxvt('ph');setTimeout(()=>f.querySelector('input').focus(),60)};
+/* v107 – the microphone works again and again, not only once:
+   · a tap while Butler listens ends the listening and uses what was heard (no second recognition on top of the first);
+   · before a new start the old one is aborted and the phone gets ~350 ms to free the microphone (iPhone frees it late);
+   · a start that fails because the microphone is still busy (InvalidStateError, service-not-allowed, audio-capture)
+     is tried once more by itself; only after that a calm «tap the circle again» – the text field is offered, not forced;
+   · only a real «not-allowed» (no permission) or no recognition at all switches to the keyboard microphone;
+   · a watchdog stops listening after 10 s, so the microphone never stays taken when the phone forgets to end it. */
+let bxvT1=0,bxvT2=0,bxvT3=0;
+const bxvClr=()=>{clearTimeout(bxvT1);clearTimeout(bxvT2);clearTimeout(bxvT3);bxvT1=bxvT2=bxvT3=0};
+function bxvListen(retry){const w=bxvEl;if(!w)return;const SR=window.SpeechRecognition||window.webkitSpeechRecognition,q=w.querySelector('.bxvq'),orb=w.querySelector('.bxvorb'),h=w.querySelector('.bxvh'),hint=w.querySelector('.bxvhint');
+ const noSr=()=>{const f=w.querySelector('.bxvin');f.hidden=!1;hint.textContent=bxvt('noSr');orb.classList.remove('on');h.textContent=bxvt('ph');setTimeout(()=>f.querySelector('input').focus(),60)};
+ const busy=()=>{orb.classList.remove('on');h.textContent=bxvt('again');hint.textContent=bxvt('busy');w.querySelector('.bxvin').hidden=!1};
  if(!SR||window.__bxvNoSR)return noSr();
- try{const r=new SR();bxvRec=r;r.lang=bxvLang();r.interimResults=!0;r.continuous=!1;let fin='',got=0;orb.classList.add('on');h.textContent=bxvt('listen');
-  r.onresult=e=>{let s='';for(let k=0;k<e.results.length;k++){s+=e.results[k][0].transcript;if(e.results[k].isFinal)fin=s}got=1;q.hidden=!1;q.textContent='„'+s+'“'};
-  r.onerror=e=>{orb.classList.remove('on');if(e&&/not-allowed|service-not-allowed|audio-capture/.test(e.error||''))noSr();else{h.textContent=bxvt('heard')}};
-  r.onend=()=>{orb.classList.remove('on');bxvRec=null;const t=(fin||q.textContent.replace(/[„“]/g,'')).trim();if(t)bxvGo(t);else if(got===0&&!w.querySelector('.bxvin:not([hidden])'))h.textContent=bxvt('heard')};
-  r.start()}catch(e){noSr()}}
+ if(bxvRec){const old=bxvRec;if(!retry){try{old.stop()}catch{}orb.classList.remove('on');return}bxvRec=null;bxvClr();try{old.abort()}catch{}}
+ const again=()=>{if(retry||!bxvEl)return busy();clearTimeout(bxvT3);orb.classList.add('on');h.textContent=bxvt('listen');bxvT3=setTimeout(()=>{bxvT3=0;if(bxvEl===w&&!bxvRec)bxvListen(1)},450)};
+ let r;try{r=new SR()}catch(e){return noSr()}
+ bxvRec=r;r.lang=bxvLang();r.interimResults=!0;r.continuous=!1;let fin='',got=0,failed=0;orb.classList.add('on');h.textContent=bxvt('listen');
+ r.onresult=e=>{if(bxvRec!==r)return;let s='';for(let k=0;k<e.results.length;k++){s+=e.results[k][0].transcript;if(e.results[k].isFinal)fin=s}got=1;q.hidden=!1;q.textContent='„'+s+'“'};
+ r.onerror=e=>{if(bxvRec!==r)return;const c=(e&&e.error)||'';failed=1;bxvClr();orb.classList.remove('on');
+  if(c==='not-allowed'&&!retry){bxvRec=null;try{r.abort()}catch{}return again()}
+  if(c==='not-allowed'){bxvRec=null;return noSr()}
+  if(/service-not-allowed|audio-capture|network/.test(c)){bxvRec=null;try{r.abort()}catch{}return again()}
+  if(c!=='aborted')h.textContent=bxvt('heard')};
+ r.onend=()=>{if(bxvRec!==r)return;bxvClr();orb.classList.remove('on');bxvRec=null;const t=(fin||q.textContent.replace(/[„“]/g,'')).trim();if(t)return bxvGo(t);if(!failed&&got===0&&!w.querySelector('.bxvin:not([hidden])'))h.textContent=bxvt('heard')};
+ bxvT1=setTimeout(()=>{if(bxvRec===r)try{r.stop()}catch{}},10000);
+ bxvT2=setTimeout(()=>{if(bxvRec===r){try{r.abort()}catch{}bxvRec=null;orb.classList.remove('on');const t=(fin||'').trim();if(t)bxvGo(t);else h.textContent=bxvt('heard')}},13000);
+ const go=()=>{try{r.start()}catch(e){if(bxvRec===r){bxvRec=null;bxvClr();again()}}};
+ retry?setTimeout(()=>{if(bxvRec===r)go()},350):go()}
 function bxvGo(t){const w=bxvEl;if(!w)return;const q=w.querySelector('.bxvq'),st=w.querySelector('.bxvsteps'),h=w.querySelector('.bxvh');w.querySelector('.bxvin').hidden=!0;w.querySelector('.bxvorb').classList.remove('on');
  q.hidden=!1;q.textContent='„'+t+'“';h.textContent=bxvt('wait');w.querySelector('.bxvhint').textContent='';
  let r=null;try{r=bxmCmd(t.replace(/[.!]+$/,''))}catch(e){Hooks.err('bxvcmd',e)}

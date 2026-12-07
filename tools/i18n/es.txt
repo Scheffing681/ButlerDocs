@@ -2462,3 +2462,4 @@
 2461	Desliza hacia una o toca
 2462	Cerrar
 2463	Toca: pregunta o añade. Mantén pulsado: acciones rápidas.
+2464	El micrófono aún estaba ocupado. Toca el círculo otra vez – o escribe.

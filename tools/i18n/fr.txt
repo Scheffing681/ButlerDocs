@@ -2528,3 +2528,7 @@
 2527	Demander à Butler
 2528	Rechercher
 2529	Tout pour « %k » au même endroit.
+2530	Imprimer
+2531	Demander
+2532	Glisser : ajouter le délai
+2533	Délai ajouté ✓

@@ -25,7 +25,6 @@ html[data-bd="dunkel"] .app::after{background:linear-gradient(rgba(8,18,22,.85),
 :root[data-bd] .nav.bdnav>button[data-act="ly6go"].on{color:var(--ink)!important}
 :root[data-bd] .nav.bdnav>button[data-act="ly6go"].on svg{box-sizing:content-box;padding:6px;border-radius:11px;color:#fff;stroke:#fff;background:linear-gradient(150deg,color-mix(in srgb,var(--bd-acc) 70%,#fff),var(--bd-acc) 60%,color-mix(in srgb,var(--bd-acc) 80%,#000));box-shadow:inset 0 1.5px 0 rgba(255,255,255,.75),0 4px 10px color-mix(in srgb,var(--bd-acc) 40%,transparent)}
 /* Start: the search lives in the Butler button now */
-.screen.sgs>.sgq,.screen.sgs .sghd+.sgq{display:none!important}
 .bdsrch{display:flex;align-items:center;gap:10px;width:100%;min-height:50px;padding:0 16px;margin:0 0 12px;border-radius:25px;border:1px solid var(--bd-edge,var(--line));background:var(--bd-glass,var(--surface));color:var(--muted);font:500 15px var(--body);text-align:left;box-sizing:border-box}
 .bdsrch svg{width:20px;height:20px;color:var(--bd-acc);flex:none}
 /* Hell / Dunkel: one glass switch */

@@ -2528,3 +2528,7 @@
 2527	Zapytaj Butlera
 2528	Szukaj
 2529	Wszystko dla „%k” w jednym miejscu.
+2530	Drukuj
+2531	Zapytaj
+2532	Przesuń: dodaj termin
+2533	Termin dodany ✓

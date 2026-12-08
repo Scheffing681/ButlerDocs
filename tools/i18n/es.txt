@@ -2528,3 +2528,7 @@
 2527	Preguntar a Butler
 2528	Buscar
 2529	Todo para «%k» en un solo lugar.
+2530	Imprimir
+2531	Preguntar
+2532	Deslizar: añadir plazo
+2533	Plazo añadido ✓

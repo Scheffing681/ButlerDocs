@@ -86,6 +86,7 @@
    "abschluss.js",
    "behoerden-kat.js",
    "business.js",
+   "glas-start.js",
    "kacheln.js",
    "nachlass-plus.js",
    "zentrale.js"
@@ -134,6 +135,7 @@
    "behoerden.js",
    "butler-rechte.js",
    "finanzen.js",
+   "glas-start.js",
    "kalender-nz.js",
    "kauf-gesund.js",
    "kontakte-post.js",
@@ -511,6 +513,7 @@
    "abschluss.js",
    "akte.js",
    "behoerden.js",
+   "glas-start.js",
    "seiten.js"
   ]
  },
@@ -548,6 +551,7 @@
   "files": [
    "akte.js",
    "dokumente-butler.js",
+   "glas-start.js",
    "screens-glas.js",
    "start-2.js"
   ]
@@ -650,6 +654,7 @@
    "behoerden.js",
    "butler-knopf.js",
    "finanzen2.js",
+   "glas-start.js",
    "kauf-gesund.js",
    "kontakte-post.js",
    "nachlass-plus.js"
@@ -820,6 +825,7 @@
   "de": "Wohnung",
   "files": [
    "akte.js",
+   "glas-start.js",
    "layout-docs.js"
   ]
  },
@@ -2083,6 +2089,7 @@
   "files": [
    "behoerden-briefe.js",
    "dokumente-butler.js",
+   "glas-start.js",
    "kontakte-post.js",
    "raum.js",
    "start-2.js"
@@ -3247,6 +3254,7 @@
   "files": [
    "behoerden-termine.js",
    "behoerden.js",
+   "glas-start.js",
    "kontakte-post.js",
    "layout-docs.js",
    "search-places.js",
@@ -5929,6 +5937,7 @@
    "butler-stimme.js",
    "design.js",
    "dokumente-butler.js",
+   "glas-start.js",
    "kacheln.js",
    "notizen.js",
    "raum.js",
@@ -5953,6 +5962,7 @@
   "de": "Frist",
   "files": [
    "butler-knopf.js",
+   "glas-start.js",
    "raum.js",
    "scan-ergebnis.js"
   ]
@@ -6683,7 +6693,8 @@
   "ru": "%n док.",
   "de": "%n Dok.",
   "files": [
-   "dokumente-butler.js"
+   "dokumente-butler.js",
+   "glas-start.js"
   ]
  },
  "No backup yet": {
@@ -8431,6 +8442,97 @@
    "glas-look.js"
   ]
  },
+ "Your areas": {
+  "ru": "Ваши разделы",
+  "de": "Ihre Bereiche",
+  "files": [
+   "glas-start.js",
+   "start-neu.js"
+  ]
+ },
+ "All ›": {
+  "ru": "Все ›",
+  "de": "Alle ›",
+  "files": [
+   "glas-start.js",
+   "start-neu.js"
+  ]
+ },
+ "Print": {
+  "ru": "Печать",
+  "de": "Drucken",
+  "files": [
+   "glas-start.js"
+  ]
+ },
+ "Vault": {
+  "ru": "Сейф",
+  "de": "Tresor",
+  "files": [
+   "glas-start.js",
+   "layout-docs.js",
+   "move-phone.js",
+   "reliability.js"
+  ]
+ },
+ "Ask": {
+  "ru": "Спросить",
+  "de": "Fragen",
+  "files": [
+   "glas-start.js"
+  ]
+ },
+ "Swipe: add deadline": {
+  "ru": "Проведите: внести срок",
+  "de": "Wischen: Frist übernehmen",
+  "files": [
+   "glas-start.js"
+  ]
+ },
+ "Deadline added ✓": {
+  "ru": "Срок внесён ✓",
+  "de": "Frist eingetragen ✓",
+  "files": [
+   "glas-start.js"
+  ]
+ },
+ "Personal": {
+  "ru": "Личное",
+  "de": "Persönlich",
+  "files": [
+   "glas-start.js",
+   "kontakte-post.js"
+  ]
+ },
+ "Taxes": {
+  "ru": "Налоги",
+  "de": "Steuern",
+  "files": [
+   "glas-start.js",
+   "kacheln.js",
+   "zentrale.js"
+  ]
+ },
+ "Finance": {
+  "ru": "Финансы",
+  "de": "Finanzen",
+  "files": [
+   "glas-start.js",
+   "nachlass-plus.js",
+   "zentrale.js"
+  ]
+ },
+ "Work": {
+  "ru": "Работа",
+  "de": "Arbeit",
+  "files": [
+   "glas-start.js",
+   "kontakte-post.js",
+   "notizen.js",
+   "search-places.js",
+   "start.js"
+  ]
+ },
  "＋ Tiles": {
   "ru": "＋ Плитки",
   "de": "＋ Kacheln",
@@ -8473,14 +8575,6 @@
   "de": "Mindestens eine Kachel behalten",
   "files": [
    "kacheln.js"
-  ]
- },
- "Taxes": {
-  "ru": "Налоги",
-  "de": "Steuern",
-  "files": [
-   "kacheln.js",
-   "zentrale.js"
   ]
  },
  "Assets": {
@@ -9893,23 +9987,6 @@
    "kauf-gesund.js"
   ]
  },
- "Personal": {
-  "ru": "Личные",
-  "de": "Persönlich",
-  "files": [
-   "kontakte-post.js"
-  ]
- },
- "Work": {
-  "ru": "Работа",
-  "de": "Beruflich",
-  "files": [
-   "kontakte-post.js",
-   "notizen.js",
-   "search-places.js",
-   "start.js"
-  ]
- },
  "Insurance & finance": {
   "ru": "Страховки и финансы",
   "de": "Versicherungen & Finanzen",
@@ -10482,15 +10559,6 @@
   "de": "Anordnung wie vorher ✓",
   "files": [
    "layout-docs.js"
-  ]
- },
- "Vault": {
-  "ru": "Сейф",
-  "de": "Tresor",
-  "files": [
-   "layout-docs.js",
-   "move-phone.js",
-   "reliability.js"
   ]
  },
  "Show here too? (no copy)": {
@@ -12552,14 +12620,6 @@
   "de": "Grunddaten",
   "files": [
    "nachlass-plus.js"
-  ]
- },
- "Finance": {
-  "ru": "Финансы",
-  "de": "Finanzen",
-  "files": [
-   "nachlass-plus.js",
-   "zentrale.js"
   ]
  },
  "Link a contract": {
@@ -15077,23 +15137,9 @@
    "start-glas.js"
   ]
  },
- "All ›": {
-  "ru": "Все ›",
-  "de": "Alle ›",
-  "files": [
-   "start-neu.js"
-  ]
- },
  "Next steps": {
   "ru": "Следующие шаги",
   "de": "Nächste Schritte",
-  "files": [
-   "start-neu.js"
-  ]
- },
- "Your areas": {
-  "ru": "Ваши разделы",
-  "de": "Ihre Bereiche",
   "files": [
    "start-neu.js"
   ]

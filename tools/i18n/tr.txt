@@ -2528,3 +2528,7 @@
 2527	Butler’a sor
 2528	Ara
 2529	“%k” için her şey tek yerde.
+2530	Yazdır
+2531	Sor
+2532	Kaydır: süreyi ekle
+2533	Süre eklendi ✓

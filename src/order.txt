@@ -136,3 +136,4 @@ docs/ikonen-linie.js
 docs/logo-x.js
 docs/glas-look.js
 docs/raum.js
+docs/glas-start.js

@@ -22,7 +22,7 @@ Yf=(f=>function(){const src=f.apply(this,arguments);try{
  else{mid=`<button type="button" class="lg9go" data-act="${face?face.dataset.act:'face'}"><span>${i(lg9t('open'))}</span>${lg9i('arr')}</button>${pwb?`<button type="button" class="lg9fg" data-act="pw">${i(lg9t('setpw'))}</button>`:''}`}
  const out=`<div class="login lg9"><div class="lg9glow" aria-hidden="true"><i class="lg9arc"></i></div>
   <div class="lg9top"><svg class="lg9mono" viewBox="0 0 80 100" role="img" aria-label="Silentium"><defs><linearGradient id="lg9g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3DCA8"/><stop offset=".55" stop-color="#C9A062"/><stop offset="1" stop-color="#7C6138"/></linearGradient></defs><rect x="2" y="2" width="76" height="96" rx="38" fill="rgba(255,255,255,.02)" stroke="url(#lg9g)" stroke-width="1.6"/><text x="40" y="70" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="66" fill="#F5F1E8">S</text><circle cx="36.5" cy="60" r="3" fill="#F5F1E8"/></svg>
-   <p class="lg9n">THE SILENTIUM’S</p><p class="lg9b"><i></i><span>BUTLER</span><i></i></p></div>
+   <div class="en-logo" style="--en-ink:#F5F1E8;--en-acc:#C9A55E" role="img" aria-label="Butler Docs X – The Silentium"><i class="lm"></i><i class="la"></i></div></div>
   <div class="lg9clk"><div class="lg9ring" aria-hidden="true"></div><b class="lg9time">${N.t}</b><span class="lg9date">${i(N.d)}</span></div>
   <div class="lg9ics" aria-hidden="true">${['cal','chk','lay','bars'].map(n=>`<span>${lg9i(n)}</span>`).join('')}</div>
   ${quote?`<p class="lg9q">«${i(String(quote).replace(/^[«"“„]+|[»"”]+$/g,''))}»</p>`:''}

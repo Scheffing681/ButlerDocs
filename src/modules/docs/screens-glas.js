@@ -13,7 +13,7 @@ const sglSign=n=>n<0?'r':n<=7?'y':'g';
 function sglHead(sc){const hd=sc.querySelector(':scope>.sub-hdr');if(!hd||sc.querySelector(':scope>.bghd'))return;
  const t=(hd.querySelector('.ttl h2,.ttl h1')||{}).textContent||'';const rb=hd.lastElementChild&&hd.lastElementChild.tagName==='BUTTON'&&hd.lastElementChild!==hd.firstElementChild?hd.lastElementChild:null;
  const nh=document.createElement('div');nh.className='bghd';
- nh.innerHTML=`<button type="button" class="bgcb" aria-label="back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><span class="sgwm">BUTLER</span><span></span>`;
+ nh.innerHTML=`<button type="button" class="bgcb" aria-label="back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><span class="sgwm" role="img" aria-label="Butler Docs X – The Silentium">BUTLER</span><span></span>`;
  const fb=hd.firstElementChild,bb=nh.firstElementChild;/* a screen with its own inner «back» (a sub-page) keeps it; otherwise ‹ steps back once in the history */
  if(fb&&fb.tagName==='BUTTON'&&fb.dataset.act&&!['go','odback','back','bgback'].includes(fb.dataset.act)){[...fb.attributes].forEach(a=>{if(a.name.startsWith('data-'))bb.setAttribute(a.name,a.value)});bb.dataset.iact=fb.dataset.act}bb.dataset.act='bgback';
  if(rb){const c=rb.cloneNode(!0);c.className='bgcb';c.removeAttribute('id');nh.lastElementChild.replaceWith(c)}

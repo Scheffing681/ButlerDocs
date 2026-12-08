@@ -1146,7 +1146,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   check('«30 Tage vorher»: a deadline in 25 days shows in «Wichtig für Sie»',await T(()=>(window.__T.m().sgL||[]).some(t=>t.t==='Frist AB 25')));
   await T(()=>{const W=window.__T,G=W.g();G.remDays=14;W.v()});await p.waitForTimeout(300);
   check('…with 14 days it does not',await T(()=>!(window.__T.m().sgL||[]).some(t=>t.t==='Frist AB 25')));
-  check('the BUTLER word mark is gold (only accent)',await T(()=>{const w=document.querySelector('.sgwm');return !!w&&/gradient/.test(getComputedStyle(w).backgroundImage)}));
+  check('the header logo is the monochrome Butler Docs X mask',await T(()=>{const w=document.querySelector('.sgwm'),c=w&&getComputedStyle(w);return !!w&&/url\(/.test(c.maskImage||c.webkitMaskImage)&&!/gradient/.test(c.backgroundImage)&&w.getBoundingClientRect().width>100&&w.getAttribute('aria-label')==='Butler Docs X – The Silentium'}));
   await T(()=>{const W=window.__T,G=W.g(),it=W.Ke().items;for(const id of['abd1','abd2']){const j=it.findIndex(z=>z.id===id);j>=0&&it.splice(j,1)}G.tasks=G.tasks.filter(t=>t.id!=='abt1');delete G.remDays;delete G.mbr;W.save();W.R('home')})}
 
  where='v81 kontakte & post';{await T(()=>{const W=window.__T,it=W.Ke().items;it.push({id:'kpc1',type:'ins',co:'Allianz KP',cat:'ins_car',start:'2021-01-01',per:'m',prices:[{from:'2021-01-01',amt:3000,per:'m'}],files:[],pages:[],ts:1});W.save();W.R('kon')});await p.waitForTimeout(400);

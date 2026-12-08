@@ -15,7 +15,7 @@ let bxvRec=null,bxvEl=null;
 const bxvLang=()=>{const l=he();return l.startsWith('ru')?'ru-RU':l.startsWith('en')?'en-US':l.startsWith('tr')?'tr-TR':l.startsWith('uk')?'uk-UA':l.startsWith('pl')?'pl-PL':l.startsWith('fr')?'fr-FR':l.startsWith('es')?'es-ES':'de-DE'};
 function bxvClose(){try{bxvRec&&bxvRec.abort()}catch{}bxvRec=null;try{bxvClr()}catch{}if(bxvEl){bxvEl.remove();bxvEl=null}}
 function bxvOpen(){bxvClose();const w=document.createElement('div');w.className='bxv';bxvEl=w;
- w.innerHTML=`<div class="bxvtop"><button type="button" class="bxvx" data-v="x" aria-label="close">✕</button><span class="bxvwm">BUTLER</span><span style="width:40px"></span></div>
+ w.innerHTML=`<div class="bxvtop"><button type="button" class="bxvx" data-v="x" aria-label="close">✕</button><span class="bxvwm" role="img" aria-label="Butler Docs X – The Silentium">BUTLER</span><span style="width:40px"></span></div>
  <button type="button" class="bxvorb on" data-v="mic" aria-label="${i(bxvt('listen'))}"><i></i><i></i>${_('mic')}</button>
  <h2 class="bxvh">${i(bxvt('listen'))}</h2><p class="bxvhint">${i(bxvt('hint'))}</p>
  <div class="bxvq" hidden></div><div class="bxvsteps" hidden></div>

@@ -35,7 +35,7 @@ function sgStart(){sgTidy();let E=[];try{E=typeof egList==='function'?egList():[
  const ds=(()=>{try{return new Date().toLocaleDateString(he(),{weekday:'short',day:'numeric',month:'long'})}catch{return''}})();
  const area=([k,ic,a])=>{const s=stArea(k);let t=s?s.t:'';if(k==='dl'&&s&&s.c==='r')t='⚠ '+t.replace(/\D+/g,'');return`<button type="button" class="sta sga" data-k="${k}" ${a}>${sti(ic)}<b>${i(stt('a_'+k))}</b><small class="${s?s.c:''}">${t?i(t):'&nbsp;'}</small></button>`};
  return`<div class="screen dhome stn sgs">
- <div class="sthd sghd"><button type="button" class="stav" data-act="go" data-to="profile" aria-label="${i(stt('n_prof'))}">${i(stIni())}</button><span class="sgwm">BUTLER</span>
+ <div class="sthd sghd"><button type="button" class="stav" data-act="go" data-to="profile" aria-label="${i(stt('n_prof'))}">${i(stIni())}</button><span class="sgwm" role="img" aria-label="Butler Docs X – The Silentium">BUTLER</span>
   <div class="dhtr"><button type="button" class="stcb" data-act="go" data-to="reminders" aria-label="bell">${dhi('bell')}</button></div></div>
  <h1 class="sggr">${i(stHello())}${(()=>{const n=String(stName()||'').trim().split(/\s+/)[0];return n?`, <em>${i(n)}</em>`:''})()}</h1><p class="sgdt">${i(ds)}</p>
  <button type="button" class="sgq" data-act="go" data-to="search">${sti('search')}<span>${i(stt('ask'))}</span></button>

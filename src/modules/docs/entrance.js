@@ -123,7 +123,7 @@ const EN_I={doc:'<path d="M14 3.5H7A1.5 1.5 0 0 0 5.5 5v14A1.5 1.5 0 0 0 7 20.5h
 const eni=(n,c)=>`<svg class="en-i${c?' '+c:''}" viewBox="0 0 24 24" aria-hidden="true">${EN_I[n]||''}</svg>`;
 function enBlock(t){return`<div class="en-w">
  <div class="en-sign"><svg class="en-arc" viewBox="0 0 300 40" aria-hidden="true"><defs>${enMetal('enAr',t.metal,0,0,1,0)}</defs><path d="M10 38Q150 -8 290 38" fill="none" stroke="url(#enAr)" stroke-width="2"/><circle cx="150" cy="15.5" r="2" fill="url(#enAr)"/></svg>
-  <b>The Silentium’s</b><span><i></i>BUTLER<i></i></span><em>DOCS</em></div>
+  <div class="en-logo" role="img" aria-label="${i(typeof BDX_A==='string'?BDX_A:'Butler Docs')}"><i class="lm"></i><i class="la"></i></div></div>
  <div class="en-clock" role="img" aria-label="${i(entx('hint'))}" title="${i(entx('hint'))}">${enClock(t)}</div>
 </div></div>`}
 function enTail(t){return t.orn?`<div class="en-orn"><i></i>${eni(t.orn)}<i></i></div>`:''}

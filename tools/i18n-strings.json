@@ -996,7 +996,8 @@
   "de": "Diese Woche",
   "files": [
    "arbeit-zeit.js",
-   "eingang-fristen.js"
+   "eingang-fristen.js",
+   "start-neu.js"
   ]
  },
  "Worked": {
@@ -6920,7 +6921,8 @@
    "nav-edit.js",
    "search-places.js",
    "start-2.js",
-   "start-glas.js"
+   "start-glas.js",
+   "start-neu.js"
   ]
  },
  "New documents land here first. Check what Butler recognised and confirm.": {
@@ -7038,6 +7040,7 @@
   "de": "Keine Fristen",
   "files": [
    "eingang-fristen.js",
+   "start-neu.js",
    "startplan.js"
   ]
  },
@@ -14976,6 +14979,113 @@
    "start-glas.js"
   ]
  },
+ "All ›": {
+  "ru": "Все ›",
+  "de": "Alle ›",
+  "files": [
+   "start-neu.js"
+  ]
+ },
+ "Next steps": {
+  "ru": "Следующие шаги",
+  "de": "Nächste Schritte",
+  "files": [
+   "start-neu.js"
+  ]
+ },
+ "Your areas": {
+  "ru": "Ваши разделы",
+  "de": "Ihre Bereiche",
+  "files": [
+   "start-neu.js"
+  ]
+ },
+ "set up": {
+  "ru": "готово",
+  "de": "startklar",
+  "files": [
+   "start-neu.js"
+  ]
+ },
+ "Deadline in %n days": {
+  "ru": "Срок через %n дн.",
+  "de": "Frist in %n Tagen",
+  "files": [
+   "start-neu.js"
+  ]
+ },
+ "Deadline today": {
+  "ru": "Срок сегодня",
+  "de": "Frist heute",
+  "files": [
+   "start-neu.js"
+  ]
+ },
+ "Deadline tomorrow": {
+  "ru": "Срок завтра",
+  "de": "Frist morgen",
+  "files": [
+   "start-neu.js"
+  ]
+ },
+ "Deadline overdue": {
+  "ru": "Срок просрочен",
+  "de": "Frist überfällig",
+  "files": [
+   "start-neu.js"
+  ]
+ },
+ "in the next 14 days": {
+  "ru": "на 14 дней вперёд",
+  "de": "in den nächsten 14 Tagen",
+  "files": [
+   "start-neu.js"
+  ]
+ },
+ "Tax %y": {
+  "ru": "Налоги %y",
+  "de": "Steuer %y",
+  "files": [
+   "start-neu.js",
+   "startplan.js"
+  ]
+ },
+ "%a of %b papers": {
+  "ru": "%a из %b документов",
+  "de": "%a von %b Unterlagen",
+  "files": [
+   "start-neu.js",
+   "startplan.js"
+  ]
+ },
+ "Payment": {
+  "ru": "Оплата",
+  "de": "Zahlung",
+  "files": [
+   "start-neu.js"
+  ]
+ },
+ "%o %a by %d": {
+  "ru": "%o %a до %d",
+  "de": "%o %a bis %d",
+  "files": [
+   "start-neu.js"
+  ]
+ },
+ "%n new – check": {
+  "ru": "%n новых — проверить",
+  "de": "%n neu – prüfen",
+  "files": [
+   "start-neu.js"
+  ]
+ },
+ "Nothing new": {
+  "ru": "Новых нет",
+  "de": "Nichts Neues",
+  "files": [
+   "start-neu.js"
+  ]
+ },
  "Ask Butler or search …": {
   "ru": "Спросить Батлера или найти …",
   "de": "Butler fragen oder suchen …",
@@ -15197,20 +15307,6 @@
  "Or from a letter – by itself": {
   "ru": "Или из письма — сам",
   "de": "Oder aus einem Brief – von selbst",
-  "files": [
-   "startplan.js"
-  ]
- },
- "Tax %y": {
-  "ru": "Налоги %y",
-  "de": "Steuer %y",
-  "files": [
-   "startplan.js"
-  ]
- },
- "%a of %b papers": {
-  "ru": "%a из %b документов",
-  "de": "%a von %b Unterlagen",
   "files": [
    "startplan.js"
   ]

@@ -2503,3 +2503,16 @@
 2502	%y vergi beyannamesi: son gün 31 Temmuz %n (danışmansız).
 2503	Mektup veya belge tarayın
 2504	Butler göndereni, tutarı ve süreyi okur
+2505	Tümü ›
+2506	Sonraki adımlar
+2507	Alanlarınız
+2508	hazır
+2509	%n gün içinde süre
+2510	Süre bugün
+2511	Süre yarın
+2512	Süre geçti
+2513	önümüzdeki 14 gün içinde
+2514	Ödeme
+2515	%n yeni – kontrol et
+2516	Yeni bir şey yok
+2517	%o %a – son gün %d

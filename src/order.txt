@@ -131,3 +131,4 @@ docs/butler-stimme.js
 docs/butler-knopf.js
 docs/startplan.js
 docs/butler-rat.js
+docs/start-neu.js

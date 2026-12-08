@@ -887,8 +887,8 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  await T(()=>{const G=window.__T.g();G.bdAcc='tuerkis';G.bdTheme='auto';window.__T.R('home')})}
  where='start glas';{await T(()=>{document.querySelectorAll('.dtsheet,.lnqbar,.bdtip').forEach(x=>x.remove());const G=window.__T.g();const d=n=>{const x=new Date();x.setDate(x.getDate()+n);return ((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(x))};G.tasks=G.tasks||[];
   G.tasks.push({id:'sg1',t:'SG überfällig',due:d(-3),done:false,prio:2},{id:'sg2',t:'SG bald',due:d(0),done:false,prio:2},{id:'sg3',t:'SG später',due:d(30),done:false,prio:2});G.bdImp={};window.__T.R('home');window.__T.v()});await p.waitForTimeout(400);
- const s1=await T(()=>{const sc=document.querySelector('.screen.sgs');if(!sc)return{};const t=[...sc.querySelectorAll('.sgi b')].map(b=>b.textContent);const kids=[...sc.children].map(c=>c.className);return{t,imp:kids.findIndex(c=>/sgimp/.test(c)),q:kids.findIndex(c=>/sgq/.test(c)),late:!!sc.querySelector('.sgp.r'),ring:!!sc.querySelector('.string')}});
- check('Glas Start: «Wichtig für Sie» right under the search (and «Ihre Woche»), no ring',s1.q>=0&&(s1.imp===s1.q+1||s1.imp===s1.q+2)&&!s1.ring,JSON.stringify(s1));
+ const s1=await T(()=>{const sc=document.querySelector('.screen.sgs');if(!sc)return{};const t=[...sc.querySelectorAll('.sgi b')].map(b=>b.textContent);const kids=[...sc.children].map(c=>c.className);return{t,imp:kids.findIndex(c=>/sgimp/.test(c)),q:kids.findIndex(c=>/sgq/.test(c)),hero:kids.findIndex(c=>/snhero/.test(c)),wk:kids.findIndex(c=>/snsec/.test(c)),late:!!sc.querySelector('.sgp.r'),ring:!!sc.querySelector('.string')}});
+ check('Glas Start (v115): search · greeting · «Diese Woche» · then «Wichtig für Sie»; no old ring',s1.q>=0&&s1.hero===s1.q+1&&s1.wk===s1.q+2&&s1.imp>s1.wk&&s1.imp<=s1.wk+2&&!s1.ring,JSON.stringify(s1));
  check('…overdue stays, 4 days shown, 30 days not yet (14-day window); status with sign',s1.late&&(s1.t||[]).includes('SG überfällig')&&!(s1.t||[]).includes('SG später'),JSON.stringify(s1.t));
  await T(()=>{const j=[...document.querySelectorAll('.sgi')].findIndex(b=>b.textContent.includes('SG überfällig'));document.querySelectorAll('.sgi')[j].click()});await p.waitForTimeout(300);
  check('Tap opens the sheet: Öffnen · Erledigt · Morgen · 3 Tage · Woche',await T(()=>document.querySelectorAll('.dtsheet .sgm [data-a]').length===5));
@@ -1124,9 +1124,9 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
 
  where='v78 overview';{await T(()=>{const W=window.__T,it=W.Ke().items,d=n=>{const x=new Date();x.setDate(x.getDate()+n);return ((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(x))},de=k=>k.split('-').reverse().join('.');
    it.push({id:'ubd1',title:'Rechnung UB',snip:'Rechnung Gesamtbetrag 40,00 € Fällig am '+de(d(3)),files:[],pages:[],ts:Date.now()});W.save();W.R('home')});await p.waitForTimeout(500);
-  const w1=await T(()=>{const c=document.querySelector('.ubwk');return c&&c.innerText});
-  check('Start: «Ihre Woche» with deadlines, payments (with the sum) and the inbox',!!w1&&/40,00/.test(w1),String(w1));
-  await T(()=>document.querySelector('.ubwk').click());await p.waitForTimeout(400);
+  const w1=await T(()=>{const c=document.querySelector('.snsec .snwk');return c&&c.innerText});
+  check('Start: «Diese Woche» – next deadline, the tax year and the next bill (with the sum)',!!w1&&/40,00/.test(w1)&&/Steuer|Налог|Tax/.test(w1),JSON.stringify(w1));
+  await T(()=>document.querySelector('.snsec .sgh button').click());await p.waitForTimeout(400);
   const u1=await T(()=>({r:window.__T.m().route,n:document.querySelectorAll('.ubb').length}));check('…it opens «Überblick» with seven blocks',u1.r==='ubl'&&u1.n===7,JSON.stringify(u1));
   await T(()=>window.__T.R('ublset'));await p.waitForTimeout(300);await T(()=>document.querySelector('[data-act=ubltog][data-k=fam]').click());await p.waitForTimeout(200);
   await T(()=>document.querySelector('[data-act=ublmv][data-k=dl][data-d="-1"]').click());await p.waitForTimeout(200);
@@ -1451,11 +1451,9 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  check('…a Mahnung is named and said plainly',r.b);
  check('…a Lohnsteuerbescheinigung gets its name and year, so the Steuer-Check finds it',r.c)}
  where='startplan';{await T(()=>{document.querySelectorAll('.dtsheet,.sheet-wrap,.bdtip').forEach(x=>x.remove());const G=window.__T.g();G.spWas=G.spOff;delete G.spOff;window.__T.R('home')});await p.waitForTimeout(500);
- const s1=await T(()=>{const c=document.querySelector('.screen .spcard');return c?{n:c.querySelectorAll('.spr').length,pct:!!c.querySelector('.sppct'),bar:!!c.querySelector('.spbar i')}:null});
+ const s1=await T(()=>{const r=document.querySelector('.screen .snhero .snring');return r?{ring:/%/.test(r.innerText),scan:!!document.querySelector('.screen .brscan')}:null});
  const allOk=await T(()=>window.__spl().every(x=>x.ok));
- check('Startplan: four steps with a progress bar while Butler is not set up',allOk?!s1:(!!s1&&s1.n===4&&s1.pct&&s1.bar),JSON.stringify({s1,allOk}));
- if(s1){await T(()=>document.querySelector('.spcard .spx').click());await p.waitForTimeout(400);
- check('…× hides it',await T(()=>!document.querySelector('.screen .spcard')&&window.__T.g().spOff===1))}
+ check('Startplan: the ring «X % startklar» next to the greeting while Butler is not set up',allOk?!s1:(!!s1&&s1.ring&&s1.scan),JSON.stringify({s1,allOk}));
  await T(()=>{const G=window.__T.g();if(G.spWas)G.spOff=G.spWas;else delete G.spOff;delete G.spWas})}
  where='butler rät';{const r=await T(()=>{const K=window.__Ke(),G=window.__T.g();const e=((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(new Date(Date.now()+40*864e5)));K.items.push({id:'brt1',title:'Reisepass Test',end:e,ts:Date.now(),files:[],pages:[]});
   const H=window.__brh(),hit=H.find(x=>x.k==='exp:brt1');G.brHide=G.brHide||{};G.brHide['exp:brt1']=((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(new Date(Date.now()+30*864e5)));const H2=window.__brh();

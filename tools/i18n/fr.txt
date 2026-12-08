@@ -2503,3 +2503,16 @@
 2502	Déclaration d’impôts %y : à rendre avant le 31 juillet %n (sans conseiller).
 2503	Scanner une lettre ou un document
 2504	Butler lit l’expéditeur, le montant et le délai
+2505	Tout ›
+2506	Prochaines étapes
+2507	Vos domaines
+2508	prêt
+2509	Délai dans %n jours
+2510	Délai aujourd’hui
+2511	Délai demain
+2512	Délai dépassé
+2513	dans les 14 prochains jours
+2514	Paiement
+2515	%n nouveaux – vérifier
+2516	Rien de nouveau
+2517	%o %a avant le %d

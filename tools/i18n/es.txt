@@ -2503,3 +2503,16 @@
 2502	Declaración de impuestos %y: plazo hasta el 31 de julio de %n (sin asesor).
 2503	Escanear una carta o un documento
 2504	Butler lee remitente, importe y plazo
+2505	Todo ›
+2506	Próximos pasos
+2507	Sus áreas
+2508	listo
+2509	Plazo en %n días
+2510	Plazo hoy
+2511	Plazo mañana
+2512	Plazo vencido
+2513	en los próximos 14 días
+2514	Pago
+2515	%n nuevos – revisar
+2516	Nada nuevo
+2517	%o %a hasta el %d

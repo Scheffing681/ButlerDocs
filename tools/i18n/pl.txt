@@ -2503,3 +2503,16 @@
 2502	Zeznanie podatkowe za %y: termin do 31 lipca %n (bez doradcy).
 2503	Zeskanuj list lub dokument
 2504	Butler odczyta nadawcę, kwotę i termin
+2505	Wszystko ›
+2506	Następne kroki
+2507	Twoje obszary
+2508	gotowe
+2509	Termin za %n dni
+2510	Termin dziś
+2511	Termin jutro
+2512	Termin minął
+2513	w ciągu 14 dni
+2514	Płatność
+2515	%n nowych – sprawdź
+2516	Nic nowego
+2517	%o %a do %d

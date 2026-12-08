@@ -35,7 +35,7 @@ const SZ_ST=['nb','iv','df','zp','vb','ei','ab'];
 const szD=()=>{const o=g.stz=g.stz&&typeof g.stz==='object'?g.stz:{};if(!o.y||typeof o.y!=='object')o.y={};return o};
 const szY=y=>{const o=szD().y;return o[y]=o[y]||{}};
 const szDocs=()=>{try{return Ke().items.filter(d=>d&&!d.type&&!d.del)}catch{return[]}};
-const szInYear=(d,y)=>{const t=[d.title,d.dtname].join(' ');if(new RegExp('\\b'+y+'\\b').test(t))return!0;const k=d.date||(d.ts?new Date(d.ts).toISOString().slice(0,10):'');return k.startsWith(y)};
+const szInYear=(d,y)=>{const t=[d.title,d.dtname].join(' ');if(new RegExp('\\b'+y+'\\b').test(t))return!0;const k=d.date||(d.ts?bdYmd(new Date(d.ts)):'');return k.startsWith(y)};
 const szRec=(y,c)=>{try{return(fzD().y[y]||[]).filter(r=>!c||r.cat===c)}catch{return[]}};
 const szSum=L2=>L2.reduce((a,b)=>a+(+b.amt||0),0);
 function szCheck(y){const D=szDocs(),R=[];const add=(k,r,s,act)=>R.push({k,r,s,act});
@@ -57,7 +57,7 @@ function szCheck(y){const D=szDocs(),R=[];const add=(k,r,s,act)=>R.push({k,r,s,a
 function szScreen(){const now=new Date().getFullYear(),y=String(m.szY||now),Y=szY(y),C=szCheck(y),n=k=>C.R.filter(x=>x.r===k).length,py=String(+y-1);
  const IC={ok:'✓',zp:'?',f:'✕'};
  const cats=FZ_CAT.map(c=>c[0]).filter(c=>szRec(y,c).length||szRec(py,c).length);
- const bes=C.bes,bd=bes&&(bes.date||'');let einD='';try{if(bd){const a=new Date(bd+'T12:00:00');a.setDate(a.getDate()+4);a.setMonth(a.getMonth()+1);einD=a.toISOString().slice(0,10)}}catch{}
+ const bes=C.bes,bd=bes&&(bes.date||'');let einD='';try{if(bd){const a=new Date(bd+'T12:00:00');a.setDate(a.getDate()+4);a.setMonth(a.getMonth()+1);einD=bdYmd(a)}}catch{}
  return`<div class="screen dhome fz va szw"><div class="sub-hdr"><button class="iconbtn" data-act="back" aria-label="back">${_('back')}</button><div class="ttl"><h2>${i(szt('t'))}</h2></div><span></span></div>
  <div class="vahero"><small>${i(szt('yr',{y}))}</small><b class="kpn">${i(szt('st_'+(Y.st||'nb')))}</b><small>${i(szt('cnt',{a:n('ok'),b:n('zp'),c:n('f')}))}</small></div>
  <div class="vachips szyrs">${[now,now-1,now-2].map(x=>`<button type="button" class="${+y===x?'on':''}" data-act="szy" data-k="${x}">${x}</button>`).join('')}</div>

@@ -45,7 +45,7 @@ function ergEnrich(c,t){t=String(t||'');c.yr=(t.match(/(?:f(?:ü|ue)r|Jahr|Kalen
  return c}
 const ergDate=k=>{try{return new Date(k+'T12:00:00').toLocaleDateString(he(),{day:'numeric',month:'long'})}catch{return k}};
 const ergEur=a=>String(a||'').replace('.',',');
-function ergWhen(k){let n=0;try{n=stDays(k)}catch{n=Math.round((new Date(k+'T12:00:00')-new Date(new Date().toISOString().slice(0,10)+'T12:00:00'))/864e5)}
+function ergWhen(k){let n=0;try{n=stDays(k)}catch{n=Math.round((new Date(k+'T12:00:00')-new Date(bdYmd(new Date())+'T12:00:00'))/864e5)}
  return n<0?{t:ergt('late'),c:'r'}:n===0?{t:ergt('today'),c:'r'}:n===1?{t:ergt('tmw'),c:'y'}:{t:ergt('inN',{n}),c:n<=7?'y':'g'}}
 function ergAction(c){const d=c.due?ergDate(c.due):'',a=ergEur(c.amt);
  if(c.dun)return ergt('aDun');

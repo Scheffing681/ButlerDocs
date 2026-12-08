@@ -39,7 +39,7 @@ function zlArea(d){if(d.zl&&ZL_A.some(a=>a[0]===d.zl))return d.zl;if(d.dtype==='
 const zlA=k=>ZL_A.find(a=>a[0]===k)||ZL_A[13];
 const zlIco=(k,sz)=>{const a=zlA(k);return iknF(a[1],a[2],sz)};
 const zlEnd=d=>d.end||(d.f&&d.f.valid)||'';
-const zlToday=()=>new Date().toISOString().slice(0,10);
+const zlToday=()=>bdYmd(new Date());
 /* every link that points to a document, from every area — the reverse direction */
 function zlLinks(d){const L=[],add=(k,t,act)=>L.push({k,t,act});
  try{if(d.ctr){const c=(vaContracts()||[]).find(z=>z.id===d.ctr);if(c)add('ctr',c.title||c.co,`data-act="insopen" data-id="${i(c.id)}"`)}}catch{}
@@ -70,10 +70,10 @@ function zlMappen(){let L=[];try{L=mpxD().list}catch{}const n=x=>{try{return[].c
  return`<div class="dhcard odl zlmp"><div class="odr zlr zlmph">${iknF('fld','#3E8E63','s')}<span><b>${i(zlt('mine'))}</b><small>${i(zlt('mineS'))}</small></span></div>
  ${L.map((x,j)=>`<button type="button" class="odr zlr" data-act="mpxopen" data-id="${i(x.id)}">${iknF('fld',ZL_MC[j%ZL_MC.length],'s')}<span><b>${i(x.name||'—')}</b>${n(x)?`<small>${i(ddt('nDok',{n:n(x)}))}</small>`:''}</span>${dhi('chev','sm')}</button>`).join('')}
  <button type="button" class="zlnew" data-act="mpxnew">＋ ${i(zlt('newMp'))}</button></div>`}
-function zlGrid(){const c={},w={},t0=zlToday(),t30=new Date(Date.now()+30*864e5).toISOString().slice(0,10);zlDocs().forEach(d=>{const k=zlArea(d);c[k]=(c[k]||0)+1;const e=zlEnd(d);if(e&&e<=t30)w[k]=(w[k]||0)+1});
+function zlGrid(){const c={},w={},t0=zlToday(),t30=bdYmd(new Date(Date.now()+30*864e5));zlDocs().forEach(d=>{const k=zlArea(d);c[k]=(c[k]||0)+1;const e=zlEnd(d);if(e&&e<=t30)w[k]=(w[k]||0)+1});
  const tile=(k,ic,col,lab,n,act)=>`<button type="button" class="zlt" data-zk="${k}" ${act}>${w[k]?`<em class="zlw">⚠ ${w[k]}</em>`:''}${iknF(ic,col,'m')}<b>${i(lab)}</b><small>${n} ${i(zlt('dok'))}</small></button>`;
  return`<div class="zlgrid">${ZL_A.map(([k,ic,col])=>tile(k,ic,col,zlt('a_'+k),c[k]||0,`data-act="zlopen" data-k="${k}"`)).join('')}${(()=>{let n=0;try{n=(g.post&&g.post.items||[]).length}catch{}return tile('post','mail','#3F9FA3',zlt('post'),n,'data-act="go" data-to="post"')})()}</div><p class="dnnote zlorig">🔒 ${i(zlt('orig'))}</p>`}
-function zlBody(){const c={};zlDocs().forEach(d=>{const ks=new Set([zlArea(d),...(d.zlx||[])]);ks.forEach(k=>c[k]=(c[k]||0)+1)});const t30=new Date(Date.now()+30*864e5).toISOString().slice(0,10),w={};zlDocs().forEach(d=>{const e=zlEnd(d);if(e&&e<=t30){const k=zlArea(d);w[k]=(w[k]||0)+1}});
+function zlBody(){const c={};zlDocs().forEach(d=>{const ks=new Set([zlArea(d),...(d.zlx||[])]);ks.forEach(k=>c[k]=(c[k]||0)+1)});const t30=bdYmd(new Date(Date.now()+30*864e5)),w={};zlDocs().forEach(d=>{const e=zlEnd(d);if(e&&e<=t30){const k=zlArea(d);w[k]=(w[k]||0)+1}});
  /* v110 – focus: the core areas (Behörden, Persönliche Dokumente, Steuern) and every area that holds documents stay in view;
    the empty rest folds into «Weitere Bereiche (n)» – fewer empty rows, the same places to file things. */
  const row=k=>`<button type="button" class="odr zlr" data-act="zlopen" data-k="${k}">${zlIco(k,'s')}<span><b>${i(zlt('a_'+k))}</b></span>${w[k]?`<em class="zlw2">⚠ ${w[k]}</em>`:''}<em class="zln2">${c[k]||0}</em>${dhi('chev','sm')}</button>`;

@@ -16,7 +16,7 @@ const PO_MAIL='<rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.
 const poIc=p=>`<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
 ['post'].forEach(r=>{Te.includes(r)||Te.push(r);OD_OK.add(r)});
 function poList(){const R0=(g.mail||[]).map(x=>({k:'r',id:x.id,t:x.from||'—',s:[pot('rcv'),x.ref].filter(Boolean).join(' · '),due:x.status!=='done'?x.due:'',done:x.status==='done',at:x.at||x.date||x.due||''})),
- W=(g.drafts||[]).map(x=>({k:'w',id:x.id,t:x.subj||x.to||'—',s:[x.sent?pot('sent'):pot('draft'),x.to].filter(Boolean).join(' · '),at:x.at?new Date(x.at).toISOString().slice(0,10):''}));
+ W=(g.drafts||[]).map(x=>({k:'w',id:x.id,t:x.subj||x.to||'—',s:[x.sent?pot('sent'):pot('draft'),x.to].filter(Boolean).join(' · '),at:x.at?bdYmd(new Date(x.at)):''}));
  return[...R0.filter(x=>!x.done&&x.due).sort((a,b)=>String(a.due).localeCompare(String(b.due))),...[...R0.filter(x=>x.done||!x.due),...W].sort((a,b)=>String(b.at).localeCompare(String(a.at)))]}
 const poCount=()=>(g.mail||[]).length+(g.drafts||[]).length;
 function poScreen(){const L2=poList();

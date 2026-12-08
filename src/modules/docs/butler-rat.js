@@ -16,7 +16,7 @@ const BR_S={t:['Батлер советует','Butler rät','Butler suggests'],
  open:['Открыть','Öffnen','Open'],scan:['Сканировать','Scannen','Scan'],
  big:['Сканировать письмо или документ','Brief oder Dokument scannen','Scan a letter or document'],bigS:['Батлер прочтёт отправителя, сумму и срок','Butler liest Absender, Betrag und Frist','Butler reads sender, amount and deadline']};
 const brrt=(k,o)=>{let s=cv5n(BR_S[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
-const brIso=n=>{const x=new Date();x.setHours(12,0,0,0);x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};
+const brIso=n=>{const x=new Date();x.setHours(12,0,0,0);x.setDate(x.getDate()+n);return bdYmd(x)};
 const brHid=()=>{if(!g.brHide||typeof g.brHide!=='object')g.brHide={};return g.brHide};
 const brDate=k=>{try{return new Date(k+'T12:00:00').toLocaleDateString(he(),{day:'numeric',month:'long',year:'numeric'})}catch{return k}};
 function brHints(){const H=[],t0=brIso(0),t90=brIso(90),hid=brHid();

@@ -16,7 +16,7 @@ const sgS={
  chk:['%n проверить','%n prüfen','%n to check'],ready:['всё проверено','alles geprüft','all checked'],empty:['пусто','leer','empty'],
  calHint:['Файл календаря открыт — нажмите «Добавить» в календаре.','Kalenderdatei geöffnet – im Kalender auf «Hinzufügen» tippen.','Calendar file opened – tap «Add» in the calendar.']};
 const sgt=(k,o)=>{let s=cv5n(sgS[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
-const sgIso=n=>{const x=new Date();x.setHours(12,0,0,0);x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};
+const sgIso=n=>{const x=new Date();x.setHours(12,0,0,0);x.setDate(x.getDate()+n);return bdYmd(x)};
 const sgKey=t=>(t.src||'')+'|'+t.k+'|'+(t.t||'');
 const sgSt=()=>{if(!g.bdImp||typeof g.bdImp!=='object')g.bdImp={};return g.bdImp};
 /* the list: overdue (until marked) + the next 14 days, minus done and «later» */
@@ -51,7 +51,7 @@ function sgDone(t){const S=sgSt(),key=sgKey(t),prev=S[key];let tk=null;
  lnqBar(sgt('doneT'),()=>{if(prev)S[key]=prev;else delete S[key];if(tk)tk.done=!1;$();v()})}
 function sgLater(t,days){const S=sgSt(),key=sgKey(t),prev=S[key],d=sgIso(days);S[key]={s:d};$();v();
  lnqBar(sgt('laterT',{d:sgDay(d)}),()=>{if(prev)S[key]=prev;else delete S[key];$();v()})}
-function sgIcs(t){const esc=s=>String(s||'').replace(/[\\;,]/g,c=>'\\'+c).replace(/\n/g,'\\n');const d=t.k.replace(/-/g,''),nx=new Date(t.k+'T12:00:00');nx.setDate(nx.getDate()+1);const d2=nx.toISOString().slice(0,10).replace(/-/g,'');
+function sgIcs(t){const esc=s=>String(s||'').replace(/[\\;,]/g,c=>'\\'+c).replace(/\n/g,'\\n');const d=t.k.replace(/-/g,''),nx=new Date(t.k+'T12:00:00');nx.setDate(nx.getDate()+1);const d2=bdYmd(nx).replace(/-/g,'');
  const st=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');
  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Butler Docs//DE','BEGIN:VEVENT','UID:'+d+'-'+Math.random().toString(36).slice(2)+'@butlerdocs','DTSTAMP:'+st,'DTSTART;VALUE=DATE:'+d,'DTEND;VALUE=DATE:'+d2,'SUMMARY:'+esc(t.t),'DESCRIPTION:'+esc('Butler Docs'),
   'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+esc(t.t),'TRIGGER:-PT15H','END:VALARM','BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+esc(t.t),'TRIGGER:PT9H','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');

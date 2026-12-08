@@ -225,7 +225,7 @@ function vnxSave(){vnxRead();const d=vnxEd;if(!d.name){const e=document.querySel
 function vnxCal(a){try{g.events=Array.isArray(g.events)?g.events:[];const k=vnxCat(a),F=(VNX_DL[k]||[]).map(vnxSp),dl=a.dl||{};
  g.events=g.events.filter(e=>!(e.vnx&&e.vnx.startsWith(a.id+':')&&!dl[e.vnx.split(':')[1]]));
  F.forEach(f=>{if(!dl[f.k])return;const key=a.id+':'+f.k,t=vnxt(f.l)+' – '+a.name;const e=g.events.find(z=>z.vnx===key);if(e){e.date=dl[f.k];e.title=t}else g.events.push({id:V(),title:t,date:dl[f.k],type:'event',note:'',vnx:key,at:Date.now()})})}catch(e){Hooks.err('vnxcal',e)}}
-try{const _dl=stDlAll;stDlAll=function(){const L2=_dl.apply(this,arguments);try{const td=new Date().toISOString().slice(0,10);vnxAs().forEach(a=>{const k=vnxCat(a);(VNX_DL[k]||[]).map(vnxSp).forEach(f=>{const d=(a.dl||{})[f.k];if(d&&d>=td)L2.push({src:'verm',k:d,t:vnxt(f.l)+' – '+a.name,act:`data-act="vnxa" data-id="${a.id}"`})})});
+try{const _dl=stDlAll;stDlAll=function(){const L2=_dl.apply(this,arguments);try{const td=bdYmd(new Date());vnxAs().forEach(a=>{const k=vnxCat(a);(VNX_DL[k]||[]).map(vnxSp).forEach(f=>{const d=(a.dl||{})[f.k];if(d&&d>=td)L2.push({src:'verm',k:d,t:vnxt(f.l)+' – '+a.name,act:`data-act="vnxa" data-id="${a.id}"`})})});
  const c=vnxD().chk;if(c.next)L2.push({src:'verm',k:c.next,t:vnxt('chkT'),act:'data-act="vnxchk"'})}catch(e){Hooks.err('vnxdl',e)}return L2}}catch(e){Hooks.err('vnxdlw',e)}
 
 /* ---------- linking documents and contracts ---------- */
@@ -330,7 +330,7 @@ Hooks.act('vnxchk',()=>{const o=vnxD();
  H(vnxt('chkT'),`<div class="bsvys">${['chkQ1','chkQ2','chkQ3','chkQ4'].map(q=>`<label class="bsvtog"><input type="checkbox"><span>${i(vnxt(q))}</span></label>`).join('')}
  <button type="button" class="dcadd gold" data-cok>${i(vnxt('chkOk'))}</button><label class="bsvl">${i(vnxt('chkDate'))}</label><input class="field" type="date" data-cd value="${i(o.chk.next||'')}"><button type="button" class="bsvplus" data-cds>${i(vnxt('save'))}</button></div>`,
  el=>{el.classList.add('bsvsh');const set=(next,done)=>{if(done)o.chk.last=Date.now();o.chk.next=next;g.tasks=Array.isArray(g.tasks)?g.tasks:[];let tk=g.tasks.find(t=>t.vnxchk&&!t.done);if(tk){tk.due=next}else g.tasks.push({id:V(),t:vnxt('chkTask'),due:next,done:!1,vnxchk:1,ts:Date.now()});$();el.remove();v();T(vnxt('saved'))};
-  el.querySelector('[data-cok]').onclick=()=>{const d=new Date();d.setFullYear(d.getFullYear()+1);set(d.toISOString().slice(0,10),1)};
+  el.querySelector('[data-cok]').onclick=()=>{const d=new Date();d.setFullYear(d.getFullYear()+1);set(bdYmd(d),1)};
   el.querySelector('[data-cds]').onclick=()=>{const v2=el.querySelector('[data-cd]').value;if(v2)set(v2,0)}})});
 Hooks.act('vnxk',d=>{vnxSelK=d.k||'';R('vnxk')});
 Hooks.act('vnxa',d=>{vnxSelA=d.id;R('vnxd')});

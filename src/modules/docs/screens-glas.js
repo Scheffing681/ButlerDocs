@@ -19,7 +19,7 @@ function sglHead(sc){const hd=sc.querySelector(':scope>.sub-hdr');if(!hd||sc.que
  if(rb){const c=rb.cloneNode(!0);c.className='bgcb';c.removeAttribute('id');nh.lastElementChild.replaceWith(c)}
  const h=document.createElement('h1');h.className='bgtitle';h.textContent=t;hd.before(nh);hd.before(h);const sub=sc.querySelector(':scope>.dcsub');if(sub){sub.classList.add('bgsub');h.after(sub)}sc.classList.add('sglw')}
 function sglWeek(){const A=(()=>{try{return stDlAll()}catch{return[]}})(),now=new Date();now.setHours(12,0,0,0);const wd=(now.getDay()+6)%7,mo=new Date(now);mo.setDate(now.getDate()-wd);
- let h='';for(let j=0;j<7;j++){const d=new Date(mo);d.setDate(mo.getDate()+j);const k=d.toISOString().slice(0,10),n=A.filter(t=>t.k===k);const late=n.some(t=>stDays(t.k)<0);
+ let h='';for(let j=0;j<7;j++){const d=new Date(mo);d.setDate(mo.getDate()+j);const k=bdYmd(d),n=A.filter(t=>t.k===k);const late=n.some(t=>stDays(t.k)<0);
   let wn='';try{wn=d.toLocaleDateString(he(),{weekday:'short'}).replace('.','').slice(0,2)}catch{}
   h+=`<button type="button" class="sglday${j===wd?' on':''}" data-act="sglday" data-k="${k}"><small>${i(wn)}</small><b>${d.getDate()}</b>${n.length?`<i class="${late?'r':'a'}"></i>`:'<i></i>'}</button>`}
  return`<div class="sglweek">${h}</div>`}

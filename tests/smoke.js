@@ -115,7 +115,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  await T(()=>{window.__T.R('home');window.__T.h9go('c:health')});await p.waitForTimeout(500);await T(()=>document.querySelector('[data-act=gobody]').click());await p.waitForTimeout(900);await T(()=>document.querySelector('[data-act=tw1health]').click());await p.waitForTimeout(400);{const rr=await T(()=>window.__T.m().route+':'+window.__T.m().cat);check('Моё состояние goes back to Здоровье',rr==='cat:health',rr+' btn:'+await T(()=>!!document.querySelector('[data-act=tw1health]')))}
  await T(()=>window.__T.R('archive'));await p.waitForTimeout(400);await T(()=>document.querySelector('[data-act=tw1scan]').click());await p.waitForTimeout(500);check('Scanner opens from Документы',await T(()=>!!document.querySelector('.sc9')));await T(()=>document.querySelector('.sc9 [data-a=x]')?.click());await p.waitForTimeout(300);await T(()=>document.querySelectorAll('.sc9').forEach(x=>x.remove()))}
  /* letter with a deadline → task with a link (v263) */
- where='letter to task';{const id=await T(()=>{const g=window.__T.g();g.mail=g.mail||[];const d=new Date(Date.now()+5*864e5).toISOString().slice(0,10);const l={id:'lk1test',ts:Date.now(),doc:'',text:'Test',status:'open',from:'Finanzamt',date:'',due:d,req:[],kinds:[]};g.mail.unshift(l);window.__T.save();return l.id});
+ where='letter to task';{const id=await T(()=>{const g=window.__T.g();g.mail=g.mail||[];const d=((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(new Date(Date.now()+5*864e5)));const l={id:'lk1test',ts:Date.now(),doc:'',text:'Test',status:'open',from:'Finanzamt',date:'',due:d,req:[],kinds:[]};g.mail.unshift(l);window.__T.save();return l.id});
  await p.waitForTimeout(300);const tk=await T(()=>window.__T.g().tasks.find(q=>q.ml==='lk1test'));check('letter with a deadline makes a task',!!tk&&!tk.done&&/Finanzamt/.test(tk.t),JSON.stringify(tk));
  await T(()=>{window.__T.m().tf='all';window.__T.R('tasks')});await p.waitForTimeout(400);check('task shows ✉ link to the letter',await T(()=>!!document.querySelector('[data-act=lk1open][data-id=lk1test]')));
  await T(()=>document.querySelector('[data-act=lk1open]').click());await p.waitForTimeout(500);check('✉ opens the letter',await T(()=>/Finanzamt/.test(document.querySelector('.sheet,.sh,[class*=sheet]')?.innerText||document.body.innerText)));
@@ -305,7 +305,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  await clk('nav.nav [data-k=notiz]',400);check('bottom bar «Notizen» opens the notes (v33, was «Aufgaben»)',await rt()==='notiz');await T(()=>{const W=window.__T;W.Ke().items=W.Ke().items.filter(d=>d.id!=='bsl0');W.save();W.R('home')})}
  /* Behörden stage 2 (docs/behoerden-termine.js): Frist → Termin, Termin-Mappe, yearly duties, search, Butler AI, Nachlass */
  where='behoerden 2';{const rt=()=>T(()=>window.__T.m().route);const clk=async(sel,w)=>{await T(sel=>document.querySelector(sel).click(),sel);await p.waitForTimeout(w||400)};
- const iso=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.toISOString().slice(0,10)};
+ const iso=n=>{const d=new Date();d.setDate(d.getDate()+n);return ((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(d))};
  await T(([e])=>{const W=window.__T;document.querySelectorAll('.dtsheet').forEach(s=>s.remove());W.Ke().items.push({id:'bsfx1',title:'Aufenthaltstitel ТЕСТ',kind:'other',end:e,files:[],pages:[],ts:Date.now(),folder:'f1',dcat:'personal'});W.Ke().items.push({id:'bsfx2',title:'Reisepass fern',kind:'other',end:'2031-01-01',files:[],pages:[],ts:Date.now(),folder:'f1',dcat:'personal',dtype:'passport'});W.save();W.R('bsv')},[iso(40)]);await p.waitForTimeout(500);
  check('a residence title running out shows «Ausländerbehörde» with a Termin button',await T(()=>{const f=window.__T.bsv.fx();return f.length===1&&f[0].src==='ausl'&&!!document.querySelector('.bsvfx [data-act=bsvfxhave][data-k=ausl]')}));
  await clk('.bsvfx [data-act=bsvfxhave]',500);check('«Термин уже есть» opens the Termin form with the right checklist',await rt()==='bsvtf'&&await T(()=>document.querySelector('[data-tf=what]').value==='Aufenthaltstitel ТЕСТ'&&/Aufenthaltstitel/.test(document.querySelector('.bsvbr').innerText)));
@@ -352,7 +352,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  await p.waitForTimeout(1200);await T(()=>document.querySelectorAll('.dtsheet').forEach(s=>s.remove()));await p.waitForTimeout(400);
  check('the scanned letter shows its office and deadline',await T(()=>{const b=document.querySelector('.bsvlb');return!!b&&/Finanzamt/.test(b.innerText)&&/14\.12\.2026/.test(b.innerText)}));
  await clk('.bsvlb [data-act=bsvlcal]',700);const L1=await T(()=>{const W=window.__T,d=W.Ke().items.find(z=>z.id==='bsl1'),G=W.g();return{L:d.bsvL,ev:G.events.find(e=>e.id===d.bsvL.ev),tk:G.tasks.find(k=>k.id===d.bsvL.tk)}});
- check('«Срок в календарь»: calendar + reminder a week before, tied to the office',!!L1.ev&&L1.ev.date==='2026-12-14'&&/Einspruch/.test(L1.ev.title)&&!!L1.tk&&L1.tk.due==='2026-12-07'&&!!L1.L.it,JSON.stringify(L1));
+ check('«Срок в календарь»: calendar + reminder a week before, tied to the office',!!L1.ev&&L1.ev.date==='2026-12-14'&&/Einspruch/.test(L1.ev.title)&&(new Date()>=new Date('2026-12-08T00:00:00')?!L1.tk:(!!L1.tk&&L1.tk.due==='2026-12-07'))&&!!L1.L.it,JSON.stringify(L1)); /* the week-before reminder is only made while that day is still ahead */
  check('no «saved · open» bar after it',await T(()=>!document.querySelector('.bd8sv')));
  await T(()=>window.__T.R('dsrok'));await p.waitForTimeout(400);check('«Сроки» show the Einspruch deadline',await T(()=>/Einspruch: Finanzamt/.test(document.querySelector('.screen').innerText)));
  await T(()=>{window.__T.m().bdid='bsl1';window.__T.R('bdoc')});await p.waitForTimeout(900);await T(()=>document.querySelectorAll('.dtsheet').forEach(s=>s.remove()));await p.waitForTimeout(300);
@@ -372,7 +372,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  const fid=await T(()=>window.__T.bsv.D().items.find(z=>z.src==='fa').id);await T(id=>window.__T.L.bsvantadd({id}),fid);await p.waitForTimeout(400);
  await T(()=>{document.querySelector('[data-af=t]').value='Antrag ТЕСТ';document.querySelector('[data-af=az]').value='AZ-1';document.querySelector('[data-asave]').click()});await p.waitForTimeout(400);
  let an=await T(()=>{const W=window.__T,a=W.bsv.D().ant.find(z=>z.t==='Antrag ТЕСТ');return{a,tk:a&&W.g().tasks.find(k=>k.id===a.tk)}});
- const d28=await T(()=>{const d=new Date();d.setDate(d.getDate()+28);return d.toISOString().slice(0,10)});
+ const d28=await T(()=>{const d=new Date();d.setDate(d.getDate()+28);return ((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(d))});
  check('an Antrag gets «ask after 4 weeks»',!!an.a&&an.a.st===1&&!!an.tk&&an.tk.due===d28,JSON.stringify(an));
  await T(id=>window.__T.L.bsvantnx({id}),an.a.id);await T(id=>window.__T.L.bsvantnx({id}),an.a.id);await p.waitForTimeout(300);
  an=await T(id=>{const W=window.__T,a=W.bsv.D().ant.find(z=>z.id===id);return{a,tk:W.g().tasks.some(k=>k.bsvA===id)}},an.a.id);check('decision received closes the reminder',an.a.st===3&&!!an.a.d3&&!an.tk);
@@ -519,10 +519,10 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  where='karriere 3';{const rt=()=>T(()=>window.__T.m().route);
  const z=await T(()=>{const a=window.__krZs('Er erledigte seine Aufgaben stets zu unserer vollsten Zufriedenheit. Sein Verhalten war stets vorbildlich. Wir bedauern sein Ausscheiden und wünschen ihm alles Gute.'),b=window.__krZs('Sie erledigte die Aufgaben zu unserer Zufriedenheit.');return [a.hit.map(h=>h[1]).join(','),a.end,b.hit.map(h=>h[1]).join(','),b.end]});
  check('Zeugnis phrases are read with the right grade (longest phrase first)',z[0]==='1,1'&&z[1]===true&&z[2]==='4'&&z[3]===false,JSON.stringify(z));
- const f=new Date();f.setMonth(f.getMonth()+2);const end=f.toISOString().slice(0,10);
+ const f=new Date();f.setMonth(f.getMonth()+2);const end=((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(f));
  const tk=await T(end=>{const W=window.__T;W.g().kar={jobs:[{id:'kj3',co:'ТЕСТ3 GmbH',from:'2025-01',to:end.slice(0,7),docs:['kd3'],dk:{kd3:'zeugnis'},proj:[]}]};W.Ke().items.push({id:'kd3',title:'Zeugnis ТЕСТ3',files:[],pages:[],ts:1});
   const j=W.g().kar.jobs[0];j.end=end;W.g().tasks=W.g().tasks||[];window.__krTasks(j);window.__krTasks(j);W.save();const T2=W.g().tasks.filter(t=>/ТЕСТ3/.test(t.t));return [T2.length,T2[0]&&T2[0].due]},end);
- check('a fixed-term end less than 3 months away gives ONE task «arbeitsuchend melden» due today',tk[0]===1&&tk[1]===new Date().toISOString().slice(0,10),JSON.stringify(tk));
+ check('a fixed-term end less than 3 months away gives ONE task «arbeitsuchend melden» due today',tk[0]===1&&tk[1]===((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(new Date())),JSON.stringify(tk));
  await T(()=>{window.__T.R('karj');});await T(()=>{const W=window.__T;W.R('kar')});await p.waitForTimeout(300);await T(()=>document.querySelector('[data-act=kropen]').click());await p.waitForTimeout(400);
  check('the employer shows «Fristen aus dem Vertrag» with the warning',await T(()=>!!document.querySelector('.krfr .krfl.warn')));
  await T(()=>document.querySelector('[data-act=krslot][data-k=zeugnis]').click());await p.waitForTimeout(400);await T(()=>document.querySelector('[data-kgo=krzs]').click());await p.waitForTimeout(500);
@@ -613,10 +613,10 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  check('«PDF erstellen» stores the invoice (empty row dropped) and shares one PDF',iv.n===1&&iv.items===1&&/Rechnung RE-\d{4}-001\.pdf\|\d{4,}/.test(iv.sh||''),JSON.stringify(iv));
  check('the PDF is saved ONCE in Dokumente and the unpaid invoice is a task on its due date',iv.doc===1&&iv.tk,JSON.stringify(iv));
  await clk('[data-act=bzxpdf]',1500);check('making the PDF again does not make a second document',await T(()=>window.__T.Ke().items.filter(d=>/Rechnung RE-/.test(d.title||'')).length===1));
- await T(()=>{const q=document.querySelector('[data-bf=paid]');q.value=new Date().toISOString().slice(0,10)});await clk('[data-act=bzxisave]',400);
+ await T(()=>{const q=document.querySelector('[data-bf=paid]');q.value=((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(new Date()))});await clk('[data-act=bzxisave]',400);
  check('«Bezahlt am» counts as income of the year and ends the task',await T(()=>{const B=window.__T.g().bzx,v=B.inv[0],y=+new Date().toISOString().slice(0,4);return window.__bzx.year(y).inc===20000&&!B.tk['i'+v.id]}));
  check('Regelbesteuerung: net + USt per rate',await T(()=>{const S=window.__bzx.sum({klein:false,items:[{q:1,p:10000,r:19},{q:2,p:1000,r:7}]});return S.net===12000&&S.tv===2040&&S.gross===14040&&S.vat.length===2}));
- check('Steuererklärung deadline is in the future and moved off a weekend',await T(()=>{const e=window.__bzx.est(),d=new Date(e.d+'T12:00:00');return e.d>=new Date().toISOString().slice(0,10)&&d.getDay()>0&&d.getDay()<6}));
+ check('Steuererklärung deadline is in the future and moved off a weekend',await T(()=>{const e=window.__bzx.est(),d=new Date(e.d+'T12:00:00');return e.d>=((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(new Date()))&&d.getDay()>0&&d.getDay()<6}));
  await clk('[data-act=bzxback]',400);await clk('.bzqa [data-act=bzxexp]',400);await T(()=>{const s=document.querySelector('.dtsheet');s.querySelector('[data-ef=amt]').value='12,50';s.querySelector('[data-ef=t]').value='Papier';s.querySelector('[data-esave]').click()});await p.waitForTimeout(400);
  check('a Beleg is an expense of the year; profit = income − expenses',await T(()=>{const y=+new Date().toISOString().slice(0,4),Y=window.__bzx.year(y);return Y.ex===1250&&Y.gew===18750}));
  check('CSV for the Steuerberater lists invoice and Beleg with sums',await T(()=>{const c=window.__bzx.csv(+new Date().toISOString().slice(0,4));return/RE-\d{4}-001/.test(c)&&/Papier/.test(c)&&/Gewinn/.test(c)&&c.split('\r\n')[0].split(';').length===11}));
@@ -733,7 +733,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  const hid=await T(async()=>{const G=window.__T.g(),was=G.lang;G.lang='it';window.__T.R('home');await new Promise(r=>setTimeout(r,300));const now=G.lang;G.lang=was;window.__T.save();window.__T.R('home');return now});
  check('a hidden language (it) switches to English once',hid==='en',hid);
  where='start';{await T(()=>{document.querySelectorAll('.dtsheet,.lnqbar').forEach(x=>x.remove());const G=window.__T.g();G.st50Off=0;G.dhOff=0;delete G.st50nav;G.navBak=G.nav6;
-  const it=window.__T.Ke().items,d=n=>{const x=new Date();x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};
+  const it=window.__T.Ke().items,d=n=>{const x=new Date();x.setDate(x.getDate()+n);return ((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(x))};
   it.push({id:'st1',title:'Personalausweis',dtype:'id',kind:'other',files:[],pages:[],ts:Date.now(),folder:'f1',f:{},who:'me'},{id:'st2',title:'Mietvertrag Teststraße',kind:'contract',files:[],pages:[],ts:Date.now(),folder:'f1',f:{},who:'me'},{id:'st3',title:'Kfz-Versicherung kündigen',end:d(12),kind:'contract',files:[],pages:[],ts:Date.now(),folder:'f1',f:{},who:'me'});
   window.__T.save();window.__T.R('home');window.__T.v()});await p.waitForTimeout(600);
  const s1=await T(()=>{const q=x=>document.querySelector(x);return{stn:!!q('.screen.stn'),old:!!q('.dhgrid'),cap:!!q('[data-act=stcap]'),imp:[...document.querySelectorAll('.stimp .stwi b')].map(x=>x.textContent),ring:q('.string b')&&q('.string b').textContent,areas:document.querySelectorAll('.star .sta').length,
@@ -754,7 +754,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  await T(()=>{const G=window.__T.g();G.st50Off=1;window.__T.R('home');window.__T.v()});await p.waitForTimeout(300);check('g.st50Off brings the old home back',await T(()=>!!document.querySelector('.dhgrid')&&!document.querySelector('.stn')));
  await T(()=>{const W=window.__T,G=W.g();G.st50Off=0;G.nav6=G.navBak;delete G.navBak;W.Ke().items=W.Ke().items.filter(d=>!/^st\d$/.test(d.id));W.save();W.R('home')})}
  where='eingang fristen';{await T(()=>{document.querySelectorAll('.dtsheet,.lnqbar,.ndbar').forEach(x=>x.remove());const W=window.__T,G=W.g();G.st50Off=0;G.dhOff=0;if(!G.st51t)G.st51t=Date.now()-1000;
-  const it=W.Ke().items,d=n=>{const x=new Date();x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)},b={kind:'other',files:[],pages:[],folder:'f1',f:{},who:'me'};
+  const it=W.Ke().items,d=n=>{const x=new Date();x.setDate(x.getDate()+n);return ((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(x))},b={kind:'other',files:[],pages:[],folder:'f1',f:{},who:'me'};
   it.push(Object.assign({id:'eg0',title:'Altvertrag Eingangtest',ts:G.st51t-5000},b),Object.assign({id:'eg1',title:'Rechnung Eingangtest',dtype:'cert',ts:Date.now()+1000,end:d(5)},b),Object.assign({id:'eg2',title:'Scan_0042',ts:Date.now()+1000},b),Object.assign({id:'eg3',title:'Altvertrag Eingangtest',ts:Date.now()+1000},b));
   G.tasks=G.tasks||[];G.tasks.push({id:'egt1',t:'Aufgabe Fristtest',due:d(-1),done:false,prio:2});W.save();W.R('eing')});await p.waitForTimeout(500);
  const rowsOf=async k=>{await T(k=>{window.__T.m().egTab=k;window.__T.v()},k);await p.waitForTimeout(250);return T(()=>[...document.querySelectorAll('.eiw .eir')].map(r=>r.querySelector('b').textContent+'|'+(r.querySelector('.eis')||{className:' -'}).className.split(' ')[1]))};
@@ -771,7 +771,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  await T(()=>document.querySelector('.frw [data-act=frdone][data-id=egt1]').click());await p.waitForTimeout(300);check('a task is ticked off right in Fristen',await T(()=>window.__T.g().tasks.find(x=>x.id==='egt1').done===true));
  await T(()=>{const W=window.__T,G=W.g();W.m().frF='all';W.Ke().items=W.Ke().items.filter(x=>!/^eg\d$/.test(x.id));G.tasks=G.tasks.filter(x=>x.id!=='egt1');W.save();document.querySelectorAll('.lnqbar,.ndbar').forEach(x=>x.remove());W.R('home')})}
  where='dokumente butler';{await T(()=>{document.querySelectorAll('.dtsheet,.lnqbar,.ndbar').forEach(x=>x.remove());const W=window.__T,G=W.g();G.st50Off=0;G.dhOff=0;W.m().dcTab='docs';W.m().ddq='';
-  const d=n=>{const x=new Date();x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};W.Ke().items.push({id:'dd1',title:'Reisepass Ddtest',dtype:'passport',kind:'other',files:[],pages:[],folder:'f1',f:{},who:'me',ts:Date.now()-9e9,end:d(20),ok:1});['dd2','dd3'].forEach(id=>W.Ke().items.push({id,title:'Beleg '+id,kind:'other',files:[],pages:[],folder:'f1',f:{},who:'me',ts:Date.now()-9e9,ok:1}));
+  const d=n=>{const x=new Date();x.setDate(x.getDate()+n);return ((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(x))};W.Ke().items.push({id:'dd1',title:'Reisepass Ddtest',dtype:'passport',kind:'other',files:[],pages:[],folder:'f1',f:{},who:'me',ts:Date.now()-9e9,end:d(20),ok:1});['dd2','dd3'].forEach(id=>W.Ke().items.push({id,title:'Beleg '+id,kind:'other',files:[],pages:[],folder:'f1',f:{},who:'me',ts:Date.now()-9e9,ok:1}));
   W.m().zlV='ber';W.save();W.R('archive')});await p.waitForTimeout(500);
  const a1=await T(()=>({w:!!document.querySelector('.screen.ddw'),f:document.querySelectorAll('.zlcats .zlr').length,qa:document.querySelectorAll('.ddqa button').length,soon:document.querySelectorAll('.ddsoon').length,chip:document.querySelectorAll('.zlcats .zlw2').length,bk:document.querySelectorAll('.ddbk,.sglring').length}));
  check('Dokumente 2.0: search, 4 quick ways, «Alle Dokumente» = 14 categories with a warning chip, no backup line/ring/«Bald fällig»',a1.w&&a1.f===14&&a1.qa===4&&a1.soon===0&&a1.chip>=1&&a1.bk===0,JSON.stringify(a1));
@@ -885,7 +885,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  await T(()=>document.querySelector('.bdback').click());await p.waitForTimeout(300);
  check('…and «Glas» again',await T(()=>!!document.documentElement.dataset.bd&&!!document.querySelector('.nav.bdnav')));
  await T(()=>{const G=window.__T.g();G.bdAcc='tuerkis';G.bdTheme='auto';window.__T.R('home')})}
- where='start glas';{await T(()=>{document.querySelectorAll('.dtsheet,.lnqbar,.bdtip').forEach(x=>x.remove());const G=window.__T.g();const d=n=>{const x=new Date();x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};G.tasks=G.tasks||[];
+ where='start glas';{await T(()=>{document.querySelectorAll('.dtsheet,.lnqbar,.bdtip').forEach(x=>x.remove());const G=window.__T.g();const d=n=>{const x=new Date();x.setDate(x.getDate()+n);return ((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(x))};G.tasks=G.tasks||[];
   G.tasks.push({id:'sg1',t:'SG überfällig',due:d(-3),done:false,prio:2},{id:'sg2',t:'SG bald',due:d(0),done:false,prio:2},{id:'sg3',t:'SG später',due:d(30),done:false,prio:2});G.bdImp={};window.__T.R('home');window.__T.v()});await p.waitForTimeout(400);
  const s1=await T(()=>{const sc=document.querySelector('.screen.sgs');if(!sc)return{};const t=[...sc.querySelectorAll('.sgi b')].map(b=>b.textContent);const kids=[...sc.children].map(c=>c.className);return{t,imp:kids.findIndex(c=>/sgimp/.test(c)),q:kids.findIndex(c=>/sgq/.test(c)),late:!!sc.querySelector('.sgp.r'),ring:!!sc.querySelector('.string')}});
  check('Glas Start: «Wichtig für Sie» right under the search (and «Ihre Woche»), no ring',s1.q>=0&&(s1.imp===s1.q+1||s1.imp===s1.q+2)&&!s1.ring,JSON.stringify(s1));
@@ -912,7 +912,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  await T(()=>document.querySelector('[data-act=bgmore]').click());await p.waitForTimeout(300);await T(()=>document.querySelector('.dtsheet [data-a=clear]').click());await p.waitForTimeout(300);
  check('…Gespräch löschen empties the conversation',await T(()=>(window.__T.g().chat||[]).length===0));
  await T(()=>window.__T.R('home'))}
- where='screens glas';{await T(()=>{document.querySelectorAll('.dtsheet,.lnqbar,.bdtip').forEach(x=>x.remove());const G=window.__T.g();const d=n=>{const x=new Date();x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};G.tasks=G.tasks||[];G.tasks.push({id:'sl1',t:'SL heute',due:d(0),done:false,prio:2});window.__T.R('dsrok')});await p.waitForTimeout(400);
+ where='screens glas';{await T(()=>{document.querySelectorAll('.dtsheet,.lnqbar,.bdtip').forEach(x=>x.remove());const G=window.__T.g();const d=n=>{const x=new Date();x.setDate(x.getDate()+n);return ((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(x))};G.tasks=G.tasks||[];G.tasks.push({id:'sl1',t:'SL heute',due:d(0),done:false,prio:2});window.__T.R('dsrok')});await p.waitForTimeout(400);
  const f1=await T(()=>{const sc=document.querySelector('.screen.frw');return{hd:!!sc.querySelector(':scope>.bghd [data-act=bgback]')&&!!sc.querySelector(':scope>.bghd [data-to=mycal]'),t:(sc.querySelector('.bgtitle')||{}).textContent,old:getComputedStyle(sc.querySelector(':scope>.sub-hdr')).display,days:sc.querySelectorAll('.sglday').length,today:!!sc.querySelector('.sglday.on i.a,.sglday.on i.r'),sign:[...sc.querySelectorAll('.frm em.sgp')].length}});
  check('Glas Fristen: ‹ · BUTLER · calendar, big title, week strip of 7 with today marked, status signs',f1.hd&&f1.old==='none'&&f1.days===7&&f1.today&&f1.sign>0&&!!f1.t,JSON.stringify(f1));
  await T(()=>document.querySelector('.sglday.on').click());await p.waitForTimeout(300);
@@ -1037,7 +1037,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  await T(()=>document.querySelector('[data-act=stcap]').click());await p.waitForTimeout(400);
  check('Erfassen: no «in der App» entries',await T(()=>!!document.querySelector('.dtsheet .strow')&&![...document.querySelectorAll('.dtsheet .strow.stapp')].some(x=>x.offsetParent!==null)));
  await T(()=>{document.querySelectorAll('.dtsheet').forEach(x=>x.remove());window.__T.R('home')})}
- where='v74 contracts';{const r=await T(()=>{const G=window.__T.g(),it=window.__T.Ke().items;const d=n=>{const x=new Date();x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};
+ where='v74 contracts';{const r=await T(()=>{const G=window.__T.g(),it=window.__T.Ke().items;const d=n=>{const x=new Date();x.setDate(x.getDate()+n);return ((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(x))};
    it.push({id:'va1',type:'ins',co:'Vodafone Test',cat:'ins_other',start:'2023-03-15',noticeM:1,per:'m',prices:[{from:'2023-03-15',amt:6500,per:'m'},{from:d(40),amt:7900,per:'m'}],files:[],pages:[],ts:Date.now()});
    it.push({id:'va2',type:'ins',co:'Netflix',cat:'ins_other',start:'2022-01-01',noticeM:0,per:'m',prices:[{from:'2022-01-01',amt:1399,per:'m'}],files:[],pages:[],ts:Date.now()});window.__T.save();
    const x=window.__T.va.rise(it.find(z=>z.id==='va1'));return x&&{pct:Math.round(x.pct*10)/10,dl:!!x.dl}});
@@ -1063,7 +1063,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  where='v75 smart search';{await T(()=>{const it=window.__T.Ke().items;it.push({id:'zq1',type:'ins',co:'Stadtwerke ZQ',cat:'ins_other',start:'2020-01-01',noticeM:1,per:'m',prices:[{from:'2020-01-01',amt:9200,per:'m'}],files:[],pages:[],ts:1});
    it.push({id:'zq2',type:'ins',co:'Netflix ZQ',cat:'ins_other',start:'2022-01-01',per:'m',prices:[{from:'2022-01-01',amt:1399,per:'m'}],files:[],pages:[],ts:1});
    it.push({id:'zq3',title:'Rechnung Energie ZQ',snip:'Ihre Abschlagszahlung für Strom beträgt 92,00 Euro',files:[],pages:[],ts:2});
-   const G=window.__T.g();G.aus=G.aus||{e:[]};G.aus.e.push({id:'zqa1',d:new Date().toISOString().slice(0,10),a:4500,c:'tank',w:'Aral ZQ'});window.__T.save();window.__T.R('search')});await p.waitForTimeout(500);
+   const G=window.__T.g();G.aus=G.aus||{e:[]};G.aus.e.push({id:'zqa1',d:((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(new Date())),a:4500,c:'tank',w:'Aral ZQ'});window.__T.save();window.__T.R('search')});await p.waitForTimeout(500);
   check('search: empty state shows examples',await T(()=>!!document.querySelector('#sres .zqex button')));
   await T(()=>{const x=document.querySelector('.screen input');x.value='Strom';x.dispatchEvent(new Event('input',{bubbles:true}))});await p.waitForTimeout(400);
   const st=await T(()=>document.getElementById('sres').innerText);
@@ -1080,7 +1080,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   check('a search can be saved',await T(()=>window.__T.g().srh.fav.includes('Was zahle ich für Abos?')));
   await T(()=>{const G=window.__T.g();G.srh.fav=[];G.aus.e=G.aus.e.filter(x=>x.id!=='zqa1');const it=window.__T.Ke().items;for(const id of['zq1','zq2','zq3']){const j=it.findIndex(z=>z.id===id);j>=0&&it.splice(j,1)}window.__T.save();window.__T.R('home')})}
 
- where='v76 smart inbox';{await T(()=>{const W=window.__T,G=W.g(),it=W.Ke().items;if(!G.st51t)G.st51t=Date.now()-1000;const d=n=>{const x=new Date();x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)},de=k=>k.split('-').reverse().join('.');
+ where='v76 smart inbox';{await T(()=>{const W=window.__T,G=W.g(),it=W.Ke().items;if(!G.st51t)G.st51t=Date.now()-1000;const d=n=>{const x=new Date();x.setDate(x.getDate()+n);return ((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(x))},de=k=>k.split('-').reverse().join('.');
    it.push({id:'eic1',type:'ins',co:'Stadtwerke EI',polno:'70 112 845',cat:'ins_other',start:'2020-01-01',noticeM:1,per:'m',prices:[{from:'2020-01-01',amt:9200,per:'m'}],files:[],pages:[],ts:1});
    it.push({id:'eid1',title:'Rechnung Strom EI',snip:'Kundennummer: 70 112 845 Gesamtbetrag 92,00 € Fällig am '+de(d(10)),files:[],pages:[],ts:Date.now()+500});
    it.push({id:'eid2',title:'Brief Preis EI',snip:'Sehr geehrte Damen und Herren, Preisanpassung. Kundennummer 70112845. Ab dem 01.03.2027 beträgt Ihr neuer Monatspreis 99,00 €.',files:[],pages:[],ts:Date.now()+600});W.save()});
@@ -1122,7 +1122,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   check('«Alles zum Auto» gathers the vehicle document',await T(()=>window.__T.m().route==='akw'&&/Fahrzeugschein AK/.test(document.querySelector('.screen').textContent)));
   await T(()=>{const W=window.__T,it=W.Ke().items;for(const id of['akc1','akd1','akd2','akd3']){const j=it.findIndex(z=>z.id===id);j>=0&&it.splice(j,1)}W.save();W.R('home')})}
 
- where='v78 overview';{await T(()=>{const W=window.__T,it=W.Ke().items,d=n=>{const x=new Date();x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)},de=k=>k.split('-').reverse().join('.');
+ where='v78 overview';{await T(()=>{const W=window.__T,it=W.Ke().items,d=n=>{const x=new Date();x.setDate(x.getDate()+n);return ((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(x))},de=k=>k.split('-').reverse().join('.');
    it.push({id:'ubd1',title:'Rechnung UB',snip:'Rechnung Gesamtbetrag 40,00 € Fällig am '+de(d(3)),files:[],pages:[],ts:Date.now()});W.save();W.R('home')});await p.waitForTimeout(500);
   const w1=await T(()=>{const c=document.querySelector('.ubwk');return c&&c.innerText});
   check('Start: «Ihre Woche» with deadlines, payments (with the sum) and the inbox',!!w1&&/40,00/.test(w1),String(w1));
@@ -1141,7 +1141,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   check('…the Familie preset does not take tax papers',await T(()=>!document.querySelector('[data-abg=lst]')?.checked));
   await T(()=>window.__T.R('sich'));await p.waitForTimeout(300);
   check('Sicherheit & Daten: vault, reminders, backup, family, plans',await T(()=>{const t=document.querySelector('.screen').innerText;return /Tresor|Сейф|Vault/.test(t)&&document.querySelectorAll('[data-act=abrd]').length===5&&!!document.querySelector('[data-act=pvbk]')&&!!document.querySelector('[data-act=abfam]')}));
-  await T(()=>{const W=window.__T,G=W.g(),d=n=>{const x=new Date();x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};G.tasks=G.tasks||[];G.tasks.push({id:'abt1',t:'Frist AB 25',due:d(25),done:false});W.save();document.querySelector('[data-act=abrd][data-k="30"]').click()});await p.waitForTimeout(300);
+  await T(()=>{const W=window.__T,G=W.g(),d=n=>{const x=new Date();x.setDate(x.getDate()+n);return ((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(x))};G.tasks=G.tasks||[];G.tasks.push({id:'abt1',t:'Frist AB 25',due:d(25),done:false});W.save();document.querySelector('[data-act=abrd][data-k="30"]').click()});await p.waitForTimeout(300);
   await T(()=>window.__T.R('home'));await p.waitForTimeout(400);
   check('«30 Tage vorher»: a deadline in 25 days shows in «Wichtig für Sie»',await T(()=>(window.__T.m().sgL||[]).some(t=>t.t==='Frist AB 25')));
   await T(()=>{const W=window.__T,G=W.g();G.remDays=14;W.v()});await p.waitForTimeout(300);
@@ -1225,7 +1225,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   check('letters use the postal address',(await T(()=>window.__T.tlx.me().addr))==='Postfach 9, 22222 B');
   await T(()=>window.__T.R('tlxp'));await p.waitForTimeout(400);await T(()=>{document.querySelector('[data-tlxa=post]').value='';document.querySelector('[data-act=tlxpsave]').click()});await p.waitForTimeout(200);
   check('…without it the home address',(await T(()=>window.__T.tlx.me().addr))==='Wohnweg 1, 11111 A');
-  const nz=await T(()=>{const G=window.__T.g();G.kauf=[{id:'kz',n:'Gerät NZ',d:new Date(Date.now()-715*864e5).toISOString().slice(0,10),docs:[],rep:[]}];window.__T.save();return window.__T.nz.items()});
+  const nz=await T(()=>{const G=window.__T.g();G.kauf=[{id:'kz',n:'Gerät NZ',d:((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(new Date(Date.now()-715*864e5))),docs:[],rep:[]}];window.__T.save();return window.__T.nz.items()});
   check('a purchase deadline is in the bell as Käufe',nz.some(x=>/Gerät NZ=kauf$/.test(x)),nz.filter(x=>/NZ/.test(x)).join());
   const c0=await T(()=>window.__T.nz.count());await T(()=>{window.__T.g().nz.off={kauf:1};window.__T.save()});
   check('a switched-off area leaves the bell',!(await T(()=>window.__T.nz.items())).some(x=>/Gerät NZ/.test(x)));
@@ -1266,7 +1266,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   check('…and becomes a PDF',(await T(()=>window.__T.ub.pdf()))>1000);
   await T(()=>{const G=window.__T.g(),K=window.__T.Ke();G.rules=[];delete G.kauf;G.vg=(G.vg||[]).filter(x=>!(x.docs||[]).includes('hd1'));for(let j=K.items.length-1;j>=0;j--)if(K.items[j].id==='hd1')K.items.splice(j,1);window.__T.save();window.__T.R('home')})}
 
- where='v90 sprache';{await T(()=>{const G=window.__T.g();const d={id:'lxd',title:'Personalausweis',pages:[],files:[],ts:Date.now()};window.__T.Ke().items.push(d);d.end=new Date(Date.now()+400*864e5).toISOString().slice(0,10);
+ where='v90 sprache';{await T(()=>{const G=window.__T.g();const d={id:'lxd',title:'Personalausweis',pages:[],files:[],ts:Date.now()};window.__T.Ke().items.push(d);d.end=((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(new Date(Date.now()+400*864e5)));
    G.events=(G.events||[]).filter(e=>e.id!=='dcv_'+d.id);G.events.push({id:'dcv_'+d.id,title:(d.title||'—')+' · Срок действия',date:d.end,type:'event',yearly:!1,dcdoc:d.id});
    G.eiLog=G.eiLog||[];G.eiLog.unshift({id:'lx1',ts:Date.now(),k:'arch',t:'Убрано в архив: X',u:{},tk:['eit','l_arch',{t:'X'}]});
    G.tasks=G.tasks||[];G.tasks.push({id:'lxt',t:'Ответить: Y',tk:['tlxt','taskT',{t:'Y'}],tkT:'Ответить: Y',done:!1},{id:'lxu',t:'Meine eigene Aufgabe',tk:['tlxt','taskT',{t:'Z'}],tkT:'Ответить: Z',done:!1});
@@ -1457,8 +1457,8 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  if(s1){await T(()=>document.querySelector('.spcard .spx').click());await p.waitForTimeout(400);
  check('…× hides it',await T(()=>!document.querySelector('.screen .spcard')&&window.__T.g().spOff===1))}
  await T(()=>{const G=window.__T.g();if(G.spWas)G.spOff=G.spWas;else delete G.spOff;delete G.spWas})}
- where='butler rät';{const r=await T(()=>{const K=window.__Ke(),G=window.__T.g();const e=new Date(Date.now()+40*864e5).toISOString().slice(0,10);K.items.push({id:'brt1',title:'Reisepass Test',end:e,ts:Date.now(),files:[],pages:[]});
-  const H=window.__brh(),hit=H.find(x=>x.k==='exp:brt1');G.brHide=G.brHide||{};G.brHide['exp:brt1']=new Date(Date.now()+30*864e5).toISOString().slice(0,10);const H2=window.__brh();
+ where='butler rät';{const r=await T(()=>{const K=window.__Ke(),G=window.__T.g();const e=((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(new Date(Date.now()+40*864e5)));K.items.push({id:'brt1',title:'Reisepass Test',end:e,ts:Date.now(),files:[],pages:[]});
+  const H=window.__brh(),hit=H.find(x=>x.k==='exp:brt1');G.brHide=G.brHide||{};G.brHide['exp:brt1']=((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(new Date(Date.now()+30*864e5)));const H2=window.__brh();
   K.items=K.items.filter(d=>d.id!=='brt1');delete G.brHide['exp:brt1'];return{hit:!!hit&&/Reisepass Test/.test(hit.t)&&/dzopen/.test(hit.a),hidden:!H2.some(x=>x.k==='exp:brt1'),max:H.length<=3}});
  check('Butler rät: a paper that runs out within 90 days is named with one button',r.hit,JSON.stringify(r));
  check('…«Später» hides it for 30 days; never more than three hints',r.hidden&&r.max)}

@@ -57,7 +57,7 @@ const zqHit=(text,T)=>{const t=zqLow(text);return T.find(k=>t.includes(k))||null
 /* ---------- time words ---------- */
 const ZQ_MO=[['januar','january','январ','ocak','січ'],['februar','february','феврал','şubat','лют'],['maerz','march','март','mart','берез'],['april','april','апрел','nisan','квіт'],['mai','may','мая','май','mayıs','трав'],['juni','june','июн','haziran','черв'],
  ['juli','july','июл','temmuz','лип'],['august','august','август','ağustos','серп'],['september','september','сентябр','eylül','верес'],['oktober','october','октябр','ekim','жовт'],['november','november','ноябр','kasım','листоп'],['dezember','december','декабр','aralık','груд']];
-const zqIso=d=>{const a=new Date(d);a.setHours(12,0,0,0);return a.toISOString().slice(0,10)};
+const zqIso=d=>{if(typeof d==='string'&&/^\d{4}-\d\d-\d\d$/.test(d))return d;const a=new Date(d);a.setHours(12,0,0,0);return bdYmd(a)};
 const zqMonKey=(y,mo)=>`${y}-${String(mo+1).padStart(2,'0')}`;
 function zqPeriod(q,def){const s=' '+zqLow(q)+' ',now=new Date(),y=now.getFullYear(),mo=now.getMonth();const M=(a,b,lab)=>({from:a,to:b,lab});
  let r;
@@ -109,7 +109,7 @@ function zqCar(q){const P=zqPeriod(q,'ytd'),Mo=zqMonths(P.from,P.to),rows=[];let
  if(emp.length&&emp.length<Mo.length+1)W.push(zqt('incMon',{m:emp.join(', ')}));
  return{t:zqt('aCar',{p:P.lab}),big:zqEur(tot),sub:Mo.length?zqt('perMo',{a:zqEur(tot/Mo.length)}):'',rows,warn:W.join(' '),how:zqt('how',{t:zqt('howCar')})}}
 function zqDocs(){try{return(Ke().items||[]).filter(d=>!d.type)}catch{return[]}}
-const zqDocDate=d=>d.date||(d.ts?new Date(d.ts).toISOString().slice(0,10):'');
+const zqDocDate=d=>d.date||(d.ts?bdYmd(new Date(d.ts)):'');
 function zqLast(rest){const{T}=zqTerms(rest);if(!T.length)return null;const D=zqDocs().filter(d=>zqHit([d.title,d.party,d.kind,d.snip].join(' '),T)).sort((a,b)=>zqDocDate(b).localeCompare(zqDocDate(a)));if(!D.length)return null;const d=D[0];
  return{t:zqt('aLast'),big:d.title||'—',sub:[d.party,zqDocDate(d)?vaDate(zqDocDate(d)):''].filter(Boolean).join(' · '),rows:D.slice(1,4).map(x=>({ic:'📄',t:x.title||'—',s:zqDocDate(x)?vaDate(zqDocDate(x)):'',a:'',act:`data-act="dzopen" data-id="${x.id}"`})),open:`data-act="dzopen" data-id="${d.id}"`,zqall:1}}
 function zqNext(){let L2=[];try{L2=stDlAll().filter(t=>vaDays(t.k)>=0)}catch{}if(!L2.length)return null;const t=L2[0],n=vaDays(t.k);

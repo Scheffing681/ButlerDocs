@@ -29,7 +29,7 @@ const akS={
  emptyA:['Пока ничего не найдено. Добавьте документ (Fahrzeugschein, страховку, TÜV) — Батлер соберёт остальное.','Noch nichts gefunden. Fügen Sie ein Dokument hinzu (Fahrzeugschein, Versicherung, TÜV) – Butler sammelt den Rest.','Nothing found yet. Add a document (registration, insurance, TÜV) – Butler gathers the rest.']};
 const akt=(k,o)=>{let s=cv5n(akS[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
 const akDocs=()=>{try{return(Ke().items||[]).filter(d=>d&&!d.type&&!d.del)}catch{return[]}};
-const akDate=d=>{const o=(()=>{try{return eiRead(d)}catch{return{}}})();return d.date||o.due||(d.ts?new Date(d.ts).toISOString().slice(0,10):'')};
+const akDate=d=>{const o=(()=>{try{return eiRead(d)}catch{return{}}})();return d.date||o.due||(d.ts?bdYmd(new Date(d.ts)):'')};
 const akLinked=id=>akDocs().filter(d=>d.ctr===id);
 let akSel=null,akKind=null;
 /* ---------- the Akte of a contract ---------- */

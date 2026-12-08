@@ -68,8 +68,8 @@ const VA_IC=[[/strom|energie|stadtwerke|eon|e\.on|vattenfall|enbw|yello/i,'⚡']
  [/internet|dsl|glasfaser|gigacube|vodafone|telekom|o2|1&1|congstar|handy|mobil|telefon/i,'📶'],[/netflix|disney|dazn|sky|kino|prime video|joyn|paramount/i,'🎬'],[/spotify|music|deezer|tidal|audible/i,'🎵'],
  [/fitness|gym|mcfit|sport/i,'🏋️'],[/zeitung|magazin|news/i,'📰'],[/miete|wohnung|vermiet/i,'🏠'],[/haftpflicht|versicherung|hausrat|kranken|leben|unfall|rechtsschutz|allianz|huk|ergo|axa|devk/i,'🛡'],[/kredit|darlehen|leasing/i,'🏦']];
 const vaIcon=e=>{const t=[e.co,e.title,e.cat].filter(Boolean).join(' ');const f=VA_IC.find(([r])=>r.test(t));return f?f[1]:'📄'};
-const vaIso=d=>{const a=new Date();a.setHours(12,0,0,0);a.setDate(a.getDate()+(d||0));return a.toISOString().slice(0,10)};
-const vaAdd=(k,d)=>{const a=new Date(k+'T12:00:00');a.setDate(a.getDate()+d);return a.toISOString().slice(0,10)};
+const vaIso=d=>{const a=new Date();a.setHours(12,0,0,0);a.setDate(a.getDate()+(d||0));return bdYmd(a)};
+const vaAdd=(k,d)=>{const a=new Date(k+'T12:00:00');a.setDate(a.getDate()+d);return bdYmd(a)};
 const vaDays=k=>{try{const a=new Date();a.setHours(0,0,0,0);return Math.round((new Date(k+'T00:00:00')-a)/864e5)}catch{return 999}};
 const vaDate=k=>{try{return typeof vA==='function'?vA(k):new Date(k+'T00:00:00').toLocaleDateString(he())}catch{return k}};
 const vaEur=c=>fzEur(c);
@@ -115,7 +115,7 @@ Hooks.act('vaf',d=>{m.vaF=d.k;v()});
 
 /* ---------- Ausgaben ---------- */
 const vaAD=()=>{const o=g.aus=g.aus&&typeof g.aus==='object'?g.aus:{};if(!Array.isArray(o.e))o.e=[];return o};
-const vaMonKey=off=>{const a=new Date();a.setDate(1);a.setMonth(a.getMonth()+(off||0));return a.toISOString().slice(0,7)};
+const vaMonKey=off=>{const a=new Date();a.setDate(1);a.setMonth(a.getMonth()+(off||0));return bdYmd(a).slice(0,7)};
 const vaMonName=k=>{try{return new Date(k+'-15T12:00:00').toLocaleDateString(he(),{month:'long'})}catch{return k}};
 const vaFixOf=k=>{let s=0;vaContracts().forEach(e=>{try{const day=k+'-15';if(e.start&&e.start>day)return;if(e.end&&e.end<k+'-01')return;s+=or(e,day)}catch{}});return s};
 const vaEntries=k=>vaAD().e.filter(x=>String(x.d||'').startsWith(k));

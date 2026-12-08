@@ -92,20 +92,20 @@ Hooks.act('fzgtab',d=>{fzgTab=d.k;v()});
 Hooks.act('fzgcs',d=>{fzgSec=d.k;fzgSecKeep=1;v()});
 Hooks.act('fzgsec',d=>{const A=fzgAct();const go=a=>{fzgSec=d.k;fzgSecKeep=1;fzgCar=a.id;vnxSelA=a.id;R('vnxd')};if(!A.length){vnxRunAct('vnxnew');return}if(A.length===1)return go(A[0]);
  H(fzgt('pick'),`<div class="dhcard odl">${A.map(a=>`<button type="button" class="odr zlr" data-fz="${i(a.id)}">${iknF('car','#4A84D6','s')}<span><b>${i(a.name)}</b></span>${dhi('chev','sm')}</button>`).join('')}</div>`,el=>{el.classList.add('bsvsh');el.addEventListener('click',e=>{const b=e.target.closest('[data-fz]');if(!b)return;el.remove();go(A.find(z=>z.id===b.dataset.fz))})})});
-Hooks.act('fzglog',d=>{const a=vnxGet(d.id);if(!a)return;const t=d.k,today=new Date().toISOString().slice(0,10);
+Hooks.act('fzglog',d=>{const a=vnxGet(d.id);if(!a)return;const t=d.k,today=bdYmd(new Date());
  H(fzgt('s_'+t),`<div class="bsvys"><label class="bsvl">${i(fzgt('date'))}</label><input class="field" type="date" data-fl="d" value="${today}">
  <label class="bsvl">${i(fzgt('km'))}</label><input class="field" inputmode="numeric" data-fl="km" value="${i((a.x||{}).km||'')}">
  ${t!=='km'?`<label class="bsvl">${i(fzgt('eur'))}</label><input class="field" inputmode="decimal" data-fl="eur"><label class="bsvl">${i(fzgt('note'))}</label><input class="field" data-fl="note">`:''}
  ${['tuv','serv','reif'].includes(t)?`<label class="bsvl">${i(fzgt('next'))}</label><input class="field" type="date" data-fl="next">`:''}
  <button type="button" class="dcadd gold" data-fls>${i(fzgt('save'))}</button></div>`,
- el=>{el.classList.add('bsvsh');const nx=el.querySelector('[data-fl=next]'),dd=el.querySelector('[data-fl=d]');const sug=()=>{if(!nx||nx.dataset.ed)return;const b=new Date(dd.value||today);if(t==='tuv')b.setMonth(b.getMonth()+24);else if(t==='serv')b.setFullYear(b.getFullYear()+1);else b.setMonth(b.getMonth()+6);nx.value=b.toISOString().slice(0,10)};sug();
+ el=>{el.classList.add('bsvsh');const nx=el.querySelector('[data-fl=next]'),dd=el.querySelector('[data-fl=d]');const sug=()=>{if(!nx||nx.dataset.ed)return;const b=new Date((dd.value||today)+'T12:00:00');if(t==='tuv')b.setMonth(b.getMonth()+24);else if(t==='serv')b.setFullYear(b.getFullYear()+1);else b.setMonth(b.getMonth()+6);nx.value=bdYmd(b)};sug();
   dd.addEventListener('change',sug);nx&&nx.addEventListener('input',()=>nx.dataset.ed=1);
   el.querySelector('[data-fls]').onclick=()=>{const g2=k=>{const e=el.querySelector(`[data-fl=${k}]`);return e?e.value.trim():''};const l={id:V(),t,d:g2('d')||today,km:g2('km').replace(/\D/g,''),eur:g2('eur')?aa(g2('eur'))||0:0,note:g2('note')};
    a.log=Array.isArray(a.log)?a.log:[];a.log.push(l);a.x=a.x||{};if(l.km&&(+l.km>(+a.x.km||0)))a.x.km=l.km;
    const nk=g2('next');if(nk){a.dl=a.dl||{};a.dl[{tuv:'tuv',serv:'oel',reif:'reif'}[t]]=nk;vnxCal(a)}$();el.remove();fzgSecKeep=1;v();T(t==='tuv'&&nk?fzgt('nextTuv'):fzgt('saved'))}})});
 Hooks.act('fzglogdel',d=>{const a=vnxGet(d.id);if(!a)return;a.log=(a.log||[]).filter(l=>l.id!==d.l);$();fzgSecKeep=1;v()});
 Hooks.act('fzgreif',d=>{const a=vnxGet(d.id);if(!a)return;a.x=a.x||{};a.x.reifen=d.k;$();fzgSecKeep=1;v()});
-Hooks.act('fzgsell',d=>{const a=vnxGet(d.id);if(!a)return;a.sold=a.sold?'':new Date().toISOString().slice(0,10);$();fzgSecKeep=1;v()});
+Hooks.act('fzgsell',d=>{const a=vnxGet(d.id);if(!a)return;a.sold=a.sold?'':bdYmd(new Date());$();fzgSecKeep=1;v()});
 Hooks.act('fzgpdf',async d=>{const a=vnxGet(d.id);if(!a)return;const x=a.x||{};const B=[{h:fzgt('s_dat'),l:(VNX_F.fz||[]).map(vnxSp).filter(f=>x[f.k]).map(f=>({t:vnxt(f.l)+': '+(f.t==='date'?fzgD(x[f.k]):x[f.k])}))}];
  const dl=(VNX_DL.fz||[]).map(vnxSp).filter(f=>(a.dl||{})[f.k]);if(dl.length)B.push({h:vnxt('sDates'),l:dl.map(f=>({t:vnxt(f.l)+': '+fzgD(a.dl[f.k])}))});
  ['tuv','serv','rep','reif','km'].forEach(t=>{const L=fzgLog(a,t);if(L.length)B.push({h:fzgt('s_'+t),l:L.map(l=>({t:'• '+[fzgD(l.d),l.note,l.km?l.km+' km':'',+l.eur?fzgEur(l.eur):''].filter(Boolean).join(' · '),s:20,hh:28}))})});

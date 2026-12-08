@@ -1,4 +1,5 @@
 # Load order of src/modules — top to bottom. Moving a line changes the app: check with node tests/overlap.js first.
+docs/datum.js
 hooks/registry.js
 i18n/tr.js
 i18n/pl.js

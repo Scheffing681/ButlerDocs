@@ -54,7 +54,7 @@ const awCur=()=>{const mk=awMk();return krD().jobs.filter(j=>!j.to||j.to>=mk).so
 const awMin=t=>{const m2=/^(\d\d?):(\d\d)$/.exec(t||'');return m2?+m2[1]*60+ +m2[2]:null};
 const awDur=e=>{const a=awMin(e.von),b=awMin(e.bis);if(a==null||b==null)return 0;let m2=b-a;if(m2<=0)m2+=1440;return Math.max(0,m2-(+e.pa||0))/60};
 const awH=n=>(Math.round(n*10)/10).toLocaleString(he(),{maximumFractionDigits:1});
-const awAdd=(iso,n)=>{const d=new Date(iso+'T12:00:00');d.setDate(d.getDate()+n);return d.toISOString().slice(0,10)};
+const awAdd=(iso,n)=>{const d=new Date(iso+'T12:00:00');d.setDate(d.getDate()+n);return bdYmd(d)};
 const awMon=iso=>{const d=new Date(iso+'T12:00:00'),k=(d.getDay()+6)%7;return awAdd(iso,-k)};
 const awKW=iso=>{const d=new Date(iso+'T12:00:00');d.setDate(d.getDate()+3-(d.getDay()+6)%7);const w1=new Date(d.getFullYear(),0,4,12);return 1+Math.round(((d-w1)/864e5-3+(w1.getDay()+6)%7)/7)};
 const awWd=iso=>new Date(iso+'T12:00:00').toLocaleDateString(he(),{weekday:'short'});

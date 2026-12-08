@@ -68,7 +68,7 @@ function eiDone(){let A=[];try{A=Ke().items}catch{}const lim=Date.now()-30*864e5
 function eiArch(){let A=[];try{A=Ke().items}catch{}return A.filter(d=>d&&!d.type&&!d.insId&&d.arch).sort((a,b)=>(b.okTs||0)-(a.okTs||0))}
 function eiRow(d,st){const o=eiRead(d),mt=eiMatch(d,o);let pill='',why='';
  if(st){const s=st.s;pill=o.newP&&mt?`<em class="eis pr">${i(eit('s_pr'))}</em>`:`<em class="eis ${s}">${i(eit('s_'+s))}</em>`;why=s==='dup'?(st.num?eit('dupNum',{t:st.tw.title||'—'}):egt('w_dup',{t:st.tw.title||'—'})):s==='chk'?egt('w_chk'):''}
- const meta=[(()=>{try{return stDate(new Date(d.ts||Date.now()).toISOString().slice(0,10))}catch{return''}})(),o.amt?vaEur(o.amt):'',o.due?eit('due',{d:vaDate(o.due)}):''].filter(Boolean).join(' · ');
+ const meta=[(()=>{try{return stDate(bdYmd(new Date(d.ts||Date.now())))}catch{return''}})(),o.amt?vaEur(o.amt):'',o.due?eit('due',{d:vaDate(o.due)}):''].filter(Boolean).join(' · ');
  return`<div class="eir"><button type="button" class="eim" data-act="eiopen" data-id="${d.id}"><span class="eiic">${o.kind==='let'?'✉️':o.kind==='inv'?'🧾':'📄'}</span><span class="eitx"><b>${i(d.title||'—')}</b><small>${i(why||meta)}</small></span>${pill}</button>
   ${mt&&st?`<button type="button" class="eifit" data-act="eiopen" data-id="${d.id}">${i(eit('fits',{t:eit('ctr',{n:mt.c.co||mt.c.title||'—'})}))}${o.newP?' · '+i(vaEur(o.newP)):''}</button>`:''}</div>`}
 egScreen=function(){const L2=egList(),tab=m.egTab||'neu',N=L2.filter(x=>x.s==='ok'),C=L2.filter(x=>x.s!=='ok'),D=eiDone(),A=eiArch();
@@ -126,7 +126,7 @@ function eiJournal(){const L2=eiLogD(),day=ts=>{const a=new Date(ts);a.setHours(
  const grp=['today','yest','earlier'].map(k=>[k,L2.filter(x=>day(x.ts)===k)]).filter(x=>x[1].length);
  const tm=ts=>new Date(ts).toLocaleTimeString(he(),{hour:'2-digit',minute:'2-digit'});
  return`<div class="screen dhome egw eiw"><div class="sub-hdr"><button class="iconbtn" data-act="back" aria-label="back">${_('back')}</button><div class="ttl"><h2>${i(eit('log'))}</h2></div><span></span></div>
- ${grp.length?grp.map(([k,A])=>`<h3 class="vash">${i(eit(k))}</h3><div class="vacard">${A.map(x=>`<div class="varow"><span class="vaic">${EI_IC[x.k]||'•'}</span><span class="vatx"><b>${i(x.t)}</b><small>${i(k==='earlier'?vaDate(new Date(x.ts).toISOString().slice(0,10)):tm(x.ts))}${x.k==='ok'||x.k==='link'?' · '+i(eit('byYou')):''}</small></span>${x.done?`<span class="vaam vamut">${i(eit('undone'))}</span>`:`<button type="button" class="eiundo" data-act="eiundo" data-id="${x.id}">${i(eit('undo'))}</button>`}</div>`).join('')}</div>`).join(''):`<div class="vacard"><p class="dhnone">${i(eit('none'))}</p></div>`}
+ ${grp.length?grp.map(([k,A])=>`<h3 class="vash">${i(eit(k))}</h3><div class="vacard">${A.map(x=>`<div class="varow"><span class="vaic">${EI_IC[x.k]||'•'}</span><span class="vatx"><b>${i(x.t)}</b><small>${i(k==='earlier'?vaDate(bdYmd(new Date(x.ts))):tm(x.ts))}${x.k==='ok'||x.k==='link'?' · '+i(eit('byYou')):''}</small></span>${x.done?`<span class="vaam vamut">${i(eit('undone'))}</span>`:`<button type="button" class="eiundo" data-act="eiundo" data-id="${x.id}">${i(eit('undo'))}</button>`}</div>`).join('')}</div>`).join(''):`<div class="vacard"><p class="dhnone">${i(eit('none'))}</p></div>`}
  <p class="vanote">${i(eit('keep90'))}</p></div>`}
 Hooks.act('eilog',()=>R('eij'));
 Hooks.act('eiundo',dd=>{const x=eiLogD().find(z=>z.id===dd.id);if(!x||x.done)return;const u=x.u||{},doc=u.doc&&Ke().items.find(z=>z.id===u.doc);

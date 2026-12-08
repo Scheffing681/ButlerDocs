@@ -2547,3 +2547,7 @@
 2546	Tirez la bille vers le haut pour vous connecter
 2547	Changer la couleur
 2548	Couleur de l’accueil
+2549	Important
+2550	Tout est calme. Butler vous prévient quand il y a quelque chose à faire.
+2551	Ajoutés récemment
+2552	Pas encore de documents – touchez «Appareil photo» ou «Fichier».

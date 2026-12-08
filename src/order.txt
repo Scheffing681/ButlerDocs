@@ -139,3 +139,4 @@ docs/raum.js
 docs/glas-start.js
 docs/glas-kompakt.js
 docs/eingang-regler.js
+docs/start-kreise.js

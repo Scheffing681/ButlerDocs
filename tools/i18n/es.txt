@@ -2547,3 +2547,7 @@
 2546	Deslice la bola hacia arriba para entrar
 2547	Cambiar color
 2548	Color de la entrada
+2549	Importante
+2550	Todo tranquilo. Butler avisa cuando haya algo que hacer.
+2551	Añadidos recientemente
+2552	Aún no hay documentos: toque «Cámara» o «Archivo».

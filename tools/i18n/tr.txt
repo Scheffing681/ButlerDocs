@@ -2547,3 +2547,7 @@
 2546	Giriş için topu yukarı çekin
 2547	Rengi değiştir
 2548	Giriş rengi
+2549	Önemli
+2550	Her şey sakin. Yapılacak bir şey olunca Butler haber verir.
+2551	Son eklenenler
+2552	Henüz belge yok – «Kamera» veya «Dosya»ya dokunun.

@@ -3384,7 +3384,8 @@
   "ru": "Экстренно",
   "de": "Notfall",
   "files": [
-   "behoerden.js"
+   "behoerden.js",
+   "start-kreise.js"
   ]
  },
  "Police": {
@@ -5989,7 +5990,8 @@
   "de": "Butler rät",
   "files": [
    "butler-rat.js",
-   "eingang-smart.js"
+   "eingang-smart.js",
+   "start-kreise.js"
   ]
  },
  "Later": {
@@ -15255,6 +15257,34 @@
   "de": "Kalenderdatei geöffnet – im Kalender auf «Hinzufügen» tippen.",
   "files": [
    "start-glas.js"
+  ]
+ },
+ "Important": {
+  "ru": "Важно",
+  "de": "Wichtig",
+  "files": [
+   "start-kreise.js"
+  ]
+ },
+ "All calm. Butler speaks up when something needs doing.": {
+  "ru": "Всё спокойно. Butler напомнит, когда что-то понадобится.",
+  "de": "Alles ruhig. Butler meldet sich, wenn etwas zu tun ist.",
+  "files": [
+   "start-kreise.js"
+  ]
+ },
+ "Recently added": {
+  "ru": "Недавние документы",
+  "de": "Zuletzt hinzugefügt",
+  "files": [
+   "start-kreise.js"
+  ]
+ },
+ "No documents yet – tap «Camera» or «File».": {
+  "ru": "Пока нет документов – нажмите «Камера» или «Файл».",
+  "de": "Noch keine Dokumente – tippen Sie auf «Kamera» oder «Datei».",
+  "files": [
+   "start-kreise.js"
   ]
  },
  "Next steps": {

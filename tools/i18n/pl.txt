@@ -2547,3 +2547,7 @@
 2546	Przeciągnij kulkę w górę, aby się zalogować
 2547	Zmień kolor
 2548	Kolor ekranu startowego
+2549	Ważne
+2550	Wszystko spokojnie. Butler da znać, gdy coś będzie do zrobienia.
+2551	Ostatnio dodane
+2552	Brak dokumentów – dotknij «Aparat» lub «Plik».

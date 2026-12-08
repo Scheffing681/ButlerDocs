@@ -2532,3 +2532,9 @@
 2531	Sor
 2532	Kaydır: süreyi ekle
 2533	Süre eklendi ✓
+2534	%n kontrol et
+2535	Gelen kutusu · yeni belgeler
+2536	Verileriniz sizde kalır
+2537	Butler belgelerinizi yalnızca bu telefonda saklar. Siz bir şey yapmadan hiçbir şey gönderilmez. Tam metin «Daha fazla → Güvenlik» altında.
+2538	Tamamını oku
+2539	Kamera

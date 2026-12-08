@@ -2532,3 +2532,9 @@
 2531	Preguntar
 2532	Deslizar: añadir plazo
 2533	Plazo añadido ✓
+2534	Revisar %n
+2535	Bandeja · documentos nuevos
+2536	Sus datos se quedan con usted
+2537	Butler guarda sus documentos solo en este teléfono. No se envía nada sin su acción. El texto completo está en «Más → Seguridad».
+2538	Leer completo
+2539	Cámara

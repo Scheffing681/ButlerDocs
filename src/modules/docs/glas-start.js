@@ -12,6 +12,10 @@ const GS_ROOMS = ['beh', 'pers', 'steu', 'vers', 'ges', 'immo', 'fin', 'arb'];
 const GS_SHORT = { beh: ['Ведомства', 'Behörden', 'Offices'], pers: ['Личное', 'Persönlich', 'Personal'], steu: ['Налоги', 'Steuern', 'Taxes'], vers: ['Страховки', 'Versicherung', 'Insurance'],
   ges: ['Здоровье', 'Gesundheit', 'Health'], immo: ['Жильё', 'Wohnen', 'Home'], fin: ['Финансы', 'Finanzen', 'Finance'], arb: ['Работа', 'Arbeit', 'Work'] };
 const GS_DOK = ['%n док.', '%n Dok.', '%n docs'];
+function gsRooms() {
+  return GS_ROOMS.map(r => { const z = zlA(r); let n = 0; try { n = zlDocs().filter(d => zlIn(d, r)).length; } catch { }
+    return `<button type="button" class="gsroom" data-act="zlopen" data-k="${r}">${iknF(z[1], z[2])}<b>${i(cv5n(GS_SHORT[r]))}</b><small>${i(cv5n(GS_DOK).replace('%n', n))}</small></button>`; }).join('');
+}
 Hooks.on('screen', h => {
   try {
     if (typeof h !== 'string') return h;
@@ -25,7 +29,8 @@ Hooks.on('screen', h => {
       // «Ihre Bereiche»: the four focus tiles stay first, then the rooms, all in one sideways row
       let a = h.indexOf('<div class="star sgar">');
       if (a > 0 && typeof zlA === 'function') {
-        const rooms = GS_ROOMS.map(r => { const z = zlA(r); let n = 0; try { n = zlDocs().filter(d => zlIn(d, r)).length; } catch { }
+        const rooms = gsRooms();
+        const _unused = GS_ROOMS.map(r => { const z = zlA(r); let n = 0; try { n = zlDocs().filter(d => zlIn(d, r)).length; } catch { }
           return `<button type="button" class="gsroom" data-act="zlopen" data-k="${r}">${iknF(z[1], z[2])}<b>${i(cv5n(GS_SHORT[r]))}</b><small>${i(cv5n(GS_DOK).replace('%n', n))}</small></button>`; }).join('');
         const hb = h.lastIndexOf('<div class="sgh snh">', a);
         if (hb > 0 && a - hb < 600) { const he2 = h.indexOf('</div>', hb) + 6; if (he2 <= a) { h = h.slice(0, hb) + h.slice(he2); a -= (he2 - hb); } }

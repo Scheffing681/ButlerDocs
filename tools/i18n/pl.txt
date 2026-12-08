@@ -2532,3 +2532,9 @@
 2531	Zapytaj
 2532	Przesuń: dodaj termin
 2533	Termin dodany ✓
+2534	Sprawdź %n
+2535	Skrzynka · nowe dokumenty
+2536	Twoje dane zostają u Ciebie
+2537	Butler przechowuje dokumenty tylko na tym telefonie. Nic nie zostanie wysłane bez Twojego działania. Pełny tekst w «Więcej → Bezpieczeństwo».
+2538	Czytaj całość
+2539	Aparat

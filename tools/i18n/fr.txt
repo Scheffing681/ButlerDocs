@@ -2532,3 +2532,9 @@
 2531	Demander
 2532	Glisser : ajouter le délai
 2533	Délai ajouté ✓
+2534	Vérifier %n
+2535	Boîte de réception · nouveaux documents
+2536	Vos données restent chez vous
+2537	Butler conserve vos documents uniquement sur ce téléphone. Rien n’est envoyé sans votre action. Le texte complet se trouve sous «Plus → Sécurité».
+2538	Lire en entier
+2539	Appareil photo

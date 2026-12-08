@@ -551,6 +551,7 @@
   "files": [
    "akte.js",
    "dokumente-butler.js",
+   "glas-kompakt.js",
    "glas-start.js",
    "screens-glas.js",
    "start-2.js"
@@ -654,6 +655,7 @@
    "behoerden.js",
    "butler-knopf.js",
    "finanzen2.js",
+   "glas-kompakt.js",
    "glas-start.js",
    "kauf-gesund.js",
    "kontakte-post.js",
@@ -5962,6 +5964,7 @@
   "de": "Frist",
   "files": [
    "butler-knopf.js",
+   "glas-kompakt.js",
    "glas-start.js",
    "raum.js",
    "scan-ergebnis.js"
@@ -6609,6 +6612,7 @@
   "de": "Verstanden",
   "files": [
    "design.js",
+   "glas-kompakt.js",
    "tidy.js"
   ]
  },
@@ -8433,6 +8437,57 @@
   "de": "− Weniger",
   "files": [
    "formen-glas.js"
+  ]
+ },
+ "Check %n": {
+  "ru": "Проверить %n",
+  "de": "%n prüfen",
+  "files": [
+   "glas-kompakt.js"
+  ]
+ },
+ "Inbox · new documents": {
+  "ru": "Входящие · новые документы",
+  "de": "Eingang · neue Dokumente",
+  "files": [
+   "glas-kompakt.js"
+  ]
+ },
+ "Your data stays with you": {
+  "ru": "Ваши данные остаются у вас",
+  "de": "Ihre Daten bleiben bei Ihnen",
+  "files": [
+   "glas-kompakt.js"
+  ]
+ },
+ "Butler keeps your documents only on this phone. Nothing is sent without your action. The full text is under «More → Security».": {
+  "ru": "Butler хранит документы только на этом телефоне. Ничего не отправляется без вашего действия. Полный текст – в «Ещё → Безопасность».",
+  "de": "Butler speichert Ihre Dokumente nur auf diesem Telefon. Nichts wird ohne Ihr Zutun versendet. Den ganzen Text finden Sie unter «Mehr → Sicherheit».",
+  "files": [
+   "glas-kompakt.js"
+  ]
+ },
+ "Read in full": {
+  "ru": "Читать полностью",
+  "de": "Ganz lesen",
+  "files": [
+   "glas-kompakt.js"
+  ]
+ },
+ "Camera": {
+  "ru": "Камера",
+  "de": "Kamera",
+  "files": [
+   "glas-kompakt.js"
+  ]
+ },
+ "Add a document": {
+  "ru": "Добавить документ",
+  "de": "Dokument hinzufügen",
+  "files": [
+   "glas-kompakt.js",
+   "start.js",
+   "zentrale.js"
   ]
  },
  "Search: document, deadline, office …": {
@@ -15312,14 +15367,6 @@
   "de": "%n überfällig",
   "files": [
    "start.js"
-  ]
- },
- "Add a document": {
-  "ru": "Добавить документ",
-  "de": "Dokument erfassen",
-  "files": [
-   "start.js",
-   "zentrale.js"
   ]
  },
  "Scan with the camera": {

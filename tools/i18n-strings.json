@@ -8413,6 +8413,13 @@
    "formen-glas.js"
   ]
  },
+ "Search: document, deadline, office …": {
+  "ru": "Поиск: документ, срок, ведомство …",
+  "de": "Suchen: Dokument, Frist, Behörde …",
+  "files": [
+   "glas-look.js"
+  ]
+ },
  "＋ Tiles": {
   "ru": "＋ Плитки",
   "de": "＋ Kacheln",

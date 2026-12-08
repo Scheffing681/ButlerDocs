@@ -868,7 +868,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  await T(()=>{window.__bxvNoSR=1;document.querySelector('.bdorb').click()});await p.waitForTimeout(300);
  check('Tap on the orb: Butler listens (full green screen, typing as fallback, «Mehr» for the sheet)',await T(()=>!!document.querySelector('.bxv .bxvorb')&&!document.querySelector('.bxv .bxvin[hidden]')&&!!document.querySelector('.bxv [data-v=more]')));
  await T(()=>document.querySelector('.bxv [data-v=more]').click());await p.waitForTimeout(300);
- check('Tap on the orb opens the Butler sheet (4 actions, suggestions, input)',await T(()=>{const s=document.querySelector('.bdsheet');return!!s&&s.querySelectorAll('[data-bq]').length===4&&s.querySelectorAll('[data-bk]').length===4&&!!s.querySelector('.bdin input')}));
+ check('Tap on the orb opens the Butler sheet (search on top, 4 actions, suggestions, input)',await T(()=>{const s=document.querySelector('.bdsheet');return!!s&&!!s.querySelector('.bdsrch[data-bq="search"]')&&s.querySelectorAll('.bdqs [data-bq]').length===4&&s.querySelectorAll('[data-bk]').length===4&&!!s.querySelector('.bdin input')}));
  await T(()=>{const s=document.querySelector('.bdsheet');s.querySelector('[data-bk=dl]').click()});await p.waitForTimeout(500);
  check('…a suggestion goes to the Butler conversation',await T(()=>window.__T.m().route==='concierge'&&!document.querySelector('.bdsheet')&&!!document.querySelector('.nav.bdnav .bdorb.on')));
  await T(()=>{window.__T.g().bdTheme='dunkel';window.__T.R('dall')});await p.waitForTimeout(300);

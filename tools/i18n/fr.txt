@@ -2516,3 +2516,4 @@
 2515	%n nouveaux – vérifier
 2516	Rien de nouveau
 2517	%o %a avant le %d
+2518	Rechercher : document, délai, administration …

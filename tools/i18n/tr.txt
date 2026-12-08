@@ -2516,3 +2516,4 @@
 2515	%n yeni – kontrol et
 2516	Yeni bir şey yok
 2517	%o %a – son gün %d
+2518	Ara: belge, süre, kurum …

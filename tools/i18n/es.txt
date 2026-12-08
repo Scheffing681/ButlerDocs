@@ -2516,3 +2516,4 @@
 2515	%n nuevos – revisar
 2516	Nada nuevo
 2517	%o %a hasta el %d
+2518	Buscar: documento, plazo, organismo …

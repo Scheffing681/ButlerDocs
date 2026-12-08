@@ -46,11 +46,11 @@ document.addEventListener('contextmenu',e=>{if(e.target.closest&&e.target.closes
 const BD_SUG=['dl','letter','bank','miss'];
 function bdSheet(){const q=k=>{try{return ddt('b_'+k)}catch{return k}};
  const big=(a,ic,k)=>`<button type="button" class="bdq" data-bq="${a}">${ic}<span>${i(bdt(k))}</span></button>`;
- const html=`<div class="bdsh"><div class="bdqs">${big('talk',_('mic'),'o_talk')}${big('scan',dhi('scan'),'o_scan')}${big('dl',dhi('clock'),'o_dl')}${big('letter',_('mail'),'o_letter')}</div>
+ const html=`<div class="bdsh">${typeof GL_SQ==='function'?GL_SQ():''}<div class="bdqs">${big('talk',_('mic'),'o_talk')}${big('scan',dhi('scan'),'o_scan')}${big('dl',dhi('clock'),'o_dl')}${big('letter',_('mail'),'o_letter')}</div>
   <h4>${i(bdt('sug'))}</h4><div class="bdsug">${BD_SUG.map(k=>`<button type="button" data-bk="${k}">${i(q(k))}</button>`).join('')}</div>
   <form class="bdin" autocomplete="off"><input class="field" name="q" enterkeyhint="send" placeholder="${i(bdt('ask'))}"><button type="submit" aria-label="${i(bdt('send'))}">${_('send')||'➤'}</button></form></div>`;
  H(bdt('butler'),html,sh=>{sh.classList.add('bdsheet');const inp=sh.querySelector('.bdin input');
-  sh.querySelectorAll('[data-bq]').forEach(b=>b.onclick=()=>{const a=b.dataset.bq;if(a==='talk'){inp.focus();return}sh.remove();
+  sh.querySelectorAll('[data-bq]').forEach(b=>b.onclick=()=>{const a=b.dataset.bq;if(a==='talk'){inp.focus();return}sh.remove();if(a==='search'){R('search');return}
    if(a==='scan')stPick(null);else if(a==='dl')L.remnew&&L.remnew();else if(a==='letter')L.mlnew?L.mlnew():R('concierge')});
   sh.querySelectorAll('[data-bk]').forEach(b=>b.onclick=()=>{sh.remove();R('concierge');setTimeout(()=>{try{const x=document.createElement('button');x.dataset.act='btask';x.dataset.k=b.dataset.bk;x.hidden=!0;(document.querySelector('.screen')||document.body).appendChild(x);x.click();x.remove()}catch(e){Hooks.err('bdsug',e)}},60)});
   sh.querySelector('.bdin').onsubmit=ev=>{ev.preventDefault();const t=(inp.value||'').trim();if(!t)return;sh.remove();R('concierge');setTimeout(()=>{try{gu(t)}catch(e){Hooks.err('bdask',e)}},60)}})}

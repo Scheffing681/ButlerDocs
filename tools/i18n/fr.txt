@@ -2538,3 +2538,12 @@
 2537	Butler conserve vos documents uniquement sur ce téléphone. Rien n’est envoyé sans votre action. Le texte complet se trouve sous «Plus → Sécurité».
 2538	Lire en entier
 2539	Appareil photo
+2540	Bonjour.
+2541	Bon après-midi.
+2542	Bonsoir.
+2543	Vos documents. Sûrs, calmes et au même endroit.
+2544	Tirez la bille vers le haut
+2545	et Butler s’ouvre.
+2546	Tirez la bille vers le haut pour vous connecter
+2547	Changer la couleur
+2548	Couleur de l’accueil

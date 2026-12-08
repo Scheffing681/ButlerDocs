@@ -6457,6 +6457,7 @@
   "de": "Hell",
   "files": [
    "design.js",
+   "eingang-regler.js",
    "smaragd.js"
   ]
  },
@@ -6515,7 +6516,8 @@
   "ru": "Синий",
   "de": "Blau",
   "files": [
-   "design.js"
+   "design.js",
+   "eingang-regler.js"
   ]
  },
  "Gold": {
@@ -7080,6 +7082,69 @@
   "de": "Erledigt ✓",
   "files": [
    "eingang-fristen.js"
+  ]
+ },
+ "Good morning.": {
+  "ru": "Доброе утро.",
+  "de": "Guten Morgen.",
+  "files": [
+   "eingang-regler.js"
+  ]
+ },
+ "Good afternoon.": {
+  "ru": "Добрый день.",
+  "de": "Guten Tag.",
+  "files": [
+   "eingang-regler.js"
+  ]
+ },
+ "Good evening.": {
+  "ru": "Добрый вечер.",
+  "de": "Guten Abend.",
+  "files": [
+   "eingang-regler.js"
+  ]
+ },
+ "Your documents. Safe, calm and in one place.": {
+  "ru": "Ваши документы. Надёжно, спокойно и в одном месте.",
+  "de": "Ihre Dokumente. Sicher, ruhig und an einem Ort.",
+  "files": [
+   "eingang-regler.js"
+  ]
+ },
+ "Pull the ball up": {
+  "ru": "Потяните шар вверх",
+  "de": "Kugel nach oben ziehen",
+  "files": [
+   "eingang-regler.js"
+  ]
+ },
+ "and Butler opens.": {
+  "ru": "и Butler откроется.",
+  "de": "und Butler öffnet.",
+  "files": [
+   "eingang-regler.js"
+  ]
+ },
+ "Pull the ball up to sign in": {
+  "ru": "Потяните шар вверх, чтобы войти",
+  "de": "Kugel nach oben ziehen, um anzumelden",
+  "files": [
+   "eingang-regler.js"
+  ]
+ },
+ "Change colour": {
+  "ru": "Сменить цвет",
+  "de": "Farbe wechseln",
+  "files": [
+   "eingang-regler.js"
+  ]
+ },
+ "Entrance colour": {
+  "ru": "Цвет входа",
+  "de": "Farbe des Eingangs",
+  "files": [
+   "eingang-regler.js"
   ]
  },
  "New": {

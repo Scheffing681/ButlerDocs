@@ -2538,3 +2538,12 @@
 2537	Butler guarda sus documentos solo en este teléfono. No se envía nada sin su acción. El texto completo está en «Más → Seguridad».
 2538	Leer completo
 2539	Cámara
+2540	Buenos días.
+2541	Buenas tardes.
+2542	Buenas noches.
+2543	Sus documentos. Seguros, tranquilos y en un solo lugar.
+2544	Deslice la bola hacia arriba
+2545	y Butler se abre.
+2546	Deslice la bola hacia arriba para entrar
+2547	Cambiar color
+2548	Color de la entrada

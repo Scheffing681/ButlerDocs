@@ -2538,3 +2538,12 @@
 2537	Butler belgelerinizi yalnızca bu telefonda saklar. Siz bir şey yapmadan hiçbir şey gönderilmez. Tam metin «Daha fazla → Güvenlik» altında.
 2538	Tamamını oku
 2539	Kamera
+2540	Günaydın.
+2541	İyi günler.
+2542	İyi akşamlar.
+2543	Belgeleriniz. Güvenli, sakin ve tek bir yerde.
+2544	Topu yukarı çekin
+2545	ve Butler açılır.
+2546	Giriş için topu yukarı çekin
+2547	Rengi değiştir
+2548	Giriş rengi

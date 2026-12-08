@@ -204,15 +204,18 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  /* Butler Docs: the entrance (docs/entrance.js) */
  where='entrance';{const out=async()=>{await T(()=>{document.querySelectorAll('.dtsheet').forEach(s=>s.remove());const m=window.__T.m();m.logged=false;m.pw=false;window.__T.v()});await p.waitForTimeout(600)};
  const waitIn=async()=>{for(let k=0;k<20;k++){if(await T(()=>window.__T.m().logged))break;await p.waitForTimeout(300)}await p.waitForTimeout(700)};
- const ptr=(type)=>T(type=>{const c=document.querySelector('.login .en-clock');const r=c.getBoundingClientRect();c.dispatchEvent(new PointerEvent(type,{bubbles:true,isPrimary:true,clientX:r.left+r.width/2,clientY:r.top+r.height/2}))},type);
- await out();check('the entrance shows the sign, the clock and ⚙, no icons',await T(()=>!!document.querySelector('.login .en-sign')&&!!document.querySelector('.login .en-clock svg')&&!document.querySelector('.login .en-ic')&&!!document.querySelector('.login .en-gear')));
- check('the working parts stay: Войти, password, language',await T(()=>!!document.querySelector('.login [data-act=face]')&&!!document.querySelector('.login [data-act=pw]')&&!!document.querySelector('.login .lg9lang')));
- await ptr('pointerdown');await p.waitForTimeout(300);await ptr('pointerup');await p.waitForTimeout(3300);check('a short tap on the clock opens nothing',await T(()=>!document.querySelector('.en-sheet')));
- await ptr('pointerdown');await p.waitForTimeout(1500);check('holding fills the golden ring',await T(()=>!!document.querySelector('.en-hold.on')));await p.waitForTimeout(1800);
- check('holding the clock 3 s opens the 10 designs',await T(()=>document.querySelectorAll('.en-sheet .en-th').length===10));await ptr('pointerup');
- await T(()=>document.querySelector('.en-sheet [data-en=night]').click());await p.waitForTimeout(700);check('a design is chosen and kept',await T(()=>window.__T.g().enTheme==='night'&&document.querySelector('.login').dataset.en==='night'&&!document.querySelector('.en-sheet')));
- await T(()=>document.querySelector('.login .en-gear').click());await p.waitForTimeout(400);check('⚙ opens the designs too',await T(()=>!!document.querySelector('.en-sheet')));await T(()=>document.querySelector('.en-sheet [data-en=ivory]').click());await p.waitForTimeout(600);
- await T(()=>document.querySelector('.login [data-act=face]').click());await waitIn();check('back inside after the entrance checks',await T(()=>window.__T.m().logged))}
+ await out();check('v122 entrance «Regler»: logo, greeting, dial with the glass ball, colour circle, language and ⚙ up top, no clock',await T(()=>{const lg=document.querySelector('.login.rg');const w=lg&&lg.querySelector('.en-w');return !!lg&&!!lg.querySelector('.rg-logo')&&!!lg.querySelector('.rg-hi')&&!!lg.querySelector('.rg-dial .rg-ball')&&!!lg.querySelector('.rg-tr .rg-sw')&&!!lg.querySelector('.rg-tr .lg9lang')&&!!lg.querySelector('.rg-tr .en-gear')&&(!w||getComputedStyle(w).display==='none')}));
+ check('the working parts stay: sign-in action, Passwort festlegen, language',await T(()=>!!document.querySelector('.login [data-act=face]')&&!!document.querySelector('.login [data-act=pw]')&&!!document.querySelector('.login .lg9lang')));
+ const G0=await T(()=>window.__T.g().bdTheme);
+ await T(()=>document.querySelector('.login .en-gear').click());await p.waitForTimeout(400);check('⚙ opens the entrance colours (Blau · Hell)',await T(()=>document.querySelectorAll('.rg-pick [data-rgc]').length===2));
+ await T(()=>document.querySelector('.rg-pick [data-rgc=hell]').click());await p.waitForTimeout(700);check('choosing «Hell» makes the entrance light and the app light',await T(()=>document.querySelector('.login.rg').dataset.rg==='hell'&&window.__T.g().bdTheme==='hell'));
+ await T(()=>document.querySelector('.login .rg-sw').click());await p.waitForTimeout(700);check('the small colour circle switches back to blue (= dark)',await T(()=>document.querySelector('.login.rg').dataset.rg==='blau'&&window.__T.g().bdTheme==='dunkel'));
+ {const bx=await p.locator('.login .rg-ball').boundingBox();await p.mouse.move(bx.x+25,bx.y+25);await p.mouse.down();await p.mouse.up();await p.waitForTimeout(500);
+  check('a tap on the ball alone does not sign in',await T(()=>!window.__T.m().logged&&!!document.querySelector('.login.rg')));
+  const d=await T(()=>{const r=document.querySelector('.login .rg-dial').getBoundingClientRect();return{x:r.left+r.width/2,y:r.top+r.height/2}});
+  await p.mouse.move(bx.x+25,bx.y+25);await p.mouse.down();for(let a=140;a>=45;a-=5){const r=a*Math.PI/180;await p.mouse.move(d.x+197*Math.sin(r),d.y-197*Math.cos(r));await p.waitForTimeout(15)}await p.mouse.up()}
+ await waitIn();check('pulling the ball up along the dial signs in',await T(()=>window.__T.m().logged));
+ await T(G0=>{const G=window.__T.g();G.bdTheme=G0;window.__T.save&&window.__T.save()},G0);}
  /* Butler Docs: own city with postal code (docs/my-city.js) */
  where='my city';{await p.route('**/nominatim.openstreetmap.org/**',r=>r.fulfill({contentType:'application/json',body:JSON.stringify([{lat:'50.1106',lon:'8.6820',display_name:'60311, Frankfurt am Main',address:{postcode:'60311',city:'Frankfurt am Main',state:'Hessen',country_code:'de'}}])}));
  await T(()=>{document.querySelectorAll('.dtsheet').forEach(s=>s.remove());window.__T.R('mycal');window.__T.L.cv5set()});await p.waitForTimeout(700);

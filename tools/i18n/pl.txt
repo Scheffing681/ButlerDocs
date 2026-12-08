@@ -2538,3 +2538,12 @@
 2537	Butler przechowuje dokumenty tylko na tym telefonie. Nic nie zostanie wysłane bez Twojego działania. Pełny tekst w «Więcej → Bezpieczeństwo».
 2538	Czytaj całość
 2539	Aparat
+2540	Dzień dobry.
+2541	Dzień dobry.
+2542	Dobry wieczór.
+2543	Twoje dokumenty. Bezpiecznie, spokojnie i w jednym miejscu.
+2544	Przeciągnij kulkę w górę
+2545	a Butler się otworzy.
+2546	Przeciągnij kulkę w górę, aby się zalogować
+2547	Zmień kolor
+2548	Kolor ekranu startowego

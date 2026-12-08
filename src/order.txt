@@ -132,3 +132,4 @@ docs/butler-knopf.js
 docs/startplan.js
 docs/butler-rat.js
 docs/start-neu.js
+docs/ikonen-linie.js

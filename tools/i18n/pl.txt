@@ -2517,3 +2517,14 @@
 2516	Nic nowego
 2517	%o %a do %d
 2518	Szukaj: dokument, termin, urząd …
+2519	Butler radzi:
+2520	„%t” wygasa %d.
+2521	„%t” wygasło %d. Odnowić?
+2522	Jeszcze pusto – zeskanuj pierwszy dokument.
+2523	W tym obszarze wszystko w porządku.
+2524	przesuń ›
+2525	Brak terminów. Termin pojawi się, gdy dokument ma datę ważności.
+2526	wygasło
+2527	Zapytaj Butlera
+2528	Szukaj
+2529	Wszystko dla „%k” w jednym miejscu.

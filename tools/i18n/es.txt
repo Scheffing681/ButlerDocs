@@ -2517,3 +2517,14 @@
 2516	Nada nuevo
 2517	%o %a hasta el %d
 2518	Buscar: documento, plazo, organismo …
+2519	Butler sugiere:
+2520	«%t» vence el %d.
+2521	«%t» venció el %d. ¿Renovar?
+2522	Aún vacío: escanee el primer documento.
+2523	Todo en orden en esta área.
+2524	deslizar ›
+2525	Sin plazos. Un plazo aparece cuando un documento tiene fecha de fin.
+2526	vencido
+2527	Preguntar a Butler
+2528	Buscar
+2529	Todo para «%k» en un solo lugar.

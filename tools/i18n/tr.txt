@@ -2517,3 +2517,14 @@
 2516	Yeni bir şey yok
 2517	%o %a – son gün %d
 2518	Ara: belge, süre, kurum …
+2519	Butler önerir:
+2520	“%t” %d tarihinde bitiyor.
+2521	“%t” %d tarihinde sona erdi. Yenilensin mi?
+2522	Henüz boş – ilk belgeyi tarayın.
+2523	Bu alanda her şey yolunda.
+2524	kaydır ›
+2525	Süre yok. Bir belgenin bitiş tarihi olunca süre burada görünür.
+2526	süresi doldu
+2527	Butler’a sor
+2528	Ara
+2529	“%k” için her şey tek yerde.

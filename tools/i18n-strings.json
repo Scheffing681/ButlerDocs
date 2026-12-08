@@ -909,6 +909,7 @@
    "move-phone.js",
    "nachlass-plus.js",
    "notizen.js",
+   "raum.js",
    "reliability.js",
    "search-places.js",
    "start.js",
@@ -1755,6 +1756,7 @@
    "arbeit-zeit.js",
    "behoerden-termine.js",
    "behoerden.js",
+   "raum.js",
    "scan-ergebnis.js",
    "sicherheit.js",
    "start-glas.js",
@@ -2082,6 +2084,7 @@
    "behoerden-briefe.js",
    "dokumente-butler.js",
    "kontakte-post.js",
+   "raum.js",
    "start-2.js"
   ]
  },
@@ -3081,6 +3084,7 @@
    "fahrzeuge.js",
    "kalender-nz.js",
    "kontakte-post.js",
+   "raum.js",
    "scan-ergebnis.js",
    "start-glas.js",
    "start.js",
@@ -4234,7 +4238,8 @@
   "ru": "Все разделы",
   "de": "Alle Bereiche",
   "files": [
-   "bereiche.js"
+   "bereiche.js",
+   "raum.js"
   ]
  },
  "More": {
@@ -5485,6 +5490,7 @@
   "files": [
    "business.js",
    "kontakte-post.js",
+   "raum.js",
    "search-places.js",
    "start.js",
    "suche-smart.js",
@@ -5925,6 +5931,7 @@
    "dokumente-butler.js",
    "kacheln.js",
    "notizen.js",
+   "raum.js",
    "scan-glas.js",
    "screens-glas.js",
    "start-2.js",
@@ -5946,6 +5953,7 @@
   "de": "Frist",
   "files": [
    "butler-knopf.js",
+   "raum.js",
    "scan-ergebnis.js"
   ]
  },
@@ -7066,6 +7074,7 @@
    "eingang-smart.js",
    "kalender-nz.js",
    "kontakte-post.js",
+   "raum.js",
    "zentrale.js"
   ]
  },
@@ -7481,6 +7490,7 @@
   "de": "Überblick",
   "files": [
    "fahrzeuge.js",
+   "raum.js",
    "ueberblick.js"
   ]
  },
@@ -7540,6 +7550,7 @@
   "files": [
    "fahrzeuge.js",
    "kauf-gesund.js",
+   "raum.js",
    "zentrale.js"
   ]
  },
@@ -9531,6 +9542,7 @@
   "de": "Vorbei",
   "files": [
    "kauf-gesund.js",
+   "raum.js",
    "zentrale.js"
   ]
  },
@@ -13240,7 +13252,8 @@
   "ru": "Действия",
   "de": "Aktionen",
   "files": [
-   "notizen.js"
+   "notizen.js",
+   "raum.js"
   ]
  },
  "Unarchive": {
@@ -13572,6 +13585,92 @@
   "de": "1 Brief",
   "files": [
    "post.js"
+  ]
+ },
+ "Butler suggests:": {
+  "ru": "Butler советует:",
+  "de": "Butler rät:",
+  "files": [
+   "raum.js"
+  ]
+ },
+ "“%t” runs out on %d.": {
+  "ru": "«%t» истекает %d.",
+  "de": "„%t“ läuft am %d ab.",
+  "files": [
+   "raum.js"
+  ]
+ },
+ "“%t” expired on %d. Renew?": {
+  "ru": "«%t»: срок истёк %d. Обновить?",
+  "de": "„%t“ ist seit %d abgelaufen. Erneuern?",
+  "files": [
+   "raum.js"
+  ]
+ },
+ "Still empty – scan the first document.": {
+  "ru": "Здесь пока пусто – отсканируйте первый документ.",
+  "de": "Noch leer – scannen Sie das erste Dokument.",
+  "files": [
+   "raum.js"
+  ]
+ },
+ "All is in order in this area.": {
+  "ru": "В этом разделе всё в порядке.",
+  "de": "In diesem Bereich ist alles in Ordnung.",
+  "files": [
+   "raum.js"
+  ]
+ },
+ "Recent": {
+  "ru": "Недавние",
+  "de": "Zuletzt",
+  "files": [
+   "raum.js",
+   "scan-glas.js",
+   "zentrale.js"
+  ]
+ },
+ "swipe ›": {
+  "ru": "листайте ›",
+  "de": "wischen ›",
+  "files": [
+   "raum.js"
+  ]
+ },
+ "No deadlines. A deadline appears as soon as a document has an end date.": {
+  "ru": "Сроков нет. Срок появится, когда у документа есть дата окончания.",
+  "de": "Keine Fristen. Eine Frist erscheint, sobald ein Dokument ein Ablaufdatum hat.",
+  "files": [
+   "raum.js"
+  ]
+ },
+ "expired": {
+  "ru": "истёк",
+  "de": "abgelaufen",
+  "files": [
+   "raum.js"
+  ]
+ },
+ "Ask Butler": {
+  "ru": "Спросить Butler",
+  "de": "Butler fragen",
+  "files": [
+   "raum.js"
+  ]
+ },
+ "Search": {
+  "ru": "Поиск",
+  "de": "Suchen",
+  "files": [
+   "raum.js"
+  ]
+ },
+ "Everything for “%k” in one place.": {
+  "ru": "Всё для раздела «%k» – в одном месте.",
+  "de": "Alles für „%k“ an einem Ort.",
+  "files": [
+   "raum.js"
   ]
  },
  "Check a backup": {
@@ -14064,14 +14163,6 @@
   "de": "Perfekt wie ein echter Scanner: in «Dateien» → ⋯ → «Dokumente scannen», dann «Fertiges holen».",
   "files": [
    "scan-glas.js"
-  ]
- },
- "Recent": {
-  "ru": "Недавние",
-  "de": "Zuletzt",
-  "files": [
-   "scan-glas.js",
-   "zentrale.js"
   ]
  },
  "Nothing scanned yet": {

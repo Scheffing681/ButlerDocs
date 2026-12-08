@@ -2517,3 +2517,14 @@
 2516	Rien de nouveau
 2517	%o %a avant le %d
 2518	Rechercher : document, délai, administration …
+2519	Butler conseille :
+2520	« %t » expire le %d.
+2521	« %t » a expiré le %d. Renouveler ?
+2522	Encore vide – scannez le premier document.
+2523	Tout est en ordre dans ce domaine.
+2524	glisser ›
+2525	Aucun délai. Un délai apparaît dès qu’un document a une date de fin.
+2526	expiré
+2527	Demander à Butler
+2528	Rechercher
+2529	Tout pour « %k » au même endroit.

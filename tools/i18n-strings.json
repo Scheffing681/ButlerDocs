@@ -6493,6 +6493,7 @@
   "de": "Erscheinungsbild",
   "files": [
    "design.js",
+   "profil-glas.js",
    "search-places.js",
    "smaragd.js"
   ]
@@ -6552,6 +6553,7 @@
   "de": "Butler",
   "files": [
    "design.js",
+   "profil-glas.js",
    "search-places.js",
    "start.js"
   ]
@@ -6714,6 +6716,7 @@
   "de": "Noch keine Sicherung",
   "files": [
    "dokumente-butler.js",
+   "profil-glas.js",
    "werkzeuge.js"
   ]
  },
@@ -13812,6 +13815,113 @@
    "post.js"
   ]
  },
+ "Profile": {
+  "ru": "Профиль",
+  "de": "Profil",
+  "files": [
+   "profil-glas.js",
+   "start.js"
+  ]
+ },
+ "Theme · layout · speed · vibration": {
+  "ru": "Тема · порядок · темп · вибрация",
+  "de": "Thema · Anordnung · Tempo · Vibration",
+  "files": [
+   "profil-glas.js"
+  ]
+ },
+ "Security": {
+  "ru": "Безопасность",
+  "de": "Sicherheit",
+  "files": [
+   "profil-glas.js",
+   "sicherheit.js"
+  ]
+ },
+ "Code · Face ID · quick access": {
+  "ru": "Код · Face ID · быстрый доступ",
+  "de": "Code · Face ID · Schnellzugriff",
+  "files": [
+   "profil-glas.js"
+  ]
+ },
+ "Data": {
+  "ru": "Данные",
+  "de": "Daten",
+  "files": [
+   "profil-glas.js"
+  ]
+ },
+ "Backup · move · privacy": {
+  "ru": "Резервная копия · переезд · защита",
+  "de": "Sicherung · Umzug · Datenschutz",
+  "files": [
+   "profil-glas.js"
+  ]
+ },
+ "Rights · history · rules": {
+  "ru": "Права · журнал · правила",
+  "de": "Rechte · Verlauf · Regeln",
+  "files": [
+   "profil-glas.js"
+  ]
+ },
+ "Language": {
+  "ru": "Язык",
+  "de": "Sprache",
+  "files": [
+   "profil-glas.js"
+  ]
+ },
+ "Plan": {
+  "ru": "Тариф",
+  "de": "Tarif",
+  "files": [
+   "profil-glas.js"
+  ]
+ },
+ "Intro": {
+  "ru": "Введение",
+  "de": "Einführung",
+  "files": [
+   "profil-glas.js"
+  ]
+ },
+ "Updates": {
+  "ru": "Обновления",
+  "de": "Updates",
+  "files": [
+   "profil-glas.js"
+  ]
+ },
+ "back up ›": {
+  "ru": "сохранить ›",
+  "de": "jetzt sichern ›",
+  "files": [
+   "profil-glas.js"
+  ]
+ },
+ "Sign out": {
+  "ru": "Выйти",
+  "de": "Abmelden",
+  "files": [
+   "profil-glas.js"
+  ]
+ },
+ "Vibrate on tap": {
+  "ru": "Вибрация при нажатии",
+  "de": "Vibration beim Antippen",
+  "files": [
+   "profil-glas.js"
+  ]
+ },
+ "A short tap feel. On iPhone the browser does not allow it.": {
+  "ru": "Короткий отклик пальцу. На iPhone браузер вибрацию не разрешает.",
+  "de": "Kurzes Antippen-Gefühl. Auf dem iPhone erlaubt der Browser das nicht.",
+  "files": [
+   "profil-glas.js"
+  ]
+ },
  "Butler suggests:": {
   "ru": "Butler советует:",
   "de": "Butler rät:",
@@ -14570,13 +14680,6 @@
   "de": "Für Scans und Fotos. Fertige PDF-Dateien zerteilen – später.",
   "files": [
    "seiten.js"
-  ]
- },
- "Security": {
-  "ru": "Безопасность",
-  "de": "Sicherheit",
-  "files": [
-   "sicherheit.js"
   ]
  },
  "All in one place – your data stays on this phone.": {
@@ -15575,13 +15678,6 @@
  "Rental contract": {
   "ru": "Договор аренды",
   "de": "Mietvertrag",
-  "files": [
-   "start.js"
-  ]
- },
- "Profile": {
-  "ru": "Профиль",
-  "de": "Profil",
   "files": [
    "start.js"
   ]

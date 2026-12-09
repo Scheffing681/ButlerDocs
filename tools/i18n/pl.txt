@@ -2555,3 +2555,16 @@
 2554	Dodaj kontakt
 2555	Terminy dokumentów
 2556	Świadectwo pracy
+2557	Motyw · układ · tempo · wibracje
+2558	Kod · Face ID · szybki dostęp
+2559	Dane
+2560	Kopia · przeprowadzka · prywatność
+2561	Prawa · historia · reguły
+2562	Język
+2563	Taryfa
+2564	Wprowadzenie
+2565	Aktualizacje
+2566	zabezpiecz teraz ›
+2567	Wyloguj
+2568	Wibracja przy dotknięciu
+2569	Krótkie odczucie dotyku. Na iPhonie przeglądarka na to nie pozwala.

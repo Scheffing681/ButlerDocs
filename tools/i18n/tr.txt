@@ -2555,3 +2555,16 @@
 2554	Kişi ekle
 2555	Belge süreleri
 2556	İş referansı
+2557	Tema · düzen · hız · titreşim
+2558	Kod · Face ID · hızlı erişim
+2559	Veriler
+2560	Yedek · taşıma · gizlilik
+2561	Haklar · geçmiş · kurallar
+2562	Dil
+2563	Tarife
+2564	Tanıtım
+2565	Güncellemeler
+2566	şimdi yedekle ›
+2567	Çıkış yap
+2568	Dokunuşta titreşim
+2569	Kısa bir dokunma hissi. iPhone'da tarayıcı buna izin vermez.

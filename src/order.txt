@@ -143,3 +143,5 @@ docs/start-kreise.js
 docs/mehr-glas.js
 docs/korrektur.js
 docs/lesbar.js
+docs/druck.js
+docs/profil-glas.js

@@ -2555,3 +2555,16 @@
 2554	Añadir contacto
 2555	Plazos de los documentos
 2556	Certificado laboral
+2557	Tema · disposición · ritmo · vibración
+2558	Código · Face ID · acceso rápido
+2559	Datos
+2560	Copia · mudanza · privacidad
+2561	Derechos · historial · reglas
+2562	Idioma
+2563	Tarifa
+2564	Introducción
+2565	Actualizaciones
+2566	guardar ahora ›
+2567	Cerrar sesión
+2568	Vibrar al tocar
+2569	Una breve sensación al tocar. En iPhone el navegador no lo permite.

@@ -125,3 +125,14 @@ Hooks.css('docs-profil-glas', `
 :root[data-bd="dunkel"] .pgbk{background:rgba(255,160,70,.14);border-color:rgba(255,170,90,.35);color:#fff}:root[data-bd="dunkel"] .pgbk em{color:#FFB070}
 :root[data-bd="dunkel"] .pghd b{color:#fff}:root[data-bd="dunkel"] .pgft small{color:#9AA3B5}:root[data-bd="dunkel"] .pgout{color:#FF6B80}
 `);
+
+/* v128 – the green «＋» in a Bereich started at the top and slid down: the screen's entry animation moved it
+   (a moving parent carries fixed buttons along) and «transition: all» made the slide visible. The screens now only
+   fade in, the button keeps its place from the first frame, and the «＋» sits in the middle of the circle. */
+Hooks.css('docs-fab-fest', `
+@keyframes abin{from{opacity:0}to{opacity:1}}
+.zlfab:not(#fx){display:grid!important;place-items:center;padding:0!important;line-height:1!important;font-size:30px!important;font-weight:400;text-indent:0;
+ transition:transform .16s cubic-bezier(.34,1.56,.64,1),box-shadow .16s!important;animation:pgfab .25s ease-out both}
+.zlfab:not(#fx):active{transform:translateY(2px) scale(.92)}
+@keyframes pgfab{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+`);

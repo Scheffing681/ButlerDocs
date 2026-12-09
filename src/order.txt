@@ -142,3 +142,4 @@ docs/eingang-regler.js
 docs/start-kreise.js
 docs/mehr-glas.js
 docs/korrektur.js
+docs/lesbar.js

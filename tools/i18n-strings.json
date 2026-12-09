@@ -10725,6 +10725,14 @@
    "layout-docs.js"
   ]
  },
+ "Travel": {
+  "ru": "Путешествия",
+  "de": "Reisen",
+  "files": [
+   "lesbar.js",
+   "notizen.js"
+  ]
+ },
  "Show here too? (no copy)": {
   "ru": "Показать и здесь? (без копии)",
   "de": "Auch hier zeigen? (keine Kopie)",
@@ -13292,13 +13300,6 @@
  "Fitness": {
   "ru": "Фитнес",
   "de": "Fitness",
-  "files": [
-   "notizen.js"
-  ]
- },
- "Travel": {
-  "ru": "Поездки",
-  "de": "Reisen",
   "files": [
    "notizen.js"
   ]

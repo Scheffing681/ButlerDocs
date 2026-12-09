@@ -136,3 +136,17 @@ Hooks.css('docs-fab-fest', `
 .zlfab:not(#fx):active{transform:translateY(2px) scale(.92)}
 @keyframes pgfab{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
 `);
+
+/* v129 – the «＋» button becomes a clear glass drop with a green cross (like the Profil keys, his reference picture). */
+Hooks.css('docs-fab-glas', `
+.zlfab:not(#fx):not(#fy){font-size:0!important;color:transparent!important;width:60px!important;height:60px!important;border-radius:50%!important;border:0!important;
+ background:radial-gradient(120% 90% at 30% 20%,rgba(255,255,255,.98),rgba(255,255,255,.6) 45%,rgba(206,228,250,.75))!important;
+ -webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5);
+ box-shadow:0 0 0 1.5px rgba(255,255,255,.95),0 0 0 3px rgba(140,185,225,.65),inset 0 2px 0 #fff,inset 0 -6px 12px rgba(80,150,215,.25),0 12px 24px rgba(40,90,150,.22)!important}
+.zlfab:not(#fx):not(#fy)::before,.zlfab:not(#fx):not(#fy)::after{content:"";position:absolute;left:50%;top:50%;width:24px;height:4.5px;margin:-2.25px 0 0 -12px;border-radius:3px;background:#1E9A3A;box-shadow:0 1px 2px rgba(20,90,40,.25)}
+.zlfab:not(#fx):not(#fy)::after{transform:rotate(90deg)}
+.zlfab:not(#fx):not(#fy):active{transform:translateY(2px) scale(.92);box-shadow:0 0 0 1.5px rgba(255,255,255,.95),0 0 0 3px rgba(140,185,225,.65),inset 0 4px 10px rgba(60,100,150,.3),0 4px 8px rgba(40,90,150,.14)!important}
+:root[data-bd="dunkel"] .zlfab:not(#fx):not(#fy){background:radial-gradient(120% 90% at 30% 20%,rgba(255,255,255,.22),rgba(255,255,255,.05) 50%,rgba(80,170,255,.14))!important;
+ box-shadow:0 0 0 1px rgba(150,210,255,.45),0 0 18px rgba(90,180,255,.4),inset 0 1px 0 rgba(255,255,255,.35),0 12px 24px rgba(0,0,0,.45)!important}
+:root[data-bd="dunkel"] .zlfab:not(#fx):not(#fy)::before,:root[data-bd="dunkel"] .zlfab:not(#fx):not(#fy)::after{background:#4FD67A}
+`);

@@ -482,7 +482,8 @@
   "ru": "Поделиться с ИИ …",
   "de": "Mit einer KI teilen …",
   "files": [
-   "abschluss.js"
+   "abschluss.js",
+   "doc-kompakt.js"
   ]
  },
  "Share the document with an AI?": {
@@ -513,6 +514,7 @@
    "abschluss.js",
    "akte.js",
    "behoerden.js",
+   "doc-kompakt.js",
    "glas-start.js",
    "seiten.js"
   ]
@@ -875,6 +877,7 @@
   "de": "Bald",
   "files": [
    "akte.js",
+   "fristen-ampel.js",
    "kauf-gesund.js"
   ]
  },
@@ -1006,6 +1009,7 @@
   "files": [
    "arbeit-zeit.js",
    "eingang-fristen.js",
+   "fristen-ampel.js",
    "start-neu.js"
   ]
  },
@@ -1285,6 +1289,7 @@
    "behoerden-briefe.js",
    "behoerden-termine.js",
    "business.js",
+   "doc-kompakt.js",
    "fahrzeuge.js",
    "finanzen.js",
    "kontakte-post.js",
@@ -1304,6 +1309,7 @@
   "de": "Von",
   "files": [
    "arbeit-zeit.js",
+   "doc-kompakt.js",
    "scan-ergebnis.js"
   ]
  },
@@ -1764,6 +1770,7 @@
    "arbeit-zeit.js",
    "behoerden-termine.js",
    "behoerden.js",
+   "fristen-ampel.js",
    "raum.js",
    "scan-ergebnis.js",
    "sicherheit.js",
@@ -1791,6 +1798,7 @@
    "arbeit-zeit.js",
    "behoerden.js",
    "eingang-fristen.js",
+   "fristen-ampel.js",
    "kalender-nz.js",
    "kauf-gesund.js",
    "kontakte-post.js",
@@ -4880,6 +4888,7 @@
   "files": [
    "business.js",
    "fahrzeuge.js",
+   "fristen-ampel.js",
    "kalender-nz.js",
    "scan-ergebnis.js",
    "start-glas.js",
@@ -5968,6 +5977,7 @@
   "de": "Frist",
   "files": [
    "butler-knopf.js",
+   "doc-kompakt.js",
    "glas-kompakt.js",
    "glas-start.js",
    "raum.js",
@@ -5985,7 +5995,8 @@
   "ru": "Закрыть",
   "de": "Schließen",
   "files": [
-   "butler-knopf.js"
+   "butler-knopf.js",
+   "doc-kompakt.js"
   ]
  },
  "Butler suggests": {
@@ -6003,6 +6014,7 @@
   "files": [
    "butler-rat.js",
    "eingang-fristen.js",
+   "fristen-ampel.js",
    "linkup.js",
    "move-phone.js",
    "seiten.js",
@@ -6240,6 +6252,7 @@
   "de": "Tippen",
   "files": [
    "butler-stimme.js",
+   "doc-kompakt.js",
    "nachlass-plus.js"
   ]
  },
@@ -6624,6 +6637,156 @@
    "design.js",
    "glas-kompakt.js",
    "tidy.js"
+  ]
+ },
+ "Share": {
+  "ru": "Поделиться",
+  "de": "Teilen",
+  "files": [
+   "doc-kompakt.js",
+   "mappe-butler.js",
+   "notizen.js"
+  ]
+ },
+ "Print": {
+  "ru": "Печать",
+  "de": "Drucken",
+  "files": [
+   "doc-kompakt.js",
+   "glas-start.js"
+  ]
+ },
+ "Vault": {
+  "ru": "Сейф",
+  "de": "Tresor",
+  "files": [
+   "doc-kompakt.js",
+   "glas-start.js",
+   "layout-docs.js",
+   "move-phone.js",
+   "reliability.js"
+  ]
+ },
+ "Ask": {
+  "ru": "Спросить",
+  "de": "Fragen",
+  "files": [
+   "doc-kompakt.js",
+   "glas-start.js"
+  ]
+ },
+ "Butler has read": {
+  "ru": "Батлер прочитал",
+  "de": "Butler hat gelesen",
+  "files": [
+   "doc-kompakt.js"
+  ]
+ },
+ "Valid until": {
+  "ru": "Действует до",
+  "de": "Gültig bis",
+  "files": [
+   "doc-kompakt.js",
+   "mappen.js"
+  ]
+ },
+ "%n pages": {
+  "ru": "%n стр.",
+  "de": "%n Seiten",
+  "files": [
+   "doc-kompakt.js"
+  ]
+ },
+ "1 page": {
+  "ru": "1 стр.",
+  "de": "1 Seite",
+  "files": [
+   "doc-kompakt.js"
+  ]
+ },
+ "no expiry": {
+  "ru": "без срока",
+  "de": "ohne Ablauf",
+  "files": [
+   "doc-kompakt.js"
+  ]
+ },
+ "Pages, text & more ›": {
+  "ru": "Страницы, текст и ещё ›",
+  "de": "Seiten, Text & mehr ›",
+  "files": [
+   "doc-kompakt.js"
+  ]
+ },
+ "‹ Compact": {
+  "ru": "‹ Компактно",
+  "de": "‹ Kompakt",
+  "files": [
+   "doc-kompakt.js"
+  ]
+ },
+ "Tap the page to open it large.": {
+  "ru": "Нажмите на лист – он откроется крупно.",
+  "de": "Tippen Sie auf das Blatt – es öffnet sich groß.",
+  "files": [
+   "doc-kompakt.js"
+  ]
+ },
+ "More actions": {
+  "ru": "Ещё действия",
+  "de": "Weitere Aktionen",
+  "files": [
+   "doc-kompakt.js"
+  ]
+ },
+ "Create a case": {
+  "ru": "Создать дело",
+  "de": "Als Vorgang anlegen",
+  "files": [
+   "doc-kompakt.js"
+  ]
+ },
+ "steps, deadlines, letters": {
+  "ru": "шаги, сроки, письма",
+  "de": "Schritte, Fristen, Briefe dazu",
+  "files": [
+   "doc-kompakt.js"
+  ]
+ },
+ "only this document, you choose": {
+  "ru": "только этот документ, вы выбираете",
+  "de": "nur dieses Dokument, Sie wählen",
+  "files": [
+   "doc-kompakt.js"
+  ]
+ },
+ "Mark “for taxes”": {
+  "ru": "Отметить «для налогов»",
+  "de": "„Für die Steuer“ markieren",
+  "files": [
+   "doc-kompakt.js"
+  ]
+ },
+ "Edit pages": {
+  "ru": "Редактировать страницы",
+  "de": "Seiten bearbeiten",
+  "files": [
+   "doc-kompakt.js",
+   "seiten.js"
+  ]
+ },
+ "Delete document": {
+  "ru": "Удалить документ",
+  "de": "Dokument löschen",
+  "files": [
+   "doc-kompakt.js"
+  ]
+ },
+ "Add file": {
+  "ru": "Добавить файл",
+  "de": "Datei hinzufügen",
+  "files": [
+   "doc-kompakt.js"
   ]
  },
  "data-act=\"go\" data-to=\"archive\"": {
@@ -8514,6 +8677,69 @@
    "formen-glas.js"
   ]
  },
+ "30 days": {
+  "ru": "30 дней",
+  "de": "30 Tage",
+  "files": [
+   "fristen-ampel.js"
+  ]
+ },
+ "After that": {
+  "ru": "Дальше",
+  "de": "Danach",
+  "files": [
+   "fristen-ampel.js"
+  ]
+ },
+ "Up next": {
+  "ru": "Сначала это",
+  "de": "Als Nächstes",
+  "files": [
+   "fristen-ampel.js"
+  ]
+ },
+ "days": {
+  "ru": "дней",
+  "de": "Tage",
+  "files": [
+   "fristen-ampel.js"
+  ]
+ },
+ "day": {
+  "ru": "день",
+  "de": "Tag",
+  "files": [
+   "fristen-ampel.js"
+  ]
+ },
+ "%n d": {
+  "ru": "%n дн.",
+  "de": "%n T.",
+  "files": [
+   "fristen-ampel.js"
+  ]
+ },
+ "collapse ▴": {
+  "ru": "свернуть ▴",
+  "de": "einklappen ▴",
+  "files": [
+   "fristen-ampel.js"
+  ]
+ },
+ "show %n ▾": {
+  "ru": "показать %n ▾",
+  "de": "%n zeigen ▾",
+  "files": [
+   "fristen-ampel.js"
+  ]
+ },
+ "Nothing here – all calm.": {
+  "ru": "Здесь ничего нет – всё спокойно.",
+  "de": "Hier ist nichts – alles ruhig.",
+  "files": [
+   "fristen-ampel.js"
+  ]
+ },
  "Check %n": {
   "ru": "Проверить %n",
   "de": "%n prüfen",
@@ -8586,30 +8812,6 @@
   "files": [
    "glas-start.js",
    "start-neu.js"
-  ]
- },
- "Print": {
-  "ru": "Печать",
-  "de": "Drucken",
-  "files": [
-   "glas-start.js"
-  ]
- },
- "Vault": {
-  "ru": "Сейф",
-  "de": "Tresor",
-  "files": [
-   "glas-start.js",
-   "layout-docs.js",
-   "move-phone.js",
-   "reliability.js"
-  ]
- },
- "Ask": {
-  "ru": "Спросить",
-  "de": "Fragen",
-  "files": [
-   "glas-start.js"
   ]
  },
  "Swipe: add deadline": {
@@ -11115,14 +11317,6 @@
    "mappe-butler.js"
   ]
  },
- "Share": {
-  "ru": "Поделиться",
-  "de": "Teilen",
-  "files": [
-   "mappe-butler.js",
-   "notizen.js"
-  ]
- },
  "PDF → Files, iCloud, AirDrop": {
   "ru": "PDF → Файлы, iCloud, AirDrop",
   "de": "PDF → Dateien, iCloud, AirDrop",
@@ -11611,13 +11805,6 @@
  "Date of birth": {
   "ru": "Дата рождения",
   "de": "Geburtsdatum",
-  "files": [
-   "mappen.js"
-  ]
- },
- "Valid until": {
-  "ru": "Действителен до",
-  "de": "Gültig bis",
   "files": [
    "mappen.js"
   ]
@@ -14547,13 +14734,6 @@
   "de": "Familie & wichtige Menschen",
   "files": [
    "search-places.js"
-  ]
- },
- "Edit pages": {
-  "ru": "Редактировать страницы",
-  "de": "Seiten bearbeiten",
-  "files": [
-   "seiten.js"
   ]
  },
  "%n pages · the original changes only on «Done»": {

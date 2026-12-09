@@ -2568,3 +2568,26 @@
 2567	Se déconnecter
 2568	Vibrer au toucher
 2569	Une brève sensation au toucher. Sur iPhone, le navigateur ne le permet pas.
+2570	Butler a lu
+2571	%n pages
+2572	1 page
+2573	sans échéance
+2574	Pages, texte et plus ›
+2575	‹ Compact
+2576	Touchez la page – elle s’ouvre en grand.
+2577	Autres actions
+2578	Créer un dossier
+2579	étapes, délais, lettres
+2580	seulement ce document, vous choisissez
+2581	Marquer « pour les impôts »
+2582	Supprimer le document
+2583	Ajouter un fichier
+2584	30 jours
+2585	Ensuite
+2586	À faire d’abord
+2587	jours
+2588	jour
+2589	%n j
+2590	réduire ▴
+2591	afficher %n ▾
+2592	Rien ici – tout est calme.

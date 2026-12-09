@@ -2568,3 +2568,26 @@
 2567	Wyloguj
 2568	Wibracja przy dotknięciu
 2569	Krótkie odczucie dotyku. Na iPhonie przeglądarka na to nie pozwala.
+2570	Butler przeczytał
+2571	%n stron
+2572	1 strona
+2573	bez terminu
+2574	Strony, tekst i więcej ›
+2575	‹ Kompaktowo
+2576	Dotknij strony – otworzy się w dużym widoku.
+2577	Więcej działań
+2578	Utwórz sprawę
+2579	kroki, terminy, pisma
+2580	tylko ten dokument, Ty wybierasz
+2581	Oznacz „do podatków”
+2582	Usuń dokument
+2583	Dodaj plik
+2584	30 dni
+2585	Potem
+2586	Najpierw
+2587	dni
+2588	dzień
+2589	%n dn.
+2590	zwiń ▴
+2591	pokaż %n ▾
+2592	Nic tu nie ma – spokój.

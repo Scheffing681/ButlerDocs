@@ -145,3 +145,5 @@ docs/korrektur.js
 docs/lesbar.js
 docs/druck.js
 docs/profil-glas.js
+docs/fristen-ampel.js
+docs/doc-kompakt.js

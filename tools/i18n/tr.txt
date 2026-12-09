@@ -2568,3 +2568,26 @@
 2567	Çıkış yap
 2568	Dokunuşta titreşim
 2569	Kısa bir dokunma hissi. iPhone'da tarayıcı buna izin vermez.
+2570	Butler okudu
+2571	%n sayfa
+2572	1 sayfa
+2573	süresiz
+2574	Sayfalar, metin ve daha fazlası ›
+2575	‹ Kompakt
+2576	Sayfaya dokunun – büyük açılır.
+2577	Diğer işlemler
+2578	Dosya oluştur
+2579	adımlar, süreler, mektuplar
+2580	yalnızca bu belge, siz seçersiniz
+2581	“Vergi için” işaretle
+2582	Belgeyi sil
+2583	Dosya ekle
+2584	30 gün
+2585	Sonrası
+2586	Sıradaki
+2587	gün
+2588	gün
+2589	%n g.
+2590	daralt ▴
+2591	%n göster ▾
+2592	Burada bir şey yok – her şey sakin.

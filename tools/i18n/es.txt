@@ -2551,3 +2551,7 @@
 2550	Todo tranquilo. Butler avisa cuando haya algo que hacer.
 2551	Añadidos recientemente
 2552	Aún no hay documentos: toque «Cámara» o «Archivo».
+2553	Aún no hay contactos: seguro médico, médico, oficina – añada el primero.
+2554	Añadir contacto
+2555	Plazos de los documentos
+2556	Certificado laboral

@@ -2749,7 +2749,8 @@
   "ru": "Термины",
   "de": "Termine",
   "files": [
-   "behoerden-kat.js"
+   "behoerden-kat.js",
+   "korrektur.js"
   ]
  },
  "Apply": {
@@ -2772,7 +2773,8 @@
   "de": "Termin eintragen",
   "files": [
    "behoerden-kat.js",
-   "behoerden-termine.js"
+   "behoerden-termine.js",
+   "korrektur.js"
   ]
  },
  "Add an office": {
@@ -2801,7 +2803,8 @@
   "ru": "Терминов нет.",
   "de": "Keine Termine.",
   "files": [
-   "behoerden-kat.js"
+   "behoerden-kat.js",
+   "korrektur.js"
   ]
  },
  "Add an office first": {
@@ -6105,6 +6108,7 @@
   "files": [
    "butler-rechte.js",
    "kontakte-post.js",
+   "korrektur.js",
    "werkzeuge.js"
   ]
  },
@@ -6949,6 +6953,7 @@
    "search-places.js",
    "start-2.js",
    "start-glas.js",
+   "start-kreise.js",
    "start-neu.js"
   ]
  },
@@ -9965,7 +9970,8 @@
   "ru": "Следующий визит",
   "de": "Nächster Termin",
   "files": [
-   "kauf-gesund.js"
+   "kauf-gesund.js",
+   "korrektur.js"
   ]
  },
  "Dose (as prescribed)": {
@@ -10616,6 +10622,42 @@
   "de": "Ja",
   "files": [
    "kontakte-post.js"
+  ]
+ },
+ "Recently added": {
+  "ru": "Добавлено последним",
+  "de": "Zuletzt hinzugefügt",
+  "files": [
+   "korrektur.js",
+   "start-kreise.js"
+  ]
+ },
+ "No contacts yet: health insurer, doctor, office – add the first one.": {
+  "ru": "Контактов пока нет: больничная касса, врач, ведомство – добавьте первый.",
+  "de": "Noch keine Kontakte: Krankenkasse, Arzt, Amt – legen Sie den ersten an.",
+  "files": [
+   "korrektur.js"
+  ]
+ },
+ "Add contact": {
+  "ru": "Добавить контакт",
+  "de": "Kontakt hinzufügen",
+  "files": [
+   "korrektur.js"
+  ]
+ },
+ "Document deadlines": {
+  "ru": "Сроки документов",
+  "de": "Fristen der Dokumente",
+  "files": [
+   "korrektur.js"
+  ]
+ },
+ "Job reference": {
+  "ru": "Отзыв о работе",
+  "de": "Arbeitszeugnis",
+  "files": [
+   "korrektur.js"
   ]
  },
  "This language is not in the app yet – it is in English for now. You can change the language in the profile.": {
@@ -15242,14 +15284,16 @@
   "ru": "%n проверить",
   "de": "%n prüfen",
   "files": [
-   "start-glas.js"
+   "start-glas.js",
+   "start-kreise.js"
   ]
  },
  "all checked": {
   "ru": "всё проверено",
   "de": "alles geprüft",
   "files": [
-   "start-glas.js"
+   "start-glas.js",
+   "start-kreise.js"
   ]
  },
  "Calendar file opened – tap «Add» in the calendar.": {
@@ -15269,13 +15313,6 @@
  "All calm. Butler speaks up when something needs doing.": {
   "ru": "Всё спокойно. Butler напомнит, когда что-то понадобится.",
   "de": "Alles ruhig. Butler meldet sich, wenn etwas zu tun ist.",
-  "files": [
-   "start-kreise.js"
-  ]
- },
- "Recently added": {
-  "ru": "Недавние документы",
-  "de": "Zuletzt hinzugefügt",
   "files": [
    "start-kreise.js"
   ]

@@ -2551,3 +2551,7 @@
 2550	Her şey sakin. Yapılacak bir şey olunca Butler haber verir.
 2551	Son eklenenler
 2552	Henüz belge yok – «Kamera» veya «Dosya»ya dokunun.
+2553	Henüz kişi yok: sağlık sigortası, doktor, kurum – ilkini ekleyin.
+2554	Kişi ekle
+2555	Belge süreleri
+2556	İş referansı

@@ -54,8 +54,10 @@ const BSV_KIND=[[/\banhörung/i,'Anhörung'],[/bescheid/i,'Bescheid'],[/mahnung|
 const bsvD8=(d,mo,y)=>{d=+d;mo=+mo;y=+y;if(y<100)y+=2000;if(mo<1||mo>12||d<1||d>31||y<2000||y>2100)return'';const t=new Date(y,mo-1,d);return t.getDate()===d?x(t):''};
 const bsvWknd=k=>{const d=new Date(k+'T00:00:00');while(d.getDay()===0||d.getDay()===6)d.setDate(d.getDate()+1);return x(d)};
 const bsvAddM=(k,n)=>{const[y,mo,d]=k.split('-').map(Number);const t=new Date(y,mo-1+n,d);if(t.getDate()!==d)t.setDate(0);return x(t)};
-function bsvParse(text){const t=String(text||'').replace(/\s+/g,' ');if(t.length<30)return null;const lt=t.toLowerCase(),o=bsvD();
- let it=o.items.find(z=>!/^(nf)$/.test(z.grp)&&z.n&&bsvWords(z.n).filter(w=>w.length>=5&&!/aschaffenburg|stadt/.test(w)).some(w=>lt.includes(w)));
+const BSV_GENW=/^(aschaffenburg|stadt|arbeit|agentur|bundesagentur|amt|kasse|gesundheit|deutsche|deutschland|verwaltung|service|zentrale|landkreis|kreis|gemeinde|praxis|zentrum|versicherung)$/;
+function bsvParse(text){const t=String(text||'').replace(/\s+/g,' ');if(t.length<30)return null;if(typeof kzIsAZ==='function'&&kzIsAZ(t))return null;const lt=t.toLowerCase(),o=bsvD();
+ const bsvHas=w=>new RegExp('(^|[^a-zа-яёäöüß])'+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^a-zа-яёäöüß])').test(lt);
+ let it=o.items.find(z=>!/^(nf)$/.test(z.grp)&&z.n&&bsvWords(z.n).filter(w=>w.length>=5&&!BSV_GENW.test(w)).some(bsvHas));
  let src=it?it.src||'':'';if(!it){const f=BSV_OFF.find(([rx])=>rx.test(t));if(f){src=f[1];it=o.items.find(z=>z.src===src)}}
  const kd=BSV_KIND.find(([rx])=>rx.test(t)),kind=kd?kd[1]:'';if(!src&&!it&&!kind)return null;
  const today=x(new Date());let date='';const pick=rx=>{const mm=t.match(rx);return mm?bsvD8(mm[1],mm[2],mm[3]):''};

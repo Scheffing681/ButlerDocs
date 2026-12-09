@@ -2551,3 +2551,7 @@
 2550	Wszystko spokojnie. Butler da znać, gdy coś będzie do zrobienia.
 2551	Ostatnio dodane
 2552	Brak dokumentów – dotknij «Aparat» lub «Plik».
+2553	Brak kontaktów: kasa chorych, lekarz, urząd – dodaj pierwszy.
+2554	Dodaj kontakt
+2555	Terminy dokumentów
+2556	Świadectwo pracy

@@ -1,15 +1,15 @@
 // v123 – eine Reihe: links «Butler rät» als halbe Karte, rechts zwei kleine Glasquadrate «Wichtig» und «Notfall» (statt zwei großer Karten).
-const KR_S = { imp: ['Важно', 'Wichtig', 'Important'], nf: ['Экстренное', 'Notfall', 'Emergency'], calm: ['Всё спокойно. Butler напомнит, когда что-то понадобится.', 'Alles ruhig. Butler meldet sich, wenn etwas zu tun ist.', 'All calm. Butler speaks up when something needs doing.'], rat: ['Butler советует', 'Butler rät', 'Butler suggests'] };
+const KR_S = { imp: ['Важно', 'Wichtig', 'Important'], eg: ['Входящие', 'Eingang', 'Inbox'], egN: ['%n проверить', '%n neu prüfen', '%n to check'], eg0: ['всё проверено', 'alles geprüft', 'all checked'], nf: ['Экстренное', 'Notfall', 'Emergency'], calm: ['Всё спокойно. Butler напомнит, когда что-то понадобится.', 'Alles ruhig. Butler meldet sich, wenn etwas zu tun ist.', 'All calm. Butler speaks up when something needs doing.'], rat: ['Butler советует', 'Butler rät', 'Butler suggests'] };
 const KR_STAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>';
+const KR_INB = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 13l3-8h11l3 8v5.5a1.5 1.5 0 0 1-1.5 1.5h-14a1.5 1.5 0 0 1-1.5-1.5z"/><path d="M3.5 13h5l1 2h5l1-2h5"/></svg>';
 const KR_CROSS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 4h5v5.5H20v5h-5.5V20h-5v-5.5H4v-5h5.5z"/></svg>';
 Hooks.on('screen', h => {
   try {
     if (typeof h !== 'string' || m.route !== 'home' || !h.includes('class="snhero"') || h.includes('class="krrow"')) return h;
-    const a = h.indexOf('class="stcard sgimp"'); let n = 0;
-    if (a > 0) { const e = h.indexOf('class="stcard', a + 10); n = (h.slice(a, e > 0 ? e : a + 4000).match(/class="sgi[ "]/g) || []).length; }
+    let n = 0; try { n = (typeof egList === 'function' ? egList() : []).filter(z => z.s !== 'ok').length; } catch { }
     const s = h.match(/class="stcard snstep"[\s\S]*?<small>(\d+)\D+(\d+)<\/small>/); const nf = s ? +s[1] : 0, nt = s ? +s[2] : 8;
     const sq = `<div class="krst">
-<button type="button" class="krq" data-act="go" data-to="dsrok"><span class="krc kri">${KR_STAR}${n ? `<em>${n}</em>` : '<em class="ok">✓</em>'}</span><b>${i(cv5n(KR_S.imp))}</b></button>
+<button type="button" class="krq kreg" data-act="go" data-to="eing"><span class="krc kri">${KR_INB}${n ? `<em>${n}</em>` : '<em class="ok">✓</em>'}</span><b>${i(cv5n(KR_S.eg))}<small>${i(n ? cv5n(KR_S.egN).replace('%n', n) : cv5n(KR_S.eg0))}</small></b></button>
 <button type="button" class="krq" data-act="stfull"><span class="krc krn" style="--p:${Math.round(100 * nf / (nt || 8))}">${KR_CROSS}</span><b>${i(cv5n(KR_S.nf))}<small>${nf}/${nt}</small></b></button></div>`;
     const row = `<div class="krrow"><div class="krl"><div class="stcard krcalm"><div class="sgh"><b>${i(cv5n(KR_S.rat))}</b></div><p>${i(cv5n(KR_S.calm))}</p></div></div>${sq}</div>`;
     const at = h.indexOf('<div class="stcard sgimp"');

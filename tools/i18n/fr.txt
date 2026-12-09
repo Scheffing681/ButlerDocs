@@ -2551,3 +2551,7 @@
 2550	Tout est calme. Butler vous prévient quand il y a quelque chose à faire.
 2551	Ajoutés récemment
 2552	Pas encore de documents – touchez «Appareil photo» ou «Fichier».
+2553	Aucun contact : caisse maladie, médecin, administration – ajoutez le premier.
+2554	Ajouter un contact
+2555	Échéances des documents
+2556	Certificat de travail

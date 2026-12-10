@@ -2681,3 +2681,4 @@
 2680	Documents de «%n» · %c
 2681	non indiqué
 2682	Documents de famille
+2683	Téléphones et adresses de votre famille – dans «Contacts» ›

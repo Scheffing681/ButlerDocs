@@ -6135,6 +6135,7 @@
   "de": "Kontakte",
   "files": [
    "butler-rechte.js",
+   "familie-dok.js",
    "kontakte-post.js",
    "korrektur.js",
    "werkzeuge.js"
@@ -8074,6 +8075,13 @@
  "Family documents": {
   "ru": "Семейные документы",
   "de": "Familien-Dokumente",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Phone and address of your family – under «Contacts» ›": {
+  "ru": "Телефоны и адреса родных – в «Контактах» ›",
+  "de": "Telefon und Adresse Ihrer Familie – unter «Kontakte» ›",
   "files": [
    "familie-dok.js"
   ]

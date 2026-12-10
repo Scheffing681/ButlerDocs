@@ -2681,3 +2681,4 @@
 2680	«%n» belgeleri · %c
 2681	belirtilmemiş
 2682	Aile belgeleri
+2683	Ailenizin telefon ve adresleri – «Kişiler» altında ›

@@ -5,7 +5,7 @@
 // Personen sind die Familien-Kontakte der App (dieselben wie im Familien-Bereich); Fotos bleiben auf dem Gerät.
 ['fdoc'].forEach(r => { try { Te.includes(r) || Te.push(r); OD_OK.add(r); } catch (e) { Hooks.err('fdroute', e); } });
 const FD_S = {
-  t: ['Семейные документы', 'Familien-Dokumente', 'Family documents'], lead: ['Документы родных – отдельно от ваших. Нажмите на человека.', 'Dokumente Ihrer Angehörigen – getrennt von Ihren. Tippen Sie auf eine Person.', 'Your relatives’ documents – kept apart from yours. Tap a person.'],
+  t: ['Семейные документы', 'Familien-Dokumente', 'Family documents'], ppl: ['Контакты', 'Kontakte', 'Contacts'], pplS: ['Телефоны и адреса родных – в «Контактах» ›', 'Telefon und Adresse Ihrer Familie – unter «Kontakte» ›', 'Phone and address of your family – under «Contacts» ›'], lead: ['Документы родных – отдельно от ваших. Нажмите на человека.', 'Dokumente Ihrer Angehörigen – getrennt von Ihren. Tippen Sie auf eine Person.', 'Your relatives’ documents – kept apart from yours. Tap a person.'],
   me: ['Я', 'Ich', 'Me'], add: ['Добавить', 'Hinzufügen', 'Add'], docs: ['%n док.', '%n Dok.', '%n docs'], soon: ['Скоро · напомнит Butler', 'Bald · Butler erinnert', 'Soon · Butler reminds'],
   recent: ['Недавно добавлено', 'Zuletzt hinzugefügt', 'Recently added'], none: ['Пока никого. Добавьте детей, родителей, дедушек и бабушек.', 'Noch niemand. Fügen Sie Kinder, Eltern, Großeltern hinzu.', 'Nobody yet. Add children, parents, grandparents.'],
   rem: ['Напоминания Butler', 'Butler-Erinnerungen', 'Butler reminders'], rem_on: ['сроки – в ваших «Сроках»', 'Fristen erscheinen in Ihren «Fristen»', 'deadlines show in your «Deadlines»'], rem_off: ['выключены – документы просто хранятся', 'aus – die Dokumente liegen einfach sicher', 'off – the documents are simply kept'],
@@ -57,6 +57,7 @@ function fdOverview() {
   try { rec = Ke().items.filter(d => !d.del && !d.trash && ids.has(d.who)).sort((a, b) => (b.ts || 0) - (a.ts || 0)).slice(0, 4); } catch { }
   const pn = d => { const p = P.find(x => x.id === d.who); return p ? (p.first || fdName(p)) : ''; };
   return `<p class="fdlead">${i(fdt('lead'))}</p><div class="dhcard fdgrid">${grid}</div>${P.length ? '' : `<p class="fdnone">${i(fdt('none'))}</p>`}`
+    + `<button type="button" class="fdpplk" data-act="go" data-to="people">${i(fdt('pplS'))}</button>`
     + (soon.length ? `<h3 class="fdsec">${i(fdt('soon'))}</h3><div class="dhcard fdlst">${soon.slice(0, 5).map(([d, p]) => { const n = stDays(d.end); return `<button type="button" class="fdrow" data-act="dzopen" data-id="${i(d.id)}"><span class="fdring" style="--c:${n <= 30 ? '#E0533C' : n <= 90 ? '#E3963A' : '#2E9E5B'};--p:${Math.max(8, 100 - n / 2)}"><b>${n}</b></span><span class="fdtx"><b>${i((d.title || '—') + ' · ' + (p.first || fdName(p)))}</b><small>→ ${i(fdDate(d.end))}</small></span><em>›</em></button>`; }).join('')}</div>` : '')
     + (rec.length ? `<h3 class="fdsec">${i(fdt('recent'))}</h3><div class="dhcard fdlst">${rec.map(d => fdDocRow(d, pn(d))).join('')}</div>` : '');
 }
@@ -164,6 +165,9 @@ Hooks.on('render', () => {
   try {
     if (m.route !== 'dall') return; const gr = document.querySelector('.screen.brall .dhgrid.brg'); if (!gr || gr.querySelector('.fdtile')) return;
     gr.querySelectorAll(':scope>.brt[data-to="people"]').forEach(x => x.remove()); /* one tile only: contacts stay in «Kontakte» */
+    const brm = document.querySelector('.screen.brall .brm'); if (brm && !brm.querySelector('[data-to="people"]')) { const k = document.createElement('button'); k.type = 'button'; k.className = 'brw stdall fdppl'; k.dataset.act = 'go'; k.dataset.to = 'people';
+      k.innerHTML = `<span class="fbcalm"><svg class="dhi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><circle cx="16.5" cy="9.5" r="2.3"/><path d="M3.5 19c.7-3.2 2.8-5 5.5-5s4.8 1.8 5.5 5M15 14.2c2.6-.3 4.6 1.3 5.3 4.3"/></svg></span><span>${i(fdt('ppl'))}</span>`;
+      const nz = brm.querySelector('[data-to="notiz"]'); nz ? nz.after(k) : brm.appendChild(k); }
     const b = document.createElement('button'); b.type = 'button'; b.className = 'dht brt fdtile'; b.dataset.act = 'go'; b.dataset.to = 'fdoc';
     b.innerHTML = `<span class="ddf ikf" style="--c:#C2557A">${fdSv('fam', 22)}</span><b>${i(fdt('t'))}</b>${fdPpl().length ? `<em>${fdPpl().length}</em>` : ''}`; gr.appendChild(b);
   } catch (e) { Hooks.err('fdtile', e); }
@@ -186,6 +190,7 @@ Hooks.css('docs-familie', `
 .fdlst{padding:2px 14px!important}.fdrow{display:flex;width:100%;align-items:center;gap:11px;padding:9px 0;border:0;border-bottom:1px solid rgba(120,130,160,.14);background:none;text-align:left;font-family:var(--body);color:var(--ink)}.fdrow:last-child{border-bottom:0}
 .fdrow>em{font-style:normal;color:#9AA3B5;font-size:20px}.fdtx{flex:1;min-width:0;display:flex;flex-direction:column}.fdtx b{font:700 15px var(--body);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.fdtx small{font-size:12.5px!important;line-height:1.3!important;color:#5B6475}
 .fdring{flex:none;position:relative;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--c) calc(var(--p)*1%),rgba(140,150,170,.18) 0)}.fdring:before{content:"";position:absolute;inset:4px;border-radius:50%;background:#fff}.fdring b{position:relative;font:800 13px var(--body);color:var(--c)}
+.fdpplk{display:block;width:100%;margin:2px 0 4px;padding:10px 14px;border:0;border-radius:16px;text-align:left;font:700 13.5px var(--body);color:#1F5F96;background:rgba(255,255,255,.6)}:root[data-bd="dunkel"] .fdpplk{background:rgba(255,255,255,.06);color:#9FD6FF}
 .fdnone{margin:10px 6px;font-size:14px!important;color:#5B6475}
 .fdhero{display:flex;gap:14px;align-items:center;margin:4px 4px 12px}.fdhero h2{font:800 22px var(--body);margin:0;color:var(--ink)}
 .fdphb{position:relative;border:0;background:none;padding:0}.fdcam{position:absolute;right:-2px;bottom:-2px;width:28px;height:28px;border-radius:14px;display:grid;place-items:center;color:#1A2A40;background:linear-gradient(165deg,#fff,#dcecfb);box-shadow:0 0 0 2px #fff,0 2px 6px rgba(0,0,0,.2)}

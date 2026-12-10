@@ -2591,3 +2591,51 @@
 2590	réduire ▴
 2591	afficher %n ▾
 2592	Rien ici – tout est calme.
+2593	Contrôle du voyage
+2594	%a sur %b prêts
+2595	À emporter
+2596	dans Butler
+2597	valable jusqu’au %d
+2598	Permis de conduire
+2599	Carte européenne d’assurance maladie (CEAM)
+2600	au dos de votre carte santé
+2601	Assurance santé voyage
+2602	paie p. ex. le rapatriement
+2603	Billets / cartes d’embarquement
+2604	Réservation d’hôtel
+2605	Visa / autorisation d’entrée
+2606	suffit dans l’UE
+2607	Pas d’assurance santé voyage
+2608	La CEAM ne paie pas le rapatriement.
+2609	%t expire avant la fin du voyage
+2610	Passeport : beaucoup de pays exigent 6 mois après le retour
+2611	UE · sans visa
+2612	hors UE · vérifier le visa
+2613	prise comme à la maison
+2614	adaptateur nécessaire (type %p)
+2615	Les règles d’entrée peuvent changer – vérifiez auprès du ministère allemand ›
+2616	14 jours, 7 jours et la veille – visibles dans «Échéances»
+2617	%p : vérifier passeport et carte d’identité
+2618	%p : obtenir ce qui manque
+2619	%p : ouvrir le dossier, faire la valise
+2620	Liste de bagages
+2621	%a sur %b emballés
+2622	Ajouter le vôtre …
+2623	Chargeur
+2624	Batterie externe
+2625	Adaptateur de prise
+2626	Médicaments pour %n jours
+2627	Espèces + carte
+2628	Crème solaire
+2629	Maillot de bain
+2630	Veste légère
+2631	Veste chaude, bonnet
+2632	Pansements
+2633	Lunettes / lunettes de soleil
+2634	Après le voyage
+2635	%c est maintenant dorée sur le globe
+2636	Reçus de la période du voyage
+2637	Rien encore – scannez les reçus d’hôtel, de voiture …
+2638	Dossier de voyage
+2639	%n documents · sur le téléphone, sans internet
+2640	Prochain voyage · dans %n jours

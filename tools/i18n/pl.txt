@@ -2591,3 +2591,51 @@
 2590	zwiń ▴
 2591	pokaż %n ▾
 2592	Nic tu nie ma – spokój.
+2593	Kontrola podróży
+2594	%a z %b gotowe
+2595	Zabrać
+2596	w Butlerze
+2597	ważny do %d
+2598	Prawo jazdy
+2599	Europejska karta zdrowia (EHIC)
+2600	rewers karty ubezpieczenia
+2601	Ubezpieczenie zdrowotne w podróży
+2602	płaci np. transport do domu
+2603	Bilety / karty pokładowe
+2604	Rezerwacja hotelu
+2605	Wiza / zezwolenie na wjazd
+2606	wystarczy w UE
+2607	Brak ubezpieczenia podróżnego
+2608	EHIC nie pokrywa transportu do domu.
+2609	%t traci ważność przed końcem podróży
+2610	Paszport: wiele krajów wymaga jeszcze 6 miesięcy po powrocie
+2611	UE · bez wizy
+2612	poza UE · sprawdź wizę
+2613	gniazdko jak w domu
+2614	potrzebny adapter (typ %p)
+2615	Zasady wjazdu mogą się zmieniać – sprawdź w MSZ Niemiec ›
+2616	14 dni, 7 dni i wieczór przed – widoczne w «Terminach»
+2617	%p: sprawdź paszport i dowód
+2618	%p: załatw brakujące rzeczy
+2619	%p: otwórz teczkę podróży, spakuj się
+2620	Lista rzeczy
+2621	%a z %b spakowane
+2622	Dodaj własne …
+2623	Ładowarka
+2624	Powerbank
+2625	Adapter do gniazdka
+2626	Leki na %n dni
+2627	Gotówka + karta
+2628	Krem z filtrem
+2629	Strój kąpielowy
+2630	Lekka kurtka
+2631	Ciepła kurtka, czapka
+2632	Plastry
+2633	Okulary / okulary przeciwsłoneczne
+2634	Po podróży
+2635	%c jest teraz złota na globusie
+2636	Rachunki z czasu podróży
+2637	Jeszcze nic – zeskanuj rachunki z hotelu, auta …
+2638	Teczka podróży
+2639	%n dokumentów · na telefonie, działa bez internetu
+2640	Następna podróż · za %n dni

@@ -148,3 +148,4 @@ docs/profil-glas.js
 docs/fristen-ampel.js
 docs/doc-kompakt.js
 docs/text-fit.js
+docs/reisen.js

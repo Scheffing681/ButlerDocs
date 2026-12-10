@@ -2591,3 +2591,51 @@
 2590	daralt ▴
 2591	%n göster ▾
 2592	Burada bir şey yok – her şey sakin.
+2593	Seyahat kontrolü
+2594	%a / %b hazır
+2595	Yanına al
+2596	Butler'da
+2597	%d tarihine kadar geçerli
+2598	Ehliyet
+2599	Avrupa sağlık kartı (EHIC)
+2600	sağlık kartının arka yüzü
+2601	Seyahat sağlık sigortası
+2602	ör. eve dönüş nakli
+2603	Biletler / biniş kartları
+2604	Otel rezervasyonu
+2605	Vize / giriş izni
+2606	AB içinde yeterli
+2607	Seyahat sağlık sigortası yok
+2608	EHIC eve dönüşü ödemez.
+2609	%t seyahat bitmeden sona eriyor
+2610	Pasaport: birçok ülke dönüşten sonra 6 ay daha ister
+2611	AB · vize yok
+2612	AB dışı · vizeyi kontrol et
+2613	priz evdeki gibi
+2614	adaptör gerekli (tip %p)
+2615	Giriş kuralları değişebilir – Alman Dışişleri'nden kontrol edin ›
+2616	14 gün, 7 gün ve bir gece önce – «Süreler»de görünür
+2617	%p: pasaport ve kimliği kontrol et
+2618	%p: eksikleri tamamla
+2619	%p: seyahat dosyasını aç, bavulu hazırla
+2620	Eşya listesi
+2621	%a / %b hazırlandı
+2622	Kendi ekle …
+2623	Şarj kablosu
+2624	Powerbank
+2625	Priz adaptörü
+2626	%n günlük ilaç
+2627	Nakit + kart
+2628	Güneş kremi
+2629	Mayo
+2630	İnce ceket
+2631	Kalın ceket, bere
+2632	Yara bandı
+2633	Gözlük / güneş gözlüğü
+2634	Seyahatten sonra
+2635	%c artık küre üzerinde altın
+2636	Seyahat dönemindeki makbuzlar
+2637	Henüz yok – otel, araç … makbuzlarını tarayın
+2638	Seyahat dosyası
+2639	%n belge · telefonda, internetsiz açılır
+2640	Sonraki seyahat · %n gün sonra

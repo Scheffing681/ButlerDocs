@@ -324,7 +324,8 @@
   "ru": "Напоминания",
   "de": "Erinnerungen",
   "files": [
-   "abschluss.js"
+   "abschluss.js",
+   "reisen.js"
   ]
  },
  "First reminder": {
@@ -4430,7 +4431,8 @@
   "de": "optional",
   "files": [
    "business-plus.js",
-   "mappen.js"
+   "mappen.js",
+   "reisen.js"
   ]
  },
  "stock, minimum, “running low”": {
@@ -5956,6 +5958,7 @@
    "kacheln.js",
    "notizen.js",
    "raum.js",
+   "reisen.js",
    "scan-glas.js",
    "screens-glas.js",
    "start-2.js",
@@ -7079,6 +7082,7 @@
    "dokumente-butler.js",
    "mappen.js",
    "nachlass-plus.js",
+   "reisen.js",
    "vorsorge.js"
   ]
  },
@@ -7158,7 +7162,8 @@
   "de": "bereit",
   "files": [
    "eingang-fristen.js",
-   "eingang-smart.js"
+   "eingang-smart.js",
+   "reisen.js"
   ]
  },
  "duplicate?": {
@@ -11820,14 +11825,16 @@
   "ru": "Паспорт",
   "de": "Reisepass",
   "files": [
-   "mappen.js"
+   "mappen.js",
+   "reisen.js"
   ]
  },
  "ID card": {
   "ru": "Удостоверение личности",
   "de": "Personalausweis / ID",
   "files": [
-   "mappen.js"
+   "mappen.js",
+   "reisen.js"
   ]
  },
  "Residence permit": {
@@ -14193,6 +14200,342 @@
   "de": "Alles für „%k“ an einem Ort.",
   "files": [
    "raum.js"
+  ]
+ },
+ "Trip check": {
+  "ru": "Проверка поездки",
+  "de": "Reise-Check",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "%a of %b ready": {
+  "ru": "%a из %b готово",
+  "de": "%a von %b bereit",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Take along": {
+  "ru": "Взять с собой",
+  "de": "Mitnehmen",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "in Butler": {
+  "ru": "есть в Butler",
+  "de": "liegt in Butler",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "valid until %d": {
+  "ru": "действует до %d",
+  "de": "gültig bis %d",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Driving licence": {
+  "ru": "Водительские права",
+  "de": "Führerschein",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "European health card (EHIC)": {
+  "ru": "Европейская медкарта (EHIC)",
+  "de": "Europäische Krankenkarte (EHIC)",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "back of your health card": {
+  "ru": "обратная сторона карты больничной кассы",
+  "de": "Rückseite der Gesundheitskarte",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Travel health insurance": {
+  "ru": "Страховка для поездки",
+  "de": "Auslandsreise-Krankenversicherung",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "pays e.g. the flight home": {
+  "ru": "оплачивает, например, перевоз домой",
+  "de": "zahlt z. B. den Rücktransport",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Tickets / boarding passes": {
+  "ru": "Билеты / посадочные",
+  "de": "Tickets / Bordkarten",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Hotel booking": {
+  "ru": "Бронь жилья",
+  "de": "Hotel-Buchung",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Visa / entry permit": {
+  "ru": "Виза / разрешение на въезд",
+  "de": "Visum / Einreise-Erlaubnis",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "enough inside the EU": {
+  "ru": "в ЕС достаточно удостоверения",
+  "de": "reicht in der EU",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "No travel health insurance": {
+  "ru": "Нет страховки для поездки",
+  "de": "Keine Reise-Krankenversicherung",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "The EHIC does not pay the trip home.": {
+  "ru": "EHIC не оплачивает перевоз домой.",
+  "de": "Die EHIC zahlt keinen Rücktransport nach Hause.",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "%t expires before the trip ends": {
+  "ru": "%t истекает до конца поездки",
+  "de": "%t läuft vor Reise-Ende ab",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Passport: many countries want 6 more months after return": {
+  "ru": "Паспорт: многие страны требуют ещё 6 месяцев после возвращения",
+  "de": "Reisepass: viele Länder verlangen noch 6 Monate nach der Rückkehr",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "EU · no visa": {
+  "ru": "ЕС · без визы",
+  "de": "EU · kein Visum",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "outside the EU · check visa": {
+  "ru": "вне ЕС · проверить визу",
+  "de": "außerhalb der EU · Visum prüfen",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "same plug as home": {
+  "ru": "розетка как дома",
+  "de": "Steckdose wie DE",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "adapter needed (type %p)": {
+  "ru": "нужен адаптер (тип %p)",
+  "de": "Adapter nötig (Typ %p)",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Entry rules can change – check with the German Foreign Office ›": {
+  "ru": "Правила въезда могут меняться – проверьте на сайте Auswärtiges Amt ›",
+  "de": "Einreise-Regeln können sich ändern – kurz beim Auswärtigen Amt prüfen ›",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "14 days, 7 days and the evening before – shown in «Deadlines»": {
+  "ru": "за 14 дней, за 7 дней и накануне – появятся в «Сроках»",
+  "de": "14 Tage, 7 Tage und am Vorabend – erscheinen in «Fristen»",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "%p: check passport and ID": {
+  "ru": "%p: проверить паспорт и удостоверение",
+  "de": "%p: Reisepass und Ausweis prüfen",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "%p: get what is missing for the trip": {
+  "ru": "%p: собрать недостающее для поездки",
+  "de": "%p: Fehlendes für die Reise besorgen",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "%p: open trip folder, pack": {
+  "ru": "%p: открыть папку поездки, собрать вещи",
+  "de": "%p: Reisemappe öffnen, Koffer packen",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Packing list": {
+  "ru": "Список вещей",
+  "de": "Packliste",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "%a of %b packed": {
+  "ru": "%a из %b собрано",
+  "de": "%a von %b gepackt",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Add your own …": {
+  "ru": "Добавить своё …",
+  "de": "Eigenes hinzufügen …",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Charger": {
+  "ru": "Зарядка",
+  "de": "Ladekabel",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Power bank": {
+  "ru": "Пауэрбанк",
+  "de": "Powerbank",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Plug adapter": {
+  "ru": "Адаптер для розетки",
+  "de": "Reise-Adapter",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Medicine for %n days": {
+  "ru": "Лекарства на %n дн.",
+  "de": "Tabletten für %n Tage",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Cash + card": {
+  "ru": "Наличные + карта",
+  "de": "Bargeld + Karte",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Sunscreen": {
+  "ru": "Солнцезащитный крем",
+  "de": "Sonnencreme",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Swimwear": {
+  "ru": "Купальные вещи",
+  "de": "Badesachen",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Light jacket": {
+  "ru": "Лёгкая куртка",
+  "de": "Leichte Jacke",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Warm jacket, hat": {
+  "ru": "Тёплая куртка, шапка",
+  "de": "Warme Jacke, Mütze",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Plasters": {
+  "ru": "Пластырь",
+  "de": "Pflaster",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Glasses / sunglasses": {
+  "ru": "Очки / солнечные очки",
+  "de": "Brille / Sonnenbrille",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "After the trip": {
+  "ru": "После поездки",
+  "de": "Nach der Reise",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "%c is now golden on the globe": {
+  "ru": "%c теперь золотая на глобусе",
+  "de": "%c ist jetzt golden auf dem Globus",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Receipts from the trip": {
+  "ru": "Чеки и документы за время поездки",
+  "de": "Belege aus der Reisezeit",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Nothing yet – scan hotel, car … receipts": {
+  "ru": "Пока ничего – отсканируйте чеки отеля, машины …",
+  "de": "Noch nichts – Belege von Hotel, Mietwagen … scannen",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Trip folder": {
+  "ru": "Папка поездки",
+  "de": "Reisemappe",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "%n documents · on your phone, open without internet": {
+  "ru": "%n документов · хранятся на телефоне, открываются без интернета",
+  "de": "%n Dokumente · liegen auf dem Handy, öffnen auch ohne Internet",
+  "files": [
+   "reisen.js"
+  ]
+ },
+ "Next trip · in %n days": {
+  "ru": "Следующая поездка · через %n дн.",
+  "de": "Nächste Reise · in %n Tagen",
+  "files": [
+   "reisen.js"
   ]
  },
  "Check a backup": {

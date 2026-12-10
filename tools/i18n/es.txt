@@ -2591,3 +2591,51 @@
 2590	contraer ▴
 2591	mostrar %n ▾
 2592	Aquí no hay nada: todo en calma.
+2593	Revisión del viaje
+2594	%a de %b listos
+2595	Llevar
+2596	en Butler
+2597	válido hasta %d
+2598	Permiso de conducir
+2599	Tarjeta sanitaria europea (TSE)
+2600	reverso de su tarjeta sanitaria
+2601	Seguro médico de viaje
+2602	paga p. ej. la repatriación
+2603	Billetes / tarjetas de embarque
+2604	Reserva de hotel
+2605	Visado / permiso de entrada
+2606	basta dentro de la UE
+2607	Sin seguro médico de viaje
+2608	La TSE no paga la vuelta a casa.
+2609	%t caduca antes de acabar el viaje
+2610	Pasaporte: muchos países piden 6 meses más tras la vuelta
+2611	UE · sin visado
+2612	fuera de la UE · revisar visado
+2613	enchufe igual que en casa
+2614	necesita adaptador (tipo %p)
+2615	Las normas de entrada pueden cambiar: consulte al Ministerio alemán ›
+2616	14 días, 7 días y la víspera – aparecen en «Plazos»
+2617	%p: revisar pasaporte y DNI
+2618	%p: conseguir lo que falta
+2619	%p: abrir la carpeta del viaje, hacer la maleta
+2620	Lista de equipaje
+2621	%a de %b empacados
+2622	Añadir lo suyo …
+2623	Cargador
+2624	Batería externa
+2625	Adaptador de enchufe
+2626	Medicinas para %n días
+2627	Efectivo + tarjeta
+2628	Protector solar
+2629	Bañador
+2630	Chaqueta ligera
+2631	Chaqueta de abrigo, gorro
+2632	Tiritas
+2633	Gafas / gafas de sol
+2634	Después del viaje
+2635	%c ahora es dorada en el globo
+2636	Recibos del periodo del viaje
+2637	Nada aún: escanee recibos de hotel, coche …
+2638	Carpeta del viaje
+2639	%n documentos · en el móvil, se abren sin internet
+2640	Próximo viaje · en %n días

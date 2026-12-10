@@ -2639,3 +2639,37 @@
 2638	Dossier de voyage
 2639	%n documents · sur le téléphone, sans internet
 2640	Prochain voyage · dans %n jours
+2641	Les documents de vos proches – séparés des vôtres. Touchez une personne.
+2642	Bientôt · Butler rappelle
+2643	Personne pour l’instant. Ajoutez enfants, parents, grands-parents.
+2644	Rappels de Butler
+2645	les échéances apparaissent dans «Échéances»
+2646	désactivés – les documents sont simplement conservés
+2647	Souvenir
+2648	sans échéances ni rappels, comme un héritage
+2649	Aucun document. Touchez «Ajouter» et scannez.
+2650	Prendre une photo
+2651	Depuis la galerie
+2652	Comme une vieille photo
+2653	Retirer la photo
+2654	Nouvelle personne
+2655	Lien de parenté
+2656	Années de vie (facultatif)
+2657	À qui est ce document ?
+2658	Enregistré ✓
+2659	Le prochain scan ira à %n
+2660	Retirer de la famille
+2661	Retirer ? Les documents restent chez vous.
+2662	Père
+2663	Mère
+2664	Frère
+2665	Sœur
+2666	Fils
+2667	Fille
+2668	Grand-père
+2669	Grand-mère
+2670	Arrière-grand-père
+2671	Arrière-grand-mère
+2672	Conjoint(e)
+2673	Petit-fils
+2674	Petite-fille

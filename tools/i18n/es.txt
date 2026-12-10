@@ -2639,3 +2639,37 @@
 2638	Carpeta del viaje
 2639	%n documentos · en el móvil, se abren sin internet
 2640	Próximo viaje · en %n días
+2641	Los documentos de sus familiares – separados de los suyos. Toque una persona.
+2642	Pronto · Butler le recuerda
+2643	Aún no hay nadie. Añada hijos, padres, abuelos.
+2644	Recordatorios de Butler
+2645	los plazos aparecen en «Plazos»
+2646	desactivados – los documentos solo se guardan
+2647	Recuerdo
+2648	sin plazos ni avisos, como una reliquia
+2649	Aún no hay documentos. Toque «Añadir» y escanee.
+2650	Hacer una foto
+2651	Desde la galería
+2652	Como una foto antigua
+2653	Quitar foto
+2654	Nueva persona
+2655	Parentesco
+2656	Años de vida (opcional)
+2657	¿De quién es el documento?
+2658	Guardado ✓
+2659	El próximo escaneo irá a %n
+2660	Quitar de la familia
+2661	¿Quitar? Los documentos se quedan con usted.
+2662	Padre
+2663	Madre
+2664	Hermano
+2665	Hermana
+2666	Hijo
+2667	Hija
+2668	Abuelo
+2669	Abuela
+2670	Bisabuelo
+2671	Bisabuela
+2672	Cónyuge
+2673	Nieto
+2674	Nieta

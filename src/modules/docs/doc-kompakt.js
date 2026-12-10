@@ -125,7 +125,7 @@ Hooks.on('render', () => {
 Hooks.css('docs-doc-kompakt', `
 .screen.dk>.bgtitle,.screen.dk .dkhide{display:none!important}
 .screen.dk>.akdcw,.screen.dk>.vabtn.abai{display:none!important}
-.screen.dkc:not(.dkopen)>:not(.bghd):not(.dkhero):not(.dkbar):not(.dkread):not(.dkzl):not(.dkmore):not(.gssw):not(.dksheet){display:none!important}
+.screen.dkc:not(.dkopen)>:not(.bghd):not(.dkhero):not(.dkbar):not(.fdwho):not(.dkread):not(.dkzl):not(.dkmore):not(.gssw):not(.dksheet){display:none!important}
 .screen.dkc.dkopen>.sub-hdr{display:none!important}
 .dkhero{display:flex;gap:14px;align-items:flex-start;margin:2px 0 12px}
 .dkpg{flex:none;width:112px}

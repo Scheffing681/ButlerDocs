@@ -26,6 +26,7 @@
   "de": "Familie",
   "files": [
    "abschluss.js",
+   "familie-dok.js",
    "nav-edit.js",
    "notizen.js",
    "start.js",
@@ -516,6 +517,7 @@
    "akte.js",
    "behoerden.js",
    "doc-kompakt.js",
+   "familie-dok.js",
    "glas-start.js",
    "seiten.js"
   ]
@@ -711,6 +713,7 @@
    "business-plus.js",
    "business.js",
    "fahrzeuge.js",
+   "familie-dok.js",
    "finanzen.js",
    "finanzen2.js",
    "kauf-gesund.js",
@@ -913,6 +916,7 @@
    "behoerden-kat.js",
    "butler-rechte.js",
    "fahrzeuge.js",
+   "familie-dok.js",
    "finanzen2.js",
    "kalender-nz.js",
    "kauf-gesund.js",
@@ -1238,6 +1242,7 @@
    "arbeit-zeit.js",
    "behoerden-kat.js",
    "business.js",
+   "familie-dok.js",
    "finanzen.js",
    "kontakte-post.js",
    "linkup.js",
@@ -2471,6 +2476,7 @@
   "files": [
    "behoerden-briefe.js",
    "behoerden.js",
+   "familie-dok.js",
    "kalender-nz.js",
    "nachlass-plus.js"
   ]
@@ -3600,6 +3606,7 @@
   "de": "Bearbeiten",
   "files": [
    "behoerden.js",
+   "familie-dok.js",
    "finanzen2.js"
   ]
  },
@@ -3616,6 +3623,7 @@
   "files": [
    "behoerden.js",
    "business-plus.js",
+   "familie-dok.js",
    "kauf-gesund.js",
    "mappen.js",
    "nachlass-plus.js",
@@ -3846,7 +3854,8 @@
   "ru": "Я",
   "de": "Ich",
   "files": [
-   "behoerden.js"
+   "behoerden.js",
+   "familie-dok.js"
   ]
  },
  "Wife": {
@@ -6656,6 +6665,7 @@
   "de": "Drucken",
   "files": [
    "doc-kompakt.js",
+   "familie-dok.js",
    "glas-start.js"
   ]
  },
@@ -6874,6 +6884,7 @@
   "de": "%n Dok.",
   "files": [
    "dokumente-butler.js",
+   "familie-dok.js",
    "glas-start.js"
   ]
  },
@@ -8054,6 +8065,261 @@
   "de": "Für welches Fahrzeug?",
   "files": [
    "fahrzeuge.js"
+  ]
+ },
+ "Your relatives’ documents – kept apart from yours. Tap a person.": {
+  "ru": "Документы родных – отдельно от ваших. Нажмите на человека.",
+  "de": "Dokumente Ihrer Angehörigen – getrennt von Ihren. Tippen Sie auf eine Person.",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Soon · Butler reminds": {
+  "ru": "Скоро · напомнит Butler",
+  "de": "Bald · Butler erinnert",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Recently added": {
+  "ru": "Недавно добавлено",
+  "de": "Zuletzt hinzugefügt",
+  "files": [
+   "familie-dok.js",
+   "korrektur.js",
+   "start-kreise.js"
+  ]
+ },
+ "Nobody yet. Add children, parents, grandparents.": {
+  "ru": "Пока никого. Добавьте детей, родителей, дедушек и бабушек.",
+  "de": "Noch niemand. Fügen Sie Kinder, Eltern, Großeltern hinzu.",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Butler reminders": {
+  "ru": "Напоминания Butler",
+  "de": "Butler-Erinnerungen",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "deadlines show in your «Deadlines»": {
+  "ru": "сроки – в ваших «Сроках»",
+  "de": "Fristen erscheinen in Ihren «Fristen»",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "off – the documents are simply kept": {
+  "ru": "выключены – документы просто хранятся",
+  "de": "aus – die Dokumente liegen einfach sicher",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Memory": {
+  "ru": "Память",
+  "de": "Andenken",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "no deadlines or reminders, like an heirloom": {
+  "ru": "без сроков и напоминаний, как реликвия",
+  "de": "ohne Fristen und Erinnerungen, wie ein Erbstück",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "No documents yet. Tap «Add» and scan.": {
+  "ru": "Пока нет документов. Нажмите «Добавить» и отсканируйте.",
+  "de": "Noch keine Dokumente. Tippen Sie auf «Hinzufügen» und scannen Sie.",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Photo": {
+  "ru": "Фото",
+  "de": "Foto",
+  "files": [
+   "familie-dok.js",
+   "post.js"
+  ]
+ },
+ "Take a photo": {
+  "ru": "Снять камерой",
+  "de": "Mit der Kamera",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "From the gallery": {
+  "ru": "Выбрать из галереи",
+  "de": "Aus der Galerie",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Like an old photo": {
+  "ru": "Как старое фото",
+  "de": "Wie ein altes Foto",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Remove photo": {
+  "ru": "Убрать фото",
+  "de": "Foto entfernen",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "New person": {
+  "ru": "Новый человек",
+  "de": "Neue Person",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Relationship": {
+  "ru": "Кем приходится",
+  "de": "Verwandtschaft",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Years of life (optional)": {
+  "ru": "Годы жизни (по желанию)",
+  "de": "Lebensjahre (wenn Sie möchten)",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Whose document?": {
+  "ru": "Чей документ?",
+  "de": "Wessen Dokument?",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Saved ✓": {
+  "ru": "Сохранено ✓",
+  "de": "Gespeichert ✓",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "The next scan will go to %n": {
+  "ru": "Следующий скан будет записан на: %n",
+  "de": "Der nächste Scan wird %n zugeordnet",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Remove from family": {
+  "ru": "Убрать из семьи",
+  "de": "Aus der Familie entfernen",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Remove? The documents stay with you.": {
+  "ru": "Убрать? Документы останутся у вас.",
+  "de": "Entfernen? Die Dokumente bleiben bei Ihnen.",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Father": {
+  "ru": "Отец",
+  "de": "Vater",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Mother": {
+  "ru": "Мать",
+  "de": "Mutter",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Brother": {
+  "ru": "Брат",
+  "de": "Bruder",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Sister": {
+  "ru": "Сестра",
+  "de": "Schwester",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Son": {
+  "ru": "Сын",
+  "de": "Sohn",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Daughter": {
+  "ru": "Дочь",
+  "de": "Tochter",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Grandfather": {
+  "ru": "Дедушка",
+  "de": "Großvater",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Grandmother": {
+  "ru": "Бабушка",
+  "de": "Großmutter",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Great-grandfather": {
+  "ru": "Прадедушка",
+  "de": "Urgroßvater",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Great-grandmother": {
+  "ru": "Прабабушка",
+  "de": "Urgroßmutter",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Spouse": {
+  "ru": "Супруг(а)",
+  "de": "Ehepartner/in",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Grandson": {
+  "ru": "Внук",
+  "de": "Enkel",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Granddaughter": {
+  "ru": "Внучка",
+  "de": "Enkelin",
+  "files": [
+   "familie-dok.js"
   ]
  },
  "Mail": {
@@ -10832,14 +11098,6 @@
   "de": "Ja",
   "files": [
    "kontakte-post.js"
-  ]
- },
- "Recently added": {
-  "ru": "Добавлено последним",
-  "de": "Zuletzt hinzugefügt",
-  "files": [
-   "korrektur.js",
-   "start-kreise.js"
   ]
  },
  "No contacts yet: health insurer, doctor, office – add the first one.": {
@@ -13921,13 +14179,6 @@
  "photograph it – Butler finds the deadline": {
   "ru": "Сфотографировать — Батлер найдёт срок",
   "de": "fotografieren – Butler findet die Frist",
-  "files": [
-   "post.js"
-  ]
- },
- "Photo": {
-  "ru": "Фото",
-  "de": "Foto",
   "files": [
    "post.js"
   ]

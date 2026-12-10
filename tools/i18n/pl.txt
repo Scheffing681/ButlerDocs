@@ -2639,3 +2639,37 @@
 2638	Teczka podróży
 2639	%n dokumentów · na telefonie, działa bez internetu
 2640	Następna podróż · za %n dni
+2641	Dokumenty bliskich – oddzielnie od Twoich. Dotknij osoby.
+2642	Wkrótce · Butler przypomni
+2643	Nikogo jeszcze nie ma. Dodaj dzieci, rodziców, dziadków.
+2644	Przypomnienia Butlera
+2645	terminy pojawią się w «Terminach»
+2646	wyłączone – dokumenty są tylko przechowywane
+2647	Pamiątka
+2648	bez terminów i przypomnień, jak pamiątka rodzinna
+2649	Brak dokumentów. Dotknij «Dodaj» i zeskanuj.
+2650	Zrób zdjęcie
+2651	Wybierz z galerii
+2652	Jak stare zdjęcie
+2653	Usuń zdjęcie
+2654	Nowa osoba
+2655	Pokrewieństwo
+2656	Lata życia (opcjonalnie)
+2657	Czyj dokument?
+2658	Zapisano ✓
+2659	Następny skan trafi do: %n
+2660	Usuń z rodziny
+2661	Usunąć? Dokumenty zostaną u Ciebie.
+2662	Ojciec
+2663	Matka
+2664	Brat
+2665	Siostra
+2666	Syn
+2667	Córka
+2668	Dziadek
+2669	Babcia
+2670	Pradziadek
+2671	Prababcia
+2672	Małżonek/małżonka
+2673	Wnuk
+2674	Wnuczka

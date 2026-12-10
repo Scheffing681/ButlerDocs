@@ -2639,3 +2639,37 @@
 2638	Seyahat dosyası
 2639	%n belge · telefonda, internetsiz açılır
 2640	Sonraki seyahat · %n gün sonra
+2641	Yakınlarınızın belgeleri – sizinkilerden ayrı. Bir kişiye dokunun.
+2642	Yakında · Butler hatırlatır
+2643	Henüz kimse yok. Çocukları, ebeveynleri, büyükanne ve büyükbabaları ekleyin.
+2644	Butler hatırlatmaları
+2645	süreler «Süreler»de görünür
+2646	kapalı – belgeler sadece saklanır
+2647	Hatıra
+2648	süre ve hatırlatma yok, bir yadigâr gibi
+2649	Henüz belge yok. «Ekle»ye dokunup tarayın.
+2650	Fotoğraf çek
+2651	Galeriden seç
+2652	Eski fotoğraf gibi
+2653	Fotoğrafı kaldır
+2654	Yeni kişi
+2655	Yakınlık
+2656	Yaşam yılları (isteğe bağlı)
+2657	Kimin belgesi?
+2658	Kaydedildi ✓
+2659	Sonraki tarama %n kişisine gidecek
+2660	Aileden çıkar
+2661	Çıkarılsın mı? Belgeler sizde kalır.
+2662	Baba
+2663	Anne
+2664	Erkek kardeş
+2665	Kız kardeş
+2666	Oğul
+2667	Kız
+2668	Büyükbaba
+2669	Büyükanne
+2670	Büyük dede
+2671	Büyük nine
+2672	Eş
+2673	Erkek torun
+2674	Kız torun

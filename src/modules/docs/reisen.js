@@ -71,7 +71,7 @@ CH=function(){const e=document.getElementById("tvglobe");if(!e||e.dataset.on)ret
 const rsIso = n => { const d = new Date(); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); };
 const rsAdd = (iso, n) => { const d = new Date(iso + 'T12:00:00'); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); };
 const rsFmt = iso => { try { return new Date(iso.slice(0, 10) + 'T12:00:00').toLocaleDateString(he(), { month: '2-digit', year: 'numeric' }); } catch { return iso; } };
-const rsDocs = () => { try { return Ke().items.filter(d => !d.del && !d.trash); } catch { return []; } };
+const rsDocs = () => { try { return Ke().items.filter(d => !d.del && !d.trash && (!d.who || d.who === 'me')); } catch { return []; } };
 const rsTxt = d => ((d.title || '') + ' ' + (d.party || '') + ' ' + (d.snip || '')).toLowerCase();
 function rsFind(k) {
   const D = rsDocs(), best = A => A.sort((a, b) => (b.end || '') < (a.end || '') ? -1 : 1)[0] || null;

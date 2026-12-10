@@ -802,7 +802,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  where='bereiche';{await T(()=>{document.querySelectorAll('.dtsheet,.lnqbar,.ndbar').forEach(x=>x.remove());const W=window.__T,G=W.g();G.st50Off=0;G.dhOff=0;G.ctBak=G.contacts;
   G.contacts=[{id:'bc1',first:'Anna',last:'Test',cat:'family',v2:1,notes:[],hist:[],files:[]},{id:'bc2',first:'Petra',last:'Arzt',cat:'law',v2:1,notes:[],hist:[],files:[]}];W.m().pf='all';W.m().pq='';W.m().pid=null;W.R('dall')});await p.waitForTimeout(400);
  const d1=await T(()=>({main:document.querySelectorAll('.brall .brg .brt').length,more:[...document.querySelectorAll('.brall .brw')].map(b=>b.dataset.to||b.dataset.act).join(','),txt:document.querySelector('.brall .brg').textContent}));
- check('Alle Bereiche: the 9 areas of Start; Kalender, Aufgaben, Lebensbuch, Tresor … under «Weitere»',d1.main===11&&d1.more==='mycal,tasks,life,dhvault,notiz,mpx,profile,sc9',JSON.stringify(d1));
+ check('Alle Bereiche: the 9 areas of Start; Kalender, Aufgaben, Lebensbuch, Tresor … under «Weitere»',d1.main===10&&d1.more==='mycal,tasks,life,dhvault,notiz,mpx,profile,sc9',JSON.stringify(d1));
  await T(()=>window.__T.R('people'));await p.waitForTimeout(400);
  const p1=await T(()=>({h:[...document.querySelectorAll('#plist .brh')].length,fam:document.querySelectorAll('#plist .brh')[0]&&document.querySelectorAll('#plist .brh')[0].nextElementSibling.textContent.includes('Anna'),imp:document.querySelectorAll('#plist .brh')[1]&&document.querySelectorAll('#plist .xpcard')[1].textContent.includes('Petra'),cls:document.querySelector('.screen.people').classList.contains('brppl')}));
  check('Familie: «Familie & Nahestehende» and «Wichtige Menschen»',p1.h===2&&p1.fam&&p1.imp&&p1.cls,JSON.stringify(p1));
@@ -1006,7 +1006,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  await T(()=>{document.querySelectorAll('.sc9').forEach(x=>x.remove());document.documentElement.classList.remove('sc9on');window.__T.R('home')})}
  where='farben ordnen';{await T(()=>{document.querySelectorAll('.dtsheet,.lnqbar,.bdtip,.orbar').forEach(x=>x.remove());const G=window.__T.g();delete G.bdOrd;window.__T.R('dall')});await p.waitForTimeout(500);
  const f1=await T(()=>{const g=document.querySelector('.brg');return{n:g.querySelectorAll(':scope>.brt').length,arc:!!g.querySelector('[data-to=archive]'),fr:!!g.querySelector('[data-to=dsrok]'),post:!!g.querySelector('[data-to=post] .ddf'),life:!!g.querySelector('[data-to=life] .ddf'),col:g.querySelectorAll('.ddf').length,calm:document.querySelectorAll('.brm .fbcalm').length,lifeW:!!document.querySelector('.brm [data-to=life]')}});
- check('Alle Bereiche: 9 coloured folders (no Dokumente/Fristen, + Post, Lebensbuch), Weitere calm',f1.n===11&&!f1.arc&&!f1.fr&&f1.post&&f1.life&&f1.col===11&&f1.calm>=6&&!f1.lifeW,JSON.stringify(f1));
+ check('Alle Bereiche: 9 coloured folders (no Dokumente/Fristen, + Post, Lebensbuch), Weitere calm',f1.n===10&&!f1.arc&&!f1.fr&&f1.post&&f1.life&&f1.col===10&&f1.calm>=6&&!f1.lifeW,JSON.stringify(f1));
  await T(()=>window.__T.R('home'));await p.waitForTimeout(500);
  check('Start: area tiles are coloured folders',await T(()=>document.querySelectorAll('.sgar .sga .ddf').length>=6));
  const k0=await T(()=>[...document.querySelectorAll('.sgar>button')].map(b=>b.dataset.k));

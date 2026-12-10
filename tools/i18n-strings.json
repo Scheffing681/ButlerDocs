@@ -26,7 +26,6 @@
   "de": "Familie",
   "files": [
    "abschluss.js",
-   "familie-dok.js",
    "nav-edit.js",
    "notizen.js",
    "start.js",
@@ -8070,6 +8069,13 @@
   "de": "Für welches Fahrzeug?",
   "files": [
    "fahrzeuge.js"
+  ]
+ },
+ "Family documents": {
+  "ru": "Семейные документы",
+  "de": "Familien-Dokumente",
+  "files": [
+   "familie-dok.js"
   ]
  },
  "Your relatives’ documents – kept apart from yours. Tap a person.": {

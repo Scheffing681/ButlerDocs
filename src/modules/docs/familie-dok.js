@@ -5,7 +5,7 @@
 // Personen sind die Familien-Kontakte der App (dieselben wie im Familien-Bereich); Fotos bleiben auf dem Gerät.
 ['fdoc'].forEach(r => { try { Te.includes(r) || Te.push(r); OD_OK.add(r); } catch (e) { Hooks.err('fdroute', e); } });
 const FD_S = {
-  t: ['Семья', 'Familie', 'Family'], lead: ['Документы родных – отдельно от ваших. Нажмите на человека.', 'Dokumente Ihrer Angehörigen – getrennt von Ihren. Tippen Sie auf eine Person.', 'Your relatives’ documents – kept apart from yours. Tap a person.'],
+  t: ['Семейные документы', 'Familien-Dokumente', 'Family documents'], lead: ['Документы родных – отдельно от ваших. Нажмите на человека.', 'Dokumente Ihrer Angehörigen – getrennt von Ihren. Tippen Sie auf eine Person.', 'Your relatives’ documents – kept apart from yours. Tap a person.'],
   me: ['Я', 'Ich', 'Me'], add: ['Добавить', 'Hinzufügen', 'Add'], docs: ['%n док.', '%n Dok.', '%n docs'], soon: ['Скоро · напомнит Butler', 'Bald · Butler erinnert', 'Soon · Butler reminds'],
   recent: ['Недавно добавлено', 'Zuletzt hinzugefügt', 'Recently added'], none: ['Пока никого. Добавьте детей, родителей, дедушек и бабушек.', 'Noch niemand. Fügen Sie Kinder, Eltern, Großeltern hinzu.', 'Nobody yet. Add children, parents, grandparents.'],
   rem: ['Напоминания Butler', 'Butler-Erinnerungen', 'Butler reminders'], rem_on: ['сроки – в ваших «Сроках»', 'Fristen erscheinen in Ihren «Fristen»', 'deadlines show in your «Deadlines»'], rem_off: ['выключены – документы просто хранятся', 'aus – die Dokumente liegen einfach sicher', 'off – the documents are simply kept'],
@@ -163,6 +163,7 @@ try {
 Hooks.on('render', () => {
   try {
     if (m.route !== 'dall') return; const gr = document.querySelector('.screen.brall .dhgrid.brg'); if (!gr || gr.querySelector('.fdtile')) return;
+    gr.querySelectorAll(':scope>.brt[data-to="people"]').forEach(x => x.remove()); /* one tile only: contacts stay in «Kontakte» */
     const b = document.createElement('button'); b.type = 'button'; b.className = 'dht brt fdtile'; b.dataset.act = 'go'; b.dataset.to = 'fdoc';
     b.innerHTML = `<span class="ddf ikf" style="--c:#C2557A">${fdSv('fam', 22)}</span><b>${i(fdt('t'))}</b><em>${i(fdPpl().length ? String(fdPpl().length) : '')}</em>`; gr.appendChild(b);
   } catch (e) { Hooks.err('fdtile', e); }

@@ -2680,3 +2680,4 @@
 2679	Może już istnieje: «%n»
 2680	Dokumenty od «%n» · %c
 2681	brak danych
+2682	Dokumenty rodziny

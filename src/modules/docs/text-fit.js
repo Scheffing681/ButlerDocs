@@ -1,9 +1,10 @@
+// v140 – überall geprüft: Seiten-Werkzeuge (Zusammenführen, Neue Version) und Reiter (Arbeit, Reisen) behalten Luft zum Rand; ein einzelnes langes Wort wird kleiner statt mitten im Wort umzubrechen.
 // v131 – Text passt überall: Beschriftungen in Kacheln und Tasten werden etwas kleiner, wenn sie (in einer
 // Sprache mit langen Wörtern, z. B. «всё проверено») bis an den Rand stoßen – mit etwas Luft zum Rand, höchstens
 // auf 88 %, danach dürfen sie umbrechen. Dazu: der «✕» im Butler-Hörfenster ist eine Glas-Taste wie die übrigen,
 // und das Fenster «Auch hier zeigen?» ist im Dunkel-Modus lesbar.
-const TF_SEL = '.krq b,.krq small,.krq em,.brt b,.brt em,.brt small,.fak span,.fak small,.pgk b,.pgk small,.pgs b,.dkk b,.kw b,.gsroom b,.gsroom em,.sgi b,.sgi small,.snw b,.snw small,.dht b,.dht em,.lbrei b,.lbrei small,.ly6row b,.faseg button,.dkchip,.sglday small';
-const TF_BOX = '.krq,.brt,.fak,.pgk,.pgs,.dkk,.kw,.gsroom,.sgi,.snw,.dht,.lbrei,.ly6row,.faseg button,.dkchip,.sglday';
+const TF_SEL = '.krq b,.krq small,.krq em,.brt b,.brt em,.brt small,.fak span,.fak small,.pgk b,.pgk small,.pgs b,.dkk b,.kw b,.gsroom b,.gsroom em,.sgi b,.sgi small,.snw b,.snw small,.dht b,.dht em,.lbrei b,.lbrei small,.ly6row b,.faseg button,.dkchip,.sglday small,.sptools button span,.fztabs>button,.tvmode>button';
+const TF_BOX = '.krq,.brt,.fak,.pgk,.pgs,.dkk,.kw,.gsroom,.sgi,.snw,.dht,.lbrei,.ly6row,.faseg button,.dkchip,.sglday,.sptools button,.fztabs>button,.tvmode>button';
 const TF_AIR = 6; // px of air on each side
 function tfFit(root) {
   (root || document).querySelectorAll(TF_SEL).forEach(el => {
@@ -15,18 +16,28 @@ function tfFit(root) {
       let w = 0; [...r.getClientRects()].forEach(x => { w = Math.max(w, x.width); });
       const ws = getComputedStyle(el).whiteSpace; const lines = r.getClientRects().length;
       if (w <= avail && (lines <= 1 || ws !== 'nowrap')) { el.dataset.tfit = '1'; return; }
-      const fs = parseFloat(getComputedStyle(el).fontSize) || 14, k = Math.max(.88, avail / w);
+      const one = !/\s/.test(el.textContent.trim()); /* v140: a single long word shrinks further instead of breaking mid-word */
+      const fs = parseFloat(getComputedStyle(el).fontSize) || 14, k = Math.min(1, Math.max(one ? .72 : .88, avail / w)); if (k > .995) { el.dataset.tfit = '1'; return; }
       el.style.setProperty('font-size', (fs * k).toFixed(1) + 'px', 'important');
       el.style.setProperty('max-width', '100%');
-      if (avail / w < .88) { el.style.setProperty('white-space', 'normal', 'important'); el.style.setProperty('overflow-wrap', 'anywhere'); el.style.setProperty('text-align', 'center'); el.style.setProperty('line-height', '1.15', 'important'); }
+      if (avail / w < (one ? .72 : .88)) { el.style.setProperty('white-space', 'normal', 'important'); el.style.setProperty('overflow-wrap', 'anywhere'); el.style.setProperty('text-align', 'center'); el.style.setProperty('line-height', '1.15', 'important'); }
       el.dataset.tfit = '1';
     } catch (e) { }
   });
 }
 let tfT = 0;
 Hooks.on('render', () => { clearTimeout(tfT); try { tfFit(); } catch (e) { Hooks.err('tffit', e); } tfT = setTimeout(() => { try { document.querySelectorAll('[data-tfit]').forEach(e => { if (!e.style.fontSize) delete e.dataset.tfit; }); tfFit(); } catch { } }, 400); });
+/* v140: overlays (page editor and others) draw outside render – fit them when they change */
+try { let tfM = 0; new MutationObserver(() => { clearTimeout(tfM); tfM = setTimeout(() => { try { tfFit(document.querySelector('.spov') || document) } catch { } }, 60); }).observe(document.body, { childList: true, subtree: true }); } catch { }
 try { document.fonts && document.fonts.ready.then(() => { document.querySelectorAll('[data-tfit]').forEach(e => { if (!e.style.fontSize) delete e.dataset.tfit; }); tfFit(); }); } catch { }
 Hooks.css('docs-text-fit', `
+/* v140: page tools and segment tabs keep air to the edge and centre their label */
+.sptools button{padding-left:6px!important;padding-right:6px!important;min-width:0!important;overflow:hidden}
+.sptools button span{display:block;max-width:100%;text-align:center}
+.tvtabs>button{border-radius:999px!important;white-space:nowrap;font-size:14px!important;padding-left:5px!important;padding-right:5px!important;letter-spacing:-.1px;text-align:center!important}
+.tvtabs>button small{margin-left:3px!important;padding:1px 6px!important;font-size:11.5px!important}
+.tvtabs>button.on small{background:rgba(255,255,255,.24)!important;color:#fff!important}
+.fztabs>button,.tvmode>button{padding-left:8px!important;padding-right:8px!important;text-align:center!important;justify-content:center!important;min-width:0!important}
 /* small labels keep a little air to the rounded edge */
 .krq{padding-left:8px!important;padding-right:8px!important}
 .krq small,.krq em{display:block;max-width:100%;text-align:center}

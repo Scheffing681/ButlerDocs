@@ -149,3 +149,4 @@ docs/fristen-ampel.js
 docs/doc-kompakt.js
 docs/text-fit.js
 docs/reisen.js
+docs/bereiche-mappe.js

@@ -50,10 +50,11 @@ function rsFx(k, y, t, f, b, Y, p, u) {
       k.save(); k.translate(q[0], q[1]); k.rotate(rot); k.scale(1, bb / a); k.translate(-q[0], -q[1]); k.fillStyle = g2; k.beginPath(); k.arc(q[0], q[1], R * a, 0, 7); k.fill(); k.restore(); });
     /* light from upper left, night side lower right */
     const gl = k.createRadialGradient(cx - R * .45, cy - R * .5, R * .1, cx, cy, R * 1.05);
-    gl.addColorStop(0, 'rgba(255,255,255,.26)'); gl.addColorStop(.45, 'rgba(255,255,255,0)'); gl.addColorStop(.8, 'rgba(0,10,40,.16)'); gl.addColorStop(1, 'rgba(0,10,40,.5)');
+    gl.addColorStop(0, 'rgba(255,255,255,.12)'); gl.addColorStop(.45, 'rgba(255,255,255,0)'); gl.addColorStop(.8, 'rgba(0,10,40,.16)'); gl.addColorStop(1, 'rgba(0,10,40,.5)');
     k.fillStyle = gl; k.fillRect(cx - R, cy - R, R * 2, R * 2); k.restore();
-    const gs = k.createLinearGradient(0, cy - R, 0, cy); gs.addColorStop(0, 'rgba(255,255,255,.45)'); gs.addColorStop(1, 'rgba(255,255,255,0)');
-    k.fillStyle = gs; k.beginPath(); k.ellipse(cx - R * .18, cy - R * .62, R * .48, R * .18, -.35, 0, 7); k.fill();
+    /* soft sun glint instead of a hard glass streak */
+    const gg = k.createRadialGradient(cx - R * .42, cy - R * .46, 0, cx - R * .42, cy - R * .46, R * .38); gg.addColorStop(0, 'rgba(255,255,255,.16)'); gg.addColorStop(1, 'rgba(255,255,255,0)');
+    k.fillStyle = gg; k.beginPath(); k.arc(cx - R * .42, cy - R * .46, R * .38, 0, 7); k.fill();
   }
   /* flight arc home → next trip */
   const n = rsNext(), to = n && lp(n); if (!to || !u) return;

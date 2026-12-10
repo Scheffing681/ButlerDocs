@@ -165,7 +165,7 @@ Hooks.on('render', () => {
     if (m.route !== 'dall') return; const gr = document.querySelector('.screen.brall .dhgrid.brg'); if (!gr || gr.querySelector('.fdtile')) return;
     gr.querySelectorAll(':scope>.brt[data-to="people"]').forEach(x => x.remove()); /* one tile only: contacts stay in «Kontakte» */
     const b = document.createElement('button'); b.type = 'button'; b.className = 'dht brt fdtile'; b.dataset.act = 'go'; b.dataset.to = 'fdoc';
-    b.innerHTML = `<span class="ddf ikf" style="--c:#C2557A">${fdSv('fam', 22)}</span><b>${i(fdt('t'))}</b><em>${i(fdPpl().length ? String(fdPpl().length) : '')}</em>`; gr.appendChild(b);
+    b.innerHTML = `<span class="ddf ikf" style="--c:#C2557A">${fdSv('fam', 22)}</span><b>${i(fdt('t'))}</b>${fdPpl().length ? `<em>${fdPpl().length}</em>` : ''}`; gr.appendChild(b);
   } catch (e) { Hooks.err('fdtile', e); }
 });
 Hooks.css('docs-familie', `

@@ -920,6 +920,7 @@
    "finanzen2.js",
    "kalender-nz.js",
    "kauf-gesund.js",
+   "kontakt-kompakt.js",
    "kontakte-post.js",
    "layout-docs.js",
    "move-phone.js",
@@ -2351,6 +2352,7 @@
   "files": [
    "behoerden-briefe.js",
    "behoerden.js",
+   "kontakt-kompakt.js",
    "kontakte-post.js"
   ]
  },
@@ -3154,6 +3156,7 @@
    "butler-rat.js",
    "karriere2.js",
    "kauf-gesund.js",
+   "kontakt-kompakt.js",
    "kontakte-post.js",
    "mappe-butler.js",
    "nachlass-plus.js",
@@ -3529,7 +3532,8 @@
   "ru": "Маршрут",
   "de": "Route",
   "files": [
-   "behoerden.js"
+   "behoerden.js",
+   "kontakt-kompakt.js"
   ]
  },
  "My numbers": {
@@ -4116,6 +4120,7 @@
   "de": "Schreiben",
   "files": [
    "behoerden.js",
+   "kontakt-kompakt.js",
    "post.js"
   ]
  },
@@ -10589,6 +10594,55 @@
   "de": "Besuche, Medikamente, Impfungen, Werte",
   "files": [
    "kauf-gesund.js"
+  ]
+ },
+ "＋ more fields: title, middle name, website, department …": {
+  "ru": "＋ ещё поле: титул, отчество, сайт, отдел …",
+  "de": "＋ weiteres Feld: Titel, Vatersname, Website, Abteilung …",
+  "files": [
+   "kontakt-kompakt.js"
+  ]
+ },
+ "− fewer fields": {
+  "ru": "− меньше полей",
+  "de": "− weniger Felder",
+  "files": [
+   "kontakt-kompakt.js"
+  ]
+ },
+ "Business card": {
+  "ru": "Визитка",
+  "de": "Visitenkarte",
+  "files": [
+   "kontakt-kompakt.js"
+  ]
+ },
+ "From iPhone": {
+  "ru": "Из iPhone",
+  "de": "Vom iPhone",
+  "files": [
+   "kontakt-kompakt.js"
+  ]
+ },
+ "Might already exist: «%n»": {
+  "ru": "Похоже, он уже есть: «%n»",
+  "de": "Gibt es vielleicht schon: «%n»",
+  "files": [
+   "kontakt-kompakt.js"
+  ]
+ },
+ "Documents from «%n» · %c": {
+  "ru": "Документы от «%n» · %c",
+  "de": "Dokumente von «%n» · %c",
+  "files": [
+   "kontakt-kompakt.js"
+  ]
+ },
+ "not given": {
+  "ru": "нет данных",
+  "de": "keine Angabe",
+  "files": [
+   "kontakt-kompakt.js"
   ]
  },
  "Insurance & finance": {

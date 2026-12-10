@@ -2673,3 +2673,10 @@
 2672	Małżonek/małżonka
 2673	Wnuk
 2674	Wnuczka
+2675	＋ więcej pól: tytuł, drugie imię, strona, dział …
+2676	− mniej pól
+2677	Wizytówka
+2678	Z iPhone’a
+2679	Może już istnieje: «%n»
+2680	Dokumenty od «%n» · %c
+2681	brak danych

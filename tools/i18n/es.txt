@@ -2673,3 +2673,10 @@
 2672	Cónyuge
 2673	Nieto
 2674	Nieta
+2675	＋ más campos: título, segundo nombre, web, departamento …
+2676	− menos campos
+2677	Tarjeta de visita
+2678	Desde el iPhone
+2679	Quizá ya existe: «%n»
+2680	Documentos de «%n» · %c
+2681	sin dato

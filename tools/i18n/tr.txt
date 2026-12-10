@@ -2673,3 +2673,10 @@
 2672	Eş
 2673	Erkek torun
 2674	Kız torun
+2675	＋ daha fazla alan: unvan, baba adı, web sitesi, bölüm …
+2676	− daha az alan
+2677	Kartvizit
+2678	iPhone'dan
+2679	Zaten olabilir: «%n»
+2680	«%n» belgeleri · %c
+2681	belirtilmemiş

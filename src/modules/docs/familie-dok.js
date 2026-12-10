@@ -25,7 +25,8 @@ const FD_REL = ['father', 'mother', 'brother', 'sister', 'son', 'daughter', 'gra
 const FD_KID = new Set(['son', 'daughter', 'grandson', 'granddaughter']);
 const FD_COL = { father: '#3C7BC4', mother: '#8B6FD0', brother: '#3F9FA3', sister: '#D65A69', son: '#4A84D6', daughter: '#D65A69', grandfather: '#9C8A55', grandmother: '#B07A5A', ggf: '#9C8A55', ggm: '#9C8A55', spouse: '#C2557A', grandson: '#4E9E5F', granddaughter: '#E0A92E', other: '#6B7A95' };
 const fdPpl = () => { try { return Va().filter(p => p && (p.fam || p.cat === 'family') && p.status !== 'deleted'); } catch { return []; } };
-const fdRel = p => (p.fam && p.fam.rel) || 'other';
+const FD_RX = [['father', /\b(papa|vater|vati|father|dad|отец|папа)\b/i], ['mother', /\b(mama|mutter|mutti|mother|mum|mom|мать|мама)\b/i], ['brother', /\b(bruder|brother|брат)\b/i], ['sister', /\b(schwester|sister|сестра)\b/i], ['son', /\b(sohn|son|сын)\b/i], ['daughter', /\b(tochter|daughter|дочь|дочка)\b/i], ['grandfather', /\b(opa|großvater|grandfather|grandpa|дедушка|дед)\b/i], ['grandmother', /\b(oma|großmutter|grandmother|grandma|бабушка)\b/i], ['spouse', /\b(ehefrau|ehemann|frau|mann|wife|husband|жена|муж|супруг[а]?)\b/i]];
+const fdRel = p => { if (p.fam && p.fam.rel && p.fam.rel !== 'other') return p.fam.rel; const t = [p.role, p.fam && p.fam.relTxt].filter(Boolean).join(' '); const h = FD_RX.find(([, r]) => r.test(t)); return h ? h[0] : (p.fam && p.fam.rel) || 'other'; };
 const fdName = p => { try { return Ea(p); } catch { return [p.first, p.last].filter(Boolean).join(' ') || '—'; } };
 const fdRelL = p => { const r = fdRel(p); return FD_S['r_' + r] ? fdt('r_' + r) : (p.fam && p.fam.relTxt) || fdt('r_other'); };
 const fdRemOn = p => p.fdRem === undefined ? (FD_KID.has(fdRel(p)) && !p.fdMem) : (!!p.fdRem && !p.fdMem);

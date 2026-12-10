@@ -2673,3 +2673,10 @@
 2672	Conjoint(e)
 2673	Petit-fils
 2674	Petite-fille
+2675	＋ autres champs : titre, deuxième prénom, site, service …
+2676	− moins de champs
+2677	Carte de visite
+2678	Depuis l’iPhone
+2679	Existe peut-être déjà : «%n»
+2680	Documents de «%n» · %c
+2681	non indiqué

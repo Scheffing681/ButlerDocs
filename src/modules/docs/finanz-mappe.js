@@ -204,7 +204,7 @@ Hooks.css('docs-finanz-mappe', `
 .fvrow{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:10px 0;border-bottom:1px solid var(--line)}.fvrow:last-child{border-bottom:0}
 .fvmain{display:flex;align-items:center;gap:12px;width:100%;border:0;background:none;padding:0;color:var(--ink);text-align:left}
 .fvmain em{font-style:normal;font-weight:800;font-size:14.5px;white-space:nowrap}
-.fvtag{margin-left:56px;border:0;border-radius:999px;padding:3px 10px;font:700 11.5px var(--body,inherit)}
+.fvtag{margin-left:56px;border:0;border-radius:999px;padding:3px 10px!important;font:700 11.5px/1.3 var(--body,inherit)!important;min-height:0!important;width:auto!important}
 .fvtag.ok{background:#E3F3E8;color:#2E7D4F}.fvtag.miss{background:#FFF1DC;color:#B66A0E}
 :root[data-bd="dunkel"] .fvtag.ok{background:rgba(80,200,130,.16);color:#9FE3B8}:root[data-bd="dunkel"] .fvtag.miss{background:rgba(255,170,60,.16);color:#FFC77A}
 .fvn{display:block;font-size:11.5px!important;font-weight:700;color:#6A50B4!important;line-height:1.2}

@@ -129,16 +129,18 @@ Hooks.on('render', () => {
 /* «＋» in the folder: first «Neue Versicherung» / «Neuer Vertrag» */
 document.addEventListener('click', e => {
   try {
-    if (!e.target.closest || !e.target.closest('[data-act="zladd"]') || !FV_K[zlSel]) return; const k = zlSel;
+    if (!e.target.closest || !e.target.closest('[data-act="zladd"]') || !zlSel) return; const k = zlSel; /* v143: in every folder */
     setTimeout(() => { const sh = [...document.querySelectorAll('.dtsheet .odl')].pop(); if (!sh || sh.querySelector('.fvnewb')) return;
       const b = document.createElement('button'); b.type = 'button'; b.className = 'odr zlr fvnewb'; b.dataset.act = 'fvnew'; b.dataset.k = k;
       b.innerHTML = `${iknF(k === 'vers' ? 'shield' : 'pen', k === 'vers' ? '#8B6FD0' : '#E3873A', 's')}<span><b>${i(fvt(k === 'vers' ? 'newI' : 'newV'))}</b><small>${i(fvt('newS'))}</small></span>${dhi('chev', 'sm')}`;
+      b.addEventListener('click', ev => { ev.preventDefault(); ev.stopPropagation(); fvNew({ k }); }); /* v143: the sheet does not pass data-act on – call directly */
       sh.prepend(b); }, 40);
   } catch (er) { Hooks.err('fvplus', er); }
 }, true);
-Hooks.act('fvnew', d => {
-  try { document.querySelectorAll('.dtsheet').forEach(x => x.remove()); L.insnew(); if (m.insDraft) { m.insDraft.cat = d.k === 'fin' ? 'other' : 'ins_liab'; if (d.k === 'fin') m.insDraft.nature = 'other'; v(); } } catch (e) { Hooks.err('fvnew', e); }
-});
+function fvNew(d) {
+  try { document.querySelectorAll('.dtsheet').forEach(x => x.remove()); L.insnew(); if (m.insDraft) { m.insDraft.cat = d.k === 'vers' ? 'ins_liab' : 'other'; if (d.k !== 'vers') m.insDraft.nature = 'other'; v(); } } catch (e) { Hooks.err('fvnew', e); }
+}
+Hooks.act('fvnew', d => fvNew(d));
 /* «Police fehlt · scannen»: the next scan belongs to this contract */
 Hooks.act('fvscan', d => { const e = fvIns().find(z => z.id === d.id); if (!e) return; g.fvNext = { id: e.id, at: Date.now() }; $(); try { T(fvt('scanFor', { n: fvShort(e) })); } catch { } R('sc9'); });
 Hooks.on('render', () => {

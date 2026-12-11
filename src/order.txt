@@ -152,3 +152,4 @@ docs/reisen.js
 docs/bereiche-mappe.js
 docs/familie-dok.js
 docs/kontakt-kompakt.js
+docs/finanz-mappe.js

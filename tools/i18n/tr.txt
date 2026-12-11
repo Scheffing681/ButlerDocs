@@ -2682,3 +2682,31 @@
 2681	belirtilmemiş
 2682	Aile belgeleri
 2683	Ailenizin telefon ve adresleri – «Kişiler» altında ›
+2684	1 sözleşme
+2685	Sigortalar toplamı
+2686	sonraki süre %d
+2687	✓ Poliçe · %n belge
+2688	Poliçe yok · tara
+2689	%m sözleşmeden %n tanesinde poliçe yok
+2690	Tüm poliçeler mevcut
+2691	Türe göre yıllık
+2692	%k: %n sözleşme – iki kez sigortalı mı? Lütfen kontrol edin.
+2693	Yeni sigorta
+2694	Yeni sözleşme
+2695	Firma, tür, prim, başlangıç, fesih süresi
+2696	＋ Yeni sigorta
+2697	Henüz sigorta yok. „＋ Yeni sigorta“ya dokunun.
+2698	„%n“ poliçesini tarayın – hemen sözleşmeye eklenir.
+2699	„%n“ sözleşmesine eklendi
+2700	Tüm sözleşmeler
+2701	%n sözleşme · %p
+2702	Değiştirmek mantıklı mı?
+2703	%y yılından beri „%n“ · şimdiye kadar ≈ %a ödendi
+2704	Prim başlangıçtan beri %p % arttı
+2705	Değişim mümkün: %d tarihine kadar feshedin (%k gün kaldı)
+2706	Fesih süresi eksik – lütfen „Düzenle“de girin.
+2707	İpucu: süreden 2–3 ay önce 2–3 teklifi karşılaştırın (ör. Stiftung Warentest, Verbraucherzentrale). Karar sizin.
+2708	Dikkat: „%k“ %o’da da var – belki iki kez sigortalı.
+2709	8 hafta önce hatırlat
+2710	%d için görev eklendi
+2711	%n: teklifleri karşılaştır – %d tarihine kadar feshedilebilir

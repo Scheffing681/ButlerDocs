@@ -1022,7 +1022,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  check('…the order stays after leaving and coming back',await T(k=>[...document.querySelectorAll('.sgar>button')][3].dataset.k===k,k0[0]));
  await T(()=>{delete window.__T.g().bdOrd;window.__T.save();window.__T.R('home')})}
  where='back from areas';{for(const k of ['personal','bsv','fzm','kar','dnach','post']){await T(()=>{document.querySelectorAll('.dtsheet,.orbar').forEach(x=>x.remove());window.__T.R('dall')});await p.waitForTimeout(300);
-  await T(k=>[...document.querySelectorAll('.brg>button')].find(x=>(x.dataset.to||x.dataset.v)===k).click(),k);await p.waitForTimeout(400);
+  await T(k=>[...document.querySelectorAll('.brg>button')].find(x=>(x.dataset.to||x.dataset.v||(x.dataset.k==='fin'?'fzm':''))===k).click(),k);await p.waitForTimeout(400);
   await T(()=>document.querySelector('.screen>.bghd .bgcb').click());await p.waitForTimeout(400);
   check('‹ from «'+k+'» goes back to Alle Bereiche',await T(()=>window.__T.m().route==='dall'),await T(()=>window.__T.m().route))}
  await T(()=>window.__T.R('home'))}
@@ -1065,8 +1065,15 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
    const x=window.__T.va.rise(it.find(z=>z.id==='va1'));return x&&{pct:Math.round(x.pct*10)/10,dl:!!x.dl}});
   check('price rise found: 65 → 79 € = +21,5 %',r&&r.pct===21.5&&r.dl,JSON.stringify(r));
   await T(()=>{window.__T.fz.D().tab='kost';window.__T.R('fzm')});await p.waitForTimeout(500);
-  const k=await T(()=>({tabs:document.querySelectorAll('.vatabs button').length,hero:!!document.querySelector('.vahero'),rise:!!document.querySelector('.varise'),abo:[...document.querySelectorAll('.varow')].some(b=>/Netflix/.test(b.textContent)&&b.querySelector('.vatag'))}));
-  check('Finanzen: three tabs, «Feste Kosten», the price rise card, Netflix as Abo',k.tabs===3&&k.hero&&k.rise&&k.abo,JSON.stringify(k));
+  const k=await T(()=>({tabs:document.querySelectorAll('.fvbar button').length,hero:!!document.querySelector('.vahero'),rise:!!document.querySelector('.varise'),abo:[...document.querySelectorAll('.varow')].some(b=>/Netflix/.test(b.textContent)&&b.querySelector('.vatag'))}));
+  check('Finanzen: one tab bar (Überblick · Verträge · Dokumente · Steuer · Ausgaben), «Feste Kosten», the price rise card, Netflix as Abo',k.tabs===5&&k.hero&&k.rise&&k.abo,JSON.stringify(k));
+  where='v141 finanzen';check('v141: the Finanzen pages carry the folder tabs and «Verträge» is on',await T(()=>{const b=document.querySelector('.fvbar .on');return!!b&&b.dataset.k==='vtr'}));
+  await T(()=>{const W=window.__T;W.Ke().items.push({id:'v141i',type:'ins',cat:'ins_legal',co:'ТЕСТ Rechtsschutz AG',start:'2020-01-01',noticeM:3,prices:[{from:'2020-01-01',amt:2000,per:'m'}],pays:[],ts:Date.now()});W.save();W.R('archive')});await p.waitForTimeout(500);
+  await T(()=>document.querySelector('[data-act=zlopen][data-k=vers]').click());await p.waitForTimeout(500);
+  check('v141: «Versicherungen» shows its contracts and a «Verträge» tab',await T(()=>!!document.querySelector('.fvhero.ins')&&!!document.querySelector('.rmtabs .fvtb[data-k=vtr]')));
+  await T(()=>document.querySelector('.rmtabs .fvtb[data-k=vtr]').click());await p.waitForTimeout(400);
+  check('v141: each insurance shows «Police fehlt · scannen» until a document is linked',await T(()=>[...document.querySelectorAll('.fvrow')].some(r=>/ТЕСТ/.test(r.textContent)&&r.querySelector('.fvtag.miss'))));
+  await T(()=>{const W=window.__T;W.Ke().items=W.Ke().items.filter(d=>d.id!=='v141i');W.save();W.fz.D().tab='kost';W.R('fzm')});await p.waitForTimeout(600);
   await T(()=>document.querySelector('.varise [data-act=vakd]').click());await p.waitForTimeout(400);
   check('…«Kündigung vorbereiten» opens a ready letter',await T(()=>window.__T.m().route==='vakd'&&/Sonderkündigung/.test(document.querySelector('[data-valtr]').textContent)));
   await T(()=>window.__T.R('home'));await p.waitForTimeout(500);

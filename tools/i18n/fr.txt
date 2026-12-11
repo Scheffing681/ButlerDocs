@@ -2682,3 +2682,31 @@
 2681	non indiqué
 2682	Documents de famille
 2683	Téléphones et adresses de votre famille – dans «Contacts» ›
+2684	1 contrat
+2685	Assurances au total
+2686	prochaine échéance %d
+2687	✓ Police · %n doc.
+2688	Police manquante · scanner
+2689	Police manquante pour %n sur %m
+2690	Toutes les polices sont là
+2691	Par an et par type
+2692	%k : %n contrats – assuré deux fois ? Veuillez vérifier.
+2693	Nouvelle assurance
+2694	Nouveau contrat
+2695	Société, type, prime, début, préavis
+2696	＋ Nouvelle assurance
+2697	Pas encore d’assurance. Touchez « ＋ Nouvelle assurance ».
+2698	Scannez la police de « %n » – elle sera jointe au contrat.
+2699	Joint à « %n »
+2700	Tous les contrats
+2701	%n contrats · %p
+2702	Faut-il changer ?
+2703	Chez « %n » depuis %y · ≈ %a payés
+2704	Prime en hausse de %p % depuis le début
+2705	Changement possible : résilier avant le %d (encore %k jours)
+2706	Préavis manquant – à saisir sous « Modifier ».
+2707	Conseil : 2–3 mois avant l’échéance, comparez 2–3 offres (p. ex. Stiftung Warentest, Verbraucherzentrale). Vous décidez.
+2708	Attention : « %k » aussi chez %o – peut-être assuré deux fois.
+2709	Rappeler 8 semaines avant
+2710	Tâche ajoutée pour le %d
+2711	%n : comparer les offres – résiliable jusqu’au %d

@@ -2682,3 +2682,31 @@
 2681	sin dato
 2682	Documentos familiares
 2683	Teléfonos y direcciones de su familia – en «Contactos» ›
+2684	1 contrato
+2685	Seguros en total
+2686	próximo plazo %d
+2687	✓ Póliza · %n doc.
+2688	Falta la póliza · escanear
+2689	Falta la póliza en %n de %m
+2690	Todas las pólizas están
+2691	Al año por tipo
+2692	%k: %n contratos – ¿asegurado dos veces? Compruébelo.
+2693	Nuevo seguro
+2694	Nuevo contrato
+2695	Empresa, tipo, prima, inicio, preaviso
+2696	＋ Nuevo seguro
+2697	Aún no hay seguros. Toque «＋ Nuevo seguro».
+2698	Escanee la póliza de «%n»: se adjuntará al contrato.
+2699	Adjuntado a «%n»
+2700	Todos los contratos
+2701	%n contratos · %p
+2702	¿Vale la pena cambiar?
+2703	Con «%n» desde %y · pagado ≈ %a
+2704	La prima subió un %p % desde el inicio
+2705	Puede cambiar: cancele antes del %d (quedan %k días)
+2706	Falta el preaviso: añádalo en «Editar».
+2707	Consejo: 2–3 meses antes del plazo compare 2–3 ofertas (p. ej. Stiftung Warentest, Verbraucherzentrale). Usted decide.
+2708	Atención: «%k» también con %o: quizá asegurado dos veces.
+2709	Recordar 8 semanas antes
+2710	Tarea añadida para el %d
+2711	%n: comparar ofertas – cancelable hasta el %d

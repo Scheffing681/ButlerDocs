@@ -86,6 +86,7 @@
    "abschluss.js",
    "behoerden-kat.js",
    "business.js",
+   "finanz-mappe.js",
    "glas-start.js",
    "kacheln.js",
    "nachlass-plus.js",
@@ -872,7 +873,8 @@
   "ru": "≈ %a в месяц",
   "de": "≈ %a / Monat",
   "files": [
-   "akte.js"
+   "akte.js",
+   "finanz-mappe.js"
   ]
  },
  "Soon": {
@@ -897,6 +899,7 @@
   "files": [
    "akte.js",
    "behoerden-kat.js",
+   "finanz-mappe.js",
    "kacheln.js",
    "kalender-nz.js",
    "kontakte-post.js",
@@ -916,6 +919,7 @@
    "butler-rechte.js",
    "fahrzeuge.js",
    "familie-dok.js",
+   "finanz-mappe.js",
    "finanzen2.js",
    "kalender-nz.js",
    "kauf-gesund.js",
@@ -6969,7 +6973,8 @@
   "ru": "Налоги",
   "de": "Steuer",
   "files": [
-   "dokumente-butler.js"
+   "dokumente-butler.js",
+   "finanz-mappe.js"
   ]
  },
  "Contracts & insurances": {
@@ -7764,6 +7769,7 @@
   "de": "Überblick",
   "files": [
    "fahrzeuge.js",
+   "finanz-mappe.js",
    "raum.js",
    "ueberblick.js"
   ]
@@ -8374,6 +8380,272 @@
    "farben.js"
   ]
  },
+ "Spending": {
+  "ru": "Расходы",
+  "de": "Ausgaben",
+  "files": [
+   "finanz-mappe.js",
+   "suche-smart.js",
+   "ueberblick.js",
+   "vertraege-abos.js"
+  ]
+ },
+ "%n contracts": {
+  "ru": "%n договоров",
+  "de": "%n Verträge",
+  "files": [
+   "finanz-mappe.js",
+   "kontakte-post.js",
+   "steuerzentrum.js"
+  ]
+ },
+ "1 contract": {
+  "ru": "1 договор",
+  "de": "1 Vertrag",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Insurance in total": {
+  "ru": "Страховки всего",
+  "de": "Versicherungen gesamt",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "%a a year": {
+  "ru": "%a в год",
+  "de": "%a im Jahr",
+  "files": [
+   "finanz-mappe.js",
+   "suche-smart.js",
+   "vertraege-abos.js"
+  ]
+ },
+ "next deadline %d": {
+  "ru": "ближайший срок %d",
+  "de": "nächste Frist %d",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "✓ Policy · %n doc.": {
+  "ru": "✓ Полис · %n док.",
+  "de": "✓ Police · %n Dok.",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Policy missing · scan": {
+  "ru": "Полиса нет · сканировать",
+  "de": "Police fehlt · scannen",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Policy missing for %n of %m": {
+  "ru": "Полиса нет у %n из %m",
+  "de": "Police fehlt bei %n von %m",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "All policies present": {
+  "ru": "Все полисы на месте",
+  "de": "Alle Policen vorhanden",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Per year by type": {
+  "ru": "За год по видам",
+  "de": "Im Jahr nach Art",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "%k: %n contracts – insured twice? Please check.": {
+  "ru": "%k: %n договора – застраховано дважды? Проверьте.",
+  "de": "%k: %n Verträge – doppelt versichert? Bitte prüfen.",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "cancel by %d": {
+  "ru": "расторгнуть до %d",
+  "de": "kündbar bis %d",
+  "files": [
+   "finanz-mappe.js",
+   "finanzen2.js",
+   "suche-smart.js",
+   "vertraege-abos.js"
+  ]
+ },
+ "since %y": {
+  "ru": "с %y",
+  "de": "seit %y",
+  "files": [
+   "finanz-mappe.js",
+   "vertraege-abos.js"
+  ]
+ },
+ "New insurance": {
+  "ru": "Новая страховка",
+  "de": "Neue Versicherung",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "New contract": {
+  "ru": "Новый договор",
+  "de": "Neuer Vertrag",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Company, type, premium, start, notice": {
+  "ru": "Фирма, вид, взнос, начало, срок расторжения",
+  "de": "Firma, Art, Beitrag, Beginn, Kündigungsfrist",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "＋ New insurance": {
+  "ru": "＋ Новая страховка",
+  "de": "＋ Neue Versicherung",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "＋ Contract or subscription": {
+  "ru": "＋ Договор или подписка",
+  "de": "＋ Vertrag oder Abo",
+  "files": [
+   "finanz-mappe.js",
+   "vertraege-abos.js"
+  ]
+ },
+ "No insurance yet. Tap “＋ New insurance”.": {
+  "ru": "Страховок пока нет. Нажмите «＋ Новая страховка».",
+  "de": "Noch keine Versicherungen. Tippen Sie auf „＋ Neue Versicherung“.",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Scan the policy of “%n” – it will be attached to the contract.": {
+  "ru": "Сканируйте полис «%n» – он сразу прикрепится к договору.",
+  "de": "Scannen Sie die Police von „%n“ – sie wird gleich dem Vertrag zugeordnet.",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Attached to “%n”": {
+  "ru": "Прикреплено к «%n»",
+  "de": "Dem Vertrag „%n“ zugeordnet",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Fixed costs": {
+  "ru": "Постоянные расходы",
+  "de": "Feste Kosten",
+  "files": [
+   "finanz-mappe.js",
+   "vertraege-abos.js"
+  ]
+ },
+ "All contracts": {
+  "ru": "Все договоры",
+  "de": "Alle Verträge",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "%n contracts · %p": {
+  "ru": "%n договоров · %p",
+  "de": "%n Verträge · %p",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Worth switching?": {
+  "ru": "Можно дешевле?",
+  "de": "Lohnt sich ein Wechsel?",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "With “%n” since %y · paid ≈ %a so far": {
+  "ru": "С %y у «%n» · уплачено ≈ %a",
+  "de": "Seit %y bei „%n“ · bisher ≈ %a bezahlt",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Premium up %p % since the start": {
+  "ru": "Взнос вырос на %p % с начала договора",
+  "de": "Beitrag seit Beginn um %p % gestiegen",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "You can switch: cancel by %d (%k days left)": {
+  "ru": "Сменить можно: расторгнуть до %d (ещё %k дн.)",
+  "de": "Wechsel möglich: kündigen bis %d (noch %k Tage)",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Notice period missing – add it under “Edit”.": {
+  "ru": "Срок расторжения не указан – добавьте его в «Изменить».",
+  "de": "Kündigungsfrist fehlt – bitte unter „Bearbeiten“ eintragen.",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Tip: compare 2–3 offers 2–3 months before the deadline (e.g. Stiftung Warentest, Verbraucherzentrale). You decide.": {
+  "ru": "Совет: за 2–3 месяца до срока сравните 2–3 предложения (например, Stiftung Warentest, Verbraucherzentrale). Решаете Вы.",
+  "de": "Tipp: 2–3 Monate vor der Frist 2–3 Angebote vergleichen (z. B. Stiftung Warentest, Verbraucherzentrale). Sie entscheiden.",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Note: “%k” also with %o – maybe insured twice.": {
+  "ru": "Внимание: «%k» есть ещё у %o – возможно, двойная страховка.",
+  "de": "Achtung: „%k“ auch bei %o – vielleicht doppelt versichert.",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Remind 8 weeks before": {
+  "ru": "Напомнить за 8 недель",
+  "de": "Erinnern 8 Wochen vorher",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Task added for %d": {
+  "ru": "Задача добавлена на %d",
+  "de": "Aufgabe für %d angelegt",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "%n: compare offers – cancel by %d": {
+  "ru": "%n: сравнить предложения – расторгнуть до %d",
+  "de": "%n: Angebote vergleichen – kündbar bis %d",
+  "files": [
+   "finanz-mappe.js"
+  ]
+ },
+ "Prepare cancellation": {
+  "ru": "Подготовить расторжение",
+  "de": "Kündigung vorbereiten",
+  "files": [
+   "finanz-mappe.js",
+   "vertraege-abos.js"
+  ]
+ },
  "Finances": {
   "ru": "Финансы",
   "de": "Finanzen",
@@ -8731,15 +9003,6 @@
   "de": "seit %y · Preis prüfen",
   "files": [
    "finanzen2.js"
-  ]
- },
- "cancel by %d": {
-  "ru": "можно расторгнуть до %d",
-  "de": "kündbar bis %d",
-  "files": [
-   "finanzen2.js",
-   "suche-smart.js",
-   "vertraege-abos.js"
   ]
  },
  "No contracts yet. Tap “＋ Contract” – insurance, power, phone, internet, gym …": {
@@ -10720,14 +10983,6 @@
   "de": "Nichts gefunden",
   "files": [
    "kontakte-post.js"
-  ]
- },
- "%n contracts": {
-  "ru": "договоров: %n",
-  "de": "%n Verträge",
-  "files": [
-   "kontakte-post.js",
-   "steuerzentrum.js"
   ]
  },
  "＋ Call": {
@@ -17197,15 +17452,6 @@
    "steuerzentrum.js"
   ]
  },
- "Spending": {
-  "ru": "Расходы",
-  "de": "Ausgaben",
-  "files": [
-   "suche-smart.js",
-   "ueberblick.js",
-   "vertraege-abos.js"
-  ]
- },
  "“%t” in the text": {
   "ru": "«%t» в тексте",
   "de": "„%t“ im Text",
@@ -17324,14 +17570,6 @@
   "de": "Verträge & Abos: %n",
   "files": [
    "suche-smart.js"
-  ]
- },
- "%a a year": {
-  "ru": "%a в год",
-  "de": "%a im Jahr",
-  "files": [
-   "suche-smart.js",
-   "vertraege-abos.js"
   ]
  },
  "contract": {
@@ -17875,13 +18113,6 @@
    "ueberblick.js"
   ]
  },
- "Fixed costs": {
-  "ru": "Постоянные расходы",
-  "de": "Feste Kosten",
-  "files": [
-   "vertraege-abos.js"
-  ]
- },
  "%n contracts · %a": {
   "ru": "Договоров: %n · %a",
   "de": "%n Verträge · %a",
@@ -17924,13 +18155,6 @@
    "vertraege-abos.js"
   ]
  },
- "Prepare cancellation": {
-  "ru": "Подготовить расторжение",
-  "de": "Kündigung vorbereiten",
-  "files": [
-   "vertraege-abos.js"
-  ]
- },
  "Keep": {
   "ru": "Оставить",
   "de": "Behalten",
@@ -17969,20 +18193,6 @@
  "cancel any time": {
   "ru": "можно расторгнуть в любой момент",
   "de": "jederzeit kündbar",
-  "files": [
-   "vertraege-abos.js"
-  ]
- },
- "since %y": {
-  "ru": "с %y",
-  "de": "seit %y",
-  "files": [
-   "vertraege-abos.js"
-  ]
- },
- "＋ Contract or subscription": {
-  "ru": "＋ Договор или подписка",
-  "de": "＋ Vertrag oder Abo",
   "files": [
    "vertraege-abos.js"
   ]

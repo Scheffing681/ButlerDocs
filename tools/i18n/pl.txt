@@ -2682,3 +2682,31 @@
 2681	brak danych
 2682	Dokumenty rodziny
 2683	Telefony i adresy rodziny – w «Kontaktach» ›
+2684	1 umowa
+2685	Ubezpieczenia razem
+2686	najbliższy termin %d
+2687	✓ Polisa · %n dok.
+2688	Brak polisy · skanuj
+2689	Brak polisy w %n z %m
+2690	Wszystkie polisy są
+2691	Rocznie według rodzaju
+2692	%k: %n umowy – podwójne ubezpieczenie? Proszę sprawdzić.
+2693	Nowe ubezpieczenie
+2694	Nowa umowa
+2695	Firma, rodzaj, składka, początek, okres wypowiedzenia
+2696	＋ Nowe ubezpieczenie
+2697	Brak ubezpieczeń. Stuknij „＋ Nowe ubezpieczenie“.
+2698	Zeskanuj polisę „%n” – od razu trafi do umowy.
+2699	Dołączono do „%n”
+2700	Wszystkie umowy
+2701	%n umów · %p
+2702	Czy warto zmienić?
+2703	Od %y w „%n” · zapłacono ≈ %a
+2704	Składka wzrosła o %p % od początku
+2705	Zmiana możliwa: wypowiedz do %d (zostało %k dni)
+2706	Brak okresu wypowiedzenia – uzupełnij w „Edytuj”.
+2707	Wskazówka: 2–3 miesiące przed terminem porównaj 2–3 oferty (np. Stiftung Warentest, Verbraucherzentrale). Decyzja należy do Ciebie.
+2708	Uwaga: „%k” także w %o – może podwójne ubezpieczenie.
+2709	Przypomnij 8 tygodni wcześniej
+2710	Zadanie dodane na %d
+2711	%n: porównaj oferty – wypowiedzenie do %d

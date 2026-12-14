@@ -2751,3 +2751,79 @@
 2750	Nowy klucz odzyskiwania
 2751	Nowy klucz obowiązuje, stary już nie
 2752	Butler Docs – klucz odzyskiwania
+2753	%n nowych
+2754	1 nowy
+2755	Nieznani
+2756	Brak listów. Podaj swój adres lekarzowi, prawnikowi lub ubezpieczycielowi – listy pojawią się tutaj.
+2757	Własny adres na listy
+2758	Lekarz, prawnik lub ubezpieczyciel pisze na ten adres – list trafia prosto do Butlera, zaszyfrowany tylko dla tego telefonu.
+2759	Skonfiguruj adres
+2760	TWOJA NAZWA (RAZ)
+2761	np. scheffing.aleksandr
+2762	Małe litery, cyfry, kropka lub myślnik, 3–40 znaków.
+2763	sprawdzam …
+2764	wolny
+2765	już zajęty
+2766	niedozwolony
+2767	Serwer butlerx.de nie jest jeszcze gotowy. Spróbuj później.
+2768	Kod konfiguracji
+2769	Ten serwer wymaga kodu konfiguracji.
+2770	Utwórz adres
+2771	Tworzę klucz i adres …
+2772	Adres gotowy: %a
+2773	Listy są szyfrowane na serwerze dla tego telefonu i usuwane tam po odebraniu.
+2774	MÓJ KOD QR
+2775	Do przesyłania bez e-maila: w gabinecie skanują kod i wysyłają plik prosto do Ciebie.
+2776	Nowy kod QR
+2777	Stary kod przestanie działać. Utworzyć nowy?
+2778	Nowy kod QR gotowy
+2779	Odbierz listy
+2780	Odbieram listy …
+2781	Nowe listy: %n
+2782	Brak nowych listów
+2783	Serwer niedostępny. Listy tam poczekają.
+2784	Usuń adres
+2785	Adres i wszystkie jeszcze nieodebrane listy zostaną usunięte. Na pewno?
+2786	Adres usunięty
+2787	W skrócie
+2788	Załączniki
+2789	Pokaż cały list
+2790	Dotknij ponownie, aby usunąć
+2791	List usunięty
+2792	usunie się za %n dni
+2793	Nic nie wybrano – list zostaje tutaj i usunie się sam 30 dni po przeczytaniu.
+2794	Zapisano: %f
+2795	Otwórz dokument
+2796	Gdzie zapisać?
+2797	propozycja
+2798	Inny obszar …
+2799	Inny folder …
+2800	wszystkie foldery ›
+2801	Utwórz folder
+2802	Zapisz też treść e-maila
+2803	Zawsze tak dla %s
+2804	Zapisz w «%f»
+2805	Zapisuję …
+2806	NAZWA
+2807	np. Lekarz – drobiazgi
+2808	IKONA I KOLOR
+2809	GDZIE?
+2810	W «%a»
+2811	Osobny folder
+2812	Proponuj ten folder dla listów od %s
+2813	Utwórz i zapisz
+2814	Dodaj termin
+2815	Butler znalazł: %d
+2816	Co
+2817	Do kalendarza
+2818	Dodano do «Terminów»
+2819	Lekarz
+2820	Prawnik
+2821	Prywatne
+2822	Przesłane przez QR
+2823	Nieznany · sprawdź
+2824	Znaleziono termin
+2825	(bez tematu)
+2826	do
+2827	Listy na Twój adres
+2828	Ten list zaszyfrowano innym kluczem i nie da się go otworzyć.

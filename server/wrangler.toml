@@ -1,0 +1,16 @@
+# Butler X – Briefe-Server. Deploy: npx wrangler deploy  (or paste briefe-worker.js in the Cloudflare dashboard)
+name = "butler-briefe"
+main = "briefe-worker.js"
+compatibility_date = "2026-12-01"
+
+routes = [ { pattern = "butlerx.de/*", zone_name = "butlerx.de" } ]
+
+[vars]
+DOMAIN = "butlerx.de"
+
+[[kv_namespaces]]
+binding = "BOX"
+id = "<KV namespace id>"
+
+# Secret (optional, recommended): npx wrangler secret put REG_CODE
+# Email: Cloudflare dashboard → Email → Email Routing → Catch-all → «Send to a Worker» → butler-briefe

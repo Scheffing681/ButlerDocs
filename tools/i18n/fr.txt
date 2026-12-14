@@ -2751,3 +2751,79 @@
 2750	Nouvelle clé de récupération
 2751	La nouvelle clé est valable, l’ancienne ne l’est plus
 2752	Butler Docs – clé de récupération
+2753	%n nouvelles
+2754	1 nouvelle
+2755	Inconnus
+2756	Pas encore de lettres. Donnez votre adresse à votre médecin, avocat ou assureur – les lettres apparaîtront ici.
+2757	Votre propre adresse pour les lettres
+2758	Votre médecin, avocat ou assureur y écrit – la lettre arrive directement dans Butler, chiffrée pour ce téléphone uniquement.
+2759	Configurer l’adresse
+2760	VOTRE NOM (UNE FOIS)
+2761	p. ex. scheffing.aleksandr
+2762	Lettres minuscules, chiffres, point ou tiret, 3 à 40 caractères.
+2763	vérification …
+2764	disponible
+2765	déjà pris
+2766	non autorisé
+2767	Le serveur butlerx.de n’est pas encore prêt. Réessayez plus tard.
+2768	Code de configuration
+2769	Ce serveur demande un code de configuration.
+2770	Créer l’adresse
+2771	Création de la clé et de l’adresse …
+2772	Adresse prête : %a
+2773	Les lettres sont chiffrées sur le serveur pour ce téléphone et y sont supprimées une fois récupérées.
+2774	MON CODE QR
+2775	Pour envoyer sans e-mail : le cabinet scanne le code et vous envoie le fichier directement.
+2776	Nouveau code QR
+2777	L’ancien code ne fonctionnera plus. En créer un nouveau ?
+2778	Nouveau code QR prêt
+2779	Récupérer les lettres
+2780	Récupération des lettres …
+2781	Nouvelles lettres : %n
+2782	Aucune nouvelle lettre
+2783	Serveur injoignable. Les lettres y attendent.
+2784	Supprimer l’adresse
+2785	L’adresse et toutes les lettres pas encore récupérées seront supprimées. Sûr ?
+2786	Adresse supprimée
+2787	En bref
+2788	Pièces jointes
+2789	Afficher toute la lettre
+2790	Touchez encore pour supprimer
+2791	Lettre supprimée
+2792	se supprime dans %n jours
+2793	Rien choisi – la lettre reste ici et se supprime 30 jours après la lecture.
+2794	Enregistré : %f
+2795	Ouvrir le document
+2796	Où enregistrer ?
+2797	suggestion
+2798	Autre domaine …
+2799	Autre dossier …
+2800	tous les dossiers ›
+2801	Créer un dossier
+2802	Enregistrer aussi le texte de l’e-mail
+2803	Toujours ainsi pour %s
+2804	Enregistrer dans « %f »
+2805	Enregistrement …
+2806	NOM
+2807	p. ex. Médecin – petites choses
+2808	ICÔNE ET COULEUR
+2809	OÙ ?
+2810	Dans « %a »
+2811	Dossier séparé
+2812	Proposer ce dossier pour les lettres de %s
+2813	Créer et enregistrer
+2814	Ajouter la date
+2815	Butler a trouvé : %d
+2816	Quoi
+2817	Dans le calendrier
+2818	Ajouté aux « Échéances »
+2819	Médecin
+2820	Avocat
+2821	Privé
+2822	Envoi par QR
+2823	Inconnu · à vérifier
+2824	Échéance trouvée
+2825	(sans objet)
+2826	à
+2827	Lettres à votre adresse
+2828	Cette lettre a été chiffrée pour une autre clé et ne peut pas être ouverte.

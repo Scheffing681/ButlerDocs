@@ -2751,3 +2751,79 @@
 2750	Yeni kurtarma anahtarı
 2751	Yeni anahtar geçerli, eskisi artık geçmiyor
 2752	Butler Docs – kurtarma anahtarı
+2753	%n yeni
+2754	1 yeni
+2755	Bilinmeyen
+2756	Henüz mektup yok. Adresinizi doktorunuza, avukatınıza veya sigortanıza verin – mektuplar burada görünür.
+2757	Mektuplar için kendi adresiniz
+2758	Doktorunuz, avukatınız veya sigortanız bu adrese yazar – mektup doğrudan Butler’a gelir, yalnızca bu telefon için şifrelenmiş olarak.
+2759	Adresi kur
+2760	ADINIZ (BİR KEZ)
+2761	ör. scheffing.aleksandr
+2762	Küçük harf, rakam, nokta veya tire; 3–40 karakter.
+2763	kontrol ediliyor …
+2764	uygun
+2765	zaten alınmış
+2766	izin verilmiyor
+2767	butlerx.de sunucusu henüz hazır değil. Lütfen daha sonra tekrar deneyin.
+2768	Kurulum kodu
+2769	Bu sunucu için kurulum kodu gerekiyor.
+2770	Adresi oluştur
+2771	Anahtar ve adres oluşturuluyor …
+2772	Adres hazır: %a
+2773	Mektuplar sunucuda bu telefon için şifrelenir ve alındıktan sonra orada silinir.
+2774	QR KODUM
+2775	E-postasız yükleme için: muayenehane kodu tarar ve dosyayı doğrudan size gönderir.
+2776	Yeni QR kodu
+2777	Eski kod artık çalışmayacak. Yenisi oluşturulsun mu?
+2778	Yeni QR kodu hazır
+2779	Mektupları al
+2780	Mektuplar alınıyor …
+2781	Yeni mektuplar: %n
+2782	Yeni mektup yok
+2783	Sunucuya ulaşılamıyor. Mektuplar orada bekliyor.
+2784	Adresi sil
+2785	Adres ve henüz alınmamış tüm mektuplar silinecek. Emin misiniz?
+2786	Adres silindi
+2787	Kısaca
+2788	Ekler
+2789	Mektubun tamamını göster
+2790	Silmek için tekrar dokunun
+2791	Mektup silindi
+2792	%n gün içinde kendiliğinden silinir
+2793	Hiçbir şey seçilmedi – mektup burada kalır ve okunduktan 30 gün sonra kendiliğinden silinir.
+2794	Kaydedildi: %f
+2795	Belgeyi aç
+2796	Nereye kaydedilsin?
+2797	öneri
+2798	Başka bir alan …
+2799	Başka bir klasör …
+2800	tüm klasörler ›
+2801	Klasör oluştur
+2802	E-posta metnini de kaydet
+2803	%s için hep böyle
+2804	«%f» içine kaydet
+2805	Kaydediliyor …
+2806	AD
+2807	ör. Doktor – küçük işler
+2808	SİMGE VE RENK
+2809	NEREDE?
+2810	«%a» içinde
+2811	Ayrı klasör
+2812	%s mektupları için bu klasörü öner
+2813	Oluştur ve kaydet
+2814	Tarihi ekle
+2815	Butler buldu: %d
+2816	Ne
+2817	Takvime
+2818	«Süreler»e eklendi
+2819	Doktor
+2820	Avukat
+2821	Özel
+2822	QR yükleme
+2823	Bilinmeyen · kontrol et
+2824	Süre bulundu
+2825	(konu yok)
+2826	alıcı
+2827	Adresinize gelen mektuplar
+2828	Bu mektup başka bir anahtar için şifrelenmiş ve açılamıyor.

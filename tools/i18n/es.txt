@@ -2751,3 +2751,79 @@
 2750	Nueva clave de recuperación
 2751	La nueva clave es válida, la antigua ya no
 2752	Butler Docs – clave de recuperación
+2753	%n nuevas
+2754	1 nueva
+2755	Desconocidos
+2756	Aún no hay cartas. Da tu dirección a tu médico, abogado o aseguradora: las cartas aparecerán aquí.
+2757	Tu propia dirección para cartas
+2758	Tu médico, abogado o aseguradora escribe a esa dirección: la carta llega directamente a Butler, cifrada solo para este teléfono.
+2759	Configurar la dirección
+2760	TU NOMBRE (UNA VEZ)
+2761	p. ej. scheffing.aleksandr
+2762	Minúsculas, cifras, punto o guion; de 3 a 40 caracteres.
+2763	comprobando …
+2764	disponible
+2765	ya está ocupado
+2766	no permitido
+2767	El servidor butlerx.de aún no está listo. Inténtalo más tarde.
+2768	Código de configuración
+2769	Este servidor necesita un código de configuración.
+2770	Crear la dirección
+2771	Creando la clave y la dirección …
+2772	Dirección lista: %a
+2773	Las cartas se cifran en el servidor para este teléfono y se borran allí al recogerlas.
+2774	MI CÓDIGO QR
+2775	Para enviar sin e-mail: en la consulta escanean el código y te mandan el archivo directamente.
+2776	Nuevo código QR
+2777	El código antiguo dejará de funcionar. ¿Crear uno nuevo?
+2778	Nuevo código QR listo
+2779	Recoger cartas
+2780	Recogiendo cartas …
+2781	Cartas nuevas: %n
+2782	No hay cartas nuevas
+2783	Servidor no disponible. Las cartas esperan allí.
+2784	Borrar la dirección
+2785	Se borrarán la dirección y todas las cartas aún no recogidas. ¿Seguro?
+2786	Dirección borrada
+2787	En resumen
+2788	Adjuntos
+2789	Mostrar la carta completa
+2790	Toca otra vez para borrar
+2791	Carta borrada
+2792	se borra en %n días
+2793	No has elegido nada: la carta se queda aquí y se borra sola 30 días después de leerla.
+2794	Guardado: %f
+2795	Abrir el documento
+2796	¿Dónde guardar?
+2797	sugerencia
+2798	Otra área …
+2799	Otra carpeta …
+2800	todas las carpetas ›
+2801	Crear una carpeta
+2802	Guardar también el texto del e-mail
+2803	Siempre así para %s
+2804	Guardar en «%f»
+2805	Guardando …
+2806	NOMBRE
+2807	p. ej. Médico – cosas menores
+2808	ICONO Y COLOR
+2809	¿DÓNDE?
+2810	En «%a»
+2811	Carpeta aparte
+2812	Proponer esta carpeta para cartas de %s
+2813	Crear y guardar
+2814	Añadir la fecha
+2815	Butler encontró: %d
+2816	Qué
+2817	Al calendario
+2818	Añadido a «Plazos»
+2819	Médico
+2820	Abogado
+2821	Privado
+2822	Envío por QR
+2823	Desconocido · revisar
+2824	Plazo encontrado
+2825	(sin asunto)
+2826	para
+2827	Cartas a tu dirección
+2828	Esta carta se cifró para otra clave y no se puede abrir.

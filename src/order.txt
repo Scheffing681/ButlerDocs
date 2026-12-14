@@ -156,3 +156,4 @@ docs/finanz-mappe.js
 docs/stabil.js
 docs/versionen.js
 docs/schutz.js
+docs/briefe.js

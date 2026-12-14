@@ -85,6 +85,7 @@
   "files": [
    "abschluss.js",
    "behoerden-kat.js",
+   "briefe.js",
    "business.js",
    "finanz-mappe.js",
    "glas-start.js",
@@ -711,6 +712,7 @@
    "behoerden-briefe.js",
    "behoerden-termine.js",
    "behoerden.js",
+   "briefe.js",
    "business-plus.js",
    "business.js",
    "fahrzeuge.js",
@@ -1299,6 +1301,7 @@
    "arbeit-zeit.js",
    "behoerden-briefe.js",
    "behoerden-termine.js",
+   "briefe.js",
    "business.js",
    "doc-kompakt.js",
    "fahrzeuge.js",
@@ -1320,6 +1323,7 @@
   "de": "Von",
   "files": [
    "arbeit-zeit.js",
+   "briefe.js",
    "doc-kompakt.js",
    "scan-ergebnis.js"
   ]
@@ -1346,6 +1350,7 @@
    "behoerden-briefe.js",
    "behoerden-termine.js",
    "behoerden.js",
+   "briefe.js",
    "business-plus.js",
    "business.js",
    "finanzen.js",
@@ -1637,6 +1642,7 @@
   "de": "Firma",
   "files": [
    "arbeit-zeit.js",
+   "briefe.js",
    "finanzen2.js",
    "nachlass-plus.js"
   ]
@@ -1781,6 +1787,7 @@
    "arbeit-zeit.js",
    "behoerden-termine.js",
    "behoerden.js",
+   "briefe.js",
    "fristen-ampel.js",
    "raum.js",
    "scan-ergebnis.js",
@@ -1808,6 +1815,7 @@
   "files": [
    "arbeit-zeit.js",
    "behoerden.js",
+   "briefe.js",
    "eingang-fristen.js",
    "fristen-ampel.js",
    "kalender-nz.js",
@@ -2201,6 +2209,7 @@
   "files": [
    "behoerden-briefe.js",
    "behoerden.js",
+   "briefe.js",
    "kauf-gesund.js",
    "kontakte-post.js",
    "reliability.js",
@@ -2445,6 +2454,7 @@
   "files": [
    "behoerden-briefe.js",
    "behoerden-termine.js",
+   "briefe.js",
    "business.js",
    "zentrale.js"
   ]
@@ -2984,14 +2994,16 @@
   "de": "Termin",
   "files": [
    "behoerden-termine.js",
-   "behoerden.js"
+   "behoerden.js",
+   "briefe.js"
   ]
  },
  "Time": {
   "ru": "Время",
   "de": "Uhrzeit",
   "files": [
-   "behoerden-termine.js"
+   "behoerden-termine.js",
+   "briefe.js"
   ]
  },
  "What for": {
@@ -3461,7 +3473,8 @@
   "ru": "Мой адрес",
   "de": "Meine Adresse",
   "files": [
-   "behoerden.js"
+   "behoerden.js",
+   "briefe.js"
   ]
  },
  "Blood type": {
@@ -3554,6 +3567,7 @@
   "de": "Kopiert",
   "files": [
    "behoerden.js",
+   "briefe.js",
    "business-plus.js",
    "schutz.js"
   ]
@@ -3822,6 +3836,7 @@
   "de": "Bitte einen Namen eingeben",
   "files": [
    "behoerden.js",
+   "briefe.js",
    "business-plus.js",
    "business.js"
   ]
@@ -4304,6 +4319,7 @@
   "de": "Kalender",
   "files": [
    "bereiche.js",
+   "briefe.js",
    "eingang-fristen.js",
    "kacheln.js",
    "kalender-nz.js"
@@ -4383,6 +4399,629 @@
   "de": "Passwörter, PINs, Zugänge – verschlüsselt",
   "files": [
    "bereiche.js"
+  ]
+ },
+ "Letters": {
+  "ru": "Письма",
+  "de": "Briefe",
+  "files": [
+   "briefe.js",
+   "kacheln.js",
+   "search-places.js"
+  ]
+ },
+ "%n new": {
+  "ru": "%n новых",
+  "de": "%n neu",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "1 new": {
+  "ru": "1 новое",
+  "de": "1 neu",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "New": {
+  "ru": "Новые",
+  "de": "Neu",
+  "files": [
+   "briefe.js",
+   "eingang-smart.js",
+   "kalender-nz.js",
+   "kontakte-post.js",
+   "raum.js",
+   "zentrale.js"
+  ]
+ },
+ "Unknown": {
+  "ru": "Незнакомые",
+  "de": "Unbekannt",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "No letters yet. Give your address to your doctor, lawyer or insurer – letters will appear here.": {
+  "ru": "Писем пока нет. Дайте свой адрес врачу, адвокату или страховой — письма появятся здесь.",
+  "de": "Noch keine Briefe. Geben Sie Ihre Adresse an Arzt, Anwalt oder Versicherung – die Briefe erscheinen hier.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Your own address for letters": {
+  "ru": "Свой адрес для писем",
+  "de": "Eigene Adresse für Briefe",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Your doctor, lawyer or insurer writes to it – the letter comes straight into Butler, encrypted for this phone only.": {
+  "ru": "Врач, адвокат или страховая пишут на него — письмо приходит прямо в Butler, зашифрованное только для этого телефона.",
+  "de": "Arzt, Anwalt oder Versicherung schreiben an diese Adresse – der Brief kommt direkt in Butler, nur für dieses Telefon verschlüsselt.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Set up the address": {
+  "ru": "Настроить адрес",
+  "de": "Adresse einrichten",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "YOUR NAME (ONCE)": {
+  "ru": "ВАШЕ ИМЯ (ОДИН РАЗ)",
+  "de": "IHR NAME (EINMALIG)",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "e.g. scheffing.aleksandr": {
+  "ru": "например scheffing.aleksandr",
+  "de": "z. B. scheffing.aleksandr",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Lower-case letters, digits, dot or hyphen, 3–40 characters.": {
+  "ru": "Латиница, цифры, точка или дефис, 3–40 знаков.",
+  "de": "Kleinbuchstaben, Ziffern, Punkt oder Bindestrich, 3–40 Zeichen.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "checking …": {
+  "ru": "проверяю…",
+  "de": "wird geprüft …",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "available": {
+  "ru": "свободно",
+  "de": "frei",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "already taken": {
+  "ru": "уже занято",
+  "de": "schon vergeben",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "not allowed": {
+  "ru": "так нельзя",
+  "de": "nicht möglich",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "The butlerx.de server is not ready yet. Please try again later.": {
+  "ru": "Сервер butlerx.de ещё не готов. Попробуйте позже.",
+  "de": "Der Server butlerx.de ist noch nicht bereit. Bitte später noch einmal.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Setup code": {
+  "ru": "Код настройки",
+  "de": "Einrichtungscode",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "This server needs a setup code.": {
+  "ru": "Для этого сервера нужен код настройки.",
+  "de": "Für diesen Server ist ein Einrichtungscode nötig.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Create the address": {
+  "ru": "Создать адрес",
+  "de": "Adresse anlegen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Creating key and address …": {
+  "ru": "Создаю ключ и адрес…",
+  "de": "Schlüssel und Adresse werden erstellt …",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Address ready: %a": {
+  "ru": "Адрес готов: %a",
+  "de": "Adresse bereit: %a",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Letters are encrypted on the server for this phone and deleted there once fetched.": {
+  "ru": "Письма шифруются на сервере для этого телефона и удаляются там после получения.",
+  "de": "Briefe werden auf dem Server für dieses Telefon verschlüsselt und dort nach dem Abholen gelöscht.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Share": {
+  "ru": "Поделиться",
+  "de": "Teilen",
+  "files": [
+   "briefe.js",
+   "doc-kompakt.js",
+   "mappe-butler.js",
+   "notizen.js"
+  ]
+ },
+ "MY QR CODE": {
+  "ru": "МОЙ QR-КОД",
+  "de": "MEIN QR-CODE",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "For uploads without e-mail: the office scans the code and sends the file straight to you.": {
+  "ru": "Для загрузки без e-mail: в приёмной сканируют код и отправляют файл прямо вам.",
+  "de": "Zum Hochladen ohne E-Mail: in der Praxis den Code scannen und die Datei direkt an Sie senden.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "New QR code": {
+  "ru": "Новый QR-код",
+  "de": "Neuer QR-Code",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "The old code will stop working. Create a new one?": {
+  "ru": "Старый код перестанет работать. Создать новый?",
+  "de": "Der alte Code funktioniert dann nicht mehr. Neuen erzeugen?",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "New QR code ready": {
+  "ru": "Новый QR-код готов",
+  "de": "Neuer QR-Code bereit",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Fetch letters": {
+  "ru": "Забрать письма",
+  "de": "Briefe abholen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Fetching letters …": {
+  "ru": "Забираю письма…",
+  "de": "Briefe werden abgeholt …",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "New letters: %n": {
+  "ru": "Новых писем: %n",
+  "de": "Neue Briefe: %n",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "No new letters": {
+  "ru": "Новых писем нет",
+  "de": "Keine neuen Briefe",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Server not reachable. The letters wait there.": {
+  "ru": "Сервер недоступен. Письма подождут там.",
+  "de": "Server nicht erreichbar. Die Briefe warten dort.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Delete the address": {
+  "ru": "Удалить адрес",
+  "de": "Adresse löschen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "The address and all letters not yet fetched will be deleted. Sure?": {
+  "ru": "Адрес и все ещё не забранные письма будут удалены. Точно?",
+  "de": "Adresse und alle noch nicht abgeholten Briefe werden gelöscht. Sicher?",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Address deleted": {
+  "ru": "Адрес удалён",
+  "de": "Adresse gelöscht",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "In short": {
+  "ru": "Коротко",
+  "de": "Kurz gesagt",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Attachments": {
+  "ru": "Вложения",
+  "de": "Anhänge",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Show the whole letter": {
+  "ru": "Показать всё письмо",
+  "de": "Ganzen Brief zeigen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Tap again to delete": {
+  "ru": "Ещё раз — удалить",
+  "de": "Nochmal tippen – löschen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Letter deleted": {
+  "ru": "Письмо удалено",
+  "de": "Brief gelöscht",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "deletes itself in %n days": {
+  "ru": "удалится через %n дн.",
+  "de": "löscht sich in %n Tagen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Nothing chosen – the letter stays here and deletes itself 30 days after reading.": {
+  "ru": "Ничего не нажали — письмо остаётся здесь и через 30 дней после прочтения удалится само.",
+  "de": "Nichts gewählt – der Brief bleibt hier und löscht sich 30 Tage nach dem Lesen selbst.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Saved: %f": {
+  "ru": "Сохранено: %f",
+  "de": "Gespeichert: %f",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Open the document": {
+  "ru": "Открыть документ",
+  "de": "Dokument öffnen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Where to save?": {
+  "ru": "Куда сохранить?",
+  "de": "Wohin speichern?",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "suggestion": {
+  "ru": "предложение",
+  "de": "Vorschlag",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Another area …": {
+  "ru": "Другой раздел …",
+  "de": "Anderer Bereich …",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Another folder …": {
+  "ru": "Другая папка …",
+  "de": "Andere Mappe …",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "all folders ›": {
+  "ru": "все папки ›",
+  "de": "alle Mappen ›",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Create a folder": {
+  "ru": "Создать папку",
+  "de": "Neue Mappe anlegen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Save the e-mail text too": {
+  "ru": "Сохранить и текст письма",
+  "de": "Text der E-Mail mitspeichern",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Always like this for %s": {
+  "ru": "Всегда так для %s",
+  "de": "Immer so für %s",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Save in «%f»": {
+  "ru": "Сохранить в «%f»",
+  "de": "In «%f» speichern",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Saving …": {
+  "ru": "Сохраняю…",
+  "de": "Wird gespeichert …",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "New folder": {
+  "ru": "Новая папка",
+  "de": "Neue Mappe",
+  "files": [
+   "briefe.js",
+   "mappe-butler.js"
+  ]
+ },
+ "NAME": {
+  "ru": "НАЗВАНИЕ",
+  "de": "NAME",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "e.g. Doctor – small things": {
+  "ru": "например Врач – мелочи",
+  "de": "z. B. Arzt – Kleinigkeiten",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "ICON & COLOUR": {
+  "ru": "ЗНАЧОК И ЦВЕТ",
+  "de": "SYMBOL & FARBE",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "WHERE?": {
+  "ru": "ГДЕ?",
+  "de": "WO?",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "In «%a»": {
+  "ru": "В разделе «%a»",
+  "de": "In „%a“",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Separate folder": {
+  "ru": "Отдельная папка",
+  "de": "Eigene Mappe",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Suggest this folder for letters from %s": {
+  "ru": "Письма от %s предлагать сюда",
+  "de": "Briefe von %s künftig hier vorschlagen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Create & save": {
+  "ru": "Создать и сохранить",
+  "de": "Anlegen & speichern",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Add the date": {
+  "ru": "Внести дату",
+  "de": "Termin eintragen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Butler found: %d": {
+  "ru": "Butler нашёл: %d",
+  "de": "Butler hat gefunden: %d",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "What": {
+  "ru": "Что",
+  "de": "Was",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "To the calendar": {
+  "ru": "В календарь",
+  "de": "In den Kalender",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Added to «Deadlines»": {
+  "ru": "Внесено в «Сроки»",
+  "de": "In «Fristen» eingetragen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Deadline": {
+  "ru": "Срок",
+  "de": "Frist",
+  "files": [
+   "briefe.js",
+   "butler-knopf.js",
+   "doc-kompakt.js",
+   "glas-kompakt.js",
+   "glas-start.js",
+   "raum.js",
+   "scan-ergebnis.js"
+  ]
+ },
+ "Doctor": {
+  "ru": "Врач",
+  "de": "Arzt",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Lawyer": {
+  "ru": "Адвокат",
+  "de": "Anwalt",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Bank": {
+  "ru": "Банк",
+  "de": "Bank",
+  "files": [
+   "briefe.js",
+   "business.js",
+   "mappe-butler.js",
+   "steuer-plus.js"
+  ]
+ },
+ "Tax": {
+  "ru": "Налоги",
+  "de": "Steuer",
+  "files": [
+   "briefe.js",
+   "dokumente-butler.js",
+   "finanz-mappe.js"
+  ]
+ },
+ "Work": {
+  "ru": "Работа",
+  "de": "Arbeit",
+  "files": [
+   "briefe.js",
+   "glas-start.js",
+   "kontakte-post.js",
+   "notizen.js",
+   "search-places.js",
+   "start.js"
+  ]
+ },
+ "Private": {
+  "ru": "Личное",
+  "de": "Privat",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "QR upload": {
+  "ru": "QR-загрузка",
+  "de": "QR-Upload",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Unknown · check": {
+  "ru": "Незнакомый · проверить",
+  "de": "Unbekannt · prüfen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Deadline found": {
+  "ru": "Срок найден",
+  "de": "Frist erkannt",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "yesterday": {
+  "ru": "вчера",
+  "de": "gestern",
+  "files": [
+   "briefe.js",
+   "suche-smart.js"
+  ]
+ },
+ "(no subject)": {
+  "ru": "(без темы)",
+  "de": "(ohne Betreff)",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "to": {
+  "ru": "кому",
+  "de": "an",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Letters to your address": {
+  "ru": "Письма на ваш адрес",
+  "de": "Briefe an Ihre Adresse",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "This letter was encrypted for another key and cannot be opened.": {
+  "ru": "Это письмо зашифровано для другого ключа и не открывается.",
+  "de": "Dieser Brief ist für einen anderen Schlüssel verschlüsselt und lässt sich nicht öffnen.",
+  "files": [
+   "briefe.js"
   ]
  },
  "Quote": {
@@ -4995,15 +5634,6 @@
   "de": "Ich habe einen Steuerberater",
   "files": [
    "business.js"
-  ]
- },
- "Bank": {
-  "ru": "Банк",
-  "de": "Bank",
-  "files": [
-   "business.js",
-   "mappe-butler.js",
-   "steuer-plus.js"
   ]
  },
  "E-mail": {
@@ -5997,18 +6627,6 @@
    "start-2.js"
   ]
  },
- "Deadline": {
-  "ru": "Срок",
-  "de": "Frist",
-  "files": [
-   "butler-knopf.js",
-   "doc-kompakt.js",
-   "glas-kompakt.js",
-   "glas-start.js",
-   "raum.js",
-   "scan-ergebnis.js"
-  ]
- },
  "Slide to one or tap": {
   "ru": "Проведите к нужному или нажмите",
   "de": "Zum Ziel ziehen oder tippen",
@@ -6665,15 +7283,6 @@
    "tidy.js"
   ]
  },
- "Share": {
-  "ru": "Поделиться",
-  "de": "Teilen",
-  "files": [
-   "doc-kompakt.js",
-   "mappe-butler.js",
-   "notizen.js"
-  ]
- },
  "Print": {
   "ru": "Печать",
   "de": "Drucken",
@@ -6972,14 +7581,6 @@
   "de": "Eingegangene Briefe",
   "files": [
    "dokumente-butler.js"
-  ]
- },
- "Tax": {
-  "ru": "Налоги",
-  "de": "Steuer",
-  "files": [
-   "dokumente-butler.js",
-   "finanz-mappe.js"
   ]
  },
  "Contracts & insurances": {
@@ -7349,17 +7950,6 @@
   "de": "Farbe des Eingangs",
   "files": [
    "eingang-regler.js"
-  ]
- },
- "New": {
-  "ru": "Новые",
-  "de": "Neu",
-  "files": [
-   "eingang-smart.js",
-   "kalender-nz.js",
-   "kontakte-post.js",
-   "raum.js",
-   "zentrale.js"
   ]
  },
  "Archive": {
@@ -9412,17 +10002,6 @@
    "zentrale.js"
   ]
  },
- "Work": {
-  "ru": "Работа",
-  "de": "Arbeit",
-  "files": [
-   "glas-start.js",
-   "kontakte-post.js",
-   "notizen.js",
-   "search-places.js",
-   "start.js"
-  ]
- },
  "＋ Tiles": {
   "ru": "＋ Плитки",
   "de": "＋ Kacheln",
@@ -9495,14 +10074,6 @@
   "de": "Mappen",
   "files": [
    "kacheln.js"
-  ]
- },
- "Letters": {
-  "ru": "Письма",
-  "de": "Briefe",
-  "files": [
-   "kacheln.js",
-   "search-places.js"
   ]
  },
  "Areas": {
@@ -11820,13 +12391,6 @@
  "Not found: %l.": {
   "ru": "Не нашёл: %l.",
   "de": "Nicht gefunden: %l.",
-  "files": [
-   "mappe-butler.js"
-  ]
- },
- "New folder": {
-  "ru": "Новая подборка",
-  "de": "Neue Mappe",
   "files": [
    "mappe-butler.js"
   ]
@@ -17968,13 +18532,6 @@
  "until year end": {
   "ru": "до конца года",
   "de": "bis Jahresende",
-  "files": [
-   "suche-smart.js"
-  ]
- },
- "yesterday": {
-  "ru": "вчера",
-  "de": "gestern",
   "files": [
    "suche-smart.js"
   ]

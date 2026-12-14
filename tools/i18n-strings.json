@@ -2375,7 +2375,8 @@
   "ru": "Получил",
   "de": "Erhalten",
   "files": [
-   "behoerden-briefe.js"
+   "behoerden-briefe.js",
+   "briefe.js"
   ]
  },
  "Who": {
@@ -3094,6 +3095,7 @@
   "files": [
    "behoerden-termine.js",
    "behoerden.js",
+   "briefe.js",
    "butler-stimme.js",
    "eingang-smart.js",
    "kacheln.js",
@@ -3883,6 +3885,7 @@
   "de": "Ich",
   "files": [
    "behoerden.js",
+   "briefe.js",
    "familie-dok.js"
   ]
  },
@@ -4309,6 +4312,7 @@
   "de": "Weitere",
   "files": [
    "bereiche.js",
+   "briefe.js",
    "butler-stimme.js",
    "design.js",
    "dokumente-butler.js",
@@ -4410,6 +4414,230 @@
    "briefe.js",
    "kacheln.js",
    "search-places.js"
+  ]
+ },
+ "Search letters …": {
+  "ru": "Поиск по письмам …",
+  "de": "Briefe durchsuchen …",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Select": {
+  "ru": "Выбрать",
+  "de": "Auswählen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Select all": {
+  "ru": "Выбрать все",
+  "de": "Alle auswählen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "None": {
+  "ru": "Снять все",
+  "de": "Keine",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "%n selected": {
+  "ru": "Выбрано: %n",
+  "de": "%n ausgewählt",
+  "files": [
+   "briefe.js",
+   "seiten.js"
+  ]
+ },
+ "Read": {
+  "ru": "Прочитано",
+  "de": "Gelesen",
+  "files": [
+   "briefe.js",
+   "kalender-nz.js",
+   "sicherheit.js"
+  ]
+ },
+ "Delete (%n)": {
+  "ru": "Удалить (%n)",
+  "de": "Löschen (%n)",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Really delete %n?": {
+  "ru": "Точно удалить %n?",
+  "de": "Wirklich %n löschen?",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "%n deleted": {
+  "ru": "Удалено: %n",
+  "de": "%n gelöscht",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Documents already saved stay in their folders.": {
+  "ru": "Документы, уже сохранённые в папки, останутся на месте.",
+  "de": "Bereits gespeicherte Dokumente bleiben in ihren Ordnern.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Release to refresh": {
+  "ru": "Отпустите, чтобы обновить",
+  "de": "Loslassen zum Aktualisieren",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Reply": {
+  "ru": "Ответить",
+  "de": "Antworten",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Share (with attachments)": {
+  "ru": "Поделиться (с вложениями)",
+  "de": "Teilen (mit Anhang)",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Copy text": {
+  "ru": "Скопировать текст",
+  "de": "Text kopieren",
+  "files": [
+   "briefe.js",
+   "business-plus.js",
+   "vertraege-abos.js"
+  ]
+ },
+ "Mark as unread": {
+  "ru": "Отметить непрочитанным",
+  "de": "Als ungelesen markieren",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "This is my address": {
+  "ru": "Это мой адрес",
+  "de": "Das ist meine Adresse",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Not my address": {
+  "ru": "Это не мой адрес",
+  "de": "Nicht meine Adresse",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Block sender": {
+  "ru": "Заблокировать отправителя",
+  "de": "Absender blockieren",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Letters from %a will no longer reach Post; existing ones are deleted. Tap again to confirm.": {
+  "ru": "Письма от %a больше не попадут в Post, уже пришедшие удалятся. Нажмите ещё раз для подтверждения.",
+  "de": "Briefe von %a kommen nicht mehr in die Post, vorhandene werden gelöscht. Zum Bestätigen noch einmal tippen.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Sender blocked": {
+  "ru": "Отправитель заблокирован",
+  "de": "Absender blockiert",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Blocked senders": {
+  "ru": "Заблокированные отправители",
+  "de": "Blockierte Absender",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Unblock": {
+  "ru": "Разблокировать",
+  "de": "Freigeben",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Signature hidden": {
+  "ru": "Подпись скрыта",
+  "de": "Signatur ausgeblendet",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "To: %a": {
+  "ru": "Кому: %a",
+  "de": "An: %a",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Sent through your mail app (e.g. Gmail). Sending directly from %a comes later.": {
+  "ru": "Уйдёт через Вашу почтовую программу (например, Gmail). Отправка прямо с %a появится позже.",
+  "de": "Wird über Ihre Mail-App gesendet (z. B. Gmail). Senden direkt von %a kommt später.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Send": {
+  "ru": "Отправить",
+  "de": "Senden",
+  "files": [
+   "briefe.js",
+   "design.js"
+  ]
+ },
+ "As draft": {
+  "ru": "Как черновик",
+  "de": "Als Entwurf",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Draft saved": {
+  "ru": "Черновик сохранён",
+  "de": "Entwurf gespeichert",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "On %d, %n wrote:": {
+  "ru": "%d, %n написал(а):",
+  "de": "Am %d schrieb %n:",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Your reply …": {
+  "ru": "Ваш ответ …",
+  "de": "Ihre Antwort …",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Nothing found": {
+  "ru": "Ничего не найдено",
+  "de": "Nichts gefunden",
+  "files": [
+   "briefe.js",
+   "kontakte-post.js"
   ]
  },
  "%n new": {
@@ -5318,14 +5546,6 @@
   "de": "Gebühr nur, wenn zulässig und angemessen – bitte prüfen. Butler sendet nichts.",
   "files": [
    "business-plus.js"
-  ]
- },
- "Copy text": {
-  "ru": "Копировать текст",
-  "de": "Text kopieren",
-  "files": [
-   "business-plus.js",
-   "vertraege-abos.js"
   ]
  },
  "So far: %h": {
@@ -7374,13 +7594,6 @@
  "Ask Butler…": {
   "ru": "Спросите Батлера…",
   "de": "Fragen Sie Butler…",
-  "files": [
-   "design.js"
-  ]
- },
- "Send": {
-  "ru": "Отправить",
-  "de": "Senden",
   "files": [
    "design.js"
   ]
@@ -10353,14 +10566,6 @@
    "kalender-nz.js"
   ]
  },
- "Read": {
-  "ru": "Прочитано",
-  "de": "Gelesen",
-  "files": [
-   "kalender-nz.js",
-   "sicherheit.js"
-  ]
- },
  "Snoozed": {
   "ru": "Отложенные",
   "de": "Später",
@@ -11672,13 +11877,6 @@
  "No contacts in the file": {
   "ru": "В файле нет контактов",
   "de": "In der Datei sind keine Kontakte",
-  "files": [
-   "kontakte-post.js"
-  ]
- },
- "Nothing found": {
-  "ru": "Ничего не найдено",
-  "de": "Nichts gefunden",
   "files": [
    "kontakte-post.js"
   ]
@@ -16544,13 +16742,6 @@
  "Tap pages to select them.": {
   "ru": "Нажмите на страницы, чтобы выбрать.",
   "de": "Tippen Sie Seiten an, um sie auszuwählen.",
-  "files": [
-   "seiten.js"
-  ]
- },
- "%n selected": {
-  "ru": "Выбрано: %n",
-  "de": "%n ausgewählt",
   "files": [
    "seiten.js"
   ]

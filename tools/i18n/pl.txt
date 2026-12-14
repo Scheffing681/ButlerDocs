@@ -2839,3 +2839,29 @@
 2838	Potrzebne dokumenty
 2839	Dokumenty i kolejne kroki
 2840	Wskazówka, nie porada prawna.
+2841	Szukaj w listach …
+2842	Zaznacz
+2843	Zaznacz wszystko
+2844	Nic
+2845	Usuń (%n)
+2846	Na pewno usunąć %n?
+2847	Usunięto: %n
+2848	Dokumenty już zapisane pozostają w swoich folderach.
+2849	Puść, aby odświeżyć
+2850	Odpowiedz
+2851	Udostępnij (z załącznikami)
+2852	Oznacz jako nieprzeczytane
+2853	To mój adres
+2854	To nie mój adres
+2855	Zablokuj nadawcę
+2856	Listy od %a nie będą już trafiać do Post; istniejące zostaną usunięte. Dotknij ponownie, aby potwierdzić.
+2857	Nadawca zablokowany
+2858	Zablokowani nadawcy
+2859	Odblokuj
+2860	Podpis ukryty
+2861	Do: %a
+2862	Wysyłane przez Twoją aplikację pocztową (np. Gmail). Wysyłanie bezpośrednio z %a pojawi się później.
+2863	Jako szkic
+2864	Szkic zapisany
+2865	%d, %n napisał(a):
+2866	Twoja odpowiedź …

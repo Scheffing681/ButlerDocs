@@ -2839,3 +2839,29 @@
 2838	Gerekli belgeler
 2839	Belgeler ve sonraki adımlar
 2840	Bir ipucu, hukuki danışmanlık değildir.
+2841	Mektuplarda ara …
+2842	Seç
+2843	Tümünü seç
+2844	Hiçbiri
+2845	Sil (%n)
+2846	%n gerçekten silinsin mi?
+2847	%n silindi
+2848	Zaten kaydedilmiş belgeler klasörlerinde kalır.
+2849	Yenilemek için bırakın
+2850	Yanıtla
+2851	Paylaş (ekleriyle)
+2852	Okunmadı olarak işaretle
+2853	Bu benim adresim
+2854	Benim adresim değil
+2855	Göndereni engelle
+2856	%a adresinden gelen mektuplar artık Post'a gelmeyecek; mevcut olanlar silinir. Onaylamak için tekrar dokunun.
+2857	Gönderen engellendi
+2858	Engellenen gönderenler
+2859	Engeli kaldır
+2860	İmza gizlendi
+2861	Alıcı: %a
+2862	E-posta uygulamanız üzerinden gönderilir (ör. Gmail). Doğrudan %a adresinden gönderme daha sonra gelecek.
+2863	Taslak olarak
+2864	Taslak kaydedildi
+2865	%d tarihinde %n yazdı:
+2866	Yanıtınız …

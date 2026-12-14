@@ -2839,3 +2839,29 @@
 2838	Documents nécessaires
 2839	Documents et prochaines étapes
 2840	Une indication, pas un conseil juridique.
+2841	Rechercher dans les lettres …
+2842	Sélectionner
+2843	Tout sélectionner
+2844	Aucune
+2845	Supprimer (%n)
+2846	Vraiment supprimer %n ?
+2847	%n supprimée(s)
+2848	Les documents déjà enregistrés restent dans leurs dossiers.
+2849	Relâchez pour actualiser
+2850	Répondre
+2851	Partager (avec pièces jointes)
+2852	Marquer comme non lu
+2853	C'est mon adresse
+2854	Ce n'est pas mon adresse
+2855	Bloquer l'expéditeur
+2856	Les lettres de %a n'arriveront plus dans Post ; celles déjà reçues sont supprimées. Touchez encore pour confirmer.
+2857	Expéditeur bloqué
+2858	Expéditeurs bloqués
+2859	Débloquer
+2860	Signature masquée
+2861	À : %a
+2862	Envoyé via votre application de messagerie (p. ex. Gmail). L'envoi directement depuis %a viendra plus tard.
+2863	Comme brouillon
+2864	Brouillon enregistré
+2865	Le %d, %n a écrit :
+2866	Votre réponse …

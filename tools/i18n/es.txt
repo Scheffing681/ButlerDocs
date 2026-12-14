@@ -2839,3 +2839,29 @@
 2838	Documentos necesarios
 2839	Documentos y siguientes pasos
 2840	Una indicación, no asesoramiento legal.
+2841	Buscar en las cartas …
+2842	Seleccionar
+2843	Seleccionar todo
+2844	Ninguna
+2845	Eliminar (%n)
+2846	¿Eliminar de verdad %n?
+2847	%n eliminadas
+2848	Los documentos ya guardados permanecen en sus carpetas.
+2849	Suelta para actualizar
+2850	Responder
+2851	Compartir (con adjuntos)
+2852	Marcar como no leído
+2853	Es mi dirección
+2854	No es mi dirección
+2855	Bloquear remitente
+2856	Las cartas de %a ya no llegarán a Post; las existentes se eliminan. Toca de nuevo para confirmar.
+2857	Remitente bloqueado
+2858	Remitentes bloqueados
+2859	Desbloquear
+2860	Firma oculta
+2861	Para: %a
+2862	Se envía con tu app de correo (p. ej. Gmail). El envío directo desde %a llegará más adelante.
+2863	Como borrador
+2864	Borrador guardado
+2865	El %d, %n escribió:
+2866	Tu respuesta …

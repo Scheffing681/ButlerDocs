@@ -2865,3 +2865,16 @@
 2864	Szkic zapisany
 2865	%d, %n napisał(a):
 2866	Twoja odpowiedź …
+2867	↓ Pociągnij = odśwież (ładuje też samo)
+2868	Znany
+2869	Do folderu
+2870	Do którego folderu?
+2871	Zapisano: %n
+2872	Dodaj do kontaktów
+2873	Dodano do kontaktów
+2874	Jako notatka
+2875	Zapisano jako notatkę
+2876	Przekaż dalej
+2877	Wyślij do …
+2878	E-mail odbiorcy
+2879	usunie się za %n dni

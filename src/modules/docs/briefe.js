@@ -8,7 +8,7 @@
    Attachments are kept in the app's file store (nr/ni/yl) until saved or deleted. */
 const BRF_S={
  t:['Письма','Briefe','Letters'],
- fIn:['Входящие','Eingegangen','Received'],me:['Я','Ich','Me'],q:['Поиск по письмам …','Briefe durchsuchen …','Search letters …'],sel:['Выбрать','Auswählen','Select'],selAll:['Выбрать все','Alle auswählen','Select all'],selNone:['Снять все','Keine','None'],selN:['Выбрано: %n','%n ausgewählt','%n selected'],selDone:['Готово','Fertig','Done'],
+ fIn:['Входящие','Eingegangen','Received'],pullH:['↓ Потяните вниз — обновить (и само при открытии)','↓ Ziehen = aktualisieren (lädt auch selbst)','↓ Pull = refresh (also loads by itself)'],known:['Знакомый','Bekannt','Known'],inF:['В папку','In Ordner','To folder'],inFT:['В какую папку?','In welchen Ordner?','Which folder?'],savedN:['Сохранено: %n','%n gespeichert','%n saved'],toK:['В контакты','Zu Kontakten','Add to contacts'],toKd:['Добавлено в контакты','Zu Kontakten hinzugefügt','Added to contacts'],asNote:['В заметку','Als Notiz','As note'],noteD:['Сохранено как заметка','Als Notiz gespeichert','Saved as a note'],fwd:['Переслать','Weiterleiten','Forward'],sendTo:['Отправить другому …','Senden an …','Send to …'],toP:['Адрес получателя','E-Mail des Empfängers','Recipient e-mail'],me:['Я','Ich','Me'],q:['Поиск по письмам …','Briefe durchsuchen …','Search letters …'],sel:['Выбрать','Auswählen','Select'],selAll:['Выбрать все','Alle auswählen','Select all'],selNone:['Снять все','Keine','None'],selN:['Выбрано: %n','%n ausgewählt','%n selected'],selDone:['Готово','Fertig','Done'],
  markRead:['Прочитано','Gelesen','Read'],delN:['Удалить (%n)','Löschen (%n)','Delete (%n)'],delNQ:['Точно удалить %n?','Wirklich %n löschen?','Really delete %n?'],delDone:['Удалено: %n','%n gelöscht','%n deleted'],selHint:['Документы, уже сохранённые в папки, останутся на месте.','Bereits gespeicherte Dokumente bleiben in ihren Ordnern.','Documents already saved stay in their folders.'],
  pull:['Отпустите, чтобы обновить','Loslassen zum Aktualisieren','Release to refresh'],reply:['Ответить','Antworten','Reply'],menu:['Ещё','Mehr','More'],shareAtt:['Поделиться (с вложениями)','Teilen (mit Anhang)','Share (with attachments)'],copyTxt:['Скопировать текст','Text kopieren','Copy text'],unread:['Отметить непрочитанным','Als ungelesen markieren','Mark as unread'],
  isMe:['Это мой адрес','Das ist meine Adresse','This is my address'],notMe:['Это не мой адрес','Nicht meine Adresse','Not my address'],block:['Заблокировать отправителя','Absender blockieren','Block sender'],blockQ:['Письма от %a больше не попадут в Post, уже пришедшие удалятся. Нажмите ещё раз для подтверждения.','Briefe von %a kommen nicht mehr in die Post, vorhandene werden gelöscht. Zum Bestätigen noch einmal tippen.','Letters from %a will no longer reach Post; existing ones are deleted. Tap again to confirm.'],
@@ -37,7 +37,7 @@ const BRF_S={
  drop:['Удалить адрес','Adresse löschen','Delete the address'],dropQ:['Адрес и все ещё не забранные письма будут удалены. Точно?','Adresse und alle noch nicht abgeholten Briefe werden gelöscht. Sicher?','The address and all letters not yet fetched will be deleted. Sure?'],dropped:['Адрес удалён','Adresse gelöscht','Address deleted'],
  sum:['Коротко','Kurz gesagt','In short'],att:['Вложения','Anhänge','Attachments'],more:['Показать всё письмо','Ganzen Brief zeigen','Show the whole letter'],
  save:['Сохранить','Speichern','Save'],cal:['В календарь','Kalender','Calendar'],del:['Удалить','Löschen','Delete'],delQ:['Ещё раз — удалить','Nochmal tippen – löschen','Tap again to delete'],deleted:['Письмо удалено','Brief gelöscht','Letter deleted'],
- left:['удалится через %n дн.','löscht sich in %n Tagen','deletes itself in %n days'],keep:['Ничего не нажали — письмо остаётся здесь и через 30 дней после прочтения удалится само.','Nichts gewählt – der Brief bleibt hier und löscht sich 30 Tage nach dem Lesen selbst.','Nothing chosen – the letter stays here and deletes itself 30 days after reading.'],
+ left:['удалится через %n дн.','löscht sich in %n T.','deletes in %n d'],keep:['Ничего не нажали — письмо остаётся здесь и через 30 дней после прочтения удалится само.','Nichts gewählt – der Brief bleibt hier und löscht sich 30 Tage nach dem Lesen selbst.','Nothing chosen – the letter stays here and deletes itself 30 days after reading.'],
  savedIn:['Сохранено: %f','Gespeichert: %f','Saved: %f'],open:['Открыть документ','Dokument öffnen','Open the document'],
  whereT:['Куда сохранить?','Wohin speichern?','Where to save?'],sugg:['предложение','Vorschlag','suggestion'],otherA:['Другой раздел …','Anderer Bereich …','Another area …'],
  otherF:['Другая папка …','Andere Mappe …','Another folder …'],allF:['все папки ›','alle Mappen ›','all folders ›'],newF:['Создать папку','Neue Mappe anlegen','Create a folder'],
@@ -236,8 +236,8 @@ const brfIni=it=>{const s=(it.fromN||it.from||'?').replace(/^(dr\.?|prof\.?)\s+/
 const brfName=it=>it.fromN||it.from||'—';
 function brfChip(k,extra){if(!k)return'';return`<span class="brfl" style="--c:${BRF_LC[k]||'#7A8590'}">${i(brfT('l_'+k))}${extra||''}</span>`}
 function brfRow(it){const L2=brfLab(it),now=Date.now(),left=it.readAt?Math.max(0,BRF_KEEP-Math.floor((now-it.readAt)/BRF_DAY)):0;
- const chips=[brfChip(L2.k),it.due||it.term?`<span class="brfl warn">⏰ ${i(it.term?brfT('termin'):brfT('due'))}</span>`:'',(it.att||[]).length?`<span class="brfl att">📎 ${(it.att||[]).length>1?it.att.length+' ':''}${i(/pdf/.test((it.att[0]||{}).ty||'')?brfT('pdf'):brfT('att'))}</span>`:'',
-  L2.me?`<span class="brfl me">${i(brfT('me'))}</span>`:'',!L2.known&&!it.up?`<span class="brfl unk">${i(brfT('unk'))}</span>`:'',it.saved?`<span class="brfl ok">✓ ${i(brfSavedName(it))}</span>`:'',it.readAt&&!it.saved?`<span class="brfl dim">${i(brfT('left',{n:left}))}</span>`:''].join('');
+ const dd=it.due||it.term,chips=[dd&&!it.saved?`<span class="brfl due">${i((it.term?brfT('termin'):brfT('frist'))+' '+String(dd).slice(8,10)+'.'+String(dd).slice(5,7)+'.')}</span>`:'',(it.att||[]).length?`<span class="brfl att">📎 ${(it.att||[]).length>1?it.att.length+' ':''}${i(/pdf/.test((it.att[0]||{}).ty||'')?brfT('pdf'):brfT('att'))}</span>`:'',
+  L2.me?`<span class="brfl me">${i(brfT('me'))}</span>`:L2.known&&!it.up&&!it.saved?`<span class="brfl ok">${i(brfT('known'))}</span>`:'',!L2.known&&!it.up?`<span class="brfl unk">${i(brfT('unk'))}</span>`:'',it.saved?`<span class="brfl ok">✓ ${i(brfSavedName(it))}</span>`:'',it.readAt&&!it.saved?`<span class="brfl dim">${i(brfT('left',{n:left}))}</span>`:''].join('');
  return`<button type="button" class="brfrow${it.read?'':' new'}${it.saved||it.readAt?' done':''}" data-bra="open" data-id="${i(it.id)}"><span class="brfav" style="background:${it.bad?'#9AA3AD':BRF_LC[L2.k]||'#9AA3AD'}">${i(it.up?'⇪':brfIni(it))}</span>
  <span class="brft"><span class="brff"><b>${it.read?'':'<i class="brfdot"></i>'}${i(brfName(it))}</b><small>${i(brfWhen(it.at))}</small></span><span class="brfs">${i(brfSumOf(it))}</span><span class="brfls">${chips}</span></span></button>`}
 function brfSavedName(it){const s=it.saved;if(!s)return'';const f=s.f&&Vs(s.f),fn=f?Ri(f):s.fn||'';let a='';try{if(s.zl)a=zlt('a_'+s.zl)}catch{}return s.pick?(a&&fn?a+' › '+fn:fn||a):a||fn}
@@ -267,11 +267,11 @@ function brfScreen(){const B=brfD();brfTidy();const flt=m.brfF||'in',sel=m.brfSe
   :`<div class="sub-hdr"><button class="iconbtn" data-act="bgback" aria-label="back">${_('back')}</button><div class="ttl"><h2>Post${n?` <span class="brfn">${i(n===1?brfT('neu1'):brfT('neu',{n}))}</span>`:''}</h2></div>${B.tok?`<button class="iconbtn brfsync" data-bra="sync" aria-label="${i(brfT('fetch'))}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4.5h-4.5"/></svg></button>`:'<span></span>'}</div>`;
  const rows=A.map(a=>{const on=sel&&sel[a.key];return`<div class="brfsw${on?' sel':''}" data-key="${i(a.key)}" data-q="${i(a.q)}"${a.sv?' data-sv="1"':''}><button type="button" class="brfswb l" data-bra="swdel" data-key="${i(a.key)}">🗑<b>${i(brfT('del'))}</b></button>${a.sv?`<button type="button" class="brfswb r" data-bra="swsave" data-key="${i(a.key)}">📁<b>${i(brfT('save'))}</b></button>`:''}<div class="brfswi">${sel?`<span class="brfck" data-bra="open">${on?'✓':''}</span>`:''}${a.h()}</div></div>`}).join('');
  return`<div class="screen dhome brfw powr${sel?' brfselm':''}"><div class="brfptr" id="brfptr">↓</div>${top}
- ${sel?'':`<div class="brftop"><button type="button" class="brfbtn p" data-poa="photo">＋ ${i(brfT('add'))}</button><button type="button" class="brfbtn w" data-poa="write">✎ ${i(brfT('write'))}</button></div>${head}`}
- ${all?`<div class="brfqs"><label class="brfq"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="brfq" type="search" value="${i(m.brfQ||'')}" placeholder="${i(brfT('q'))}" autocomplete="off" enterkeyhint="search"></label>${sel?'':`<button type="button" class="brfselb" data-bra="selon">${i(brfT('sel'))}</button>`}</div>
- <div class="brfcs">${chip('in',brfT('fIn')+(nIn?' '+nIn:''))}${n?chip('new',brfT('fNew')):''}${A.some(a=>a.due)||flt==='due'?chip('due',brfT('frist')):''}${labs.map(k=>chip(k,brfT('l_'+k))).join('')}${B.items.some(it=>!brfLab(it).known&&!it.up)?chip('unk',brfT('fUnk')):''}${(g.drafts||[]).length?chip('w',brfT('s_draftF')):''}${chip('all',brfT('all'))}</div>`:''}
+ ${sel?'':`${B.tok?`<div class="brfhrow"><button type="button" class="brfpill" data-bra="addr">✉ ${i(B.addr)} ›</button></div><p class="brfhint">${i(brfT('pullH'))}</p>`:''}<div class="brftop"><button type="button" class="brfbtn p" data-poa="photo">＋ ${i(brfT('add'))}</button><button type="button" class="brfbtn w" data-poa="write">✎ ${i(brfT('write'))}</button></div>${B.tok?'':head}`}
+ ${all?`<div class="brfqs"><label class="brfq"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="brfq" type="search" value="${i(m.brfQ||'')}" placeholder="${i(brfT('q'))}" autocomplete="off" enterkeyhint="search">${sel?'':`<button type="button" class="brfselb" data-bra="selon">${i(brfT('sel'))}</button>`}</label></div>
+ <div class="brfcs">${chip('in',brfT('fIn')+(nIn?' '+nIn:''))}${chip('w',brfT('s_draftF'))}${chip('unk',brfT('fUnk'))}${chip('all',brfT('all'))}${n||flt==='new'?chip('new',brfT('fNew')):''}${A.some(a=>a.due)||flt==='due'?chip('due',brfT('frist')):''}</div>`:''}
  ${A.length?`<div class="brfcard brflist">${rows}</div><p class="brfnone brfnohit"${qq&&!A.some(a=>a.q.includes(qq))?'':' hidden'}>${i(brfT('noHit'))}</p>`:`<p class="brfnone">${i(B.tok?brfT('none'):brfT('none0'))}</p>`}
- ${sel?`<p class="brfnote">${i(brfT('selHint'))}</p><div class="brfselbar"><button type="button" class="brfbtn s" data-bra="selread">✓ ${i(brfT('markRead'))}</button><button type="button" class="brfbtn r" data-bra="seldel" id="brfseldel"${ns?'':' disabled'}>🗑 ${i(m.brfSelQ?brfT('delNQ',{n:ns}):brfT('delN',{n:ns}))}</button></div>`:''}</div>`}
+ ${sel?`<p class="brfnote">${i(brfT('selHint'))}</p><div class="brfselbar"><button type="button" class="brfbtn s" data-bra="selfold">📁 ${i(brfT('inF'))}</button><button type="button" class="brfbtn s" data-bra="selread">✓ ${i(brfT('markRead'))}</button><button type="button" class="brfbtn r" data-bra="seldel" id="brfseldel"${ns?'':' disabled'}>🗑 ${i(m.brfSelQ?brfT('delNQ',{n:ns}):brfT('delN',{n:ns}))}</button></div>`:''}</div>`}
 const brfIsImg=a=>/^image\/(jpe?g|png|gif|webp|heic)/i.test(a.ty||'')||/\.(jpe?g|png|gif|webp)$/i.test(a.n||'');
 function brfOpenScreen(){const B=brfD(),it=B.items.find(q=>q.id===m.brfId);if(!it){m.route='post';return brfScreen()}
  const L2=brfLab(it),full=m.brfFull===it.id,raw=full&&it.tlen?(brfTx[it.id]||it.text):it.text||'',SG=brfSig(raw),txt=m.brfSigOn===it.id?raw:SG.body,long=(it.tlen||txt.length)>900;
@@ -355,26 +355,38 @@ function brfBlock(addr){const B=brfD();addr=brfLow(addr);if(!addr)return;B.block
 function brfMoreSheet(it){const me=brfMine().has(it.from),can=!!it.from&&!it.up&&/@/.test(it.from);let q=0;
  H(brfT('menu'),`<div class="brfw brfmenu">
  <button type="button" data-m="share">↗ ${i(brfT('shareAtt'))}</button><button type="button" data-m="copy">⧉ ${i(brfT('copyTxt'))}</button><button type="button" data-m="unread">● ${i(brfT('unread'))}</button>
- ${can?`<button type="button" data-m="me">${me?'✕':'👤'} ${i(me?brfT('notMe'):brfT('isMe'))}</button>`:''}${can&&!me?`<button type="button" class="x" data-m="block">⛔ ${i(brfT('block'))}</button><p class="brfrule" hidden id="brfblq">${i(brfT('blockQ',{a:it.from}))}</p>`:''}</div>`,el=>{
+ ${can&&!me&&!brfContacts().get(it.from)?`<button type="button" data-m="kon">👤 ${i(brfT('toK'))}</button>`:''}${can?`<button type="button" data-m="me">${me?'✕':'👤'} ${i(me?brfT('notMe'):brfT('isMe'))}</button>`:''}${can&&!me?`<button type="button" class="x" data-m="block">⛔ ${i(brfT('block'))}</button><p class="brfrule" hidden id="brfblq">${i(brfT('blockQ',{a:it.from}))}</p>`:''}</div>`,el=>{
   el.addEventListener('click',async e=>{const b=e.target.closest('[data-m]');if(!b)return;const k=b.dataset.m,B=brfD();
    if(k==='share'){brfShut();brfShareIt(it);return}
    if(k==='copy'){brfCopy([it.subj,brfSig(await brfFull(it)).body].filter(Boolean).join('\n\n'));brfShut();return}
    if(k==='unread'){it.read=0;delete it.readAt;$();brfShut();R('post');return}
+   if(k==='kon'){try{Va();g.contacts.push({id:V(),name:it.fromN||it.from,email:it.from,role:''});brfKp=null;$();T(brfT('toKd'))}catch(er){Hooks.err('brfkon',er)}brfShut();return}
    if(k==='me'){B.mine=(B.mine||[]).filter(x=>brfLow(x)!==it.from);if(!me)B.mine.push(it.from);$();brfShut();return}
    if(k==='block'){if(!q){q=1;const p=el.querySelector('#brfblq');if(p)p.hidden=!1;b.textContent='⛔ '+brfT('block')+' ✓?';return}brfShut();brfBlock(it.from);R('post')}})})}
 function brfReplySheet(it){const subj=/^(re|aw|antw)\s*:/i.test(it.subj||'')?it.subj:'Re: '+(it.subj||'');let txt='';
  H(brfT('repT'),`<div class="brfw brfnf"><p class="brfrule"><b>${i(brfT('repTo',{a:it.fromN?it.fromN+' <'+it.from+'>':it.from}))}</b><br>${i(subj)}</p>
  <textarea id="brfrt" rows="6" placeholder="${i(brfT('repPh'))}"></textarea><div class="brfquote" id="brfrq"></div>
  <p class="brfrule">${i(brfT('repVia',{a:brfD().addr||'@'+brfDom()}))}</p>
- <div class="brfrowb"><button type="button" class="brfbtn s" data-r="draft">${i(brfT('repDraft'))}</button><button type="button" class="brfbtn p" data-r="send">${i(brfT('repSend'))}</button></div></div>`,async el=>{
+ <label class="brfinp" id="brfrtow" hidden><input id="brfrto" type="email" inputmode="email" autocapitalize="off" placeholder="${i(brfT('toP'))}"></label><div class="brfrowb"><button type="button" class="brfbtn s" data-r="draft">${i(brfT('repDraft'))}</button><button type="button" class="brfbtn s" data-r="to">${i(brfT('sendTo'))}</button><button type="button" class="brfbtn p" data-r="send">${i(brfT('repSend'))}</button></div></div>`,async el=>{
   const body=brfSig(await brfFull(it)).body,qt=brfT('repWrote',{d:new Date(it.at||Date.now()).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}),n:it.fromN||it.from})+'\n'+body.split('\n').slice(0,40).map(l=>'> '+l).join('\n');
   const qe=el.querySelector('#brfrq');if(qe)qe.textContent=qt;
   el.addEventListener('input',e=>{if(e.target.id==='brfrt')txt=e.target.value});
-  el.addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;const full=(txt.trim()+'\n\n'+qt).slice(0,1800);g.drafts=g.drafts||[];
-   if(b.dataset.r==='draft'){g.drafts.unshift({id:V(),to:it.from,subj,text:full,at:Date.now(),sent:!1});g.drafts=g.drafts.slice(0,30);$();brfShut();T(brfT('repSaved'));return}
-   g.drafts.unshift({id:V(),to:it.from,subj,text:full,at:Date.now(),sent:!0});g.drafts=g.drafts.slice(0,30);$();
-   const l=document.createElement('a');l.href='mailto:'+encodeURIComponent(it.from).replace('%40','@')+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(full);l.target='_top';l.rel='noopener';document.body.appendChild(l);try{l.click()}catch{}l.remove();brfShut()});
+  el.addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;if(b.dataset.r==='to'){const w=el.querySelector('#brfrtow');w.hidden=!1;w.querySelector('input').focus();return}const toI=el.querySelector('#brfrto'),to=toI&&!el.querySelector('#brfrtow').hidden&&/@/.test(toI.value)?toI.value.trim():it.from,full=(txt.trim()+'\n\n'+qt).slice(0,1800);g.drafts=g.drafts||[];
+   if(b.dataset.r==='draft'){g.drafts.unshift({id:V(),to,subj,text:full,at:Date.now(),sent:!1});g.drafts=g.drafts.slice(0,30);$();brfShut();T(brfT('repSaved'));return}
+   g.drafts.unshift({id:V(),to,subj,text:full,at:Date.now(),sent:!0});g.drafts=g.drafts.slice(0,30);$();
+   const l=document.createElement('a');l.href='mailto:'+encodeURIComponent(to).replace('%40','@')+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(full);l.target='_top';l.rel='noopener';document.body.appendChild(l);try{l.click()}catch{}l.remove();brfShut()});
   setTimeout(()=>{const t=el.querySelector('#brfrt');t&&t.focus()},120)})}
+
+function brfFoldSheet(its){let F=[];try{F=Ke().folders.filter(f=>!f.sp)}catch{}
+ H(brfT('inFT'),`<div class="brfw brfsv"><div class="brffg">${F.map(f=>`<button type="button" class="brffo" data-f="${i(f.id)}"><span class="brffi" style="background:${i(f.color||f.col||'#4A84D6')}">${_(f.ic||'doc')}</span><b>${i(Ri(f))}</b></button>`).join('')}</div></div>`,el=>{
+  el.addEventListener('click',async e=>{const b=e.target.closest('[data-f]');if(!b)return;let n=0;for(const it of its){try{await brfSave(it,{folder:b.dataset.f,pick:1});n++}catch(er){Hooks.err('brffold',er)}}m.brfSelOn=0;m.brfSel={};brfShut();T(brfT('savedN',{n}))})})}
+/* part of a letter: select text with the normal iPhone handles – a Butler bar offers note, forward, deadline */
+let brfPartT=0;
+document.addEventListener('selectionchange',()=>{clearTimeout(brfPartT);brfPartT=setTimeout(()=>{try{const bar=document.getElementById('brfpart');const sel=document.getSelection(),t=sel?String(sel).trim():'';
+ const inL=m.route==='brfo'&&t&&sel.anchorNode&&sel.anchorNode.parentElement&&sel.anchorNode.parentElement.closest('.brfo .brfbody');
+ if(!inL){if(bar)bar.remove();return}m.brfPart=t;if(bar)return;const d=document.createElement('div');d.id='brfpart';d.className='brfpart brfw';
+ d.innerHTML=`<button type="button" data-bra="pnote">📝 ${i(brfT('asNote'))}</button><button type="button" data-bra="pfwd">↗ ${i(brfT('fwd'))}</button><button type="button" data-bra="pcal">📅 ${i(brfT('frist'))}</button>`;document.body.appendChild(d)}catch(e){Hooks.err('brfpart',e)}},250)});
+document.addEventListener('mousedown',e=>{if(e.target.closest&&e.target.closest('#brfpart'))e.preventDefault()},!0);
 
 /* ---------- actions ---------- */
 let brfChkT=0;
@@ -399,6 +411,7 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
   if(a==='selon'){brfSelStart('');return}
   if(a==='seldone'){m.brfSelOn=0;m.brfSel={};v();return}
   if(a==='selall'){const S=m.brfSel=m.brfSel||{},vis=[...document.querySelectorAll('.brfselm .brfsw')].filter(w=>!w.hidden).map(w=>w.dataset.key);if(Object.keys(S).length>=vis.length)m.brfSel={};else vis.forEach(k=>S[k]=1);brfSelPaint();return}
+  if(a==='selfold'){const its=Object.keys(m.brfSel||{}).map(brfByKey).filter(r=>r.t==='b'&&r.it&&!r.it.bad&&!r.it.saved).map(r=>r.it);if(its.length)brfFoldSheet(its);return}
   if(a==='selread'){Object.keys(m.brfSel||{}).forEach(k=>{const r=brfByKey(k);if(r.t==='b'&&r.it&&!r.it.read){r.it.read=1;r.it.readAt=Date.now()}});$();m.brfSelOn=0;m.brfSel={};v();return}
   if(a==='seldel'){const ks=Object.keys(m.brfSel||{});if(!ks.length)return;if(!m.brfSelQ){m.brfSelQ=1;b.textContent='🗑 '+brfT('delNQ',{n:ks.length});return}const n=brfDropKeys(ks);m.brfSelOn=0;m.brfSel={};m.brfSelQ=0;T(brfT('delDone',{n}));v();return}
   if(a==='swdel'){const k=b.dataset.key;brfSwOpen=null;const n=brfDropKeys([k]);if(n)T(k[0]==='b'?brfT('deleted'):brfT('delDone',{n}));v();return}
@@ -422,6 +435,8 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
   if(a==='more'){brfMoreSheet(it);return}
   if(a==='reply'){brfReplySheet(it);return}
   if(a==='shareit'){brfShareIt(it);return}
+  if(a==='pnote'||a==='pfwd'||a==='pcal'){const t=m.brfPart||'';document.getElementById('brfpart')?.remove();if(!t||!it)return;
+   if(a==='pnote'){try{nzqNew({text:t+'\n\n— '+brfName(it)+(it.subj?' · '+it.subj:'')});T(brfT('noteD'))}catch(er){Hooks.err('brfnote',er)}}else if(a==='pfwd')brfShare(t,it.subj||'');else brfCalSheet(it);return}
   if(a==='copyit'){brfFull(it).then(t=>brfCopy([it.subj,brfSig(t).body].filter(Boolean).join('\n\n')));return}
   if(a==='att'){const q=it.att[+b.dataset.k];q&&brfOpenAtt(q);return}
   if(a==='del'){if(m.brfDel!==it.id){m.brfDel=it.id;v();setTimeout(()=>{if(m.brfDel===it.id){m.brfDel=0;m.route==='brfo'&&v()}},4000);return}m.brfDel=0;brfDelete(it);R('post');return}
@@ -511,6 +526,19 @@ try{SP_L.unshift(['brf','mail',['Письма','Briefe','Letters'],['письм'
 Hooks.css('docs-briefe',`
 
 /* v151 */
+
+.brfpill{flex:none;border:0;border-radius:999px;padding:6px 12px;background:var(--bd-glass,rgba(255,255,255,.85));color:var(--bd-acc,#1F6B47);font:700 13px var(--body,inherit);max-width:58%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.brfhrow{display:flex;justify-content:flex-end;margin:-4px 0 6px}.brfhrow .brfpill{max-width:100%}
+.brfhint{text-align:center;font-size:12.5px;color:var(--muted);margin:-2px 0 8px}
+.brfq .brfselb{padding:6px 0 6px 6px}
+.brfl.due{--c:#C0392B;background:#FDE3E0}:root[data-bd="dunkel"] .brfl.due{background:rgba(220,80,60,.18)}
+.brfo .brfacts{background:var(--bd-glass,rgba(255,255,255,.92));border-radius:22px;padding:6px;gap:4px;box-shadow:0 6px 16px rgba(10,40,30,.08)}
+.brfo .brfab{display:flex;align-items:center;justify-content:center;gap:6px;padding:11px 4px;border-radius:16px;background:none!important;box-shadow:none!important;font-size:14px}.brfo .brfab i{font-size:16px}.brfo .brfab.g{background:color-mix(in srgb,#1F6B47 13%,transparent)!important;color:#1F6B47}.brfo .brfab.r{color:#C0392B}
+.brfselbar .brfbtn{font-size:13.5px;padding:13px 4px}
+.brffg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.brffo{display:flex;flex-direction:column;align-items:center;gap:6px;border:0;background:none;font:600 13px var(--body,inherit);color:inherit;padding:6px 2px}.brffo b{font-weight:600;text-align:center;overflow-wrap:anywhere}
+.brffi{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;color:#fff}.brffi svg{width:26px;height:26px}
+.brfpart{position:fixed;left:12px;right:12px;bottom:calc(96px + env(safe-area-inset-bottom));z-index:80;display:flex;gap:6px;padding:7px;border-radius:22px;background:#1E2A36;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.brfpart button{flex:1;border:0;border-radius:15px;background:rgba(255,255,255,.1);color:#fff;font:700 13.5px var(--body,inherit);padding:11px 4px}
 .brfw .brfqs{display:flex;gap:8px;align-items:center;margin:2px 0 4px}.brfq{flex:1;display:flex;align-items:center;gap:8px;height:42px;border-radius:21px;padding:0 14px;background:var(--bd-glass,rgba(255,255,255,.88));box-shadow:0 6px 16px rgba(10,40,30,.07)}
 .brfq svg{width:18px;height:18px;flex:none;opacity:.55}.brfq input{flex:1;min-width:0;border:0;background:none;font:500 15px var(--body,inherit);color:inherit;outline:0;padding:0;-webkit-appearance:none}.brfq input::-webkit-search-cancel-button{opacity:.6}
 .brfselb{flex:none;border:0;background:none;color:var(--bd-acc,#1F6B47);font:800 14.5px var(--body,inherit);padding:8px 4px}

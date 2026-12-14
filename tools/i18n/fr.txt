@@ -2865,3 +2865,16 @@
 2864	Brouillon enregistré
 2865	Le %d, %n a écrit :
 2866	Votre réponse …
+2867	↓ Tirer = actualiser (se charge aussi tout seul)
+2868	Connu
+2869	Dans un dossier
+2870	Dans quel dossier ?
+2871	%n enregistrée(s)
+2872	Ajouter aux contacts
+2873	Ajouté aux contacts
+2874	Comme note
+2875	Enregistré comme note
+2876	Transférer
+2877	Envoyer à …
+2878	E-mail du destinataire
+2879	supprimé dans %n j

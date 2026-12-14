@@ -2865,3 +2865,16 @@
 2864	Borrador guardado
 2865	El %d, %n escribió:
 2866	Tu respuesta …
+2867	↓ Desliza = actualizar (también carga solo)
+2868	Conocido
+2869	A carpeta
+2870	¿A qué carpeta?
+2871	%n guardadas
+2872	Añadir a contactos
+2873	Añadido a contactos
+2874	Como nota
+2875	Guardado como nota
+2876	Reenviar
+2877	Enviar a …
+2878	E-mail del destinatario
+2879	se borra en %n d

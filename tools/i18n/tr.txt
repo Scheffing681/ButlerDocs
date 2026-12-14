@@ -2865,3 +2865,16 @@
 2864	Taslak kaydedildi
 2865	%d tarihinde %n yazdı:
 2866	Yanıtınız …
+2867	↓ Çek = yenile (kendisi de yükler)
+2868	Tanınan
+2869	Klasöre
+2870	Hangi klasöre?
+2871	%n kaydedildi
+2872	Kişilere ekle
+2873	Kişilere eklendi
+2874	Not olarak
+2875	Not olarak kaydedildi
+2876	İlet
+2877	Şuna gönder …
+2878	Alıcının e-postası
+2879	%n gün içinde silinir

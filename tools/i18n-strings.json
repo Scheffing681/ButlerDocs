@@ -4416,6 +4416,90 @@
    "search-places.js"
   ]
  },
+ "↓ Pull = refresh (also loads by itself)": {
+  "ru": "↓ Потяните вниз — обновить (и само при открытии)",
+  "de": "↓ Ziehen = aktualisieren (lädt auch selbst)",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Known": {
+  "ru": "Знакомый",
+  "de": "Bekannt",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "To folder": {
+  "ru": "В папку",
+  "de": "In Ordner",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Which folder?": {
+  "ru": "В какую папку?",
+  "de": "In welchen Ordner?",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "%n saved": {
+  "ru": "Сохранено: %n",
+  "de": "%n gespeichert",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Add to contacts": {
+  "ru": "В контакты",
+  "de": "Zu Kontakten",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Added to contacts": {
+  "ru": "Добавлено в контакты",
+  "de": "Zu Kontakten hinzugefügt",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "As note": {
+  "ru": "В заметку",
+  "de": "Als Notiz",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Saved as a note": {
+  "ru": "Сохранено как заметка",
+  "de": "Als Notiz gespeichert",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Forward": {
+  "ru": "Переслать",
+  "de": "Weiterleiten",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Send to …": {
+  "ru": "Отправить другому …",
+  "de": "Senden an …",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Recipient e-mail": {
+  "ru": "Адрес получателя",
+  "de": "E-Mail des Empfängers",
+  "files": [
+   "briefe.js"
+  ]
+ },
  "Search letters …": {
   "ru": "Поиск по письмам …",
   "de": "Briefe durchsuchen …",
@@ -4935,9 +5019,9 @@
    "briefe.js"
   ]
  },
- "deletes itself in %n days": {
+ "deletes in %n d": {
   "ru": "удалится через %n дн.",
-  "de": "löscht sich in %n Tagen",
+  "de": "löscht sich in %n T.",
   "files": [
    "briefe.js"
   ]

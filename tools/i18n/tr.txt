@@ -2710,3 +2710,5 @@
 2709	8 hafta önce hatırlat
 2710	%d için görev eklendi
 2711	%n: teklifleri karşılaştır – %d tarihine kadar feshedilebilir
+2712	uygulamaya yerleşik – hiçbir şey gönderilmez
+2713	telefonda

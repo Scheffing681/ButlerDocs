@@ -11,6 +11,13 @@
                      because a personal data licence does not allow showing prices to other people.
   Optional plain variable:
     ALLOW_ORIGIN   – who may use the server (default: https://scheffing681.github.io)
+  Optional binding (v144, Settings → Bindings → Rate limiting): name RL, e.g. 60 requests per 60 s.
+    Without it a simple per-instance limit applies (60 requests per minute per IP address).
+
+  v144 security notes:
+    – The Origin check only stops other websites in a browser; a script can fake it. The rate limit is what protects your
+      DB/RMV/EODHD quota from strangers.
+    – The market PIN is sent in the header X-Pin (not in the address, which ends up in logs). ?pin= still works for older apps.
 */
 const DB = 'https://apis.deutschebahn.com/db-api-marketplace/apis';
 const TT = DB + '/timetables/v1';
@@ -28,12 +35,14 @@ export default {
     const cors = {
       'Access-Control-Allow-Origin': ok ? origin : allow[0],
       'Access-Control-Allow-Methods': 'GET, OPTIONS',
+      'Access-Control-Allow-Headers': 'X-Pin',
       'Access-Control-Max-Age': '86400',
       'Vary': 'Origin'
     };
     if (req.method === 'OPTIONS') return new Response(null, { status: ok ? 204 : 403, headers: cors });
     if (!ok) return json({ error: 'forbidden' }, 403, cors);
     if (req.method !== 'GET') return json({ error: 'method' }, 405, cors);
+    if (!(await rateOk(req, env))) return json({ error: 'busy' }, 429, Object.assign({ 'Retry-After': '60' }, cors));
     const u = new URL(req.url), p = u.pathname.replace(/\/+$/, '') || '/', q = u.searchParams;
     const hasDb = !!(env.DB_CLIENT_ID && env.DB_API_KEY), hasRmv = !!env.RMV_KEY, hasMk = !!(env.EODHD_KEY && env.MARKET_PIN);
     try {
@@ -42,7 +51,7 @@ export default {
       if (p.startsWith('/rmv/') && !hasRmv) return json({ error: 'nokey', src: 'rmv' }, 200, cors);
       if (p.startsWith('/mk/')) {
         if (!hasMk) return json({ error: 'nokey', src: 'mk' }, 200, cors);
-        if (!pinOk(q.get('pin') || '', String(env.MARKET_PIN))) return json({ error: 'pin' }, 200, cors);
+        if (!pinOk(req.headers.get('X-Pin') || q.get('pin') || '', String(env.MARKET_PIN))) return json({ error: 'pin' }, 200, cors);
       }
       const C = { env, ctx };
       if (p === '/mk/check') return json({ ok: true }, 200, cors);
@@ -61,6 +70,17 @@ export default {
   }
 };
 
+/* v144 – rate limit: Cloudflare's binding RL when configured, otherwise a small in-memory window per IP (per instance) */
+const RL_MEM = new Map();
+async function rateOk(req, env) {
+  const ip = req.headers.get('CF-Connecting-IP') || 'x';
+  try { if (env.RL && env.RL.limit) { const r = await env.RL.limit({ key: ip }); return !!(r && r.success); } } catch { }
+  const now = Date.now(), w = RL_MEM.get(ip) || { t: now, n: 0 };
+  if (now - w.t > 60000) { w.t = now; w.n = 0; }
+  w.n++; RL_MEM.set(ip, w);
+  if (RL_MEM.size > 5000) RL_MEM.clear();
+  return w.n <= 60;
+}
 function json(o, status, h) {
   return new Response(JSON.stringify(o), { status, headers: Object.assign({ 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }, h) });
 }
@@ -219,4 +239,4 @@ async function mkEod(C, s) {
 }
 
 /* exported for local tests */
-export const _t = { attrs, blocks, ttMs, berlinMs, dbBoard, dbStations, dbLifts, rmvBoard, rmvStations, mkSearch, mkEod, pinOk };
+export const _t = { attrs, blocks, ttMs, berlinMs, dbBoard, dbStations, dbLifts, rmvBoard, rmvStations, mkSearch, mkEod, pinOk, rateOk };

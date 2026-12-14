@@ -2710,3 +2710,5 @@
 2709	Rappeler 8 semaines avant
 2710	Tâche ajoutée pour le %d
 2711	%n : comparer les offres – résiliable jusqu’au %d
+2712	intégré à l’app – rien n’est envoyé
+2713	sur le téléphone

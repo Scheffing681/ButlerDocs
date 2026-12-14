@@ -10,4 +10,4 @@ sw=sw.replace(/bdocs-v\d+/g,'bdocs-v'+next).replace(/v=\d+/g,'v='+next);
 ix=ix.replace(/(app\.(?:js|css)\?v=)\d+/g,'$1'+next);
 if(!/const NT="\d+ · [\d.]+"/.test(ap))throw new Error('NT not found in src/00-core.js');
 ap=ap.replace(/const NT="\d+ · [\d.]+"/,`const NT="${next} · ${date}"`);
-wr('sw.js',sw);wr('index.html',ix);wr('src/00-core.js',ap);require('child_process').execFileSync(process.execPath,[path.join(R,'build.js')],{stdio:'inherit'});console.log(`version ${cur} → ${next} · ${date}`);
+wr('sw.js',sw);wr('index.html',ix);require('child_process').execFileSync(process.execPath,[path.join(R,'tools','csp.js')],{stdio:'inherit'});wr('src/00-core.js',ap);require('child_process').execFileSync(process.execPath,[path.join(R,'build.js')],{stdio:'inherit'});console.log(`version ${cur} → ${next} · ${date}`);

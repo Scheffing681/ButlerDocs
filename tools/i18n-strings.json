@@ -15982,9 +15982,9 @@
    "sicherheit.js"
   ]
  },
- "loaded from cdnjs (Cloudflare) when a PDF is opened · IP": {
-  "ru": "программа грузится с cdnjs (Cloudflare) при открытии PDF · IP",
-  "de": "Programm wird beim Öffnen eines PDF von cdnjs (Cloudflare) geladen · IP",
+ "built into the app – nothing is sent": {
+  "ru": "встроен в приложение – ничего не уходит",
+  "de": "in der App enthalten – nichts wird übertragen",
   "files": [
    "sicherheit.js"
   ]
@@ -15992,6 +15992,13 @@
  "needed": {
   "ru": "нужно",
   "de": "nötig",
+  "files": [
+   "sicherheit.js"
+  ]
+ },
+ "on the phone": {
+  "ru": "на телефоне",
+  "de": "auf dem Telefon",
   "files": [
    "sicherheit.js"
   ]

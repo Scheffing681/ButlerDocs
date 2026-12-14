@@ -402,6 +402,8 @@ try{poScreen=function(){return brfScreen()}}catch(e){Hooks.err('brfpo',e)}
 Hooks.on('render',()=>{try{const n=brfNew();
  const t=document.querySelector('.screen.brall [data-to="post"]');if(t){let e=t.querySelector('.brfbdg');if(n){if(!e){e=document.createElement('em');e.className='brfbdg';t.appendChild(e)}e.textContent=n}else if(e)e.remove()}
  const pr=document.querySelector('.screen.brall .brm [data-to="profile"] svg');if(pr&&!pr.dataset.brf){pr.dataset.brf=1;pr.innerHTML='<circle cx="12" cy="8.3" r="3.6"/><path d="M5 19.5c.9-3.6 3.6-5.6 7-5.6s6.1 2 7 5.6"/>'}
+ /* v150: every «Brief» button outside the Post (Dokumente, Start …) opens the one Post, not the old sheet */
+ document.querySelectorAll('#app .screen [data-act="mlnew"]').forEach(b=>{if(b.closest('.brfw'))return;b.dataset.act='go';b.dataset.to='post'});
  const eg=document.querySelector('#app .screen button[data-to="eing"].krq');if(eg&&n){const sm=eg.querySelector('small'),em=eg.querySelector('em'),ok=em&&em.classList.contains('ok');
   if(sm&&!sm.dataset.brf){sm.dataset.brf=1;sm.textContent=(n===1?brfT('neu1L'):brfT('neuL',{n}))+(ok?'':' · '+sm.textContent)}if(ok){em.classList.remove('ok');em.textContent=n;eg.dataset.to='post'}}}catch(e){Hooks.err('brfent',e)}});
 try{SP_L.unshift(['brf','mail',['Письма','Briefe','Letters'],['письм','почт','адрес','brief','briefe','e-mail','adresse','letter','inbox','qr']])}catch{}

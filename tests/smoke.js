@@ -1584,6 +1584,9 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   return{from:M.from,fromN:M.fromN,subj:M.subj,att:M.att.map(a=>a.n+':'+a.b.length).join(),txt:/nötig/.test(M.text)&&/reserviert/.test(M.text),qr:qr&&qr.length,term:it.term+' '+it.tm,rows,setup,open,lab,area,doc:!!d&&d.zl==='ges'&&d.src==='brief'&&d.party==='Praxis Dr. Müller',read:!!it.readAt,addr}});
  check('v148/v149: «Briefe» in the one «Post» (with a photographed letter) – a letter is read right (umlauts, attachment name, Termin), shown in the hall, opened, saved into «Gesundheit»; QR and address screen work',
   r.from==='praxis@dr-mueller.de'&&r.fromN==='Praxis Dr. Müller'&&r.subj==='Ihr Befund – Blutbild'&&r.att==='Befund_Müller.pdf:9'&&r.txt&&r.qr===29&&r.term==='2027-06-15 09:30'&&r.rows===2&&r.setup&&r.open&&r.lab==='arzt'&&r.area==='ges'&&r.doc&&r.read&&r.addr,JSON.stringify(r))}
+ /* v150: the «Brief» button in Dokumente leads to the one Post */
+ {const r=await T(async()=>{document.querySelectorAll('.dtsheet').forEach(x=>x.remove());const Tt=window.__T;Tt.R('archive');Tt.v();await new Promise(z=>setTimeout(z,400));const b=document.querySelector('#app .screen [data-to="post"][data-act="go"]');const old=document.querySelectorAll('#app .screen [data-act="mlnew"]').length;b&&b.click();await new Promise(z=>setTimeout(z,300));return{b:!!b,old,route:Tt.m().route}});
+ check('v150: «Brief» in Dokumente opens the one Post (no old sheet left in screens)',r.b&&r.old===0&&r.route==='post',JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

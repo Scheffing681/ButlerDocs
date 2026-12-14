@@ -1543,6 +1543,30 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   const p1=await pick(k=>/^D:/.test(k)),a=Tt.Ke().items.some(d=>d.id==='vs145');const p2=await pick(k=>/^P:/.test(k)),b=Tt.Ke().items.some(d=>d.id==='vs145');
   Tt.Ke().items=Tt.Ke().items.filter(d=>d.id!=='vs145');Tt.save();Tt.R('home');return {p1,p2,a,b}});
  check('v145: automatic versions – a day can be brought back, and the state before that too',vs.p1==='ok'&&vs.p2==='ok'&&!vs.a&&vs.b,JSON.stringify(vs))}
+ where='v146 encryption';{
+ const W=ms=>p.waitForTimeout(ms),Hc=c=>T(async c=>{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('bd-app|'+c));return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,'0')).join('')},c);
+ const pin0=await T(()=>window.__T.bsx.D().pin||null),h=await Hc('2580');
+ await T(async h=>{const Tt=window.__T;document.querySelectorAll('.dtsheet,.bsxlock').forEach(x=>x.remove());Tt.bsx.D().pin=h;Tt.Ke().items.push({id:'bx146',title:'Geheimer Testbrief',ts:Date.now(),ok:1,files:[]});Tt.save();
+  await Tt.vt.put('phbx146',new Blob([new Uint8Array([9,8,7,6])],{type:'image/jpeg'}));Tt.R('bsxs');Tt.v();await new Promise(r=>setTimeout(r,400));document.querySelector('[data-act=bdxtog]').click()},h);await W(500);
+ await p.fill('.dtsheet [data-c0]','2580');await T(()=>document.querySelector('.dtsheet [data-go]').click());await W(700);
+ const rec=await T(()=>document.querySelector('.bdxkey')?.textContent||'');
+ await p.fill('.dtsheet [data-cf]',rec.replace(/-/g,'').slice(-4));await T(()=>document.querySelector('.dtsheet [data-go]').click());await W(2500);
+ const on=await T(async()=>{let leak=false;for(let j=0;j<localStorage.length;j++){const v=Storage.prototype.getItem.call(localStorage,localStorage.key(j))||'';if(/Geheimer Testbrief/.test(v))leak=true}
+  const adb=await new Promise(r=>{const q=indexedDB.open('bdocs-assets',1);q.onsuccess=()=>r(q.result)});const A=await new Promise(r=>{const q=adb.transaction('ph').objectStore('ph').get('phbx146');q.onsuccess=()=>r(q.result)});
+  return {on:window.__bdx.on()&&!!window.__bdx.key,leak,sealed:!!(A&&A.bdx===1)}});
+ check('v146: «Verstärkter Schutz» – switched on, nothing readable left in the phone storage, page pictures sealed',on.on&&!on.leak&&on.sealed&&/^[A-Z0-9]{4}(-[A-Z0-9]{4}){5}$/.test(rec),JSON.stringify(on)+' '+rec);
+ await p.reload();await W(2500);const gate=await T(()=>!!document.getElementById('bdxgate'));
+ await p.fill('#bdxgate [data-c]','0000');await T(()=>document.querySelector('#bdxgate [data-go]').click());await W(1500);const wrong=await T(()=>!!document.getElementById('bdxgate'));
+ await T(()=>document.querySelector('#bdxgate [data-f]').click());await W(300);await p.fill('#bdxgate [data-r]',rec.toLowerCase());await p.fill('#bdxgate [data-n1]','1357');await p.fill('#bdxgate [data-n2]','1357');
+ await T(()=>document.querySelector('#bdxgate [data-go]').click());await W(3500);await login();await W(600);
+ const back=await T(async()=>{const Tt=window.__T;const b=await Tt.vt.get('phbx146');return {doc:Tt.Ke().items.some(d=>d.id==='bx146'),img:b?b.size:0}});const pinNew=(await T(()=>window.__T.bsx.D().pin))===await Hc('1357');
+ check('v146: at start the code is asked, a wrong code opens nothing, the recovery key opens everything and sets a new code',gate&&wrong&&back.doc&&back.img===4&&pinNew,JSON.stringify({gate,wrong,back,pinNew}));
+ await T(async()=>{const Tt=window.__T;Tt.R('bsxs');Tt.v();await new Promise(r=>setTimeout(r,400));document.querySelector('[data-act=bdxtog]').click()});await W(500);
+ await p.fill('.dtsheet [data-c0]','1357');await T(()=>document.querySelector('.dtsheet [data-go]').click());await W(2500);
+ await p.reload();await W(2500);await login();await W(400);
+ const off=await T(async(p0)=>{const Tt=window.__T;const b=await Tt.vt.get('phbx146');const r={gate:!!document.getElementById('bdxgate'),on:window.__bdx.on(),doc:Tt.Ke().items.some(d=>d.id==='bx146'),img:b?b.size:0};
+  Tt.Ke().items=Tt.Ke().items.filter(d=>d.id!=='bx146');try{await Tt.vt.del('phbx146')}catch{}if(p0)Tt.bsx.D().pin=p0;else delete Tt.bsx.D().pin;Tt.save();return r},pin0);
+ check('v146: switched off again – no code at start, documents and pictures as before',!off.gate&&!off.on&&off.doc&&off.img===4,JSON.stringify(off))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

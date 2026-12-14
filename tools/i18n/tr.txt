@@ -2722,3 +2722,32 @@
 2721	Veriler „%w“ durumuna geri alınsın mı? Mevcut durum önce saklanır ve o da geri getirilebilir.
 2722	„%w“ durumu geri yüklendi
 2723	Olmadı – hiçbir şey değişmedi
+2724	Güçlendirilmiş koruma
+2725	açık · her şey şifreli, açılışta kod
+2726	telefondaki tüm verileri şifrele
+2727	Önce bir uygulama kodu belirleyin – veriler onunla açılır.
+2728	Güçlendirilmiş korumayı aç
+2729	Belgeler, sözleşmeler, notlar, sayfa resimleri ve dosyalar telefonda şifreli saklanır. Uygulama her açılışta kodu sorar (Face ID açılışta çalışmaz).
+2730	Önemli: kod ve kurtarma anahtarı olmadan verileri kimse açamaz – ne siz, ne Butler, ne de bir destek ekibi.
+2731	Mevcut uygulama kodu
+2732	Kurtarma anahtarı
+2733	Kodu unutursanız bu anahtar verileri açar. Kâğıda yazın veya telefon dışında saklayın. Burada bir daha gösterilmeyecek.
+2734	Dosya olarak kaydet
+2735	Kontrol için: anahtarın son 4 karakteri
+2736	Eşleşmiyor – anahtara tekrar bakın
+2737	Korumayı aç
+2738	Şifreleniyor… %n / %m
+2739	Güçlendirilmiş koruma açık
+2740	Güçlendirilmiş korumayı kapat
+2741	Veriler telefonda yeniden şifresiz saklanacak.
+2742	Kapat
+2743	Şifre çözülüyor… %n / %m
+2744	Güçlendirilmiş koruma kapalı
+2745	Kodu değiştir
+2746	Güçlendirilmiş koruma açıkken kod kapatılamaz, yalnızca değiştirilebilir.
+2747	Bir kez daha
+2748	Kodlar farklı veya uzunluk yanlış
+2749	Kod değiştirildi
+2750	Yeni kurtarma anahtarı
+2751	Yeni anahtar geçerli, eskisi artık geçmiyor
+2752	Butler Docs – kurtarma anahtarı

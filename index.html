@@ -3,7 +3,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mjdEt6wWD6IVkukXAwt7SpFvYV66xWL2ykK/yPDqKCc=' 'sha256-Go/9v3LWhjK0OHwcfJK4aafAGZDPYzWR19KrZ6GRlFE=' 'sha256-vLfRqwg/ZkYs0OIJqD9x9Fxm22DAzmBYzYgF79Cdu5g=' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob: https:; connect-src 'self' data: blob: https:; frame-src 'self' blob: data:; object-src 'none'; base-uri 'self'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mjdEt6wWD6IVkukXAwt7SpFvYV66xWL2ykK/yPDqKCc=' 'sha256-Go/9v3LWhjK0OHwcfJK4aafAGZDPYzWR19KrZ6GRlFE=' 'sha256-vLfRqwg/ZkYs0OIJqD9x9Fxm22DAzmBYzYgF79Cdu5g=' 'sha256-/dxh33gBKhDPDXRPVtyrzasPF5w9YZJdGX+w8MuSHmk=' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob: https:; connect-src 'self' data: blob: https:; frame-src 'self' blob: data:; object-src 'none'; base-uri 'self'; manifest-src 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#F1F5F0">
@@ -65,10 +65,67 @@ if(!window.bhost){window.bhost={__standalone:1,use:async n=>n==='downloads'?{sav
  try{if(navigator.storage&&navigator.storage.persisted)navigator.storage.persisted().then(function(p){window.__persist=p;if(!p&&navigator.storage.persist)return navigator.storage.persist().then(function(r){window.__persist=r})}).catch(function(){})}catch(e){}
 })();
 </script>
+<script>
+/* v146 – «Verstärkter Schutz» (opt-in): documents, contracts, notes, page pictures and files are kept encrypted on the phone
+   (AES-GCM 256). The data key is stored twice, wrapped by the app code and by a 24-character recovery key; neither is stored.
+   This block runs before the app reads any data: when the protection is on it asks for the code, opens the data and keeps the
+   key only in memory. Without the code or the recovery key the data cannot be opened – by anyone. */
+(function(){var LS=window.localStorage,QL='concierge.v1',W=window,E=new TextEncoder(),D=new TextDecoder(),sub=W.crypto&&crypto.subtle;
+ var X=W.__bdx={key:null,plain:null,cfg:function(){try{return JSON.parse(LS.getItem('bdx')||'null')}catch(e){return null}},on:function(){var c=X.cfg();return !!(c&&c.on)}};
+ var b64=function(b){var u=new Uint8Array(b),s='';for(var j=0;j<u.length;j+=32768)s+=String.fromCharCode.apply(null,u.subarray(j,j+32768));return btoa(s)},u8=function(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0)})};
+ var AL='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+ X.normRec=function(s){return String(s||'').toUpperCase().replace(/[^A-Z0-9]/g,'')};
+ X.newRec=function(){var r=crypto.getRandomValues(new Uint8Array(24)),o='';for(var j=0;j<24;j++){o+=AL[r[j]&31];if(j%4===3&&j<23)o+='-'}return o};
+ X.kek=function(secret,salt,it){return sub.importKey('raw',E.encode(secret),'PBKDF2',false,['deriveKey']).then(function(k){return sub.deriveKey({name:'PBKDF2',salt:salt,iterations:it,hash:'SHA-256'},k,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])})};
+ X.seal=function(data,key){key=key||X.key;var iv=crypto.getRandomValues(new Uint8Array(12));var u=typeof data==='string'?E.encode(data):data;return sub.encrypt({name:'AES-GCM',iv:iv},key,u).then(function(ct){return{iv:b64(iv),ct:ct}})};
+ X.open=function(o,key){key=key||X.key;return sub.decrypt({name:'AES-GCM',iv:u8(o.iv)},key,o.ct instanceof ArrayBuffer?o.ct:(typeof o.ct==='string'?u8(o.ct):o.ct))};
+ X.openStr=function(o,key){return X.open(o,key).then(function(b){return D.decode(b)})};
+ /* wrap / unwrap the data key with a secret (app code or recovery key) */
+ X.wrap=function(raw,secret,it){var salt=crypto.getRandomValues(new Uint8Array(16));return X.kek(secret,salt,it).then(function(k){return X.seal(raw,k)}).then(function(s){return{salt:b64(salt),it:it,iv:s.iv,ct:b64(s.ct)}})};
+ X.unwrap=function(w,secret){return X.kek(secret,u8(w.salt),w.it).then(function(k){return X.open({iv:w.iv,ct:u8(w.ct)},k)}).then(function(raw){return sub.importKey('raw',raw,{name:'AES-GCM'},true,['encrypt','decrypt'])})};
+ /* the phone's database */
+ var dbp=null;X.db=function(){return dbp||(dbp=new Promise(function(res){try{var r=indexedDB.open('bdocs-core',1);r.onupgradeneeded=function(){try{r.result.createObjectStore('kv')}catch(e){}};r.onsuccess=function(){res(r.result)};r.onerror=function(){res(null)}}catch(e){res(null)}}))};
+ X.idb=function(mode,fn){return X.db().then(function(d){if(!d)throw new Error('db');return new Promise(function(res,rej){var tx=d.transaction('kv',mode),q=fn(tx.objectStore('kv'));tx.oncomplete=function(){res(q?q.result:true)};tx.onerror=tx.onabort=function(){rej(tx.error||new Error('tx'))}})})};
+ /* while the key is open, the main data never touches the phone's storage unencrypted: it is kept in memory and written sealed */
+ var busy=false,again=false;function flush(){if(!X.key||X.plain==null)return;if(busy){again=true;return}busy=true;var json=X.plain,ts=Date.now();
+  X.seal(json).then(function(s){return X.idb('readwrite',function(st){st.put({ts:ts,iv:s.iv,ct:s.ct},'E');st.delete('S');return null})}).then(function(){W.__coreOk=ts},function(e){try{W.__saveFail&&W.__saveFail()}catch(x){}}).then(function(){busy=false;if(again){again=false;flush()}})}
+ X.flush=flush;
+ var SP=Storage.prototype,sG=SP.getItem,sS=SP.setItem,sR=SP.removeItem;
+ SP.getItem=function(k){if(this===LS&&k===QL&&X.key)return X.plain;return sG.apply(this,arguments)};
+ SP.setItem=function(k,v){if(this===LS&&k===QL&&X.key){X.plain=String(v);flush();try{sR.call(this,QL)}catch(e){}return}return sS.apply(this,arguments)};
+ var cs=W.coreSave;W.coreSave=function(json,ts,ok){if(X.key){X.plain=json;flush();return}return cs&&cs.apply(this,arguments)};
+ /* start: ask for the code before the app reads anything */
+ var L=function(){var c=X.cfg()||{},l=c.lang||((document.documentElement.lang||navigator.language||'de').slice(0,2)),o=['ru','de','en','tr','pl','fr','es','uk'].indexOf(l);return o<0?2:o};
+ var S={t:['Усиленная защита','Verstärkter Schutz','Enhanced protection','Güçlendirilmiş koruma','Wzmocniona ochrona','Protection renforcée','Protección reforzada','Посилений захист'],code:['Введите код приложения','App-Code eingeben','Enter the app code','Uygulama kodunu girin','Wpisz kod aplikacji','Saisissez le code de l’app','Introduzca el código de la app','Введіть код застосунку'],go:['Открыть','Öffnen','Open','Aç','Otwórz','Ouvrir','Abrir','Відкрити'],wrong:['Неверный код','Falscher Code','Wrong code','Yanlış kod','Błędny kod','Code incorrect','Código incorrecto','Неправильний код'],
+  forgot:['Забыли код?','Code vergessen?','Forgot the code?','Kodu mu unuttunuz?','Zapomniałeś kodu?','Code oublié ?','¿Olvidó el código?','Забули код?'],rec:['Ключ восстановления (24 знака)','Wiederherstellungsschlüssel (24 Zeichen)','Recovery key (24 characters)','Kurtarma anahtarı (24 karakter)','Klucz odzyskiwania (24 znaki)','Clé de récupération (24 caractères)','Clave de recuperación (24 caracteres)','Ключ відновлення (24 знаки)'],recBad:['Ключ не подходит','Schlüssel passt nicht','The key does not fit','Anahtar uymuyor','Klucz nie pasuje','La clé ne correspond pas','La clave no coincide','Ключ не підходить'],
+  n1:['Новый код (4–8 цифр)','Neuer Code (4–8 Ziffern)','New code (4–8 digits)','Yeni kod (4–8 rakam)','Nowy kod (4–8 cyfr)','Nouveau code (4–8 chiffres)','Código nuevo (4–8 cifras)','Новий код (4–8 цифр)'],n2:['Ещё раз','Noch einmal','Once more','Bir kez daha','Jeszcze raz','Encore une fois','Otra vez','Ще раз'],nErr:['Коды не совпадают или неверная длина','Codes ungleich oder falsche Länge','Codes differ or wrong length','Kodlar farklı veya uzunluk yanlış','Kody się różnią lub zła długość','Codes différents ou longueur incorrecte','Los códigos no coinciden o longitud incorrecta','Коди не збігаються або неправильна довжина'],back:['Назад','Zurück','Back','Geri','Wstecz','Retour','Atrás','Назад'],busy:['Открываю…','Öffne…','Opening…','Açılıyor…','Otwieram…','Ouverture…','Abriendo…','Відкриваю…']};
+ var t=function(k){return S[k][L()]};
+ function unlock(){var c=X.cfg();if(!c||!c.on||!sub)return Promise.resolve();
+  return new Promise(function(done){
+   function ui(){var d=document.createElement('div');d.id='bdxgate';
+    d.innerHTML='<style>#bdxgate{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(180deg,#dfeaf6,#f4f1ea);font-family:-apple-system,system-ui,sans-serif;color:#18322A}#bdxgate .b{width:100%;max-width:360px;padding:28px 22px;border-radius:26px;background:rgba(255,255,255,.92);box-shadow:0 18px 40px rgba(40,70,110,.18);text-align:center}#bdxgate h1{font-size:22px;margin:0 0 4px}#bdxgate p{margin:0 0 16px;color:#4f5d66;font-size:15px}#bdxgate input{width:100%;box-sizing:border-box;padding:14px;margin:0 0 10px;border-radius:14px;border:1px solid #c9d6df;font-size:18px;text-align:center;background:#fff;color:#18322A}#bdxgate button{width:100%;padding:14px;border:0;border-radius:14px;background:#2E7D4F;color:#fff;font:600 17px -apple-system,system-ui,sans-serif}#bdxgate .l{background:none;color:#2E7D4F;font-weight:500;margin-top:8px}#bdxgate .e{color:#B3261E;min-height:20px;font-size:14px;margin:0 0 6px}</style><div class="b"></div>';
+    document.body.appendChild(d);var B=d.querySelector('.b');
+    function codeV(){B.innerHTML='<h1>🔒 '+t('t')+'</h1><p>'+t('code')+'</p><input type="password" inputmode="numeric" autocomplete="off" data-c><div class="e" data-e></div><button type="button" data-go>'+t('go')+'</button><button type="button" class="l" data-f>'+t('forgot')+'</button>';
+     var i=B.querySelector('[data-c]'),e=B.querySelector('[data-e]'),g=B.querySelector('[data-go]');setTimeout(function(){i.focus()},50);
+     function go(){var v=i.value.trim();if(!v)return;g.disabled=true;g.textContent=t('busy');e.textContent='';
+      X.unwrap(c.wc,v).then(function(k){return openWith(k)}).then(function(){d.remove();done()},function(){g.disabled=false;g.textContent=t('go');e.textContent=t('wrong');i.select()})}
+     g.onclick=go;i.addEventListener('keydown',function(ev){if(ev.key==='Enter')go()});B.querySelector('[data-f]').onclick=recV}
+    function recV(){B.innerHTML='<h1>🔑 '+t('forgot')+'</h1><p>'+t('rec')+'</p><input autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX-XXXX-XXXX" data-r><input type="password" inputmode="numeric" placeholder="'+t('n1')+'" data-n1><input type="password" inputmode="numeric" placeholder="'+t('n2')+'" data-n2><div class="e" data-e></div><button type="button" data-go>'+t('go')+'</button><button type="button" class="l" data-b>'+t('back')+'</button>';
+     var e=B.querySelector('[data-e]'),g=B.querySelector('[data-go]');B.querySelector('[data-b]').onclick=codeV;
+     g.onclick=function(){var r=X.normRec(B.querySelector('[data-r]').value),a=B.querySelector('[data-n1]').value.trim(),b=B.querySelector('[data-n2]').value.trim();
+      if(!/^\d{4,8}$/.test(a)||a!==b){e.textContent=t('nErr');return}g.disabled=true;g.textContent=t('busy');e.textContent='';
+      X.unwrap(c.wr,r).then(function(k){return sub.exportKey('raw',k).then(function(raw){return X.wrap(raw,a,310000)}).then(function(wc){c.wc=wc;sS.call(LS,'bdx',JSON.stringify(c));W.__bdxNewCode=a;return openWith(k)})})
+       .then(function(){d.remove();done()},function(){g.disabled=false;g.textContent=t('go');e.textContent=t('recBad')})}}
+    codeV()}
+   function openWith(k){return X.idb('readonly',function(st){return st.get('E')}).then(function(rec){if(!rec)throw new Error('none');return X.openStr(rec,k)}).then(function(json){X.key=k;X.plain=json;W.__coreS=json})}
+   if(document.body)ui();else document.addEventListener('DOMContentLoaded',ui)})}
+ W.__coreBoot=(W.__coreBoot||Promise.resolve()).then(unlock);
+})();
+</script>
 <title>Butler Docs</title>
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="app.css?v=145">
+<link rel="stylesheet" href="app.css?v=146">
 
 <div class="app" id="app"><div style="padding:40px 20px;text-align:center;font-family:Georgia,serif;color:#1D2A22;background:#F5EEDF;line-height:1.5"><p style="font-size:28px;margin:0 0 12px">The Silentium’s Butler</p><p>Dies ist nur eine Vorschau der Datei. Das Programm startet hier nicht.</p><p>Это только предпросмотр файла, здесь приложение не запускается. Загрузите файл на app.netlify.com/drop и откройте полученную ссылку в Safari.</p></div></div>
 
-<script src="app.js?v=145"></script>
+<script src="app.js?v=146"></script>

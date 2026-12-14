@@ -2722,3 +2722,32 @@
 2721	Ramener les données à l’état « %w » ? L’état actuel est d’abord conservé et pourra aussi être rétabli.
 2722	État « %w » rétabli
 2723	Cela n’a pas marché – rien n’a été modifié
+2724	Protection renforcée
+2725	activée · tout est chiffré, code au démarrage
+2726	chiffrer toutes les données du téléphone
+2727	Définissez d’abord un code d’app – il ouvre les données.
+2728	Activer la protection renforcée
+2729	Documents, contrats, notes, images des pages et fichiers sont stockés chiffrés sur le téléphone. L’app demande le code à chaque démarrage (Face ID ne fonctionne pas au démarrage).
+2730	Important : sans le code et sans la clé de récupération, personne ne peut ouvrir les données – ni vous, ni Butler, ni aucun support.
+2731	Code d’app actuel
+2732	Clé de récupération
+2733	Si vous oubliez le code, cette clé ouvre les données. Écrivez-la sur papier ou gardez-la hors du téléphone. Elle ne sera plus affichée ici.
+2734	Enregistrer en fichier
+2735	Pour vérifier : les 4 derniers caractères de la clé
+2736	Ne correspond pas – regardez à nouveau la clé
+2737	Activer la protection
+2738	Chiffrement… %n sur %m
+2739	Protection renforcée activée
+2740	Désactiver la protection renforcée
+2741	Les données seront à nouveau stockées sans chiffrement.
+2742	Désactiver
+2743	Déchiffrement… %n sur %m
+2744	Protection renforcée désactivée
+2745	Changer le code
+2746	Tant que la protection renforcée est active, le code peut seulement être changé, pas désactivé.
+2747	Encore une fois
+2748	Codes différents ou longueur incorrecte
+2749	Code modifié
+2750	Nouvelle clé de récupération
+2751	La nouvelle clé est valable, l’ancienne ne l’est plus
+2752	Butler Docs – clé de récupération

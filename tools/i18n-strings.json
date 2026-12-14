@@ -2203,7 +2203,8 @@
    "behoerden.js",
    "kauf-gesund.js",
    "kontakte-post.js",
-   "reliability.js"
+   "reliability.js",
+   "schutz.js"
   ]
  },
  "Sent": {
@@ -3553,7 +3554,8 @@
   "de": "Kopiert",
   "files": [
    "behoerden.js",
-   "business-plus.js"
+   "business-plus.js",
+   "schutz.js"
   ]
  },
  "Show": {
@@ -3941,7 +3943,8 @@
   "ru": "Дальше",
   "de": "Weiter",
   "files": [
-   "behoerden.js"
+   "behoerden.js",
+   "schutz.js"
   ]
  },
  "Back": {
@@ -10858,6 +10861,7 @@
   "de": "Falscher Code",
   "files": [
    "kauf-gesund.js",
+   "schutz.js",
    "sicherheit.js"
   ]
  },
@@ -15613,6 +15617,225 @@
    "scan-glas.js"
   ]
  },
+ "Enhanced protection": {
+  "ru": "Усиленная защита",
+  "de": "Verstärkter Schutz",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "on · everything encrypted, code at start": {
+  "ru": "включена · всё зашифровано, при запуске – код",
+  "de": "an · alles verschlüsselt, beim Start der Code",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "encrypt all data on the phone": {
+  "ru": "зашифровать все данные на телефоне",
+  "de": "alle Daten auf dem Telefon verschlüsseln",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Set an app code first – it opens the data.": {
+  "ru": "Сначала задайте код приложения – им будут открываться данные.",
+  "de": "Legen Sie zuerst einen App-Code fest – mit ihm werden die Daten geöffnet.",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Switch on enhanced protection": {
+  "ru": "Включить усиленную защиту",
+  "de": "Verstärkten Schutz einschalten",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Documents, contracts, notes, page pictures and files are stored encrypted on the phone. The app asks for the code at every start (Face ID does not work at start).": {
+  "ru": "Документы, договоры, заметки, фото страниц и файлы будут храниться на телефоне зашифрованными. При каждом запуске приложение спросит код (Face ID при запуске не работает).",
+  "de": "Dokumente, Verträge, Notizen, Seitenbilder und Dateien werden auf dem Telefon verschlüsselt gespeichert. Bei jedem Start fragt die App nach dem Code (Face ID geht beim Start nicht).",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Important: without the code and without the recovery key nobody can open the data – not you, not Butler, not any support.": {
+  "ru": "Важно: без кода и без ключа восстановления данные не откроет никто – ни Вы, ни Butler, ни поддержка.",
+  "de": "Wichtig: Ohne Code und ohne Wiederherstellungsschlüssel kann niemand die Daten öffnen – weder Sie noch Butler noch ein Support.",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Current app code": {
+  "ru": "Текущий код приложения",
+  "de": "Aktueller App-Code",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Recovery key": {
+  "ru": "Ключ восстановления",
+  "de": "Wiederherstellungsschlüssel",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "If you forget the code, this key opens the data. Write it on paper or keep it outside the phone. It will not be shown here again.": {
+  "ru": "Если забудете код, этот ключ откроет данные. Запишите его на бумаге или сохраните вне телефона. Здесь он больше не будет показан.",
+  "de": "Wenn Sie den Code vergessen, öffnet dieser Schlüssel die Daten. Schreiben Sie ihn auf Papier oder speichern Sie ihn außerhalb des Telefons. Er wird hier nicht noch einmal gezeigt.",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Save as a file": {
+  "ru": "Сохранить файлом",
+  "de": "Als Datei sichern",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "To check: the last 4 characters of the key": {
+  "ru": "Для проверки введите последние 4 знака ключа",
+  "de": "Zur Kontrolle: die letzten 4 Zeichen des Schlüssels",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Does not match – look at the key again": {
+  "ru": "Не совпадает – посмотрите ключ ещё раз",
+  "de": "Stimmt nicht – sehen Sie den Schlüssel noch einmal an",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Switch on protection": {
+  "ru": "Включить защиту",
+  "de": "Schutz einschalten",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Encrypting… %n of %m": {
+  "ru": "Шифрую… %n из %m",
+  "de": "Verschlüssele… %n von %m",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Enhanced protection is on": {
+  "ru": "Усиленная защита включена",
+  "de": "Verstärkter Schutz ist an",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "That did not work – nothing was changed": {
+  "ru": "Не получилось – данные не изменены",
+  "de": "Hat nicht geklappt – nichts wurde geändert",
+  "files": [
+   "schutz.js",
+   "versionen.js"
+  ]
+ },
+ "Switch off enhanced protection": {
+  "ru": "Выключить усиленную защиту",
+  "de": "Verstärkten Schutz ausschalten",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "The data will be stored unencrypted on the phone again.": {
+  "ru": "Данные снова будут храниться на телефоне без шифрования.",
+  "de": "Die Daten werden wieder unverschlüsselt auf dem Telefon gespeichert.",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Switch off": {
+  "ru": "Выключить",
+  "de": "Ausschalten",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Decrypting… %n of %m": {
+  "ru": "Расшифровываю… %n из %m",
+  "de": "Entschlüssele… %n von %m",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Enhanced protection is off": {
+  "ru": "Усиленная защита выключена",
+  "de": "Verstärkter Schutz ist aus",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Change the code": {
+  "ru": "Сменить код",
+  "de": "Code ändern",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "While enhanced protection is on, the code can only be changed, not switched off.": {
+  "ru": "Пока включена усиленная защита, код нельзя выключить – только сменить.",
+  "de": "Solange der verstärkte Schutz an ist, lässt sich der Code nur ändern, nicht ausschalten.",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "New code (4–8 digits)": {
+  "ru": "Новый код (4–8 цифр)",
+  "de": "Neuer Code (4–8 Ziffern)",
+  "files": [
+   "schutz.js",
+   "sicherheit.js"
+  ]
+ },
+ "Once more": {
+  "ru": "Ещё раз",
+  "de": "Noch einmal",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Codes differ or wrong length": {
+  "ru": "Коды не совпадают или неверная длина",
+  "de": "Codes ungleich oder falsche Länge",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Code changed": {
+  "ru": "Код изменён",
+  "de": "Code geändert",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "New recovery key": {
+  "ru": "Новый ключ восстановления",
+  "de": "Neuer Wiederherstellungsschlüssel",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "The new key is valid, the old one no longer": {
+  "ru": "Новый ключ действует, старый больше не подходит",
+  "de": "Der neue Schlüssel gilt, der alte nicht mehr",
+  "files": [
+   "schutz.js"
+  ]
+ },
+ "Butler Docs – recovery key": {
+  "ru": "Butler Docs – ключ восстановления",
+  "de": "Butler Docs – Wiederherstellungsschlüssel",
+  "files": [
+   "schutz.js"
+  ]
+ },
  "Key papers": {
   "ru": "Важные бумаги",
   "de": "Wichtige Papiere",
@@ -16093,13 +16316,6 @@
  "test version · as of %d": {
   "ru": "тестовая версия · %d",
   "de": "Testversion · Stand %d",
-  "files": [
-   "sicherheit.js"
-  ]
- },
- "New code (4–8 digits)": {
-  "ru": "Новый код (4–8 цифр)",
-  "de": "Neuer Code (4–8 Ziffern)",
   "files": [
    "sicherheit.js"
   ]
@@ -18181,13 +18397,6 @@
  "State “%w” restored": {
   "ru": "Состояние «%w» восстановлено",
   "de": "Stand „%w“ zurückgeholt",
-  "files": [
-   "versionen.js"
-  ]
- },
- "That did not work – nothing was changed": {
-  "ru": "Не получилось – данные не изменены",
-  "de": "Hat nicht geklappt – nichts wurde geändert",
   "files": [
    "versionen.js"
   ]

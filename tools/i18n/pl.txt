@@ -2722,3 +2722,32 @@
 2721	Przywrócić dane do stanu „%w”? Obecny stan zostanie najpierw zapisany i też da się go przywrócić.
 2722	Przywrócono stan „%w”
 2723	Nie udało się – nic nie zmieniono
+2724	Wzmocniona ochrona
+2725	włączona · wszystko zaszyfrowane, kod przy starcie
+2726	zaszyfruj wszystkie dane na telefonie
+2727	Najpierw ustaw kod aplikacji – nim będą otwierane dane.
+2728	Włącz wzmocnioną ochronę
+2729	Dokumenty, umowy, notatki, zdjęcia stron i pliki będą przechowywane na telefonie w postaci zaszyfrowanej. Przy każdym starcie aplikacja zapyta o kod (Face ID przy starcie nie działa).
+2730	Ważne: bez kodu i bez klucza odzyskiwania nikt nie otworzy danych – ani Ty, ani Butler, ani żadne wsparcie.
+2731	Obecny kod aplikacji
+2732	Klucz odzyskiwania
+2733	Jeśli zapomnisz kodu, ten klucz otworzy dane. Zapisz go na papierze lub przechowuj poza telefonem. Nie zostanie tu pokazany ponownie.
+2734	Zapisz jako plik
+2735	Dla kontroli: ostatnie 4 znaki klucza
+2736	Nie zgadza się – spójrz jeszcze raz na klucz
+2737	Włącz ochronę
+2738	Szyfruję… %n z %m
+2739	Wzmocniona ochrona włączona
+2740	Wyłącz wzmocnioną ochronę
+2741	Dane znów będą przechowywane na telefonie bez szyfrowania.
+2742	Wyłącz
+2743	Odszyfrowuję… %n z %m
+2744	Wzmocniona ochrona wyłączona
+2745	Zmień kod
+2746	Gdy wzmocniona ochrona jest włączona, kodu nie można wyłączyć – tylko zmienić.
+2747	Jeszcze raz
+2748	Kody się różnią lub zła długość
+2749	Kod zmieniony
+2750	Nowy klucz odzyskiwania
+2751	Nowy klucz obowiązuje, stary już nie
+2752	Butler Docs – klucz odzyskiwania

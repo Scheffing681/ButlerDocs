@@ -21,11 +21,15 @@ const vsReq = (mode, fn) => vsOpen().then(db => db ? new Promise(res => { try { 
 const vsDay = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
 const vsCount = s => { try { const items = ((s.cats || []).flatMap(c => c.items || [])); return { d: items.filter(x => x && !x.type && !x.del).length, c: items.filter(x => x && x.type === 'ins' && !x.del).length, t: (s.tasks || []).filter(x => !x.done).length }; } catch { return { d: 0, c: 0, t: 0 }; } };
 let vsDone = '';
+/* v146: with «Verstärkter Schutz» a version is stored sealed ({sealed}) instead of as plain JSON */
+const vsBx = () => window.__bdx && window.__bdx.key ? window.__bdx : null;
+const vsPack = async (json, n) => { const X = vsBx(); return X ? { ts: Date.now(), n, sealed: await X.seal(json) } : { ts: Date.now(), json, n }; };
+const vsJson = async rec => { if (!rec) return null; if (rec.json) return rec.json; if (rec.sealed) { const X = vsBx(); return X ? X.openStr(rec.sealed) : null; } return null; };
 async function vsSnap() {
   try {
     if (!m.logged || !g || !g.cats) return; const day = vsDay(); if (vsDone === day) return; vsDone = day;
     const have = await vsReq('readonly', st => st.get('D:' + day)); if (have) return;
-    const json = JSON.stringify(g); await vsReq('readwrite', st => st.put({ ts: Date.now(), json, n: vsCount(g) }, 'D:' + day));
+    const rec = await vsPack(JSON.stringify(g), vsCount(g)); await vsReq('readwrite', st => st.put(rec, 'D:' + day));
     await vsPrune();
   } catch (e) { Hooks.err('vssnap', e); }
 }
@@ -41,7 +45,7 @@ const vsWhen = k => { if (/^P:/.test(k)) { const d = new Date(+k.slice(2)); retu
 async function vsList() {
   const keys = ((await vsReq('readonly', st => st.getAllKeys())) || []).filter(k => /^[DP]:/.test(k)).sort((a, b) => (b.slice(2) > a.slice(2) ? 1 : -1));
   const rows = [];
-  for (const k of keys) { const rec = await vsReq('readonly', st => st.get(k)); if (rec && rec.json) rows.push({ k, n: rec.n || vsCount(JSON.parse(rec.json)) }); }
+  for (const k of keys) { const rec = await vsReq('readonly', st => st.get(k)); if (rec && (rec.json || rec.sealed)) rows.push({ k, n: rec.n || { d: 0, c: 0, t: 0 } }); }
   rows.sort((a, b) => (/^P:/.test(a.k) ? +a.k.slice(2) : Date.parse(a.k.slice(2))) < (/^P:/.test(b.k) ? +b.k.slice(2) : Date.parse(b.k.slice(2))) ? 1 : -1);
   H(vst('t'), `<div class="vsl"><p class="dnnote">${i(vst('lead'))}</p>${rows.length ? `<div class="dhcard odl">${rows.map(r => `<button type="button" class="odr zlr vsrow" data-vs="${i(r.k)}">${iknF('clock', '#5B7BB5', 's')}<span><b>${i(vsWhen(r.k))}</b><small>${i(vst('cnt', { d: r.n.d, c: r.n.c, t: r.n.t }))}</small></span>${dhi('chev', 'sm')}</button>`).join('')}</div>` : `<p class="dhnone">${i(vst('none'))}</p>`}</div>`, el => {
     el.addEventListener('click', e => { const b = e.target.closest('[data-vs]'); if (!b) return; e.preventDefault(); el.remove(); vsAsk(b.dataset.vs); });
@@ -53,9 +57,9 @@ function vsAsk(k) {
       if (e.target.closest('[data-vsno]')) { e.preventDefault(); el.remove(); return; }
       if (!e.target.closest('[data-vsgo]')) return; e.preventDefault(); el.remove();
       try {
-        const rec = await vsReq('readonly', st => st.get(k)); if (!rec || !rec.json) throw new Error('none');
-        const next = JSON.parse(rec.json); if (!next || !Array.isArray(next.cats)) throw new Error('bad');
-        const ok = await vsReq('readwrite', st => st.put({ ts: Date.now(), json: JSON.stringify(g), n: vsCount(g) }, 'P:' + Date.now())); if (!ok) throw new Error('keep');
+        const rec = await vsReq('readonly', st => st.get(k)); const js = await vsJson(rec); if (!js) throw new Error('none');
+        const next = JSON.parse(js); if (!next || !Array.isArray(next.cats)) throw new Error('bad');
+        const keep = await vsPack(JSON.stringify(g), vsCount(g)); const ok = await vsReq('readwrite', st => st.put(keep, 'P:' + Date.now())); if (!ok) throw new Error('keep');
         await vsPrune(); g0(next); $(); vsDone = vsDay(); try { tlxLog('restore', vsWhen(k)); } catch { }
         v(); T(vst('ok', { w: vsWhen(k) }));
       } catch (er) { Hooks.err('vsrestore', er); T(vst('err')); }
@@ -70,3 +74,14 @@ Hooks.on('render', () => {
     bk.insertAdjacentHTML('afterend', `<button type="button" class="odr zlr bsxr vsrowi" data-act="vslist">${iknF('clock', '#5B7BB5', 's')}<span><b>${i(vst('row'))}</b><small>${i(vst('rowS'))}</small></span>${dhi('chev', 'sm')}</button>`);
   } catch (e) { Hooks.err('vsrow', e); }
 });
+
+/* v146: seal or open every stored version at once (used when «Verstärkter Schutz» is switched on or off) */
+async function vsConvert(seal) {
+  const X = window.__bdx; if (!X || !X.key) return;
+  const keys = ((await vsReq('readonly', st => st.getAllKeys())) || []).filter(k => /^[DP]:/.test(k));
+  for (const k of keys) {
+    const rec = await vsReq('readonly', st => st.get(k)); if (!rec) continue;
+    if (seal && rec.json) { const s = await X.seal(rec.json); await vsReq('readwrite', st => st.put({ ts: rec.ts, n: rec.n, sealed: s }, k)); }
+    else if (!seal && rec.sealed) { const json = await X.openStr(rec.sealed); await vsReq('readwrite', st => st.put({ ts: rec.ts, n: rec.n, json }, k)); }
+  }
+}

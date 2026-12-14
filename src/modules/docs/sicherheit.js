@@ -116,7 +116,7 @@ function bsxLock(){const o=bsxD();if(!o.pin||bsxOpen||document.querySelector('.b
  const face=async()=>{try{const r=await navigator.credentials.get({publicKey:{challenge:crypto.getRandomValues(new Uint8Array(32)),allowCredentials:[{type:'public-key',id:bsxU8(o.wa)}],userVerification:'required',timeout:60000}});if(r)done()}catch{}};
  const fb=w.querySelector('[data-lf]');if(fb){fb.onclick=face}w.querySelector('[data-lg]').onclick=()=>{w.querySelector('.bsxfgs').hidden=!1};setTimeout(()=>inp.focus(),50)}
 document.addEventListener('visibilitychange',()=>{try{if(document.hidden){bsxHid=Date.now();return}const o=bsxD();if(o.pin&&bsxHid&&Date.now()-bsxHid>=o.min*60000)bsxLock()}catch(e){Hooks.err('bsxvis',e)}});
-setTimeout(()=>{try{if(!window.__T&&!window.__MK)bsxLock()}catch{}},50);
+setTimeout(()=>{try{if(!window.__T&&!window.__MK&&!(window.__bdx&&window.__bdx.key))bsxLock()}catch{}},50);
 
 /* --- Datenschutzerklärung --- */
 let bsxLang=null;

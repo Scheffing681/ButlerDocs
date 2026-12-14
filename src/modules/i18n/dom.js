@@ -6,7 +6,7 @@
 const I18N_NEW=['it','uk','ro','bg','sr','hr'];
 const i18On=()=>{try{return I18N_NEW.includes(g.lang)&&typeof I18N!=='undefined'&&!!I18N[g.lang]}catch{return!1}};
 const I18_NAT={it:'Italiano',uk:'Українська',ro:'Română',bg:'Български',sr:'Srpski',hr:'Hrvatski'};
-function i18Tr(s){const D=I18N[g.lang];if(!D)return null;const t=s.trim();if(!t||t.length>600)return null;
+function i18Tr(s){const D=(window.I18N||{})[g.lang];if(!D)return null;const t=s.trim();if(!t||t.length>600)return null;
  /* «Sprache: Deutsch» – the old core has no own word for a new language */
  const lm=t.match(/^(Sprache|Language|Язык|Dil|Język|Langue|Idioma): \S+$/);if(lm)return s.replace(t,(D.Language||'Language')+': '+I18_NAT[g.lang]);
  let v=D[t];

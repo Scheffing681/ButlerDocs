@@ -48,3 +48,19 @@ try {
     return r;
   };
 } catch (e) { Hooks.err('zlmemo', e); }
+
+// v147 – the extra languages live in i18n/<lang>.js. The chosen language is remembered outside the (maybe encrypted) data,
+// so index.html can load its file before the app starts; switching to another one loads it now and draws the screen again.
+const LANG_X = /^(tr|pl|fr|es|it|uk|ro|bg|sr|hr)$/;
+const langLoading = {};
+function langLoad(l) {
+  if (!LANG_X.test(l || '')) return Promise.resolve(true);
+  if (window.I18N && window.I18N[l] && window.I18N_AL) return Promise.resolve(true);
+  if (langLoading[l]) return langLoading[l];
+  const v = (String(NT).match(/^\d+/) || ['0'])[0];
+  const one = src => new Promise(res => { const s = document.createElement('script'); s.src = src + '?v=' + v; s.onload = () => res(true); s.onerror = () => res(false); document.head.appendChild(s); });
+  return (langLoading[l] = (window.I18N_AL ? Promise.resolve(true) : one('i18n/alias.js')).then(() => one('i18n/' + l + '.js')).then(ok => { if (!ok) delete langLoading[l]; return ok; }));
+}
+window.__bdLang = langLoad;
+Hooks.on('save', () => { try { if (g && g.lang && localStorage.getItem('bd.lang') !== g.lang) localStorage.setItem('bd.lang', g.lang); } catch { } });
+Hooks.on('render', () => { try { const l = g && g.lang; if (LANG_X.test(l || '') && !(window.I18N && window.I18N[l])) langLoad(l).then(ok => { if (ok) v(); }); } catch (e) { Hooks.err('langload', e); } });

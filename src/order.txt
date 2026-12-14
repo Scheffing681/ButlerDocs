@@ -154,3 +154,4 @@ docs/familie-dok.js
 docs/kontakt-kompakt.js
 docs/finanz-mappe.js
 docs/stabil.js
+docs/versionen.js

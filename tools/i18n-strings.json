@@ -519,7 +519,8 @@
    "doc-kompakt.js",
    "familie-dok.js",
    "glas-start.js",
-   "seiten.js"
+   "seiten.js",
+   "versionen.js"
   ]
  },
  "This browser cannot share files. Open the document and use “Share”.": {
@@ -3098,7 +3099,8 @@
   "de": "Zurückholen",
   "files": [
    "behoerden-termine.js",
-   "notizen.js"
+   "notizen.js",
+   "versionen.js"
   ]
  },
  "Ready: %a of %b": {
@@ -18118,6 +18120,76 @@
   "de": "Angehörige",
   "files": [
    "ueberblick.js"
+  ]
+ },
+ "Automatic versions": {
+  "ru": "Автоматические версии",
+  "de": "Automatische Versionen",
+  "files": [
+   "versionen.js"
+  ]
+ },
+ "the last 7 days · on this phone": {
+  "ru": "последние 7 дней · на этом телефоне",
+  "de": "die letzten 7 Tage · auf diesem Telefon",
+  "files": [
+   "versionen.js"
+  ]
+ },
+ "Restore a state": {
+  "ru": "Вернуть состояние",
+  "de": "Stand zurückholen",
+  "files": [
+   "versionen.js"
+  ]
+ },
+ "Every day the app keeps a state of your data by itself. If something was deleted or changed by mistake, bring a day back. Page pictures stay as they are.": {
+  "ru": "Каждый день приложение само сохраняет состояние данных. Если что-то удалили или изменили по ошибке, можно вернуть день. Фотографии страниц остаются как есть.",
+  "de": "Die App hält jeden Tag selbst einen Stand Ihrer Daten fest. Wurde etwas versehentlich gelöscht oder geändert, holen Sie einen Tag zurück. Die Seitenbilder bleiben, wie sie sind.",
+  "files": [
+   "versionen.js"
+  ]
+ },
+ "No versions yet – the first is made today.": {
+  "ru": "Версий ещё нет – первая появится сегодня.",
+  "de": "Noch keine Versionen – die erste entsteht heute.",
+  "files": [
+   "versionen.js"
+  ]
+ },
+ "%d docs · %c contracts · %t tasks": {
+  "ru": "%d док. · %c договоров · %t задач",
+  "de": "%d Dok. · %c Verträge · %t Aufgaben",
+  "files": [
+   "versionen.js"
+  ]
+ },
+ "before a restore": {
+  "ru": "перед восстановлением",
+  "de": "vor dem Zurückholen",
+  "files": [
+   "versionen.js"
+  ]
+ },
+ "Reset the data to “%w”? The current state is kept first and can be brought back too.": {
+  "ru": "Вернуть данные к состоянию «%w»? Текущее состояние сохранится, его тоже можно будет вернуть.",
+  "de": "Daten auf den Stand „%w“ zurücksetzen? Der jetzige Stand wird vorher gesichert und lässt sich ebenfalls zurückholen.",
+  "files": [
+   "versionen.js"
+  ]
+ },
+ "State “%w” restored": {
+  "ru": "Состояние «%w» восстановлено",
+  "de": "Stand „%w“ zurückgeholt",
+  "files": [
+   "versionen.js"
+  ]
+ },
+ "That did not work – nothing was changed": {
+  "ru": "Не получилось – данные не изменены",
+  "de": "Hat nicht geklappt – nichts wurde geändert",
+  "files": [
+   "versionen.js"
   ]
  },
  "%n contracts · %a": {

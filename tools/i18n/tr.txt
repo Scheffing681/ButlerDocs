@@ -2712,3 +2712,13 @@
 2711	%n: teklifleri karşılaştır – %d tarihine kadar feshedilebilir
 2712	uygulamaya yerleşik – hiçbir şey gönderilmez
 2713	telefonda
+2714	Otomatik sürümler
+2715	son 7 gün · bu telefonda
+2716	Bir durumu geri yükle
+2717	Uygulama her gün verilerinizin durumunu kendisi saklar. Bir şey yanlışlıkla silindiyse veya değiştiyse bir günü geri getirin. Sayfa resimleri olduğu gibi kalır.
+2718	Henüz sürüm yok – ilki bugün oluşturulur.
+2719	%d belge · %c sözleşme · %t görev
+2720	geri yüklemeden önce
+2721	Veriler „%w“ durumuna geri alınsın mı? Mevcut durum önce saklanır ve o da geri getirilebilir.
+2722	„%w“ durumu geri yüklendi
+2723	Olmadı – hiçbir şey değişmedi

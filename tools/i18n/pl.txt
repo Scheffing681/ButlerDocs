@@ -2712,3 +2712,13 @@
 2711	%n: porównaj oferty – wypowiedzenie do %d
 2712	wbudowany w aplikację – nic nie jest wysyłane
 2713	na telefonie
+2714	Wersje automatyczne
+2715	ostatnie 7 dni · na tym telefonie
+2716	Przywróć stan
+2717	Aplikacja codziennie sama zapisuje stan Twoich danych. Jeśli coś zostało przez pomyłkę usunięte lub zmienione, przywróć dzień. Zdjęcia stron pozostają bez zmian.
+2718	Brak wersji – pierwsza powstanie dziś.
+2719	%d dok. · %c umów · %t zadań
+2720	przed przywróceniem
+2721	Przywrócić dane do stanu „%w”? Obecny stan zostanie najpierw zapisany i też da się go przywrócić.
+2722	Przywrócono stan „%w”
+2723	Nie udało się – nic nie zmieniono

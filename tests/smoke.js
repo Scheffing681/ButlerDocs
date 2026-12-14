@@ -1536,7 +1536,13 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  check('v144: the whole run caused no CSP violation (nothing the app needs is blocked)',!ev.n,ev.n+' '+ev.v.join(' | '));
  check('v144: no dead button in a bottom sheet during the whole run',!ev.dead.length,ev.dead.join(','))
  const net=await T(async()=>{const Tt=window.__T;Tt.R('home');Tt.v();await new Promise(r=>setTimeout(r,200));const s=document.createElement('div');s.className='dtsheet';s.innerHTML='<button type="button" data-act="go" data-to="tasks">x</button>';document.body.appendChild(s);s.querySelector('button').click();await new Promise(r=>setTimeout(r,300));const ok=Tt.m().route==='tasks'&&!s.isConnected;Tt.R('home');return ok});
- check('v144: safety net – a sheet button nobody wired up still does its action',net)}
+ check('v144: safety net – a sheet button nobody wired up still does its action',net)
+ where='v145 versions';const vs=await T(async()=>{const Tt=window.__T,W=ms=>new Promise(r=>setTimeout(r,ms));Tt.R('home');Tt.v();await W(2200);
+  Tt.Ke().items.push({id:'vs145',title:'Nach dem Morgen',ts:Date.now(),ok:1,files:[]});Tt.save();
+  const pick=async sel=>{document.querySelectorAll('.dtsheet').forEach(x=>x.remove());Tt.R('bsxs');Tt.v();await W(300);document.querySelector('.vsrowi').click();await W(800);const r=[...document.querySelectorAll('.vsrow')].find(b=>sel(b.dataset.vs));if(!r)return'none';r.click();await W(500);document.querySelector('[data-vsgo]').click();await W(1000);return'ok'};
+  const p1=await pick(k=>/^D:/.test(k)),a=Tt.Ke().items.some(d=>d.id==='vs145');const p2=await pick(k=>/^P:/.test(k)),b=Tt.Ke().items.some(d=>d.id==='vs145');
+  Tt.Ke().items=Tt.Ke().items.filter(d=>d.id!=='vs145');Tt.save();Tt.R('home');return {p1,p2,a,b}});
+ check('v145: automatic versions – a day can be brought back, and the state before that too',vs.p1==='ok'&&vs.p2==='ok'&&!vs.a&&vs.b,JSON.stringify(vs))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

@@ -35,3 +35,16 @@ Hooks.on('render', () => {
     });
   } catch (e) { Hooks.err('stba11y', e); }
 });
+
+// v145 – speed with many documents: which folder a document belongs to (zlArea: 14 text patterns per document) was worked out
+// again for every document on every screen. The answer is now kept until the next save ($() changes g.ts), so it can never
+// be stale: any change to the data clears it. With 2000 documents this was a third of the time of Start/Fristen/Dokumente.
+try {
+  const _zlA = zlArea; let zlMemoTs = -1; let zlMemo = new WeakMap();
+  zlArea = function (d) {
+    if (!d || typeof d !== 'object') return _zlA.apply(this, arguments);
+    if (g.ts !== zlMemoTs) { zlMemoTs = g.ts; zlMemo = new WeakMap(); }
+    let r = zlMemo.get(d); if (r === undefined) { r = _zlA.apply(this, arguments); zlMemo.set(d, r); }
+    return r;
+  };
+} catch (e) { Hooks.err('zlmemo', e); }

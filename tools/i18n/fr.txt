@@ -2712,3 +2712,13 @@
 2711	%n : comparer les offres – résiliable jusqu’au %d
 2712	intégré à l’app – rien n’est envoyé
 2713	sur le téléphone
+2714	Versions automatiques
+2715	les 7 derniers jours · sur ce téléphone
+2716	Rétablir un état
+2717	Chaque jour, l’app garde elle-même un état de vos données. Si quelque chose a été supprimé ou modifié par erreur, rétablissez un jour. Les images des pages restent telles quelles.
+2718	Pas encore de version – la première est créée aujourd’hui.
+2719	%d doc. · %c contrats · %t tâches
+2720	avant un rétablissement
+2721	Ramener les données à l’état « %w » ? L’état actuel est d’abord conservé et pourra aussi être rétabli.
+2722	État « %w » rétabli
+2723	Cela n’a pas marché – rien n’a été modifié

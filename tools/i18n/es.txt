@@ -2712,3 +2712,13 @@
 2711	%n: comparar ofertas – cancelable hasta el %d
 2712	integrado en la app – no se envía nada
 2713	en el teléfono
+2714	Versiones automáticas
+2715	los últimos 7 días · en este teléfono
+2716	Restaurar un estado
+2717	Cada día la app guarda sola un estado de sus datos. Si algo se borró o cambió por error, recupere un día. Las imágenes de las páginas se quedan como están.
+2718	Aún no hay versiones: la primera se crea hoy.
+2719	%d doc. · %c contratos · %t tareas
+2720	antes de restaurar
+2721	¿Volver los datos al estado «%w»? El estado actual se guarda antes y también se puede recuperar.
+2722	Estado «%w» restaurado
+2723	No funcionó: no se cambió nada

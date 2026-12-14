@@ -2827,3 +2827,15 @@
 2826	do
 2827	Listy na Twój adres
 2828	Ten list zaszyfrowano innym kluczem i nie da się go otworzyć.
+2829	Dodaj list
+2830	Listy od lekarza, prawnika lub ubezpieczyciela trafią tu same
+2831	Brak listów. Sfotografuj list papierowy lub skonfiguruj swój adres – Butler znajdzie termin i kolejne kroki.
+2832	papier
+2833	wklejono
+2834	e-mail
+2835	Napisane
+2836	%n nowych listów
+2837	1 nowy list
+2838	Potrzebne dokumenty
+2839	Dokumenty i kolejne kroki
+2840	Wskazówka, nie porada prawna.

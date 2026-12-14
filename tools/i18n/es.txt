@@ -2827,3 +2827,15 @@
 2826	para
 2827	Cartas a tu dirección
 2828	Esta carta se cifró para otra clave y no se puede abrir.
+2829	Añadir una carta
+2830	Las cartas del médico, abogado o aseguradora llegan aquí solas
+2831	Aún no hay cartas. Fotografía una carta en papel o configura tu dirección: Butler encuentra el plazo y los siguientes pasos.
+2832	papel
+2833	pegado
+2834	e-mail
+2835	Escritas
+2836	%n cartas nuevas
+2837	1 carta nueva
+2838	Documentos necesarios
+2839	Documentos y siguientes pasos
+2840	Una indicación, no asesoramiento legal.

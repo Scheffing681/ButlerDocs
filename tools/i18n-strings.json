@@ -2117,6 +2117,7 @@
   "de": "Brief",
   "files": [
    "behoerden-briefe.js",
+   "briefe.js",
    "dokumente-butler.js",
    "glas-start.js",
    "kontakte-post.js",
@@ -3231,6 +3232,7 @@
   "de": "Was ist zu tun",
   "files": [
    "behoerden-termine.js",
+   "briefe.js",
    "werkzeuge.js"
   ]
  },
@@ -5010,9 +5012,139 @@
    "briefe.js"
   ]
  },
- "Letters to your address": {
-  "ru": "Письма на ваш адрес",
-  "de": "Briefe an Ihre Adresse",
+ "Add a letter": {
+  "ru": "Добавить письмо",
+  "de": "Brief hinzufügen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Write a letter": {
+  "ru": "Написать письмо",
+  "de": "Brief schreiben",
+  "files": [
+   "briefe.js",
+   "post.js"
+  ]
+ },
+ "Letters from your doctor, lawyer or insurer arrive here by themselves": {
+  "ru": "Письма от врача, адвоката, страховой придут сюда сами",
+  "de": "Briefe von Arzt, Anwalt, Versicherung kommen von selbst hierher",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "No letters yet. Photograph a paper letter or set up your address – Butler finds the deadline and next steps.": {
+  "ru": "Писем пока нет. Сфотографируйте бумажное письмо или настройте свой адрес — Butler разберёт срок и что делать.",
+  "de": "Noch keine Briefe. Fotografieren Sie einen Papierbrief oder richten Sie Ihre Adresse ein – Butler findet Frist und nächste Schritte.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "paper": {
+  "ru": "бумага",
+  "de": "Papier",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "pasted": {
+  "ru": "вставлено",
+  "de": "eingefügt",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "e-mail": {
+  "ru": "e-mail",
+  "de": "E-Mail",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "sent": {
+  "ru": "отправлено",
+  "de": "gesendet",
+  "files": [
+   "briefe.js",
+   "post.js"
+  ]
+ },
+ "draft": {
+  "ru": "черновик",
+  "de": "Entwurf",
+  "files": [
+   "briefe.js",
+   "post.js"
+  ]
+ },
+ "Written": {
+  "ru": "Написанные",
+  "de": "Geschrieben",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "done": {
+  "ru": "готово",
+  "de": "erledigt",
+  "files": [
+   "briefe.js",
+   "post.js"
+  ]
+ },
+ "%n new letters": {
+  "ru": "%n новых писем",
+  "de": "%n Briefe neu",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "1 new letter": {
+  "ru": "1 новое письмо",
+  "de": "1 Brief neu",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Documents needed": {
+  "ru": "Нужные документы",
+  "de": "Benötigte Unterlagen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "there": {
+  "ru": "есть",
+  "de": "vorhanden",
+  "files": [
+   "briefe.js",
+   "nachlass-plus.js",
+   "vorsorge.js"
+  ]
+ },
+ "missing": {
+  "ru": "не хватает",
+  "de": "fehlt",
+  "files": [
+   "briefe.js",
+   "dokumente-butler.js",
+   "mappen.js",
+   "nachlass-plus.js",
+   "reisen.js",
+   "vorsorge.js"
+  ]
+ },
+ "Documents & next steps": {
+  "ru": "Документы и шаги",
+  "de": "Unterlagen & nächste Schritte",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "A hint, not legal advice.": {
+  "ru": "Подсказка, не юридическая консультация.",
+  "de": "Ein Hinweis, keine Rechtsberatung.",
   "files": [
    "briefe.js"
   ]
@@ -7700,17 +7832,6 @@
   "de": "Ganze Liste",
   "files": [
    "dokumente-butler.js"
-  ]
- },
- "missing": {
-  "ru": "нет",
-  "de": "fehlt",
-  "files": [
-   "dokumente-butler.js",
-   "mappen.js",
-   "nachlass-plus.js",
-   "reisen.js",
-   "vorsorge.js"
   ]
  },
  "For a loan the bank usually needs %n papers. You have %k of them.": {
@@ -13685,14 +13806,6 @@
    "nachlass-plus.js"
   ]
  },
- "there": {
-  "ru": "есть",
-  "de": "vorhanden",
-  "files": [
-   "nachlass-plus.js",
-   "vorsorge.js"
-  ]
- },
  "Important contacts": {
   "ru": "Важные контакты",
   "de": "Wichtige Kontakte",
@@ -15041,13 +15154,6 @@
    "ordnen.js"
   ]
  },
- "Write a letter": {
-  "ru": "Написать письмо",
-  "de": "Brief schreiben",
-  "files": [
-   "post.js"
-  ]
- },
  "With letterhead, envelope – PDF, e-mail or SMS": {
   "ru": "С гербом, конвертом — PDF, e-mail или СМС",
   "de": "Mit Briefkopf, Umschlag – PDF, E-Mail oder SMS",
@@ -15107,27 +15213,6 @@
  "received": {
   "ru": "получено",
   "de": "erhalten",
-  "files": [
-   "post.js"
-  ]
- },
- "sent": {
-  "ru": "отправлено",
-  "de": "gesendet",
-  "files": [
-   "post.js"
-  ]
- },
- "draft": {
-  "ru": "черновик",
-  "de": "Entwurf",
-  "files": [
-   "post.js"
-  ]
- },
- "done": {
-  "ru": "готово",
-  "de": "erledigt",
   "files": [
    "post.js"
   ]

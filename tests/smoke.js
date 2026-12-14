@@ -813,7 +813,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  where='bereiche';{await T(()=>{document.querySelectorAll('.dtsheet,.lnqbar,.ndbar').forEach(x=>x.remove());const W=window.__T,G=W.g();G.st50Off=0;G.dhOff=0;G.ctBak=G.contacts;
   G.contacts=[{id:'bc1',first:'Anna',last:'Test',cat:'family',v2:1,notes:[],hist:[],files:[]},{id:'bc2',first:'Petra',last:'Arzt',cat:'law',v2:1,notes:[],hist:[],files:[]}];W.m().pf='all';W.m().pq='';W.m().pid=null;W.R('dall')});await p.waitForTimeout(400);
  const d1=await T(()=>({main:document.querySelectorAll('.brall .brg .brt').length,more:[...document.querySelectorAll('.brall .brw')].map(b=>b.dataset.to||b.dataset.act).join(','),txt:document.querySelector('.brall .brg').textContent}));
- check('Alle Bereiche: the 9 areas of Start; Kalender, Aufgaben, Lebensbuch, Tresor … under «Weitere»',d1.main===10&&d1.more==='brf,mycal,tasks,life,dhvault,notiz,people,mpx,profile,sc9',JSON.stringify(d1));
+ check('Alle Bereiche: the 9 areas of Start; Kalender, Aufgaben, Lebensbuch, Tresor … under «Weitere»',d1.main===10&&d1.more==='mycal,tasks,life,dhvault,notiz,people,mpx,profile,sc9',JSON.stringify(d1));
  await T(()=>window.__T.R('people'));await p.waitForTimeout(400);
  const p1=await T(()=>({h:[...document.querySelectorAll('#plist .brh')].length,fam:document.querySelectorAll('#plist .brh')[0]&&document.querySelectorAll('#plist .brh')[0].nextElementSibling.textContent.includes('Anna'),imp:document.querySelectorAll('#plist .brh')[1]&&document.querySelectorAll('#plist .xpcard')[1].textContent.includes('Petra'),cls:document.querySelector('.screen.people').classList.contains('brppl')}));
  check('Familie: «Familie & Nahestehende» and «Wichtige Menschen»',p1.h===2&&p1.fam&&p1.imp&&p1.cls,JSON.stringify(p1));
@@ -992,7 +992,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  where='post';{await T(()=>{document.querySelectorAll('.dtsheet,.lnqbar,.bdtip').forEach(x=>x.remove());window.__T.R('home')});await p.waitForTimeout(400);
  check('Glas Start: the tile «Dokumente» became «Post»',await T(()=>!!document.querySelector('.sga[data-k=post][data-to=post]')&&!document.querySelector('.sga[data-k=docs]')));
  await T(()=>document.querySelector('.sga[data-k=post]').click());await p.waitForTimeout(400);
- check('Post: Brief schreiben · Foto · Einfügen · Meine Briefe, Glas header',await T(()=>{const sc=document.querySelector('.screen.powr');return!!sc&&!!sc.querySelector('[data-poa=write]')&&!!sc.querySelector('[data-poa=photo]')&&!!sc.querySelector('[data-poa=paste]')&&!!sc.querySelector('.pomy')&&!!sc.querySelector(':scope>.bghd [data-act=bgback]')}));
+ check('Post (v149: one Post): Brief hinzufügen · Brief schreiben · own address · one list, Glas header',await T(()=>{const sc=document.querySelector('.screen.powr.brfw');return!!sc&&!!sc.querySelector('[data-poa=write]')&&!!sc.querySelector('[data-poa=photo]')&&!!sc.querySelector('.brfaddr')&&!!sc.querySelector(':scope>.bghd [data-act=bgback]')}));
  await T(()=>document.querySelector('[data-poa=write]').click());await p.waitForTimeout(400);
  check('…«Schreiben» opens the own Briefe editor',await T(()=>window.__T.m().route==='letters'&&!!document.querySelector('.lform')));
  await T(()=>document.querySelector('.screen>.bghd [data-act=bgback]').click());await p.waitForTimeout(400);
@@ -1576,13 +1576,14 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  {const r=await T(async()=>{const Tt=window.__T,B=window.__brf;const L2=['From: =?utf-8?Q?Praxis_Dr=2E_M=C3=BCller?= <praxis@dr-mueller.de>','Subject: =?utf-8?B?SWhyIEJlZnVuZCDigJMgQmx1dGJpbGQ=?=','Date: Mon, 14 Dec 2026 09:12:00 +0100','MIME-Version: 1.0','Content-Type: multipart/mixed; boundary="XY"','','--XY','Content-Type: text/plain; charset=utf-8','Content-Transfer-Encoding: quoted-printable','','Sehr geehrter Herr Scheffing,','','alle Werte liegen im Normbereich, eine Behandlung ist nicht n=C3=B6tig. Ihr n=C3=A4chster Termin am 15.06.2027 um 9:30 Uhr ist reserv=','iert.','--XY','Content-Type: application/pdf',"Content-Disposition: attachment; filename*=utf-8''Befund_M%C3%BCller.pdf",'Content-Transfer-Encoding: base64','','JVBERi0xLjQK','--XY--',''];
   const M=B.parse(new TextEncoder().encode(L2.join('\r\n')));const qr=B.qr('https://butlerx.de/u/abc123XYZ');
   const G=Tt.g();G.brf={items:[]};G.brf.items.push(B.under({id:'bsm1',sid:'x',at:Date.now(),from:M.from,fromN:M.fromN,subj:M.subj,text:M.text,att:[],read:0}));Tt.save();
-  Tt.R('brf');Tt.v();await new Promise(z=>setTimeout(z,200));const rows=document.querySelectorAll('.brfrow').length,setup=!!document.querySelector('.brfset');
-  document.querySelector('.brfrow').click();await new Promise(z=>setTimeout(z,200));const open=Tt.m().route==='brfo'&&!!document.querySelector('.brfsum');
+  G.mail=G.mail||[];G.mail.unshift({id:'pm149',ts:Date.now()-5e3,doc:'',text:'Finanzamt ТЕСТ Bescheid',status:'open',from:'Finanzamt ТЕСТ',due:'2027-01-18',kinds:['pay'],req:[]});
+  Tt.R('post');Tt.v();await new Promise(z=>setTimeout(z,200));const rows=[...document.querySelectorAll('.brflist .brfrow')].filter(b=>/Müller|Finanzamt ТЕСТ/.test(b.textContent)).length,setup=!!document.querySelector('.brfaddr.set');
+  [...document.querySelectorAll('.brfrow')].find(b=>/Müller/.test(b.textContent)).click();await new Promise(z=>setTimeout(z,200));const open=Tt.m().route==='brfo'&&!!document.querySelector('.brfsum');
   const lab=B.lab('bsm1').k,area=B.area('bsm1');const it=G.brf.items[0];const n=await B.save('bsm1',{zl:area});const d=Tt.Ke().items.find(q=>q.id===n.id);
   Tt.R('brfa');Tt.v();await new Promise(z=>setTimeout(z,150));const addr=!!document.getElementById('brfname');
   return{from:M.from,fromN:M.fromN,subj:M.subj,att:M.att.map(a=>a.n+':'+a.b.length).join(),txt:/nötig/.test(M.text)&&/reserviert/.test(M.text),qr:qr&&qr.length,term:it.term+' '+it.tm,rows,setup,open,lab,area,doc:!!d&&d.zl==='ges'&&d.src==='brief'&&d.party==='Praxis Dr. Müller',read:!!it.readAt,addr}});
- check('v148: «Briefe» – a letter is read right (umlauts, attachment name, Termin), shown in the hall, opened, saved into «Gesundheit»; QR and address screen work',
-  r.from==='praxis@dr-mueller.de'&&r.fromN==='Praxis Dr. Müller'&&r.subj==='Ihr Befund – Blutbild'&&r.att==='Befund_Müller.pdf:9'&&r.txt&&r.qr===29&&r.term==='2027-06-15 09:30'&&r.rows===1&&r.setup&&r.open&&r.lab==='arzt'&&r.area==='ges'&&r.doc&&r.read&&r.addr,JSON.stringify(r))}
+ check('v148/v149: «Briefe» in the one «Post» (with a photographed letter) – a letter is read right (umlauts, attachment name, Termin), shown in the hall, opened, saved into «Gesundheit»; QR and address screen work',
+  r.from==='praxis@dr-mueller.de'&&r.fromN==='Praxis Dr. Müller'&&r.subj==='Ihr Befund – Blutbild'&&r.att==='Befund_Müller.pdf:9'&&r.txt&&r.qr===29&&r.term==='2027-06-15 09:30'&&r.rows===2&&r.setup&&r.open&&r.lab==='arzt'&&r.area==='ges'&&r.doc&&r.read&&r.addr,JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

@@ -2827,3 +2827,15 @@
 2826	à
 2827	Lettres à votre adresse
 2828	Cette lettre a été chiffrée pour une autre clé et ne peut pas être ouverte.
+2829	Ajouter une lettre
+2830	Les lettres du médecin, de l’avocat ou de l’assureur arrivent ici d’elles-mêmes
+2831	Pas encore de lettres. Photographiez une lettre papier ou configurez votre adresse – Butler trouve l’échéance et les prochaines étapes.
+2832	papier
+2833	collé
+2834	e-mail
+2835	Écrites
+2836	%n nouvelles lettres
+2837	1 nouvelle lettre
+2838	Documents nécessaires
+2839	Documents et prochaines étapes
+2840	Une indication, pas un conseil juridique.

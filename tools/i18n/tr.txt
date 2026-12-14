@@ -2827,3 +2827,15 @@
 2826	alıcı
 2827	Adresinize gelen mektuplar
 2828	Bu mektup başka bir anahtar için şifrelenmiş ve açılamıyor.
+2829	Mektup ekle
+2830	Doktor, avukat veya sigortadan gelen mektuplar buraya kendiliğinden gelir
+2831	Henüz mektup yok. Bir kâğıt mektubu fotoğraflayın veya adresinizi kurun – Butler süreyi ve sonraki adımları bulur.
+2832	kâğıt
+2833	yapıştırıldı
+2834	e-posta
+2835	Yazılanlar
+2836	%n yeni mektup
+2837	1 yeni mektup
+2838	Gerekli belgeler
+2839	Belgeler ve sonraki adımlar
+2840	Bir ipucu, hukuki danışmanlık değildir.

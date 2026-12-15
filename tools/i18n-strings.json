@@ -2145,6 +2145,7 @@
   "de": "Aktenzeichen",
   "files": [
    "behoerden-briefe.js",
+   "briefe.js",
    "scan-ergebnis.js"
   ]
  },
@@ -2369,6 +2370,7 @@
   "files": [
    "behoerden-briefe.js",
    "behoerden.js",
+   "briefe.js",
    "kontakt-kompakt.js",
    "kontakte-post.js"
   ]
@@ -2810,6 +2812,7 @@
   "files": [
    "behoerden-kat.js",
    "behoerden-termine.js",
+   "briefe.js",
    "korrektur.js"
   ]
  },
@@ -4419,6 +4422,236 @@
    "search-places.js"
   ]
  },
+ "Transfer %a": {
+  "ru": "%a перевести",
+  "de": "%a überweisen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Transfer": {
+  "ru": "Перевод",
+  "de": "Überweisung",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Recipient": {
+  "ru": "Получатель",
+  "de": "Empfänger",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Amount": {
+  "ru": "Сумма",
+  "de": "Betrag",
+  "files": [
+   "briefe.js",
+   "eingang-smart.js",
+   "vertraege-abos.js"
+  ]
+ },
+ "Copy all": {
+  "ru": "Скопировать всё",
+  "de": "Alles kopieren",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "GiroCode – scan it with your banking app (or open a screenshot in the banking app).": {
+  "ru": "GiroCode – отсканируйте приложением банка (или сохраните снимок экрана и откройте его в банке).",
+  "de": "GiroCode – mit der Banking-App scannen (oder Bildschirmfoto in der Banking-App öffnen).",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Butler never sends money itself – please check the details in your banking app.": {
+  "ru": "Butler не отправляет деньги сам – проверьте данные в банке.",
+  "de": "Butler überweist nichts selbst – bitte Daten in der Banking-App prüfen.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Translate": {
+  "ru": "Перевести",
+  "de": "Übersetzen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Read aloud": {
+  "ru": "Читать вслух",
+  "de": "Vorlesen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Full page": {
+  "ru": "Весь лист",
+  "de": "Ganzes Blatt",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Tap = full page": {
+  "ru": "Нажмите — весь лист",
+  "de": "Tippen = ganzer Brief",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Translated from German → %l": {
+  "ru": "Переведено с немецкого → %l",
+  "de": "Übersetzt aus Deutsch → %l",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Original": {
+  "ru": "Оригинал",
+  "de": "Original",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Translation isn’t built into this iPhone. Open in Google Translate? The letter text is sent to Google.": {
+  "ru": "Перевод на этом iPhone недоступен. Открыть в Google Переводчике? Текст письма будет передан Google.",
+  "de": "Übersetzen ist auf diesem iPhone nicht eingebaut. Im Google Übersetzer öffnen? Der Brieftext geht dabei an Google.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Open translator": {
+  "ru": "Открыть переводчик",
+  "de": "Übersetzer öffnen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Translating …": {
+  "ru": "Перевожу …",
+  "de": "Übersetze …",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Read aloud isn’t available on this device": {
+  "ru": "Чтение вслух на этом устройстве недоступно",
+  "de": "Vorlesen ist auf diesem Gerät nicht verfügbar",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Later": {
+  "ru": "Позже",
+  "de": "Später",
+  "files": [
+   "briefe.js",
+   "butler-rat.js",
+   "eingang-fristen.js",
+   "fristen-ampel.js",
+   "linkup.js",
+   "move-phone.js",
+   "seiten.js",
+   "sicherung.js",
+   "start-glas.js"
+  ]
+ },
+ "Remind me later": {
+  "ru": "Напомнить позже",
+  "de": "Später erinnern",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "This evening": {
+  "ru": "Сегодня вечером",
+  "de": "Heute Abend",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Tomorrow morning": {
+  "ru": "Завтра утром",
+  "de": "Morgen früh",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Weekend": {
+  "ru": "В выходные",
+  "de": "Wochenende",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Next week": {
+  "ru": "На следующей неделе",
+  "de": "Nächste Woche",
+  "files": [
+   "briefe.js",
+   "start-glas.js"
+  ]
+ },
+ "Pick a date …": {
+  "ru": "Выбрать дату …",
+  "de": "Datum wählen …",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Comes back: %d": {
+  "ru": "Вернётся %d",
+  "de": "Kommt zurück: %d",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Later %n": {
+  "ru": "Позже %n",
+  "de": "Später %n",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Bring back now": {
+  "ru": "Вернуть сейчас",
+  "de": "Jetzt zurückholen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "The letter leaves the inbox until then and comes back on top.": {
+  "ru": "Письмо исчезнет из «Входящих» и вернётся наверх в выбранное время.",
+  "de": "Der Brief verschwindet bis dahin aus dem Eingang und kommt dann oben wieder.",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Conversation": {
+  "ru": "Переписка",
+  "de": "Gespräch",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "%n letters": {
+  "ru": "%n письма",
+  "de": "%n Briefe",
+  "files": [
+   "briefe.js",
+   "post.js"
+  ]
+ },
+ "sent": {
+  "ru": "отправлено",
+  "de": "gesendet",
+  "files": [
+   "briefe.js",
+   "post.js"
+  ]
+ },
  "Inbox": {
   "ru": "Входящие",
   "de": "Eingang",
@@ -5529,14 +5762,6 @@
   "de": "E-Mail",
   "files": [
    "briefe.js"
-  ]
- },
- "sent": {
-  "ru": "отправлено",
-  "de": "gesendet",
-  "files": [
-   "briefe.js",
-   "post.js"
   ]
  },
  "draft": {
@@ -7244,20 +7469,6 @@
    "start-kreise.js"
   ]
  },
- "Later": {
-  "ru": "Позже",
-  "de": "Später",
-  "files": [
-   "butler-rat.js",
-   "eingang-fristen.js",
-   "fristen-ampel.js",
-   "linkup.js",
-   "move-phone.js",
-   "seiten.js",
-   "sicherung.js",
-   "start-glas.js"
-  ]
- },
  "«%t» runs out on %d – renew in time.": {
   "ru": "«%t» истекает %d — продлите заранее.",
   "de": "«%t» läuft am %d ab – rechtzeitig verlängern.",
@@ -8589,14 +8800,6 @@
   "files": [
    "eingang-smart.js",
    "mappen.js"
-  ]
- },
- "Amount": {
-  "ru": "Сумма",
-  "de": "Betrag",
-  "files": [
-   "eingang-smart.js",
-   "vertraege-abos.js"
   ]
  },
  "from the line “%l”": {
@@ -15633,13 +15836,6 @@
    "post.js"
   ]
  },
- "%n letters": {
-  "ru": "%n писем",
-  "de": "%n Briefe",
-  "files": [
-   "post.js"
-  ]
- },
  "1 letter": {
   "ru": "1 письмо",
   "de": "1 Brief",
@@ -17696,13 +17892,6 @@
  "Remind tomorrow": {
   "ru": "Завтра напомнить",
   "de": "Morgen erinnern",
-  "files": [
-   "start-glas.js"
-  ]
- },
- "Next week": {
-  "ru": "На следующей неделе",
-  "de": "Nächste Woche",
   "files": [
    "start-glas.js"
   ]

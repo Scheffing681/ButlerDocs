@@ -2893,3 +2893,29 @@
 2892	---------- Mensaje reenviado ----------
 2893	Los adjuntos no van así – usa «Compartir» o «Como PDF».
 2894	Carta en papel
+2895	Transferir %a
+2896	Transferencia
+2897	Destinatario
+2898	Copiar todo
+2899	GiroCode – escanéalo con tu app bancaria (o abre una captura en la app).
+2900	Butler nunca envía dinero por sí mismo – revisa los datos en tu app bancaria.
+2901	Traducir
+2902	Leer en voz alta
+2903	Página completa
+2904	Toca = página completa
+2905	Traducido del alemán → %l
+2906	Original
+2907	La traducción no está integrada en este iPhone. ¿Abrir en Google Traductor? El texto de la carta se envía a Google.
+2908	Abrir traductor
+2909	Traduciendo …
+2910	La lectura en voz alta no está disponible en este dispositivo
+2911	Recordar más tarde
+2912	Esta tarde
+2913	Mañana por la mañana
+2914	Fin de semana
+2915	Elegir fecha …
+2916	Vuelve: %d
+2917	Más tarde %n
+2918	Recuperar ahora
+2919	La carta sale de la bandeja hasta entonces y vuelve arriba.
+2920	Conversación

@@ -2893,3 +2893,29 @@
 2892	---------- Message transféré ----------
 2893	Les pièces jointes ne partent pas ainsi – utilisez «Partager» ou «En PDF».
 2894	Lettre papier
+2895	Virer %a
+2896	Virement
+2897	Bénéficiaire
+2898	Tout copier
+2899	GiroCode – scannez-le avec votre app bancaire (ou ouvrez une capture d’écran dans l’app).
+2900	Butler n’envoie jamais d’argent lui-même – vérifiez les données dans votre app bancaire.
+2901	Traduire
+2902	Lire à voix haute
+2903	Page entière
+2904	Toucher = page entière
+2905	Traduit de l’allemand → %l
+2906	Original
+2907	La traduction n’est pas intégrée à cet iPhone. Ouvrir dans Google Traduction ? Le texte de la lettre est envoyé à Google.
+2908	Ouvrir le traducteur
+2909	Traduction …
+2910	La lecture à voix haute n’est pas disponible sur cet appareil
+2911	Me le rappeler plus tard
+2912	Ce soir
+2913	Demain matin
+2914	Week-end
+2915	Choisir une date …
+2916	Revient : %d
+2917	Plus tard %n
+2918	Ramener maintenant
+2919	La lettre quitte la boîte jusque-là, puis revient en haut.
+2920	Conversation

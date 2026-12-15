@@ -8,7 +8,13 @@
    Attachments are kept in the app's file store (nr/ni/yl) until saved or deleted. */
 const BRF_S={
  t:['Письма','Briefe','Letters'],
- fIn:['Входящие','Eingegangen','Received'],tIn:['Входящие','Eingang','Inbox'],tOut:['Отправленные','Gesendet','Sent'],tDrf:['Черновики','Entwürfe','Drafts'],tArc:['Сохранённые','Gespeichert','Saved'],allRead:['Все прочитаны','Alle gelesen','All read'],toMe:['кому: мне (%a)','an: mich (%a)','to: me (%a)'],star:['Важное','Wichtig','Important'],starOn:['Отмечено как важное – не удалится само','Als wichtig markiert – löscht sich nicht selbst','Marked important – won’t delete itself'],asPdf:['Как PDF','Als PDF','As PDF'],print:['Печать','Drucken','Print'],inDocs:['В документы','In Dokumente','To documents'],pdfAtt:['Вложения в PDF','Anhänge mit ins PDF','Attachments in the PDF'],pdfSig:['Печатать подпись','Signatur mitdrucken','Print signature'],pdfMk:['Готовлю PDF …','PDF wird erstellt …','Creating PDF …'],pdfHd:['E-Mail · как PDF','E-Mail · als PDF','E-mail · as PDF'],pdfFt:['Butler Docs · получено через %a','Butler Docs · empfangen über %a','Butler Docs · received via %a'],pdfPg:['Стр. %n / %m','Seite %n / %m','Page %n / %m'],date:['Дата','Datum','Date'],subjL:['Тема','Betreff','Subject'],attL:['Вложения','Anhänge','Attachments'],toL:['Кому','An','To'],fwdT:['Переслать','Weiterleiten','Forward'],fwdHd:['---------- Пересланное письмо ----------','---------- Weitergeleitete Nachricht ----------','---------- Forwarded message ----------'],fwdAtt:['Вложения так не уйдут – для них «Teilen» или «Als PDF».','Anhänge gehen so nicht mit – dafür «Teilen» oder «Als PDF».','Attachments don’t go this way – use «Share» or «As PDF».'],more2:['Ещё','Mehr','More'],addPaper:['Бумажное письмо','Papierbrief','Paper letter'],filt:['Фильтр','Filter','Filter'],pullH:['↓ Потяните вниз — обновить (и само при открытии)','↓ Ziehen = aktualisieren (lädt auch selbst)','↓ Pull = refresh (also loads by itself)'],known:['Знакомый','Bekannt','Known'],inF:['В папку','In Ordner','To folder'],inFT:['В какую папку?','In welchen Ordner?','Which folder?'],savedN:['Сохранено: %n','%n gespeichert','%n saved'],toK:['В контакты','Zu Kontakten','Add to contacts'],toKd:['Добавлено в контакты','Zu Kontakten hinzugefügt','Added to contacts'],asNote:['В заметку','Als Notiz','As note'],noteD:['Сохранено как заметка','Als Notiz gespeichert','Saved as a note'],fwd:['Переслать','Weiterleiten','Forward'],sendTo:['Отправить другому …','Senden an …','Send to …'],toP:['Адрес получателя','E-Mail des Empfängers','Recipient e-mail'],me:['Я','Ich','Me'],q:['Поиск по письмам …','Briefe durchsuchen …','Search letters …'],sel:['Выбрать','Auswählen','Select'],selAll:['Выбрать все','Alle auswählen','Select all'],selNone:['Снять все','Keine','None'],selN:['Выбрано: %n','%n ausgewählt','%n selected'],selDone:['Готово','Fertig','Done'],
+ fIn:['Входящие','Eingegangen','Received'],pay:['%a перевести','%a überweisen','Transfer %a'],ibanC:['IBAN','IBAN','IBAN'],call:['Позвонить','Anrufen','Call'],aptC:['Термин в календарь','Termin eintragen','Add appointment'],
+ payT:['Перевод','Überweisung','Transfer'],payee:['Получатель','Empfänger','Recipient'],amtL:['Сумма','Betrag','Amount'],purp:['Назначение','Verwendungszweck','Reference'],copyAll:['Скопировать всё','Alles kopieren','Copy all'],giro:['GiroCode – отсканируйте приложением банка (или сохраните снимок экрана и откройте его в банке).','GiroCode – mit der Banking-App scannen (oder Bildschirmfoto in der Banking-App öffnen).','GiroCode – scan it with your banking app (or open a screenshot in the banking app).'],payNo:['Butler не отправляет деньги сам – проверьте данные в банке.','Butler überweist nichts selbst – bitte Daten in der Banking-App prüfen.','Butler never sends money itself – please check the details in your banking app.'],
+ tr:['Перевести','Übersetzen','Translate'],read:['Читать вслух','Vorlesen','Read aloud'],sheet:['Весь лист','Ganzes Blatt','Full page'],tapFull:['Нажмите — весь лист','Tippen = ganzer Brief','Tap = full page'],
+ trD:['Переведено с немецкого → %l','Übersetzt aus Deutsch → %l','Translated from German → %l'],orig:['Оригинал','Original','Original'],trWeb:['Перевод на этом iPhone недоступен. Открыть в Google Переводчике? Текст письма будет передан Google.','Übersetzen ist auf diesem iPhone nicht eingebaut. Im Google Übersetzer öffnen? Der Brieftext geht dabei an Google.','Translation isn’t built into this iPhone. Open in Google Translate? The letter text is sent to Google.'],trOpen:['Открыть переводчик','Übersetzer öffnen','Open translator'],trBusy:['Перевожу …','Übersetze …','Translating …'],
+ rdNo:['Чтение вслух на этом устройстве недоступно','Vorlesen ist auf diesem Gerät nicht verfügbar','Read aloud isn’t available on this device'],
+ snz:['Позже','Später','Later'],snzT:['Напомнить позже','Später erinnern','Remind me later'],snzEv:['Сегодня вечером','Heute Abend','This evening'],snzMo:['Завтра утром','Morgen früh','Tomorrow morning'],snzWe:['В выходные','Wochenende','Weekend'],snzNw:['На следующей неделе','Nächste Woche','Next week'],snzPick:['Выбрать дату …','Datum wählen …','Pick a date …'],snzOk:['Вернётся %d','Kommt zurück: %d','Comes back: %d'],snzN:['Позже %n','Später %n','Later %n'],snzBack:['Вернуть сейчас','Jetzt zurückholen','Bring back now'],snzHint:['Письмо исчезнет из «Входящих» и вернётся наверх в выбранное время.','Der Brief verschwindet bis dahin aus dem Eingang und kommt dann oben wieder.','The letter leaves the inbox until then and comes back on top.'],
+ thr:['Переписка','Gespräch','Conversation'],thrN:['%n письма','%n Briefe','%n letters'],sentL:['отправлено','gesendet','sent'],tIn:['Входящие','Eingang','Inbox'],tOut:['Отправленные','Gesendet','Sent'],tDrf:['Черновики','Entwürfe','Drafts'],tArc:['Сохранённые','Gespeichert','Saved'],allRead:['Все прочитаны','Alle gelesen','All read'],toMe:['кому: мне (%a)','an: mich (%a)','to: me (%a)'],star:['Важное','Wichtig','Important'],starOn:['Отмечено как важное – не удалится само','Als wichtig markiert – löscht sich nicht selbst','Marked important – won’t delete itself'],asPdf:['Как PDF','Als PDF','As PDF'],print:['Печать','Drucken','Print'],inDocs:['В документы','In Dokumente','To documents'],pdfAtt:['Вложения в PDF','Anhänge mit ins PDF','Attachments in the PDF'],pdfSig:['Печатать подпись','Signatur mitdrucken','Print signature'],pdfMk:['Готовлю PDF …','PDF wird erstellt …','Creating PDF …'],pdfHd:['E-Mail · как PDF','E-Mail · als PDF','E-mail · as PDF'],pdfFt:['Butler Docs · получено через %a','Butler Docs · empfangen über %a','Butler Docs · received via %a'],pdfPg:['Стр. %n / %m','Seite %n / %m','Page %n / %m'],date:['Дата','Datum','Date'],subjL:['Тема','Betreff','Subject'],attL:['Вложения','Anhänge','Attachments'],toL:['Кому','An','To'],fwdT:['Переслать','Weiterleiten','Forward'],fwdHd:['---------- Пересланное письмо ----------','---------- Weitergeleitete Nachricht ----------','---------- Forwarded message ----------'],fwdAtt:['Вложения так не уйдут – для них «Teilen» или «Als PDF».','Anhänge gehen so nicht mit – dafür «Teilen» oder «Als PDF».','Attachments don’t go this way – use «Share» or «As PDF».'],more2:['Ещё','Mehr','More'],addPaper:['Бумажное письмо','Papierbrief','Paper letter'],filt:['Фильтр','Filter','Filter'],pullH:['↓ Потяните вниз — обновить (и само при открытии)','↓ Ziehen = aktualisieren (lädt auch selbst)','↓ Pull = refresh (also loads by itself)'],known:['Знакомый','Bekannt','Known'],inF:['В папку','In Ordner','To folder'],inFT:['В какую папку?','In welchen Ordner?','Which folder?'],savedN:['Сохранено: %n','%n gespeichert','%n saved'],toK:['В контакты','Zu Kontakten','Add to contacts'],toKd:['Добавлено в контакты','Zu Kontakten hinzugefügt','Added to contacts'],asNote:['В заметку','Als Notiz','As note'],noteD:['Сохранено как заметка','Als Notiz gespeichert','Saved as a note'],fwd:['Переслать','Weiterleiten','Forward'],sendTo:['Отправить другому …','Senden an …','Send to …'],toP:['Адрес получателя','E-Mail des Empfängers','Recipient e-mail'],me:['Я','Ich','Me'],q:['Поиск по письмам …','Briefe durchsuchen …','Search letters …'],sel:['Выбрать','Auswählen','Select'],selAll:['Выбрать все','Alle auswählen','Select all'],selNone:['Снять все','Keine','None'],selN:['Выбрано: %n','%n ausgewählt','%n selected'],selDone:['Готово','Fertig','Done'],
  markRead:['Прочитано','Gelesen','Read'],delN:['Удалить (%n)','Löschen (%n)','Delete (%n)'],delNQ:['Точно удалить %n?','Wirklich %n löschen?','Really delete %n?'],delDone:['Удалено: %n','%n gelöscht','%n deleted'],selHint:['Документы, уже сохранённые в папки, останутся на месте.','Bereits gespeicherte Dokumente bleiben in ihren Ordnern.','Documents already saved stay in their folders.'],
  pull:['Отпустите, чтобы обновить','Loslassen zum Aktualisieren','Release to refresh'],reply:['Ответить','Antworten','Reply'],menu:['Ещё','Mehr','More'],shareAtt:['Поделиться (с вложениями)','Teilen (mit Anhang)','Share (with attachments)'],copyTxt:['Скопировать текст','Text kopieren','Copy text'],unread:['Отметить непрочитанным','Als ungelesen markieren','Mark as unread'],
  isMe:['Это мой адрес','Das ist meine Adresse','This is my address'],notMe:['Это не мой адрес','Nicht meine Adresse','Not my address'],block:['Заблокировать отправителя','Absender blockieren','Block sender'],blockQ:['Письма от %a больше не попадут в Post, уже пришедшие удалятся. Нажмите ещё раз для подтверждения.','Briefe von %a kommen nicht mehr in die Post, vorhandene werden gelöscht. Zum Bestätigen noch einmal tippen.','Letters from %a will no longer reach Post; existing ones are deleted. Tap again to confirm.'],
@@ -66,7 +72,7 @@ function brfD(){const B=g.brf=g.brf||{};B.items=B.items||[];B.rules=B.rules||{};
 const brfSrv=()=>String(brfD().srv||'https://butlerx.de').replace(/\/+$/,'');
 const brfDom=()=>{try{return new URL(brfSrv()).hostname.replace(/^www\./,'')}catch{return'butlerx.de'}};
 const brfLow=s=>String(s||'').toLowerCase().trim();
-['brf','brfo','brfa','brfpdf'].forEach(r=>{try{Te.includes(r)||Te.push(r);OD_OK.add(r)}catch{}});
+['brf','brfo','brfa','brfpdf','brfr','brft'].forEach(r=>{try{Te.includes(r)||Te.push(r);OD_OK.add(r)}catch{}});
 
 /* ---------- server ---------- */
 async function brfApi(path,body,bin){const B=brfD(),h={};if(B.tok){h['X-Box']=B.name;h.Authorization='Bearer '+B.tok}
@@ -167,7 +173,7 @@ async function brfStore(M,id,meta){const att=[];for(const a of M.att.slice(0,20)
 const BRF_TXT=2500,brfTx={};
 async function brfFull(it){if(!it.tlen)return it.text||'';if(brfTx[it.id])return brfTx[it.id];try{const r=await fl('btx',it.id);if(r&&r.t)return brfTx[it.id]=r.t}catch{}return it.text||''}
 const brfFree=it=>{(it.att||[]).forEach(a=>{if(!a.moved&&a.ref)try{yl(a.ref)}catch{}});if(it.tlen)try{To('btx',it.id)}catch{}};
-function brfTidy(){const B=brfD(),now=Date.now();let n=0;B.items=B.items.filter(it=>{const old=!it.star&&(it.readAt&&now-it.readAt>BRF_KEEP*BRF_DAY)||(it.saved&&now-(it.saved.at||0)>BRF_KEEP*BRF_DAY);if(old){brfFree(it);n++}return!old});
+function brfTidy(){const B=brfD(),now=Date.now();let n=0;B.items.forEach(it=>{if(it.snz&&it.snz<=now){delete it.snz;it.read=0;delete it.readAt;it.bump=now;n++}});B.items=B.items.filter(it=>{const old=!it.star&&(it.readAt&&now-it.readAt>BRF_KEEP*BRF_DAY)||(it.saved&&now-(it.saved.at||0)>BRF_KEEP*BRF_DAY);if(old){brfFree(it);n++}return!old});
  for(const k in B.got)if(now-B.got[k]>90*BRF_DAY)delete B.got[k];if(n)$();return n}
 
 /* ---------- fetching ---------- */
@@ -236,12 +242,12 @@ const brfIni=it=>{const s=(it.fromN||it.from||'?').replace(/^(dr\.?|prof\.?)\s+/
 const brfName=it=>it.fromN||it.from||'—';
 function brfChip(k,extra){if(!k)return'';return`<span class="brfl" style="--c:${BRF_LC[k]||'#7A8590'}">${i(brfT('l_'+k))}${extra||''}</span>`}
 function brfStar(it){return it.star?'<span class="brfst on" data-bra="star" data-id="'+i(it.id)+'">★</span>':'<span class="brfst" data-bra="star" data-id="'+i(it.id)+'">☆</span>'}
-function brfRow(it){const L2=brfLab(it),now=Date.now(),left=it.readAt&&!it.star?Math.max(0,BRF_KEEP-Math.floor((now-it.readAt)/BRF_DAY)):0;
- const dd=it.due||it.term,chips=[dd&&!it.saved?`<span class="brfl due">${i((it.term?brfT('termin'):brfT('frist'))+' '+String(dd).slice(8,10)+'.'+String(dd).slice(5,7)+'.')}</span>`:'',(it.att||[]).length?`<span class="brfl att">📎 ${(it.att||[]).length>1?it.att.length+' ':''}${i(/pdf/.test((it.att[0]||{}).ty||'')?brfT('pdf'):brfT('att'))}</span>`:'',
+function brfRow(it,o){o=o||{};const L2=brfLab(it),now=Date.now(),left=it.readAt&&!it.star?Math.max(0,BRF_KEEP-Math.floor((now-it.readAt)/BRF_DAY)):0;
+ const dd=it.due||it.term,chips=[it.snz?`<span class="brfl snz">⏰ ${i(brfWhenL(it.snz))}</span>`:'',dd&&!it.saved?`<span class="brfl due">${i((it.term?brfT('termin'):brfT('frist'))+' '+String(dd).slice(8,10)+'.'+String(dd).slice(5,7)+'.')}</span>`:'',(it.att||[]).length?`<span class="brfl att">📎 ${(it.att||[]).length>1?it.att.length+' ':''}${i(/pdf/.test((it.att[0]||{}).ty||'')?brfT('pdf'):brfT('att'))}</span>`:'',
   L2.me?`<span class="brfl me">${i(brfT('me'))}</span>`:'',!L2.known&&!it.up?`<span class="brfl unk">${i(brfT('unk'))}</span>`:'',it.saved?`<span class="brfl ok">✓ ${i(brfSavedName(it))}</span>`:'',it.readAt&&!it.saved&&!it.star?`<span class="brfl dim">${i(brfT('left',{n:left}))}</span>`:''].join('');
  const nm=it.fromN||(it.up?brfName(it):(it.from||'').split('@')[0])||brfName(it);
- return`<button type="button" class="brfrow brfm${it.read?'':' new'}" data-bra="open" data-id="${i(it.id)}"><span class="brfav" style="background:${it.bad?'#9AA3AD':BRF_LC[L2.k]||'#8C9AA8'}">${i(it.up?'⇪':brfIni(it))}</span>
- <span class="brft"><span class="brff"><b>${it.read?'':'<i class="brfdot"></i>'}${i(nm)}</b><small>${i(brfWhen(it.at))}</small></span><span class="brfsj">${i(it.subj||brfT('noSubj'))}</span><span class="brfs">${i(brfSumOf(it))}</span>${chips?`<span class="brfls">${chips}</span>`:''}</span>${it.bad?'':brfStar(it)}</button>`}
+ return`<button type="button" class="brfrow brfm${it.read?'':' new'}" data-bra="${o.n?'thr':'open'}" data-id="${i(it.id)}"${o.n?` data-k="${i(o.thr)}"`:''}><span class="brfav" style="background:${it.bad?'#9AA3AD':BRF_LC[L2.k]||'#8C9AA8'}">${i(it.up?'⇪':brfIni(it))}</span>
+ <span class="brft"><span class="brff"><b>${it.read?'':'<i class="brfdot"></i>'}${i(nm)}</b><small>${o.n?`<em class="brfcnt">${o.n}</em> `:''}${i(brfWhen(it.bump||it.at))}</small></span><span class="brfsj">${i(it.subj||brfT('noSubj'))}</span><span class="brfs">${i(brfSumOf(it))}</span>${chips?`<span class="brfls">${chips}</span>`:''}</span>${it.bad?'':brfStar(it)}</button>`}
 function brfSavedName(it){const s=it.saved;if(!s)return'';const f=s.f&&Vs(s.f),fn=f?Ri(f):s.fn||'';let a='';try{if(s.zl)a=zlt('a_'+s.zl)}catch{}return s.pick?(a&&fn?a+' › '+fn:fn||a):a||fn}
 /* one «Post»: letters to the own address, QR uploads, photographed and pasted letters (g.mail), written letters (g.drafts) */
 const brfMLab=x=>{const t=[x.from,x.ref,(x.text||'').slice(0,400)].join(' ');let k='';for(const[q,rx]of BRF_LRX)if(q!=='up'&&rx.test(t)){k=q;break}return k};
@@ -257,11 +263,15 @@ const BRF_I={"in": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentCol
 const brfQs=(...a)=>a.filter(Boolean).join(' ').toLowerCase();
 function brfScreen(){const B=brfD();brfTidy();let tab=m.brfF||'in';if(!/^(in|out|drf|arc)$/.test(tab))tab=m.brfF='in';const sub=m.brfSub||'',sel=m.brfSelOn?m.brfSel||(m.brfSel={}):null,qq=brfLow(m.brfQ);
  const D=g.drafts||[];
- let A=B.items.map(it=>{const L2=brfLab(it);return{key:'b:'+it.id,at:it.at||0,st:it.star?1:0,tab:it.saved?'arc':'in',neu:!it.read,due:!!(it.due||it.term)&&!it.saved,unk:!L2.known&&!it.up,me:!!L2.me,q:brfQs(it.fromN,it.from,it.subj,brfSumOf(it),(it.text||'').slice(0,600)),sv:!it.bad&&!it.saved,h:()=>brfRow(it)}})
-  .concat(brfInMail().map(x=>({key:'m:'+x.id,at:x.ts||0,st:0,tab:'in',neu:0,due:!!x.due&&x.status!=='done',unk:0,q:brfQs(x.from,x.ref,(x.text||'').slice(0,600)),h:()=>brfRowM(x)})))
+ let A=B.items.map(it=>{const L2=brfLab(it);return{key:'b:'+it.id,at:it.bump||it.at||0,st:it.star?1:0,tab:it.saved?'arc':'in',neu:!it.read,due:!!(it.due||it.term)&&!it.saved,unk:!L2.known&&!it.up,me:!!L2.me,q:brfQs(it.fromN,it.from,it.subj,brfSumOf(it),(it.text||'').slice(0,600)),sv:!it.bad&&!it.saved,h:()=>brfRow(it)}})
+  .filter(a=>{const it=B.items.find(q=>'b:'+q.id===a.key);return sub==='snz'?!!(it&&it.snz):!(it&&it.snz)});
+ if(sub!=='snz'){const G={};A.forEach(a=>{if(a.tab!=='in')return;const it=B.items.find(q=>'b:'+q.id===a.key);if(!it||it.up||it.bad)return;const k=brfTk(it);(G[k]=G[k]||[]).push([a,it])});
+  for(const k in G){const L=G[k],sent=D.filter(x=>x.sent&&brfTkW(x)===k);if(L.length+sent.length<2)continue;L.sort((p,q)=>(q[1].bump||q[1].at||0)-(p[1].bump||p[1].at||0));const[h,last]=L[0],n=L.length+sent.length,ids=L.map(z=>z[0].key);
+   A=A.filter(a=>!ids.includes(a.key)||a===h);Object.assign(h,{key:'t:'+k,at:Math.max(last.bump||last.at||0,...sent.map(x=>x.at||0)),neu:L.some(z=>!z[1].read),st:L.some(z=>z[1].star)?1:0,q:L.map(z=>z[0].q).join(' '),sv:0,h:()=>brfRow(last,{n,thr:k})})}}
+  A=A.concat(brfInMail().map(x=>({key:'m:'+x.id,at:x.ts||0,st:0,tab:'in',neu:0,due:!!x.due&&x.status!=='done',unk:0,q:brfQs(x.from,x.ref,(x.text||'').slice(0,600)),h:()=>brfRowM(x)})))
   .concat(D.map(x=>({key:'w:'+x.id,at:x.at||0,st:0,tab:x.sent?'out':'drf',neu:0,due:0,unk:0,q:brfQs(x.to,x.subj,(x.text||'').slice(0,400)),h:()=>brfRowW(x)})));
  const cnt=t=>A.filter(a=>a.tab===t).length,nNew=A.filter(a=>a.tab==='in'&&a.neu).length;
- A=A.filter(a=>a.tab===tab);if(sub==='new')A=A.filter(a=>a.neu);else if(sub==='due')A=A.filter(a=>a.due);else if(sub==='unk')A=A.filter(a=>a.unk);else if(sub==='star')A=A.filter(a=>a.st);
+ const nSnz=B.items.filter(q=>q.snz).length;A=A.filter(a=>sub==='snz'?a.key[0]==='b':a.tab===tab);if(sub==='new')A=A.filter(a=>a.neu);else if(sub==='due')A=A.filter(a=>a.due);else if(sub==='unk')A=A.filter(a=>a.unk);else if(sub==='star')A=A.filter(a=>a.st);
  A.sort((a,b)=>b.st-a.st||b.at-a.at);m.brfVis=A.map(a=>a.key);
  const ns=sel?Object.keys(sel).length:0,TB={in:'tIn',out:'tOut',drf:'tDrf',arc:'tArc'};
  const top=sel?`<div class="brfselh"><button type="button" class="brfbtn s" data-bra="selall">${i(ns&&ns>=A.length?brfT('selNone'):brfT('selAll'))}</button><b id="brfseln">${i(brfT('selN',{n:ns}))}</b><button type="button" class="brfbtn p" data-bra="seldone">${i(brfT('selDone'))}</button></div>`
@@ -274,7 +284,7 @@ function brfScreen(){const B=brfD();brfTidy();let tab=m.brfF||'in';if(!/^(in|out
  ${sel?'':`<div class="brftabs">${Object.keys(TB).map(k=>`<button type="button" class="${tab===k?'on':''}" data-bra="f" data-k="${k}">${BRF_I[k]}<span>${i(brfT(TB[k]))}</span>${k==='in'&&nNew?`<em>${nNew}</em>`:''}</button>`).join('')}</div>`}
  ${showQ&&!sel?`<div class="brfqs"><label class="brfq">${BRF_I.srch}<input id="brfq" type="search" value="${i(m.brfQ||'')}" placeholder="${i(brfT('q'))}" autocomplete="off" enterkeyhint="search"></label></div>`:''}
  ${m.brfFOn&&!sel?`<div class="brfcs">${[['','all'],['new','fNew'],['due','frist'],['unk','fUnk'],['star','star']].map(([k,t])=>`<button type="button" class="brfc${sub===k?' on':''}" data-bra="sub" data-k="${k}">${i(brfT(t))}</button>`).join('')}</div>`:''}
- ${sel?'':`<div class="brflh"><b>${i(brfT(TB[tab]))} (${A.length})</b><span>${tab==='in'&&nNew?`<button type="button" class="brflink" data-bra="allread">✓ ${i(brfT('allRead'))}</button>`:''}${A.length?`<button type="button" class="brflink" data-bra="selon">${i(brfT('sel'))}</button>`:''}</span></div>`}
+ ${sel?'':`<div class="brflh"><b>${i(brfT(TB[tab]))} (${A.length})</b><span>${tab==='in'&&(nSnz||sub==='snz')?`<button type="button" class="brflink${sub==='snz'?' on':''}" data-bra="sub" data-k="${sub==='snz'?'':'snz'}">⏰ ${i(brfT('snzN',{n:nSnz}))}</button>`:''}${tab==='in'&&nNew&&sub!=='snz'?`<button type="button" class="brflink" data-bra="allread">✓ ${i(brfT('allRead'))}</button>`:''}${A.length?`<button type="button" class="brflink" data-bra="selon">${i(brfT('sel'))}</button>`:''}</span></div>`}
  ${A.length?`<div class="brfcard brflist">${rows}</div><p class="brfnone brfnohit"${qq&&!A.some(a=>a.q.includes(qq))?'':' hidden'}>${i(brfT('noHit'))}</p>`:`<p class="brfnone">${i(tab==='in'?(B.tok?brfT('none'):brfT('none0')):brfT('noHit'))}</p>`}
  ${B.tok&&!sel?`<p class="brfhint">${i(brfT('pullH'))}</p>`:''}
  ${sel?`<p class="brfnote">${i(brfT('selHint'))}</p><div class="brfselbar"><button type="button" class="brfbtn s" data-bra="selfold">📁 ${i(brfT('inF'))}</button><button type="button" class="brfbtn s" data-bra="selread">✓ ${i(brfT('markRead'))}</button><button type="button" class="brfbtn r" data-bra="seldel" id="brfseldel"${ns?'':' disabled'}>🗑 ${i(m.brfSelQ?brfT('delNQ',{n:ns}):brfT('delN',{n:ns}))}</button></div>`:''}</div>`}
@@ -287,13 +297,14 @@ function brfOpenScreen(){const B=brfD(),it=B.items.find(q=>q.id===m.brfId);if(!i
  const canRep=!it.up&&!it.bad&&/@/.test(it.from||''),showSum=!it.bad&&(facts.length||brfLow(brfSumOf(it)).replace(/[\s.!?]+/g,' ').trim()!==brfLow(txt).replace(/[\s.!?]+/g,' ').trim()&&txt.length>160);
  const nm=it.fromN||(it.from||'').split('@')[0]||brfName(it),dt=new Date(it.at||Date.now());
  const B2=(a,ic,t,c)=>`<button type="button" class="brfmb${c?' '+c:''}" data-bra="${a}">${BRF_I[ic]}<span>${i(t)}</span></button>`;
- return`<div class="screen dhome brfw brfo brfmail"><div class="brfobar"><button type="button" class="brfib" data-act="go" data-to="post" aria-label="back">${BRF_I.back}</button><b>${i(brfT(it.saved?'tArc':'tIn'))}</b><button type="button" class="brfib${m.brfDel===it.id?' warn':''}" data-bra="del" aria-label="${i(brfT('del'))}">${BRF_I.trash}</button>${it.bad||it.saved?'':`<button type="button" class="brfib" data-bra="save" aria-label="${i(brfT('save'))}">${BRF_I.arc}</button>`}<button type="button" class="brfib" data-bra="more" aria-label="${i(brfT('menu'))}">${BRF_I.dots}</button></div>
- ${m.brfDel===it.id?`<p class="brfrule warn">${i(brfT('delQ'))} – ${i(brfT('del'))}?</p>`:''}
+ return`<div class="screen dhome brfw brfo brfmail"><div class="brfobar"><button type="button" class="brfib" data-act="go" data-to="post" aria-label="back">${BRF_I.back}</button><b>${i(brfT(it.saved?'tArc':'tIn'))}</b>${it.saved||it.bad?'':`<button type="button" class="brfib" data-bra="snz" aria-label="${i(brfT('snz'))}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M5 3L2 6M19 3l3 3"/></svg></button>`}<button type="button" class="brfib${m.brfDel===it.id?' warn':''}" data-bra="del" aria-label="${i(brfT('del'))}">${BRF_I.trash}</button>${it.bad||it.saved?'':`<button type="button" class="brfib" data-bra="save" aria-label="${i(brfT('save'))}">${BRF_I.arc}</button>`}<button type="button" class="brfib" data-bra="more" aria-label="${i(brfT('menu'))}">${BRF_I.dots}</button></div>
+ ${it.snz?`<div class="brftrb"><span>⏰ ${i(brfT('snzOk',{d:brfWhenL(it.snz)}))}</span><button type="button" class="brflink" data-bra="unsnz" data-id="${i(it.id)}">${i(brfT('snzBack'))}</button></div>`:''}${m.brfDel===it.id?`<p class="brfrule warn">${i(brfT('delQ'))} – ${i(brfT('del'))}?</p>`:''}
  <div class="brfsnd"><span class="brfav" style="background:${BRF_LC[L2.k]||'#B9C6D2'}">${i(it.up?'⇪':brfIni(it))}</span><span class="brfsm"><b>${i(it.from&&!it.up?it.from:nm)}</b><small><span>${it.fromN?i(it.fromN)+' · ':''}${i(brfT('toMe',{a:B.addr||'Butler'}))}</span><span>${i((w=>/:/.test(w)?w:w+', '+String(dt.getHours()).padStart(2,'0')+':'+String(dt.getMinutes()).padStart(2,'0'))(brfWhen(it.at)))}</span></small></span>${it.bad?'':brfStar(it)}</div>
  <div class="brfmeta">${brfChip(L2.k)}${L2.me?`<span class="brfl me">${i(brfT('me'))}</span>`:''}${!L2.known&&!it.up?`<span class="brfl unk">${i(brfT('unk'))}</span>`:''}${it.star?`<span class="brfl star">★ ${i(brfT('star'))}</span>`:''}</div>
  <h3 class="brfsubj">${i(it.subj||brfT('noSubj'))}</h3>
+ ${it.bad?'':brfSmartRow(it)}${it.bad?'':`<div class="brftools"><button type="button" data-bra="trn">🌐 ${i(brfT('tr'))}</button><button type="button" data-bra="speak">🔊 ${i(brfT('read'))}</button><button type="button" data-bra="reader">⤢ ${i(brfT('sheet'))}</button></div>`}
  <div class="brfcard brfbody">${showSum?`<div class="brfsum"><b>${i(brfT('sum'))}</b><p>${i(brfSumOf(it))}</p>${facts.length?`<p class="brffacts">${facts.map(i).join('<br>')}</p>`:''}</div>`:''}${it.bad?'':brfTodo(it)}
- ${txt?`<div class="brftext${long&&!full?' cut':''}">${i(txt)}</div>${long&&!full?`<button type="button" class="brflink" data-bra="full">${i(brfT('more'))}</button>`:''}`:''}
+ ${txt?`<div class="brftext brftap${long&&!full?' cut':''}" data-bra="reader">${i(txt)}</div>${long&&!full?`<button type="button" class="brflink" data-bra="full">${i(brfT('more'))}</button>`:''}`:''}
  ${atts?`<div class="brfths">${atts}</div>`:''}
  ${SG.sig?`<button type="button" class="brfsig" data-bra="sig">${m.brfSigOn===it.id?'⌃':'⌄'} ${i(brfT('sigH'))}${SG.app?' · '+i(SG.app):''}</button>`:''}
  ${it.saved?`<button type="button" class="brfsaved" data-bra="doc">✓ ${i(brfT('savedIn',{f:brfSavedName(it)}))} · ${i(brfT('open'))} ›</button>`:''}</div>
@@ -321,12 +332,15 @@ function brfAddrScreen(){const B=brfD();
  <button type="button" class="brfbtn p wide" data-bra="sync">${i(brfT('fetch'))}</button>
  ${Object.keys(B.block||{}).length?`<div class="brfcard brfpad"><div class="brfh">${i(brfT('blockL'))}</div>${Object.keys(B.block).map(a=>`<div class="brfblk"><span>${i(a)}</span><button type="button" class="brflink" data-bra="unblock" data-a="${i(a)}">${i(brfT('unblock'))}</button></div>`).join('')}</div>`:''}
  <p class="brfnote">🔒 ${i(brfT('lock'))}</p><button type="button" class="brflink danger" data-bra="drop">${i(m.brfDropQ?brfT('dropQ'):brfT('drop'))}</button></div>`}
-(Hooks.h.screen=Hooks.h.screen||[]).unshift(()=>{try{if(m.route==='brf'||m.route==='post')return brfScreen();if(m.route==='brfo')return brfOpenScreen();if(m.route==='brfa')return brfAddrScreen();if(m.route==='brfpdf')return brfPdfScreen()}catch(e){Hooks.err('brfscreen',e)}});
+(Hooks.h.screen=Hooks.h.screen||[]).unshift(()=>{try{if(m.route==='brf'||m.route==='post')return brfScreen();if(m.route==='brfo')return brfOpenScreen();if(m.route==='brfa')return brfAddrScreen();if(m.route==='brfpdf')return brfPdfScreen();if(m.route==='brfr')return brfReaderScreen();if(m.route==='brft')return brfThrScreen()}catch(e){Hooks.err('brfscreen',e)}});
 
 /* ---------- v151: select several, swipe, pull to refresh, search, reply, menu ---------- */
 let brfSwT=0,brfSwOpen=null;
-function brfByKey(key){const k=String(key||''),t=k[0],id=k.slice(2);if(t==='b')return{t,it:brfD().items.find(q=>q.id===id)};if(t==='m')return{t,it:(g.mail||[]).find(q=>q&&q.id===id)};if(t==='w')return{t,it:(g.drafts||[]).find(q=>q.id===id)};return{t}}
-function brfDropKeys(keys){const B=brfD(),S=new Set(keys);let n=0;
+const brfSubjN=t=>brfLow(String(t||'').replace(/^\s*((re|aw|antw|wg|fwd?|tr)\s*(\[\d+\])?\s*:\s*)+/i,'')).replace(/\s+/g,' ').trim();
+const brfTk=it=>(it.from||'')+'|'+brfSubjN(it.subj);
+const brfTkW=x=>brfLow(String(x.to||'').replace(/.*<([^>]+)>.*/,'$1'))+'|'+brfSubjN(x.subj);
+function brfByKey(key){const k=String(key||''),t=k[0],id=k.slice(2);if(t==='b')return{t,it:brfD().items.find(q=>q.id===id)};if(t==='m')return{t,it:(g.mail||[]).find(q=>q&&q.id===id)};if(t==='w')return{t,it:(g.drafts||[]).find(q=>q.id===id)};if(t==='t')return{t,its:brfD().items.filter(q=>brfTk(q)===k.slice(2))};return{t}}
+function brfDropKeys(keys){const B=brfD(),S=new Set(keys),TK=new Set(keys.filter(k=>k[0]==='t').map(k=>k.slice(2)));let n=0;B.items.forEach(it=>{if(TK.has(brfTk(it))&&!it.saved)S.add('b:'+it.id)});
  B.items=B.items.filter(it=>{if(S.has('b:'+it.id)){brfFree(it);n++;return!1}return!0});
  if(g.mail)g.mail=g.mail.filter(x=>{if(x&&S.has('m:'+x.id)){n++;return!1}return!0});
  if(g.drafts)g.drafts=g.drafts.filter(x=>{if(S.has('w:'+x.id)){n++;return!1}return!0});$();return n}
@@ -354,7 +368,7 @@ document.addEventListener('input',e=>{const t=e.target;if(!t||t.id!=='brfq')retu
 function brfFilterRows(){const q=brfLow(m.brfQ);let k=0;document.querySelectorAll('.brfw.powr .brfsw').forEach(w=>{const ok=!q||String(w.dataset.q||'').includes(q);w.hidden=!ok;if(ok)k++});const nh=document.querySelector('.brfw.powr .brfnohit');if(nh)nh.hidden=!(q&&!k)}
 const brfThumb={};
 function brfThumbs(){document.querySelectorAll('.brfo img[data-ref]:not([src])').forEach(async im=>{const ref=im.dataset.ref;try{if(!brfThumb[ref]){const b64=await ni(ref);if(!b64)return;brfThumb[ref]=URL.createObjectURL(new Blob([brfU8(atob(b64))],{type:im.dataset.ty||'image/jpeg'}))}im.src=brfThumb[ref]}catch(e){Hooks.err('brfthumb',e)}})}
-Hooks.on('render',()=>{try{if(m.route==='post'||m.route==='brf'){if(m.brfQ)brfFilterRows();const B=brfD();if(B.tok&&m.logged&&!brfBusy&&Date.now()-brfLast>6e4){brfLast=Date.now();setTimeout(()=>brfSync(0),400)}}else{if(m.brfSelOn){m.brfSelOn=0;m.brfSel={}}brfSwOpen=null}
+Hooks.on('render',()=>{try{if(brfSp.on&&m.route!=='brfr')brfSpStop();if(m.route==='post'||m.route==='brf'){if(m.brfQ)brfFilterRows();const B=brfD();if(B.tok&&m.logged&&!brfBusy&&Date.now()-brfLast>6e4){brfLast=Date.now();setTimeout(()=>brfSync(0),400)}}else{if(m.brfSelOn){m.brfSelOn=0;m.brfSel={}}brfSwOpen=null}
  if(m.route==='brfo')brfThumbs()}catch(e){Hooks.err('brfv151',e)}});
 const brfShut=()=>{try{m.sheet=null;v()}catch{}};
 async function brfShareIt(it){try{const text=[it.subj,brfSig(await brfFull(it)).body].filter(Boolean).join('\n\n');const files=[];
@@ -449,6 +463,83 @@ function brfFwdSheet(it){const subj=/^(fwd?|wg)\s*:/i.test(it.subj||'')?it.subj:
    const l=document.createElement('a');l.href='mailto:'+encodeURIComponent(to).replace('%40','@')+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(full);l.target='_top';l.rel='noopener';document.body.appendChild(l);try{l.click()}catch{}l.remove();brfShut()});
   setTimeout(()=>{const t=el.querySelector('#brffto');t&&t.focus()},120)})}
 
+/* ---------- v156: smart buttons · reader (pinch zoom) · translate · read aloud · later · conversation ---------- */
+function brfIbanOk(x){x=x.replace(/\s/g,'').toUpperCase();if(!/^[A-Z]{2}\d{2}[A-Z0-9]{11,30}$/.test(x))return!1;const r=(x.slice(4)+x.slice(0,4)).replace(/[A-Z]/g,c=>c.charCodeAt(0)-55);let mm=0;for(const ch of r)mm=(mm*10+ +ch)%97;return mm===1}
+function brfSmart(it){const t=String(it.text||'')+'\n'+(it.subj||''),o={};
+ const ib=t.match(/\b[A-Z]{2}\d{2}(?:[ ]?[A-Z0-9]{4}){3,7}(?:[ ]?[A-Z0-9]{1,3})?\b/g)||[];for(const c of ib)if(brfIbanOk(c)){o.iban=c.replace(/\s/g,'').replace(/(.{4})/g,'$1 ').trim();break}
+ o.amt=+it.amt||(()=>{const mm=t.match(/(\d{1,3}(?:\.\d{3})*,\d{2})\s?(?:€|EUR)|(?:€|EUR)\s?(\d{1,3}(?:\.\d{3})*,\d{2})/);return mm?+(mm[1]||mm[2]).replace(/\./g,'').replace(',','.'):0})();
+ const ph=t.match(/(?:tel(?:efon)?\.?|fon|rufnummer|hotline|rückfragen|erreichen sie uns|anrufen)[^\d+\n]{0,25}(\+?\d[\d /()–-]{5,20}\d)/i)||t.match(/(?:^|\s)((?:\+49|0049|0)[1-9]\d{1,4}[ /-]?\d{3,9}(?:[ -]?\d{1,5})?)(?=\s|$|[.,;])/m);
+ if(ph){const d=ph[1].replace(/[^\d+]/g,'');if(d.length>=6&&d.length<=15&&(!o.iban||!o.iban.replace(/\s/g,'').includes(d)))o.tel=ph[1].trim()}
+ const rf=t.match(/(?:verwendungszweck|rechnungs-?n(?:r|ummer)\.?|kunden-?n(?:r|ummer)\.?|aktenzeichen|vertrags-?n(?:r|ummer)\.?|referenz)\s*:?\s*([A-Z0-9][A-Z0-9 ./-]{3,30}[A-Z0-9])/i);o.ref=rf?rf[1].trim():(it.an&&it.an.ref)||'';
+ o.term=it.term;return o}
+function brfSmartRow(it){const o=brfSmart(it),b=[];
+ if(o.iban||o.amt&&/(überweis|zahlbar|zahlung|betrag|rechnung|beitrag)/i.test(it.text||''))b.push(`<button type="button" data-bra="pay">💶 ${i(o.amt?brfT('pay',{a:brfEur(o.amt)}):brfT('payT'))}</button>`);
+ if(o.iban)b.push(`<button type="button" data-bra="iban">📋 ${i(brfT('ibanC'))}</button>`);
+ if(o.tel)b.push(`<a class="brfsmb" href="tel:${i(o.tel.replace(/[^\d+]/g,''))}">📞 ${i(brfT('call'))}</a>`);
+ if(o.term)b.push(`<button type="button" data-bra="cal">📅 ${i(brfT('aptC'))}</button>`);
+ return b.length?`<div class="brfsmart">${b.join('')}</div>`:''}
+function brfPaySheet(it){const o=brfSmart(it),nm=it.fromN||brfNm(it)||'',amt=o.amt?o.amt.toFixed(2):'',ref=o.ref||it.subj||'';
+ const giro=['BCD','002','1','SCT','',nm.slice(0,70),(o.iban||'').replace(/\s/g,''),amt?'EUR'+amt:'','','',ref.slice(0,140)].join('\n');let qr='';try{if(o.iban)qr=brfQrSvg(giro)}catch{}
+ const row=(l,v)=>v?`<div class="brfpr"><span><small>${i(l)}</small><b>${i(v)}</b></span><button type="button" class="brflink" data-c="${i(v)}">${i(brfT('copy'))}</button></div>`:'';
+ H(brfT('payT'),`<div class="brfw brfpay">${row(brfT('payee'),nm)}${row('IBAN',o.iban)}${row(brfT('amtL'),o.amt?brfEur(o.amt):'')}${row(brfT('purp'),ref)}
+ <button type="button" class="brfbtn p" data-c="${i([nm,o.iban,o.amt?brfEur(o.amt):'',ref].filter(Boolean).join('\n'))}">${i(brfT('copyAll'))}</button>
+ ${qr?`<div class="brfgiro">${qr}<p>${i(brfT('giro'))}</p></div>`:''}<p class="brfrule">${i(brfT('payNo'))}</p></div>`,el=>{el.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)brfCopy(b.dataset.c)})})}
+function brfSnzOpts(){const n=new Date(),d=(dd,h)=>{const x=new Date(n);x.setDate(x.getDate()+dd);x.setHours(h,0,0,0);return x},O=[];
+ if(n.getHours()<18)O.push(['snzEv',d(0,19)]);O.push(['snzMo',d(1,8)]);const sat=(6-n.getDay()+7)%7||7;O.push(['snzWe',d(sat,9)]);const mon=(8-n.getDay())%7||7;O.push(['snzNw',d(mon,8)]);return O}
+const brfWhenL=t=>new Date(t).toLocaleString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
+function brfSnzSheet(it){const O=brfSnzOpts();
+ H(brfT('snzT'),`<div class="brfw brfmenu">${O.map(([k,t])=>`<button type="button" data-t="${+t}"><span>${i(brfT(k))}</span><small>${i(brfWhenL(+t))}</small></button>`).join('')}
+ <label class="brfinp"><span>${i(brfT('snzPick'))}</span><input type="datetime-local" id="brfsnzd"></label><p class="brfrule">${i(brfT('snzHint'))}</p></div>`,el=>{
+  const go=t=>{if(!(t>Date.now()))return;it.snz=t;it.read=1;it.readAt=it.readAt||Date.now();$();brfShut();T(brfT('snzOk',{d:brfWhenL(t)}));R('post')};
+  el.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b)go(+b.dataset.t)});el.addEventListener('change',e=>{if(e.target.id==='brfsnzd')go(new Date(e.target.value).getTime())})})}
+/* translate: built-in Translator API where the browser has one, otherwise Google Translate in the browser (asks first) */
+const BRF_LN={ru:'Русский',uk:'Українська',tr:'Türkçe',pl:'Polski',fr:'Français',es:'Español',en:'English',de:'Deutsch',it:'Italiano',ro:'Română',bg:'Български',sr:'Srpski',hr:'Hrvatski'};
+const brfTrC={};
+function brfTrLang(){const l=String(g.lang||'de').slice(0,2);return l==='de'?'en':l}
+async function brfTranslate(it){const to=brfTrLang(),txt=brfSig(await brfFull(it)).body;
+ try{if(self.Translator&&Translator.create){m.brfTrBusy=1;v();const tr=await Translator.create({sourceLanguage:'de',targetLanguage:to});const out=[];for(const p of txt.split(/\n{2,}/))out.push(p.trim()?await tr.translate(p):'');brfTrC[it.id]={to,t:out.join('\n\n')};m.brfTrOn=it.id;m.brfTrBusy=0;m.route==='brfr'?v():R('brfr');return}}catch(e){m.brfTrBusy=0;Hooks.err('brftr',e)}
+ H(brfT('tr'),`<div class="brfw brfnf"><p class="brfrule">${i(brfT('trWeb'))}</p><div class="brfrowb"><button type="button" class="brfbtn p" data-r="go">${i(brfT('trOpen'))} ↗</button></div></div>`,el=>{el.addEventListener('click',e=>{if(!e.target.closest('[data-r=go]'))return;
+  const u='https://translate.google.com/?sl=de&tl='+to+'&op=translate&text='+encodeURIComponent(txt.slice(0,4500));const l=document.createElement('a');l.href=u;l.target='_blank';l.rel='noopener noreferrer';document.body.appendChild(l);l.click();l.remove();brfShut()})})}
+/* read aloud with the voice of the device; the sentence being read is highlighted */
+const brfSp={on:0,it:null,S:[],k:0,rate:1,pause:0};
+function brfSents(t){return String(t||'').replace(/\s+\n/g,'\n').split(/(?<=[.!?:])\s+|\n+/).map(x=>x.trim()).filter(Boolean)}
+function brfSpeakLang(t){return/[а-яё]/i.test(t)?'ru-RU':/[ğışçöü]/i.test(t)&&/[ğış]/i.test(t)?'tr-TR':'de-DE'}
+async function brfSpeak(it){if(!self.speechSynthesis){T(brfT('rdNo'));return}const tx=m.brfTrOn===it.id&&brfTrC[it.id]?brfTrC[it.id].t:[it.subj,brfSig(await brfFull(it)).body].filter(Boolean).join('.\n');
+ speechSynthesis.cancel();Object.assign(brfSp,{on:1,it:it.id,S:brfSents(tx),k:0,pause:0,lang:brfSpeakLang(tx)});if(m.route!=='brfr')R('brfr');else v();brfSpNext()}
+function brfSpNext(){if(!brfSp.on||brfSp.pause)return;if(brfSp.k>=brfSp.S.length){brfSp.on=0;m.route==='brfr'&&v();return}const u=new SpeechSynthesisUtterance(brfSp.S[brfSp.k]);u.lang=brfSp.lang;u.rate=brfSp.rate;
+ try{const vs=speechSynthesis.getVoices().filter(x=>x.lang&&x.lang.replace('_','-').startsWith(brfSp.lang.slice(0,2)));if(vs.length)u.voice=vs.find(x=>/premium|enhanced|siri/i.test(x.name))||vs[0]}catch{}
+ u.onend=()=>{if(!brfSp.on||brfSp.pause)return;brfSp.k++;brfSpPaint();brfSpNext()};u.onerror=()=>{};speechSynthesis.speak(u);brfSpPaint()}
+function brfSpPaint(){document.querySelectorAll('.brfrd .brfsn').forEach((e,k)=>e.classList.toggle('on',brfSp.on&&k===brfSp.k));const p=document.querySelector('.brfrd .brfspbar i');if(p)p.style.width=(brfSp.S.length?Math.round(100*brfSp.k/brfSp.S.length):0)+'%';const pp=document.querySelector('[data-bra=sppl]');if(pp)pp.textContent=brfSp.pause?'▶':'❚❚'}
+function brfSpStop(){brfSp.on=0;brfSp.pause=0;try{speechSynthesis.cancel()}catch{}}
+/* full page reader */
+function brfReaderScreen(){const B=brfD(),it=B.items.find(q=>q.id===m.brfId);if(!it){m.route='post';return brfScreen()}if(it.tlen&&!brfTx[it.id])brfFull(it).then(()=>{m.route==='brfr'&&v()});
+ const raw=it.tlen?(brfTx[it.id]||it.text):it.text||'',tr=m.brfTrOn===it.id&&brfTrC[it.id],body=tr?tr.t:brfSig(raw).body,fs=B.fs||19,dt=new Date(it.at||Date.now());
+ const txt=brfSp.on&&brfSp.it===it.id?brfSp.S.slice(it.subj&&!tr?1:0).map(x=>`<span class="brfsn">${i(x)}</span>`).join(' '):i(body);
+ return`<div class="screen brfw brfrd" style="--fs:${fs}px"><div class="brfrbar"><button type="button" class="brfib" data-bra="rclose" aria-label="close">${BRF_I.x}</button><b>${i(it.subj||brfT('noSubj'))}</b><button type="button" class="brfaz" data-bra="fsm">A−</button><button type="button" class="brfaz b" data-bra="fsp">A+</button></div>
+ <div class="brfrh"><b>${i(it.from&&!it.up?it.from:brfName(it))}</b><br>${i(brfT('toMe',{a:B.addr||'Butler'}))} · ${i(dt.toLocaleString('de-DE',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}))}</div>
+ ${tr?`<div class="brftrb"><span>🌐 ${i(brfT('trD',{l:BRF_LN[tr.to]||tr.to}))}</span><button type="button" class="brflink" data-bra="trorig">${i(brfT('orig'))}</button></div>`:''}${m.brfTrBusy?`<p class="brfrule">${i(brfT('trBusy'))}</p>`:''}
+ <div class="brfrt" id="brfrt2">${txt}</div>
+ <div class="brfrtools"><button type="button" data-bra="trn">🌐 ${i(brfT('tr'))}</button><button type="button" data-bra="speak">🔊 ${i(brfT('read'))}</button></div>
+ ${brfSp.on&&brfSp.it===it.id?`<div class="brfsp"><div class="brfspc"><span>🔊 ${i(brfT('read'))}</span><button type="button" data-bra="sprate">${String(brfSp.rate).replace('.',',')}×</button></div><div class="brfspbar"><i style="width:${brfSp.S.length?Math.round(100*brfSp.k/brfSp.S.length):0}%"></i></div><div class="brfspc"><button type="button" data-bra="spb">⏮</button><button type="button" class="pp" data-bra="sppl">${brfSp.pause?'▶':'❚❚'}</button><button type="button" data-bra="spf">⏭</button><button type="button" data-bra="spx">✕</button></div></div>`
+ :`<div class="brfrbot"><button type="button" class="brfmb" data-bra="copyit">${BRF_I.copy}<span>${i(brfT('copy'))}</span></button><button type="button" class="brfmb" data-bra="print">${BRF_I.prn}<span>${i(brfT('print'))}</span></button><button type="button" class="brfmb x" data-bra="pdf">${BRF_I.pdf}<span>${i(brfT('asPdf'))}</span></button></div>`}</div>`}
+function brfFs(d){const B=brfD();B.fs=Math.max(13,Math.min(40,Math.round((B.fs||19)+d)));const r=document.querySelector('.brfrd');if(r)r.style.setProperty('--fs',B.fs+'px');$()}
+(()=>{let P=null,dn=null;const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+ document.addEventListener('touchstart',e=>{const r=e.target.closest&&e.target.closest('.brfrd');if(!r)return;if(e.touches.length===2){P={d:dist(e.touches),fs:brfD().fs||19};dn=null}else if(e.touches.length===1&&(document.scrollingElement||document.documentElement).scrollTop<=0)dn={y:e.touches[0].clientY,x:e.touches[0].clientX}},{passive:true});
+ document.addEventListener('touchmove',e=>{if(P&&e.touches.length===2){e.cancelable&&e.preventDefault();const f=Math.max(13,Math.min(40,P.fs*dist(e.touches)/P.d)),r=document.querySelector('.brfrd');if(r)r.style.setProperty('--fs',f.toFixed(1)+'px');P.cur=f}},{passive:false});
+ document.addEventListener('touchend',e=>{if(P&&e.touches.length<2){if(P.cur){const B=brfD();B.fs=Math.round(P.cur);$()}P=null}else if(dn&&e.changedTouches[0]){const dy=e.changedTouches[0].clientY-dn.y,dx=Math.abs(e.changedTouches[0].clientX-dn.x);const sel=String(document.getSelection()||'');if(dy>140&&dx<60&&!sel&&m.route==='brfr'){brfSpStop();R('brfo')}dn=null}},{passive:true});
+ ['gesturestart','gesturechange'].forEach(ev=>document.addEventListener(ev,e=>{if(e.target.closest&&e.target.closest('.brfrd'))e.preventDefault()},{passive:false}))})();
+/* conversation */
+function brfThrScreen(){const B=brfD(),k=m.brfThr||'',its=B.items.filter(q=>brfTk(q)===k&&!q.snz),sent=(g.drafts||[]).filter(x=>x.sent&&brfTkW(x)===k);if(!its.length){m.route='post';return brfScreen()}
+ its.forEach(q=>{if(!q.read){q.read=1;q.readAt=Date.now()}});setTimeout($,50);const L=its.map(q=>({at:q.at||0,me:0,q})).concat(sent.map(x=>({at:x.at||0,me:1,x}))).sort((a,b)=>a.at-b.at),last=its.slice().sort((a,b)=>(b.at||0)-(a.at||0))[0];
+ return`<div class="screen dhome brfw brfthr brfmail"><div class="brfobar"><button type="button" class="brfib" data-act="go" data-to="post" aria-label="back">${BRF_I.back}</button><b>${i(last.fromN||last.from.split('@')[0])} · ${L.length}</b></div>
+ <h3 class="brfsubj">${i(String(last.subj||'').replace(/^\s*((re|aw|wg|fwd?)\s*:\s*)+/i,''))}</h3><div class="brfbubs">${L.map(e=>e.me?`<div class="brfbub me"><small>${i(brfT('me'))} · ${i(brfWhen(e.at))} · ${i(brfT('sentL'))}</small>${i(String(e.x.text||'').split(/\n>|\n\n(?:Am |On |----------)/)[0].trim().slice(0,600))}</div>`
+  :`<button type="button" class="brfbub" data-bra="open" data-id="${i(e.q.id)}"><small>${i(e.q.fromN||e.q.from.split('@')[0])} · ${i(brfWhen(e.at))}</small>${i(brfSig(e.q.text).body.slice(0,600))}${(e.q.att||[]).length?`<span class="brfl att">📎 ${i(e.q.att.map(a=>a.n).join(', '))}</span>`:''}${e.q.due?`<span class="brfl due">${i(brfT('frist')+' '+String(e.q.due).slice(8,10)+'.'+String(e.q.due).slice(5,7)+'.')}</span>`:''}</button>`).join('')}</div>
+ <div class="brfthrin"><input id="brfthrt" placeholder="${i(brfT('repPh'))}" autocomplete="off"><button type="button" class="brfbtn p" data-bra="thrsend" data-id="${i(last.id)}">${i(brfT('repSend'))}</button></div></div>`}
+function brfThrSend(it){const inp=document.getElementById('brfthrt'),t=(inp&&inp.value||'').trim();if(!t)return;const subj=/^(re|aw)\s*:/i.test(it.subj||'')?it.subj:'Re: '+(it.subj||'');
+ const dt=new Date(it.at||Date.now()).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}),full=(t+'\n\n'+brfT('repWrote',{d:dt,n:it.fromN||it.from})+'\n'+brfSig(it.text).body.split('\n').slice(0,30).map(l=>'> '+l).join('\n')).slice(0,1800);
+ g.drafts=g.drafts||[];g.drafts.unshift({id:V(),to:it.from,subj,text:full,at:Date.now(),sent:!0});g.drafts=g.drafts.slice(0,30);$();
+ const l=document.createElement('a');l.href='mailto:'+encodeURIComponent(it.from).replace('%40','@')+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(full);l.target='_top';l.rel='noopener';document.body.appendChild(l);try{l.click()}catch{}l.remove();v()}
+
 /* ---------- actions ---------- */
 let brfChkT=0;
 function brfCheckName(nm){m.brfChk={n:nm,busy:1};clearTimeout(brfChkT);if(!nm)return;brfChkT=setTimeout(async()=>{try{const r=await brfApi('/api/check?n='+encodeURIComponent(nm));if(m.brfName===nm)m.brfChk={n:nm,valid:!!r.valid,free:!!r.free}}
@@ -468,15 +559,16 @@ async function brfOpenAtt(a){try{const b64=await ni(a.ref);if(!b64)return;const 
 function brfDelete(it){const B=brfD();brfFree(it);B.items=B.items.filter(q=>q!==it);$();T(brfT('deleted'))}
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-bra]');if(!b||!b.closest('.brfw'))return;const a=b.dataset.bra,B=brfD();
  try{const it=B.items.find(q=>q.id===(b.dataset.id||m.brfId));
-  if(/^(open|mopen|wopen)$/.test(a)){if(m.brfSelOn){const w=b.closest('.brfsw');if(w)brfSelTog(w);return}if(Date.now()-brfSwT<450)return;if(brfSwOpen){brfSwClose();return}}
+  if(/^(open|mopen|wopen|thr)$/.test(a)&&!b.closest('.brfthr')){if(m.brfSelOn){const w=b.closest('.brfsw');if(w)brfSelTog(w);return}if(Date.now()-brfSwT<450)return;if(brfSwOpen){brfSwClose();return}}
   if(a==='selon'){brfSelStart('');return}
   if(a==='seldone'){m.brfSelOn=0;m.brfSel={};v();return}
   if(a==='selall'){const S=m.brfSel=m.brfSel||{},vis=[...document.querySelectorAll('.brfselm .brfsw')].filter(w=>!w.hidden).map(w=>w.dataset.key);if(Object.keys(S).length>=vis.length)m.brfSel={};else vis.forEach(k=>S[k]=1);brfSelPaint();return}
   if(a==='selfold'){const its=Object.keys(m.brfSel||{}).map(brfByKey).filter(r=>r.t==='b'&&r.it&&!r.it.bad&&!r.it.saved).map(r=>r.it);if(its.length)brfFoldSheet(its);return}
-  if(a==='selread'){Object.keys(m.brfSel||{}).forEach(k=>{const r=brfByKey(k);if(r.t==='b'&&r.it&&!r.it.read){r.it.read=1;r.it.readAt=Date.now()}});$();m.brfSelOn=0;m.brfSel={};v();return}
+  if(a==='selread'){Object.keys(m.brfSel||{}).forEach(k=>{const r=brfByKey(k);(r.its||(r.t==='b'&&r.it?[r.it]:[])).forEach(q=>{if(!q.read){q.read=1;q.readAt=Date.now()}})});$();m.brfSelOn=0;m.brfSel={};v();return}
   if(a==='seldel'){const ks=Object.keys(m.brfSel||{});if(!ks.length)return;if(!m.brfSelQ){m.brfSelQ=1;b.textContent='🗑 '+brfT('delNQ',{n:ks.length});return}const n=brfDropKeys(ks);m.brfSelOn=0;m.brfSel={};m.brfSelQ=0;T(brfT('delDone',{n}));v();return}
   if(a==='swdel'){const k=b.dataset.key;brfSwOpen=null;const n=brfDropKeys([k]);if(n)T(k[0]==='b'?brfT('deleted'):brfT('delDone',{n}));v();return}
   if(a==='swsave'){const r=brfByKey(b.dataset.key);brfSwClose();if(r.t==='b'&&r.it)brfSaveSheet(r.it);return}
+  if(a==='thr'){m.brfThr=b.dataset.k;R('brft');return}
   if(a==='open'){m.brfId=b.dataset.id;const q=B.items.find(z=>z.id===m.brfId);if(q&&!q.read){q.read=1;q.readAt=Date.now();$()}R('brfo');return}
   if(a==='f'){m.brfF=b.dataset.k;m.brfSub='';v();return}
   if(a==='qon'){m.brfQOn=!m.brfQOn;if(!m.brfQOn)m.brfQ='';v();if(m.brfQOn)setTimeout(()=>{const q=document.getElementById('brfq');q&&q.focus()},60);return}
@@ -502,6 +594,21 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
   if(a==='reply'){brfReplySheet(it);return}
   if(a==='shareit'){brfShareIt(it);return}
   if(a==='fwd'){brfFwdSheet(it);return}
+  if(a==='reader'){if(String(document.getSelection()||''))return;m.brfTrOn=0;R('brfr');return}
+  if(a==='rclose'){brfSpStop();R('brfo');return}
+  if(a==='fsp'||a==='fsm'){brfFs(a==='fsp'?2:-2);return}
+  if(a==='trn'){if(m.brfTrOn===it.id&&brfTrC[it.id]){if(m.route!=='brfr')R('brfr');return}brfTranslate(it);return}
+  if(a==='trorig'){m.brfTrOn=0;v();return}
+  if(a==='speak'){brfSpeak(it);return}
+  if(a==='sppl'){if(brfSp.pause){brfSp.pause=0;brfSpNext()}else{brfSp.pause=1;speechSynthesis.cancel()}brfSpPaint();return}
+  if(a==='spf'||a==='spb'){brfSp.k=Math.max(0,Math.min(brfSp.S.length-1,brfSp.k+(a==='spf'?1:-1)));brfSp.pause=0;speechSynthesis.cancel();setTimeout(brfSpNext,60);return}
+  if(a==='spx'){brfSpStop();v();return}
+  if(a==='sprate'){const R2=[0.8,1,1.25,1.5];brfSp.rate=R2[(R2.indexOf(brfSp.rate)+1)%R2.length];b.textContent=String(brfSp.rate).replace('.',',')+'×';speechSynthesis.cancel();setTimeout(brfSpNext,60);return}
+  if(a==='pay'){brfPaySheet(it);return}
+  if(a==='iban'){const o=brfSmart(it);if(o.iban)brfCopy(o.iban.replace(/\s/g,''));return}
+  if(a==='snz'){brfSnzSheet(it);return}
+  if(a==='unsnz'){const q=B.items.find(z=>z.id===b.dataset.id);if(q){delete q.snz;q.bump=Date.now();q.read=0;$()}v();return}
+  if(a==='thrsend'){brfThrSend(it);return}
   if(a==='pdf'){R('brfpdf');return}
   if(a==='print'||a==='pdfprint'){brfPrint(it);return}
   if(a==='pdfshare'){brfPdfShare(it);return}
@@ -600,6 +707,38 @@ Hooks.css('docs-briefe',`
 
 /* v151 */
 
+/* v156 */
+.brfsmart{display:flex!important;gap:7px;overflow-x:auto;overflow-y:hidden;height:auto!important;min-height:50px!important;max-height:none!important;margin:0 0 9px;padding:2px 1px 4px;scrollbar-width:none;flex-wrap:nowrap}.brfsmart>*{height:auto!important;min-height:42px!important;max-height:none!important;display:inline-flex!important;align-items:center;line-height:1.2!important;box-sizing:border-box}.brfsmart::-webkit-scrollbar{display:none}
+.brfsmart button,.brfsmart a{flex:none;border:1.5px solid #2E7D52;background:var(--bd-glass,rgba(255,255,255,.95));color:#1F6B47;border-radius:15px;padding:9px 12px;font:700 13.5px var(--body,inherit);text-decoration:none;white-space:nowrap}
+:root[data-bd="dunkel"] .brfsmart button,:root[data-bd="dunkel"] .brfsmart a{color:#8FD3AB;border-color:#5BAA7E;background:rgba(255,255,255,.05)}
+.brftools,.brfrtools{display:flex!important;gap:6px;margin:0 0 9px;flex-wrap:wrap;height:auto!important}.brftools button,.brfrtools button{height:auto!important;min-height:34px}.brftools button,.brfrtools button{border:0;border-radius:11px;background:color-mix(in srgb,#1F6B47 10%,transparent);color:#1F6B47;font:700 12.5px var(--body,inherit);padding:7px 10px}
+:root[data-bd="dunkel"] .brftools button{color:#8FD3AB}
+.brftap{cursor:pointer}.brfcnt{display:inline-block;font-style:normal;min-width:20px;height:20px;border-radius:10px;background:rgba(120,140,130,.2);font:800 11.5px/20px var(--body,inherit);text-align:center;padding:0 5px;margin-left:4px;vertical-align:1px}
+.brfl.snz{--c:#7A5A00;background:#FFF2CC}
+.brfrd{background:#fff;color:#1E2A36;min-height:100vh;min-height:100dvh;margin:0 -16px;padding:calc(12px + env(safe-area-inset-top)) 18px 150px;touch-action:pan-y}
+:root[data-bd="dunkel"] .brfrd{background:#11181F;color:#E8EEF2}
+.brfrbar{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:6px;background:inherit;padding:6px 0 10px}.brfrbar b{flex:1;text-align:center;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.brfaz{border:0;width:44px;height:38px;border-radius:12px;background:rgba(120,140,130,.14);color:inherit;font:800 14px var(--body,inherit)}.brfaz.b{font-size:18px}
+.brfrh{font-size:13px;color:var(--muted);line-height:1.5;border-bottom:1px solid rgba(120,140,130,.2);padding-bottom:10px;margin-bottom:12px}.brfrh b{color:inherit;opacity:.9}
+.brfrt{font-size:var(--fs,19px);line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;-webkit-user-select:text!important;user-select:text!important;-webkit-touch-callout:default!important}
+.brfsn.on{background:#FFE8A3;border-radius:4px}:root[data-bd="dunkel"] .brfsn.on{background:rgba(255,210,90,.3)}
+.brfrtools{margin-top:16px}
+.brfrbot{position:fixed;left:14px;right:14px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:70;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.brfsp{position:fixed;left:14px;right:14px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:70;background:#1E2A36;color:#fff;border-radius:22px;padding:12px 14px;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.brfspc{display:flex;justify-content:space-between;align-items:center;font-size:13px}.brfspc button{border:0;background:none;color:#fff;font:700 15px var(--body,inherit);padding:6px 10px}.brfspc .pp{width:46px;height:46px;border-radius:23px;background:#fff;color:#1E2A36}
+.brfspbar{height:5px;border-radius:3px;background:rgba(255,255,255,.2);margin:9px 0}.brfspbar i{display:block;height:100%;border-radius:3px;background:#7CC79C;transition:width .3s}
+body:has(.brfrd) nav{visibility:hidden}
+.brftrb{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#E7F0FB;color:#2F5D9A;border-radius:12px;padding:9px 12px;font-size:13px;margin:0 0 10px}.brftrb .brflink{margin:0;padding:0}
+:root[data-bd="dunkel"] .brftrb{background:rgba(80,140,220,.16);color:#A9C8F0}
+.brfpay{display:grid;gap:8px}.brfpr{display:flex;align-items:center;gap:10px;background:rgba(120,140,130,.1);border-radius:14px;padding:10px 12px}.brfpr span{flex:1;min-width:0}.brfpr small{display:block;color:var(--muted);font-size:12px}.brfpr b{display:block;font-size:15px;overflow-wrap:anywhere}.brfpr .brflink{margin:0}
+.brfgiro{display:flex;gap:12px;align-items:center;background:#fff;border-radius:14px;padding:10px}.brfgiro svg{width:130px;height:130px;flex:none}.brfgiro p{font-size:12.5px;color:#4A5865;margin:0}
+.brfmenu button{display:flex;justify-content:space-between;align-items:center;gap:8px}.brfmenu button small{color:var(--muted);font-weight:500;font-size:13px}
+.brfinp{display:grid;gap:5px;font:600 14px var(--body,inherit)}.brfinp input{border:1.5px solid rgba(120,140,130,.4);border-radius:14px;padding:12px;font:15px var(--body,inherit);background:var(--bd-card,#fff);color:inherit;width:100%}
+.brfbubs{display:flex;flex-direction:column;gap:10px;margin:4px 0 110px}.brfbub{max-width:86%;align-self:flex-start;text-align:left;border:0;border-radius:18px;padding:10px 13px;background:var(--bd-glass,rgba(255,255,255,.95));font:14px/1.45 var(--body,inherit);color:inherit;white-space:pre-wrap;box-shadow:0 4px 12px rgba(10,40,30,.06)}
+.brfbub small{display:block;color:var(--muted);font-size:11.5px;margin-bottom:3px;white-space:normal}.brfbub.me{align-self:flex-end;background:#DDEFE3}:root[data-bd="dunkel"] .brfbub.me{background:rgba(60,150,100,.25)}.brfbub .brfl{margin:6px 4px 0 0;display:inline-block}
+.brfthrin{position:fixed;left:12px;right:12px;bottom:calc(96px + env(safe-area-inset-bottom));z-index:60;display:flex;gap:8px;align-items:center;background:var(--bd-glass,rgba(255,255,255,.97));border-radius:24px;padding:7px 7px 7px 14px;box-shadow:0 10px 26px rgba(10,30,40,.18)}
+.brfthrin input{flex:1;min-width:0;border:0;background:none;font:15px var(--body,inherit);color:inherit;outline:0}.brfthrin .brfbtn{padding:10px 16px}
+
 /* v155 – Post wie eine Mail-App */
 .brfmail .brfib{flex:none;width:42px;height:42px;border:0;border-radius:14px;background:none;display:grid;place-items:center;color:inherit;padding:0}.brfmail .brfib svg{width:22px;height:22px}
 .brfmail .brfib.p{background:#2E7D52;color:#fff;box-shadow:0 6px 14px rgba(31,107,71,.3)}.brfmail .brfib.on{background:color-mix(in srgb,#1F6B47 14%,transparent);color:#1F6B47}.brfmail .brfib.warn{background:#FDE3E0;color:#C0392B}
@@ -666,7 +805,7 @@ Hooks.css('docs-briefe',`
 .brfrep{display:flex;gap:8px;margin:2px 0 8px}.brfrep .brfbtn{flex:1;padding:12px 6px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:14px}.brfrep .brfbtn svg{width:17px;height:17px;flex:none}
 .brfo .brftext,.brfo .brfsum p,.brfo .brfsubj{-webkit-user-select:text!important;user-select:text!important;-webkit-touch-callout:default!important}
 .brfmenu{display:grid;gap:4px}.brfmenu button{border:0;border-radius:14px;background:rgba(120,140,130,.10);text-align:left;font:600 15.5px var(--body,inherit);color:inherit;padding:14px}.brfmenu button.x{color:#C0392B}
-.brfnf textarea{width:100%;border:1.5px solid var(--bd-acc,#1F6B47);border-radius:16px;padding:12px;font:15px/1.45 var(--body,inherit);background:var(--bd-card,#fff);color:inherit;resize:vertical}
+.brfnf textarea,.brfnf input,.brfinp input{box-sizing:border-box;max-width:100%}.brfnf textarea{width:100%;border:1.5px solid var(--bd-acc,#1F6B47);border-radius:16px;padding:12px;font:15px/1.45 var(--body,inherit);background:var(--bd-card,#fff);color:inherit;resize:vertical}
 .brfquote{white-space:pre-wrap;font-size:13px;line-height:1.45;color:var(--muted);border-left:3px solid rgba(120,140,130,.4);padding:4px 0 4px 10px;margin:10px 0;max-height:150px;overflow:auto}
 .brfblk{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;padding:4px 0}.brfblk span{overflow-wrap:anywhere}
 .brfn{display:inline-block;vertical-align:middle;font-size:14px;font-weight:800;background:#2F7BEA;color:#fff;border-radius:999px;padding:2px 10px;margin-left:6px;letter-spacing:0}

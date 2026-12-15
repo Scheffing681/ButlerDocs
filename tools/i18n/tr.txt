@@ -2893,3 +2893,29 @@
 2892	---------- İletilen ileti ----------
 2893	Ekler bu yolla gitmez – bunun için «Paylaş» veya «PDF olarak».
 2894	Kâğıt mektup
+2895	%a havale et
+2896	Havale
+2897	Alıcı
+2898	Tümünü kopyala
+2899	GiroCode – banka uygulamasıyla tarayın (veya ekran görüntüsünü banka uygulamasında açın).
+2900	Butler kendisi para göndermez – lütfen bilgileri banka uygulamasında kontrol edin.
+2901	Çevir
+2902	Sesli oku
+2903	Tam sayfa
+2904	Dokun = tam sayfa
+2905	Almancadan çevrildi → %l
+2906	Orijinal
+2907	Bu iPhone’da çeviri yerleşik değil. Google Çeviri’de açılsın mı? Mektup metni Google’a gönderilir.
+2908	Çeviriciyi aç
+2909	Çevriliyor …
+2910	Bu cihazda sesli okuma yok
+2911	Sonra hatırlat
+2912	Bu akşam
+2913	Yarın sabah
+2914	Hafta sonu
+2915	Tarih seç …
+2916	Geri gelir: %d
+2917	Sonra %n
+2918	Şimdi geri getir
+2919	Mektup o zamana kadar gelen kutusundan çıkar ve sonra en üstte geri gelir.
+2920	Yazışma

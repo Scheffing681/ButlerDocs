@@ -2893,3 +2893,29 @@
 2892	---------- Przekazana wiadomość ----------
 2893	Załączniki tak nie pójdą – użyj «Udostępnij» lub «Jako PDF».
 2894	List papierowy
+2895	Przelej %a
+2896	Przelew
+2897	Odbiorca
+2898	Kopiuj wszystko
+2899	GiroCode – zeskanuj aplikacją bankową (lub otwórz zrzut ekranu w aplikacji banku).
+2900	Butler sam nie wysyła pieniędzy – sprawdź dane w aplikacji bankowej.
+2901	Przetłumacz
+2902	Czytaj na głos
+2903	Cała strona
+2904	Dotknij = cała strona
+2905	Przetłumaczono z niemieckiego → %l
+2906	Oryginał
+2907	Tłumaczenie nie jest wbudowane w tego iPhone’a. Otworzyć w Tłumaczu Google? Tekst listu trafi do Google.
+2908	Otwórz tłumacza
+2909	Tłumaczę …
+2910	Czytanie na głos nie jest dostępne na tym urządzeniu
+2911	Przypomnij później
+2912	Dziś wieczorem
+2913	Jutro rano
+2914	Weekend
+2915	Wybierz datę …
+2916	Wróci: %d
+2917	Później %n
+2918	Przywróć teraz
+2919	List zniknie do tego czasu ze skrzynki i wróci na górę.
+2920	Rozmowa

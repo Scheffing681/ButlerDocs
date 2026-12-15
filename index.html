@@ -3,7 +3,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-tmYUBXp7Z5IUXaH9g9b7tr+08WomnJ5+FLldUTFRIOo=' 'sha256-Go/9v3LWhjK0OHwcfJK4aafAGZDPYzWR19KrZ6GRlFE=' 'sha256-vLfRqwg/ZkYs0OIJqD9x9Fxm22DAzmBYzYgF79Cdu5g=' 'sha256-/dxh33gBKhDPDXRPVtyrzasPF5w9YZJdGX+w8MuSHmk=' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob: https:; connect-src 'self' data: blob: https:; frame-src 'self' blob: data:; object-src 'none'; base-uri 'self'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-krZhRZpT5lUsVykc84AdMr+oLOrysitd6ezqtQP2q2E=' 'sha256-Go/9v3LWhjK0OHwcfJK4aafAGZDPYzWR19KrZ6GRlFE=' 'sha256-vLfRqwg/ZkYs0OIJqD9x9Fxm22DAzmBYzYgF79Cdu5g=' 'sha256-/dxh33gBKhDPDXRPVtyrzasPF5w9YZJdGX+w8MuSHmk=' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob: https:; connect-src 'self' data: blob: https:; frame-src 'self' blob: data:; object-src 'none'; base-uri 'self'; manifest-src 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#F1F5F0">
@@ -24,7 +24,7 @@
  S.clear=function(){if(this!==ls)return Cl.call(this);var s=this;mine(s).forEach(function(x){Rm.call(s,x)})};
  Object.defineProperty(S,'length',{configurable:true,get:function(){return this===ls?mine(this).length:LD.get.call(this)}})}catch(e){}})();
 /* v147 – the extra languages are separate files: load the chosen one before the app starts (ru/de/en are built in) */
-(function(){var BV=157;try{var l=localStorage.getItem('bd.lang')||(navigator.language||'').slice(0,2).toLowerCase();
+(function(){var BV=158;try{var l=localStorage.getItem('bd.lang')||(navigator.language||'').slice(0,2).toLowerCase();
  if(/^(tr|pl|fr|es|it|uk|ro|bg|sr|hr)$/.test(l))document.write('<script src="i18n/alias.js?v='+BV+'"><\/script><script src="i18n/'+l+'.js?v='+BV+'"><\/script>')}catch(e){}})();
 </script>
 <link rel="manifest" href="manifest.webmanifest">
@@ -127,8 +127,8 @@ if(!window.bhost){window.bhost={__standalone:1,use:async n=>n==='downloads'?{sav
 </script>
 <title>Butler Docs</title>
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="app.css?v=157">
+<link rel="stylesheet" href="app.css?v=158">
 
 <div class="app" id="app"><div style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;font-family:-apple-system,system-ui,sans-serif;color:#18322A;background:linear-gradient(180deg,#dfeaf6,#f4f1ea)"><style>@keyframes bdspin{to{transform:rotate(360deg)}}@keyframes bdshow{to{opacity:1}}</style><img src="icons/icon-192.png" alt="Butler Docs" width="84" height="84" style="border-radius:22px;box-shadow:0 10px 26px rgba(40,70,110,.2)"><div style="width:30px;height:30px;border-radius:50%;border:3px solid rgba(46,125,79,.2);border-top-color:#2E7D4F;animation:bdspin .9s linear infinite"></div><p style="margin:0;font-size:15px;color:#4f5d66">Butler Docs</p><p style="margin:0;max-width:300px;text-align:center;font-size:13px;color:#6b7780;opacity:0;animation:bdshow .3s 25s forwards">Lädt länger als üblich – bitte Internetverbindung prüfen. · Загрузка идёт дольше обычного – проверьте интернет. · Taking longer than usual – please check the connection.</p></div></div>
 
-<script src="app.js?v=157"></script>
+<script src="app.js?v=158"></script>

@@ -2928,3 +2928,11 @@
 2927	L’IA n’est pas encore configurée sur le serveur (Workers AI → liaison AI)
 2928	L’IA ne répond pas pour le moment
 2929	Configurez d’abord l’adresse Post – l’IA passe par le même serveur
+2930	Tester l’IA maintenant
+2931	Test …
+2932	✓ L’IA répond : « %t »
+2933	Le serveur ne connaît pas l’adresse Post – vérifiez-la
+2934	Le serveur exécute encore l’ancien code – collez le nouveau et touchez «Deploy»
+2935	Pas de connexion à butlerx.de
+2936	Désactivé – toucher pour activer
+2937	Activé – toucher pour désactiver

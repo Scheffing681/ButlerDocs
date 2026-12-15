@@ -2928,3 +2928,11 @@
 2927	AI nie jest jeszcze skonfigurowana na serwerze (Workers AI → powiązanie AI)
 2928	AI teraz nie odpowiada
 2929	Najpierw ustaw adres Post – AI działa przez ten sam serwer
+2930	Przetestuj AI teraz
+2931	Testuję …
+2932	✓ AI odpowiada: „%t”
+2933	Serwer nie zna adresu Post – sprawdź adres
+2934	Na serwerze działa jeszcze stary kod – wklej nowy i dotknij «Deploy»
+2935	Brak połączenia z butlerx.de
+2936	Wyłączone – dotknij, aby włączyć
+2937	Włączone – dotknij, aby wyłączyć

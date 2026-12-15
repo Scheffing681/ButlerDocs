@@ -2928,3 +2928,11 @@
 2927	YZ sunucuda henüz kurulmadı (Workers AI → AI bağlantısı)
 2928	YZ şu anda yanıt vermiyor
 2929	Önce Post adresini kurun – YZ aynı sunucu üzerinden çalışır
+2930	YZ’yi şimdi test et
+2931	Test ediliyor …
+2932	✓ YZ yanıtlıyor: “%t”
+2933	Sunucu Post adresini tanımıyor – lütfen adresi kontrol edin
+2934	Sunucuda hâlâ eski kod çalışıyor – yeni kodu yapıştırıp «Deploy»a dokunun
+2935	butlerx.de ile bağlantı yok
+2936	Kapalı – açmak için dokunun
+2937	Açık – kapatmak için dokunun

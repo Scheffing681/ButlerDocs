@@ -9,9 +9,14 @@ const KI_S={t:['Butler-ИИ (тест)','Butler KI (Test)','Butler AI (test)'],
  lim:['Дневной лимит ИИ исчерпан – завтра снова','KI-Tageslimit erreicht – morgen wieder','Daily AI limit reached – again tomorrow'],
  nos:['ИИ на сервере ещё не подключён (Workers AI → привязка AI)','KI ist auf dem Server noch nicht eingerichtet (Workers AI → Bindung AI)','AI is not set up on the server yet (Workers AI → binding AI)'],
  err:['ИИ сейчас не отвечает','Die KI antwortet gerade nicht','The AI isn’t answering right now'],
+ test:['Проверить ИИ','KI jetzt testen','Test the AI now'],testing:['Проверяю …','Teste …','Testing …'],okT:['✓ ИИ отвечает: «%t»','✓ KI antwortet: „%t“','✓ AI answers: “%t”'],
+ eAuth:['Сервер не узнал адрес Post – проверьте адрес','Server kennt die Post-Adresse nicht – bitte Adresse prüfen','Server doesn’t know the Post address – please check it'],
+ eOld:['На сервере ещё старый код – вставьте новый и нажмите «Bereitstellen»','Auf dem Server läuft noch der alte Code – neuen Code einfügen und «Bereitstellen» tippen','The server still runs the old code – paste the new code and tap «Deploy»'],
+ eNet:['Нет связи с сервером butlerx.de','Keine Verbindung zu butlerx.de','No connection to butlerx.de'],
+ tapOn:['Выключен – нажмите, чтобы включить','Aus – tippen zum Einschalten','Off – tap to switch on'],tapOff:['Включён – нажмите, чтобы выключить','An – tippen zum Ausschalten','On – tap to switch off'],
  need:['Нужен адрес Post – ИИ работает через тот же сервер','Erst die Post-Adresse einrichten – die KI läuft über denselben Server','Set up the Post address first – the AI runs through the same server']};
 const kiT=(k,o)=>{let s=cv5n(KI_S[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
-const kiSt={used:0,max:0,err:''};
+const kiSt={used:0,max:0,err:'',test:''};
 const kiReady=()=>{try{const B=brfD();return!!(B.tok&&B.name)&&g.kiOff!==1&&!g.pvOff}catch{return!1}};
 async function kiCall(messages,o){o=o||{};const B=brfD();if(!B.tok)throw Object.assign(new Error('nobox'),{code:'not_granted'});
  const r=await fetch((B.srv||'https://butlerx.de')+'/api/ai',{method:'POST',headers:{'Content-Type':'application/json','X-Box':B.name,Authorization:'Bearer '+B.tok},body:JSON.stringify({messages,images:o.images||[],max:o.max||1200}),signal:o.signal});
@@ -46,9 +51,19 @@ function kiPlug(){try{if(sn.fn&&!sn.fn.ki)return;if(kiReady()){if(sn.fn!==kiFn){
 try{(sn.ready||Promise.resolve(null)).then(e=>{if(!e)kiPlug()})}catch{}
 setTimeout(kiPlug,1800);
 Hooks.on('render',()=>{if(!sn.fn||sn.fn.ki)kiPlug()});
-/* a card on the Post address screen: on/off and today's use */
-Hooks.on('render',()=>{try{if(m.route!=='brfa')return;const host=document.querySelector('.brfw .brfnote');if(!host||document.getElementById('kicard'))return;const B=brfD();
- const d=document.createElement('div');d.id='kicard';d.className='brfcard brfpad brfw';
- d.innerHTML=`<div class="brfh">🤖 ${i(kiT('t'))}</div><p class="brfrule">${i(kiT('s'))}</p>${B.tok?`<button type="button" class="brfopt" data-kia="tog"><span>${i(g.kiOff===1?kiT('off'):kiT('on'))}</span><i class="brftg${g.kiOff===1?'':' on'}"></i></button>${kiSt.max?`<p class="brfrule">${i(kiT('used',{n:kiSt.used,m:kiSt.max}))}</p>`:''}${kiSt.err==='noai'?`<p class="brfrule warn">${i(kiT('nos'))}</p>`:''}`:`<p class="brfrule">${i(kiT('need'))}</p>`}`;
- host.parentNode.insertBefore(d,host)}catch(e){Hooks.err('kicard',e)}});
+/* a card on the Post address screen: on/off, a test button that says exactly what is wrong, today's use */
+function kiCard(){const B=brfD(),on=g.kiOff!==1;return`<div class="brfh">🤖 ${i(kiT('t'))}</div><p class="brfrule">${i(kiT('s'))}</p>${B.tok?`<button type="button" class="kitog${on?' on':''}" data-kia="tog"><span>${i(on?kiT('tapOff'):kiT('tapOn'))}</span><i></i></button>
+ ${on?`<button type="button" class="brfbtn p kitest" data-kia="test"${kiSt.test==='…'?' disabled':''}>${i(kiSt.test==='…'?kiT('testing'):kiT('test'))}</button>`:''}${kiSt.test&&kiSt.test!=='…'?`<p class="kires${/^✓/.test(kiSt.test)?' ok':''}">${i(kiSt.test)}</p>`:''}
+ ${kiSt.max?`<p class="brfrule">${i(kiT('used',{n:kiSt.used,m:kiSt.max}))}</p>`:''}`:`<p class="brfrule">${i(kiT('need'))}</p>`}`}
+Hooks.on('render',()=>{try{if(m.route!=='brfa')return;const host=document.querySelector('.brfw .brfnote');if(!host)return;let d=document.getElementById('kicard');
+ if(!d){d=document.createElement('div');d.id='kicard';d.className='brfcard brfpad brfw';host.parentNode.insertBefore(d,host)}d.innerHTML=kiCard()}catch(e){Hooks.err('kicard',e)}});
+async function kiTest(){kiSt.test='…';const paint=()=>{const d=document.getElementById('kicard');if(d)d.innerHTML=kiCard()};paint();
+ try{const B=brfD(),r=await fetch((B.srv||'https://butlerx.de')+'/api/ai',{method:'POST',headers:{'Content-Type':'application/json','X-Box':B.name,Authorization:'Bearer '+B.tok},body:JSON.stringify({messages:[{role:'user',content:'Antworte nur mit dem Wort: Bereit'}],max:20})});
+  const j=await r.json().catch(()=>({}));if(j.used){kiSt.used=j.used;kiSt.max=j.max}
+  kiSt.test=r.ok?kiT('okT',{t:String(j.text||'').trim().slice(0,60)}):j.err==='noai'?kiT('nos'):j.err==='auth'?kiT('eAuth'):j.err==='notfound'?kiT('eOld'):j.err==='limit'?kiT('lim'):kiT('err')+' ('+(j.err||r.status)+(j.msg?': '+j.msg:'')+')'}
+ catch(e){kiSt.test=kiT('eNet')}if(/^✓/.test(kiSt.test))kiPlug();paint()}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-kia=test]');if(b)kiTest()});
+Hooks.css('ki-test',`.kitog{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;border:0;border-radius:16px;background:rgba(120,140,130,.1);padding:13px 14px;margin:6px 0 8px;font:600 15px var(--body,inherit);color:inherit;text-align:left}
+.kitog i{flex:none;width:50px;height:30px;border-radius:15px;background:#C9D1D6;position:relative}.kitog i:after{content:"";position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:left .15s}
+.kitog.on i{background:#2E7D52}.kitog.on i:after{left:23px}.kitest{width:100%;margin:2px 0 6px}.kires{margin:6px 0;padding:10px 12px;border-radius:12px;background:#FDE3E0;color:#A12A1E;font-size:14px;font-weight:600}.kires.ok{background:#E3F1E8;color:#1F6B47}`);
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-kia=tog]');if(!b)return;g.kiOff=g.kiOff===1?0:1;$();kiPlug();v()});

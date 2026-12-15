@@ -12254,6 +12254,62 @@
    "ki-test.js"
   ]
  },
+ "Test the AI now": {
+  "ru": "Проверить ИИ",
+  "de": "KI jetzt testen",
+  "files": [
+   "ki-test.js"
+  ]
+ },
+ "Testing …": {
+  "ru": "Проверяю …",
+  "de": "Teste …",
+  "files": [
+   "ki-test.js"
+  ]
+ },
+ "✓ AI answers: “%t”": {
+  "ru": "✓ ИИ отвечает: «%t»",
+  "de": "✓ KI antwortet: „%t“",
+  "files": [
+   "ki-test.js"
+  ]
+ },
+ "Server doesn’t know the Post address – please check it": {
+  "ru": "Сервер не узнал адрес Post – проверьте адрес",
+  "de": "Server kennt die Post-Adresse nicht – bitte Adresse prüfen",
+  "files": [
+   "ki-test.js"
+  ]
+ },
+ "The server still runs the old code – paste the new code and tap «Deploy»": {
+  "ru": "На сервере ещё старый код – вставьте новый и нажмите «Bereitstellen»",
+  "de": "Auf dem Server läuft noch der alte Code – neuen Code einfügen und «Bereitstellen» tippen",
+  "files": [
+   "ki-test.js"
+  ]
+ },
+ "No connection to butlerx.de": {
+  "ru": "Нет связи с сервером butlerx.de",
+  "de": "Keine Verbindung zu butlerx.de",
+  "files": [
+   "ki-test.js"
+  ]
+ },
+ "Off – tap to switch on": {
+  "ru": "Выключен – нажмите, чтобы включить",
+  "de": "Aus – tippen zum Einschalten",
+  "files": [
+   "ki-test.js"
+  ]
+ },
+ "On – tap to switch off": {
+  "ru": "Включён – нажмите, чтобы выключить",
+  "de": "An – tippen zum Ausschalten",
+  "files": [
+   "ki-test.js"
+  ]
+ },
  "Set up the Post address first – the AI runs through the same server": {
   "ru": "Нужен адрес Post – ИИ работает через тот же сервер",
   "de": "Erst die Post-Adresse einrichten – die KI läuft über denselben Server",

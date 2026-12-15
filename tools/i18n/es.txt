@@ -2878,3 +2878,18 @@
 2877	Enviar a …
 2878	E-mail del destinatario
 2879	se borra en %n d
+2880	Borradores
+2881	Todo leído
+2882	para: mí (%a)
+2883	Marcado como importante – no se borra solo
+2884	Como PDF
+2885	A documentos
+2886	Adjuntos en el PDF
+2887	Imprimir firma
+2888	Creando PDF …
+2889	E-mail · como PDF
+2890	Butler Docs · recibido vía %a
+2891	Página %n / %m
+2892	---------- Mensaje reenviado ----------
+2893	Los adjuntos no van así – usa «Compartir» o «Como PDF».
+2894	Carta en papel

@@ -2878,3 +2878,18 @@
 2877	Şuna gönder …
 2878	Alıcının e-postası
 2879	%n gün içinde silinir
+2880	Taslaklar
+2881	Tümü okundu
+2882	alıcı: ben (%a)
+2883	Önemli olarak işaretlendi – kendiliğinden silinmez
+2884	PDF olarak
+2885	Belgelere
+2886	Ekler PDF’e
+2887	İmzayı yazdır
+2888	PDF oluşturuluyor …
+2889	E-posta · PDF olarak
+2890	Butler Docs · %a üzerinden alındı
+2891	Sayfa %n / %m
+2892	---------- İletilen ileti ----------
+2893	Ekler bu yolla gitmez – bunun için «Paylaş» veya «PDF olarak».
+2894	Kâğıt mektup

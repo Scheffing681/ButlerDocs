@@ -2878,3 +2878,18 @@
 2877	Wyślij do …
 2878	E-mail odbiorcy
 2879	usunie się za %n dni
+2880	Szkice
+2881	Wszystkie przeczytane
+2882	do: mnie (%a)
+2883	Oznaczono jako ważne – nie usunie się samo
+2884	Jako PDF
+2885	Do dokumentów
+2886	Załączniki w PDF
+2887	Drukuj podpis
+2888	Tworzę PDF …
+2889	E-mail · jako PDF
+2890	Butler Docs · odebrano przez %a
+2891	Strona %n / %m
+2892	---------- Przekazana wiadomość ----------
+2893	Załączniki tak nie pójdą – użyj «Udostępnij» lub «Jako PDF».
+2894	List papierowy

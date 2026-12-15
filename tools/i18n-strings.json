@@ -1332,7 +1332,8 @@
   "ru": "До",
   "de": "Bis",
   "files": [
-   "arbeit-zeit.js"
+   "arbeit-zeit.js",
+   "briefe.js"
   ]
  },
  "Break (min)": {
@@ -2222,6 +2223,7 @@
   "de": "Gesendet",
   "files": [
    "behoerden-briefe.js",
+   "briefe.js",
    "kontakte-post.js"
   ]
  },
@@ -3825,6 +3827,7 @@
   "de": "Gespeichert",
   "files": [
    "behoerden.js",
+   "briefe.js",
    "business.js",
    "fahrzeuge.js",
    "kalender-nz.js",
@@ -4416,6 +4419,174 @@
    "search-places.js"
   ]
  },
+ "Inbox": {
+  "ru": "Входящие",
+  "de": "Eingang",
+  "files": [
+   "briefe.js",
+   "eingang-fristen.js",
+   "nav-edit.js",
+   "search-places.js",
+   "start-2.js",
+   "start-glas.js",
+   "start-kreise.js",
+   "start-neu.js"
+  ]
+ },
+ "Drafts": {
+  "ru": "Черновики",
+  "de": "Entwürfe",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "All read": {
+  "ru": "Все прочитаны",
+  "de": "Alle gelesen",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "to: me (%a)": {
+  "ru": "кому: мне (%a)",
+  "de": "an: mich (%a)",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Important": {
+  "ru": "Важное",
+  "de": "Wichtig",
+  "files": [
+   "briefe.js",
+   "start-kreise.js"
+  ]
+ },
+ "Marked important – won’t delete itself": {
+  "ru": "Отмечено как важное – не удалится само",
+  "de": "Als wichtig markiert – löscht sich nicht selbst",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "As PDF": {
+  "ru": "Как PDF",
+  "de": "Als PDF",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Print": {
+  "ru": "Печать",
+  "de": "Drucken",
+  "files": [
+   "briefe.js",
+   "doc-kompakt.js",
+   "familie-dok.js",
+   "glas-start.js"
+  ]
+ },
+ "To documents": {
+  "ru": "В документы",
+  "de": "In Dokumente",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Attachments in the PDF": {
+  "ru": "Вложения в PDF",
+  "de": "Anhänge mit ins PDF",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Print signature": {
+  "ru": "Печатать подпись",
+  "de": "Signatur mitdrucken",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Creating PDF …": {
+  "ru": "Готовлю PDF …",
+  "de": "PDF wird erstellt …",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "E-mail · as PDF": {
+  "ru": "E-Mail · как PDF",
+  "de": "E-Mail · als PDF",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Butler Docs · received via %a": {
+  "ru": "Butler Docs · получено через %a",
+  "de": "Butler Docs · empfangen über %a",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Page %n / %m": {
+  "ru": "Стр. %n / %m",
+  "de": "Seite %n / %m",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Subject": {
+  "ru": "Тема",
+  "de": "Betreff",
+  "files": [
+   "briefe.js",
+   "kontakte-post.js",
+   "mappen.js"
+  ]
+ },
+ "Attachments": {
+  "ru": "Вложения",
+  "de": "Anhänge",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Forward": {
+  "ru": "Переслать",
+  "de": "Weiterleiten",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "---------- Forwarded message ----------": {
+  "ru": "---------- Пересланное письмо ----------",
+  "de": "---------- Weitergeleitete Nachricht ----------",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Attachments don’t go this way – use «Share» or «As PDF».": {
+  "ru": "Вложения так не уйдут – для них «Teilen» или «Als PDF».",
+  "de": "Anhänge gehen so nicht mit – dafür «Teilen» oder «Als PDF».",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Paper letter": {
+  "ru": "Бумажное письмо",
+  "de": "Papierbrief",
+  "files": [
+   "briefe.js"
+  ]
+ },
+ "Filter": {
+  "ru": "Фильтр",
+  "de": "Filter",
+  "files": [
+   "briefe.js",
+   "zentrale.js"
+  ]
+ },
  "↓ Pull = refresh (also loads by itself)": {
   "ru": "↓ Потяните вниз — обновить (и само при открытии)",
   "de": "↓ Ziehen = aktualisieren (lädt auch selbst)",
@@ -4475,13 +4646,6 @@
  "Saved as a note": {
   "ru": "Сохранено как заметка",
   "de": "Als Notiz gespeichert",
-  "files": [
-   "briefe.js"
-  ]
- },
- "Forward": {
-  "ru": "Переслать",
-  "de": "Weiterleiten",
   "files": [
    "briefe.js"
   ]
@@ -4987,13 +5151,6 @@
  "In short": {
   "ru": "Коротко",
   "de": "Kurz gesagt",
-  "files": [
-   "briefe.js"
-  ]
- },
- "Attachments": {
-  "ru": "Вложения",
-  "de": "Anhänge",
   "files": [
    "briefe.js"
   ]
@@ -7712,15 +7869,6 @@
    "tidy.js"
   ]
  },
- "Print": {
-  "ru": "Печать",
-  "de": "Drucken",
-  "files": [
-   "doc-kompakt.js",
-   "familie-dok.js",
-   "glas-start.js"
-  ]
- },
  "Vault": {
   "ru": "Сейф",
   "de": "Tresor",
@@ -8157,19 +8305,6 @@
   "de": "Brief fotografieren",
   "files": [
    "dokumente-butler.js"
-  ]
- },
- "Inbox": {
-  "ru": "Входящие",
-  "de": "Eingang",
-  "files": [
-   "eingang-fristen.js",
-   "nav-edit.js",
-   "search-places.js",
-   "start-2.js",
-   "start-glas.js",
-   "start-kreise.js",
-   "start-neu.js"
   ]
  },
  "New documents land here first. Check what Butler recognised and confirm.": {
@@ -12136,14 +12271,6 @@
   "de": "„Zugestellt“ nur mit Nachweis. Bitte Beleg oder Bestätigung verknüpfen.",
   "files": [
    "kontakte-post.js"
-  ]
- },
- "Subject": {
-  "ru": "Тема",
-  "de": "Betreff",
-  "files": [
-   "kontakte-post.js",
-   "mappen.js"
   ]
  },
  "With whom": {
@@ -17653,13 +17780,6 @@
    "start-glas.js"
   ]
  },
- "Important": {
-  "ru": "Важно",
-  "de": "Wichtig",
-  "files": [
-   "start-kreise.js"
-  ]
- },
  "All calm. Butler speaks up when something needs doing.": {
   "ru": "Всё спокойно. Butler напомнит, когда что-то понадобится.",
   "de": "Alles ruhig. Butler meldet sich, wenn etwas zu tun ist.",
@@ -20749,13 +20869,6 @@
  "Sort": {
   "ru": "Сортировка",
   "de": "Sortierung",
-  "files": [
-   "zentrale.js"
-  ]
- },
- "Filter": {
-  "ru": "Фильтр",
-  "de": "Filter",
   "files": [
    "zentrale.js"
   ]

@@ -2878,3 +2878,18 @@
 2877	Envoyer à …
 2878	E-mail du destinataire
 2879	supprimé dans %n j
+2880	Brouillons
+2881	Tout lu
+2882	à : moi (%a)
+2883	Marqué important – ne se supprime pas tout seul
+2884	En PDF
+2885	Vers les documents
+2886	Pièces jointes dans le PDF
+2887	Imprimer la signature
+2888	Création du PDF …
+2889	E-mail · en PDF
+2890	Butler Docs · reçu via %a
+2891	Page %n / %m
+2892	---------- Message transféré ----------
+2893	Les pièces jointes ne partent pas ainsi – utilisez «Partager» ou «En PDF».
+2894	Lettre papier

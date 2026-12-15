@@ -2936,3 +2936,18 @@
 2935	Brak połączenia z butlerx.de
 2936	Wyłączone – dotknij, aby włączyć
 2937	Włączone – dotknij, aby wyłączyć
+2938	Dotknij koła, aby mówić dalej
+2939	Powiedz np.: „Otwórz mój kalendarz”, „Nowe zadanie …”, „Pokaż listy od AOK”
+2940	Słucham znowu …
+2941	„Dzięki, gotowe” lub ✕ kończy
+2942	✓ Otwarto: %a
+2943	Myślę …
+2944	Powiedz „tak” lub „nie”.
+2945	Gotowe.
+2946	Anulowano.
+2947	Nowy kontakt – sprawdź
+2948	Zapisać %n w ten sposób?
+2949	Usunąć list?
+2950	Usunąć list „%s” od %f?
+2951	Odpowiedzi na głos: wł.
+2952	Odpowiedzi na głos: wył.

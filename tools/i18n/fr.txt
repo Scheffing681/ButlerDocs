@@ -2936,3 +2936,18 @@
 2935	Pas de connexion à butlerx.de
 2936	Désactivé – toucher pour activer
 2937	Activé – toucher pour désactiver
+2938	Touchez le cercle pour continuer à parler
+2939	Dites par ex. : « Ouvre mon calendrier », « Nouvelle tâche … », « Montre les lettres de l’AOK »
+2940	J’écoute à nouveau …
+2941	« Merci, c’est tout » ou ✕ pour finir
+2942	✓ Ouvert : %a
+2943	Je réfléchis …
+2944	Dites « oui » ou « non ».
+2945	C’est fait.
+2946	Annulé.
+2947	Nouveau contact – à vérifier
+2948	Enregistrer %n ainsi ?
+2949	Supprimer la lettre ?
+2950	Supprimer la lettre « %s » de %f ?
+2951	Réponses à voix haute : oui
+2952	Réponses à voix haute : non

@@ -778,7 +778,8 @@
   "de": "Nein",
   "files": [
    "akte.js",
-   "kontakte-post.js"
+   "kontakte-post.js",
+   "stimme-gespraech.js"
   ]
  },
  "Belongs to: %n": {
@@ -3663,7 +3664,8 @@
    "nachlass-plus.js",
    "notizen.js",
    "seiten.js",
-   "sicherheit.js"
+   "sicherheit.js",
+   "stimme-gespraech.js"
   ]
  },
  "e.g. Ausländerbehörde": {
@@ -3707,7 +3709,8 @@
   "de": "Telefon",
   "files": [
    "behoerden.js",
-   "business.js"
+   "business.js",
+   "stimme-gespraech.js"
   ]
  },
  "Mon–Fri 8–12, Thu 14–18": {
@@ -6460,7 +6463,8 @@
   "files": [
    "business.js",
    "kontakte-post.js",
-   "sicherheit.js"
+   "sicherheit.js",
+   "stimme-gespraech.js"
   ]
  },
  "Invoice number prefix": {
@@ -7784,6 +7788,14 @@
   "de": "Nicht verstanden. Nochmal versuchen oder tippen.",
   "files": [
    "butler-stimme.js"
+  ]
+ },
+ "Tap the circle to keep talking": {
+  "ru": "Нажмите на круг, чтобы говорить дальше",
+  "de": "Tippen Sie auf den Kreis, um weiterzusprechen",
+  "files": [
+   "butler-stimme.js",
+   "stimme-gespraech.js"
   ]
  },
  "Chip checked": {
@@ -10423,7 +10435,8 @@
   "ru": "Должность",
   "de": "Position",
   "files": [
-   "finanzen2.js"
+   "finanzen2.js",
+   "stimme-gespraech.js"
   ]
  },
  "From (month)": {
@@ -12849,7 +12862,8 @@
   "ru": "Да",
   "de": "Ja",
   "files": [
-   "kontakte-post.js"
+   "kontakte-post.js",
+   "stimme-gespraech.js"
   ]
  },
  "No contacts yet: health insurer, doctor, office – add the first one.": {
@@ -19027,6 +19041,104 @@
   "de": "Steuerzentrum öffnen",
   "files": [
    "steuerzentrum.js"
+  ]
+ },
+ "Say e.g.: “Open my calendar”, “New task …”, “Show letters from AOK”": {
+  "ru": "Скажите, например: «Открой календарь», «Новая задача …», «Покажи письма от AOK»",
+  "de": "Sagen Sie z. B.: „Öffne meinen Kalender“, „Neue Aufgabe …“, „Zeig Briefe von der AOK“",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Listening again …": {
+  "ru": "Слушаю снова …",
+  "de": "Ich höre wieder zu …",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "“Thanks, done” or ✕ ends": {
+  "ru": "«Спасибо, всё» или ✕ — закончить",
+  "de": "„Danke, fertig“ oder ✕ beendet",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "✓ Opened: %a": {
+  "ru": "✓ Открыто: %a",
+  "de": "✓ Geöffnet: %a",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Thinking …": {
+  "ru": "Думаю …",
+  "de": "Ich überlege …",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Say “yes” or “no”.": {
+  "ru": "Скажите «да» или «нет».",
+  "de": "Sagen Sie „Ja“ oder „Nein“.",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Done.": {
+  "ru": "Готово.",
+  "de": "Erledigt.",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Cancelled.": {
+  "ru": "Отменено.",
+  "de": "Abgebrochen.",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "New contact – please check": {
+  "ru": "Новый контакт – проверьте",
+  "de": "Neuer Kontakt – bitte prüfen",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Shall I save %n like this?": {
+  "ru": "Сохранить контакт %n?",
+  "de": "Soll ich %n so speichern?",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Delete letter?": {
+  "ru": "Удалить письмо?",
+  "de": "Brief löschen?",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Delete the letter “%s” from %f?": {
+  "ru": "Удалить письмо «%s» от %f?",
+  "de": "Den Brief „%s“ von %f löschen?",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Answers aloud: on": {
+  "ru": "Ответы вслух: вкл.",
+  "de": "Antworten laut: an",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Answers aloud: off": {
+  "ru": "Ответы вслух: выкл.",
+  "de": "Antworten laut: aus",
+  "files": [
+   "stimme-gespraech.js"
   ]
  },
  "“%t” in the text": {

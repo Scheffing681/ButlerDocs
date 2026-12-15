@@ -158,3 +158,4 @@ docs/versionen.js
 docs/schutz.js
 docs/briefe.js
 docs/ki-test.js
+docs/stimme-gespraech.js

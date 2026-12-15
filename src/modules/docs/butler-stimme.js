@@ -27,7 +27,7 @@ function bxvOpen(){bxvClose();const w=document.createElement('div');w.className=
  w.addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;const a=b.dataset.v;
   if(a==='x')return bxvClose();if(a==='scan'){bxvClose();try{stPick(null)}catch{R('sc9')}return}if(a==='more'){bxvClose();try{bdSheet()}catch{}return}
   if(a==='type'){try{bxvRec&&bxvRec.abort()}catch{}bxvRec=null;bxvClr();return showType()}if(a==='mic'){if(bxvT3)return;bxvListen()}});
- f.onsubmit=ev=>{ev.preventDefault();const t=inp.value.trim();if(t)bxvGo(t)};
+ f.onsubmit=ev=>{ev.preventDefault();const t=inp.value.trim();inp.value='';if(t)bxvGo(t)};
  bxvListen()}
 /* v107 – the microphone works again and again, not only once:
    · a tap while Butler listens ends the listening and uses what was heard (no second recognition on top of the first);
@@ -39,20 +39,20 @@ function bxvOpen(){bxvClose();const w=document.createElement('div');w.className=
 let bxvT1=0,bxvT2=0,bxvT3=0;
 const bxvClr=()=>{clearTimeout(bxvT1);clearTimeout(bxvT2);clearTimeout(bxvT3);bxvT1=bxvT2=bxvT3=0};
 function bxvListen(retry){const w=bxvEl;if(!w)return;const SR=window.SpeechRecognition||window.webkitSpeechRecognition,q=w.querySelector('.bxvq'),orb=w.querySelector('.bxvorb'),h=w.querySelector('.bxvh'),hint=w.querySelector('.bxvhint');
- const noSr=()=>{const f=w.querySelector('.bxvin');f.hidden=!1;hint.textContent=bxvt('noSr');orb.classList.remove('on');h.textContent=bxvt('ph');setTimeout(()=>f.querySelector('input').focus(),60)};
- const busy=()=>{orb.classList.remove('on');h.textContent=bxvt('again');hint.textContent=bxvt('busy');w.querySelector('.bxvin').hidden=!1};
+ const noSr=()=>{if(window.bxcAuto){window.bxcAuto=0;orb.classList.remove('on');h.textContent=cv5n(['Нажмите на круг, чтобы говорить дальше','Tippen Sie auf den Kreis, um weiterzusprechen','Tap the circle to keep talking']);hint.textContent='';return}const f=w.querySelector('.bxvin');f.hidden=!1;hint.textContent=bxvt('noSr');orb.classList.remove('on');h.textContent=bxvt('ph');setTimeout(()=>f.querySelector('input').focus(),60)};
+ const busy=()=>{if(window.bxcAuto){window.bxcAuto=0;orb.classList.remove('on');h.textContent=cv5n(['Нажмите на круг, чтобы говорить дальше','Tippen Sie auf den Kreis, um weiterzusprechen','Tap the circle to keep talking']);hint.textContent='';return}orb.classList.remove('on');h.textContent=bxvt('again');hint.textContent=bxvt('busy');w.querySelector('.bxvin').hidden=!1};
  if(!SR||window.__bxvNoSR)return noSr();
  if(bxvRec){const old=bxvRec;if(!retry){try{old.stop()}catch{}orb.classList.remove('on');return}bxvRec=null;bxvClr();try{old.abort()}catch{}}
  const again=()=>{if(retry||!bxvEl)return busy();clearTimeout(bxvT3);orb.classList.add('on');h.textContent=bxvt('listen');bxvT3=setTimeout(()=>{bxvT3=0;if(bxvEl===w&&!bxvRec)bxvListen(1)},450)};
  let r;try{r=new SR()}catch(e){return noSr()}
  bxvRec=r;r.lang=bxvLang();r.interimResults=!0;r.continuous=!1;let fin='',got=0,failed=0;orb.classList.add('on');h.textContent=bxvt('listen');
- r.onresult=e=>{if(bxvRec!==r)return;let s='';for(let k=0;k<e.results.length;k++){s+=e.results[k][0].transcript;if(e.results[k].isFinal)fin=s}got=1;q.hidden=!1;q.textContent='„'+s+'“'};
+ r.onresult=e=>{if(bxvRec!==r)return;let s='';for(let k=0;k<e.results.length;k++){s+=e.results[k][0].transcript;if(e.results[k].isFinal)fin=s}got=1;window.bxcAuto=0;q.hidden=!1;q.textContent='„'+s+'“'};
  r.onerror=e=>{if(bxvRec!==r)return;const c=(e&&e.error)||'';failed=1;bxvClr();orb.classList.remove('on');
-  if(c==='not-allowed'&&!retry){bxvRec=null;try{r.abort()}catch{}return again()}
+  if(c==='no-speech'){bxvRec=null;bxvClr();try{if(typeof bxcSilent==='function'&&bxcSilent())return}catch{}}if(c==='not-allowed'&&!retry){bxvRec=null;try{r.abort()}catch{}return again()}
   if(c==='not-allowed'){bxvRec=null;return noSr()}
   if(/service-not-allowed|audio-capture|network/.test(c)){bxvRec=null;try{r.abort()}catch{}return again()}
   if(c!=='aborted')h.textContent=bxvt('heard')};
- r.onend=()=>{if(bxvRec!==r)return;bxvClr();orb.classList.remove('on');bxvRec=null;const t=(fin||q.textContent.replace(/[„“]/g,'')).trim();if(t)return bxvGo(t);if(!failed&&got===0&&!w.querySelector('.bxvin:not([hidden])'))h.textContent=bxvt('heard')};
+ r.onend=()=>{if(bxvRec!==r)return;bxvClr();orb.classList.remove('on');bxvRec=null;const t=(fin||(got?q.textContent.replace(/[„“]/g,''):'')).trim();if(t)return bxvGo(t);try{if(typeof bxcSilent==='function'&&bxcSilent())return}catch{}if(!failed&&got===0&&!w.querySelector('.bxvin:not([hidden])'))h.textContent=bxvt('heard')};
  bxvT1=setTimeout(()=>{if(bxvRec===r)try{r.stop()}catch{}},10000);
  bxvT2=setTimeout(()=>{if(bxvRec===r){try{r.abort()}catch{}bxvRec=null;orb.classList.remove('on');const t=(fin||'').trim();if(t)bxvGo(t);else h.textContent=bxvt('heard')}},13000);
  const go=()=>{try{r.start()}catch(e){if(bxvRec===r){bxvRec=null;bxvClr();again()}}};

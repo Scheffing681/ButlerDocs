@@ -2936,3 +2936,18 @@
 2935	butlerx.de ile bağlantı yok
 2936	Kapalı – açmak için dokunun
 2937	Açık – kapatmak için dokunun
+2938	Konuşmaya devam etmek için daireye dokunun
+2939	Örneğin: “Takvimimi aç”, “Yeni görev …”, “AOK’den gelen mektupları göster”
+2940	Yeniden dinliyorum …
+2941	“Teşekkürler, bitti” veya ✕ bitirir
+2942	✓ Açıldı: %a
+2943	Düşünüyorum …
+2944	“Evet” veya “hayır” deyin.
+2945	Tamam.
+2946	İptal edildi.
+2947	Yeni kişi – lütfen kontrol edin
+2948	%n böyle kaydedilsin mi?
+2949	Mektup silinsin mi?
+2950	%f tarafından gelen “%s” mektubu silinsin mi?
+2951	Sesli yanıtlar: açık
+2952	Sesli yanıtlar: kapalı

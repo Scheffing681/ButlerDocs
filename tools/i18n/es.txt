@@ -2936,3 +2936,18 @@
 2935	Sin conexión con butlerx.de
 2936	Desactivado – toca para activar
 2937	Activado – toca para desactivar
+2938	Toca el círculo para seguir hablando
+2939	Di p. ej.: «Abre mi calendario», «Nueva tarea …», «Muestra cartas de la AOK»
+2940	Escuchando de nuevo …
+2941	«Gracias, listo» o ✕ termina
+2942	✓ Abierto: %a
+2943	Pensando …
+2944	Di «sí» o «no».
+2945	Hecho.
+2946	Cancelado.
+2947	Nuevo contacto – compruébalo
+2948	¿Guardo %n así?
+2949	¿Borrar la carta?
+2950	¿Borrar la carta «%s» de %f?
+2951	Respuestas en voz alta: sí
+2952	Respuestas en voz alta: no

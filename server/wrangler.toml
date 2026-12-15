@@ -14,3 +14,7 @@ id = "<KV namespace id>"
 
 # Secret (optional, recommended): npx wrangler secret put REG_CODE
 # Email: Cloudflare dashboard → Email → Email Routing → Catch-all → «Send to a Worker» → butler-briefe
+
+# Butler KI (test, free daily allowance): Workers AI
+[ai]
+binding = "AI"

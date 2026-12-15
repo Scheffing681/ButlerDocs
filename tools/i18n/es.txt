@@ -2919,3 +2919,12 @@
 2918	Recuperar ahora
 2919	La carta sale de la bandeja hasta entonces y vuelve arriba.
 2920	Conversación
+2921	IA de Butler (prueba)
+2922	IA gratuita a través de nuestro servidor (Cloudflare Workers AI, tus datos no se usan para entrenar). Más débil que la de pago – para probar.
+2923	Activado
+2924	Desactivado
+2925	Hoy: %n de %m consultas
+2926	Límite diario de IA alcanzado – mañana otra vez
+2927	La IA aún no está configurada en el servidor (Workers AI → enlace AI)
+2928	La IA no responde ahora mismo
+2929	Configura primero la dirección de Post – la IA funciona a través del mismo servidor

@@ -2919,3 +2919,12 @@
 2918	Przywróć teraz
 2919	List zniknie do tego czasu ze skrzynki i wróci na górę.
 2920	Rozmowa
+2921	Butler AI (test)
+2922	Darmowa AI przez nasz serwer (Cloudflare Workers AI, dane nie służą do trenowania). Słabsza od płatnej – do wypróbowania.
+2923	Włączone
+2924	Wyłączone
+2925	Dziś: %n z %m zapytań
+2926	Dzienny limit AI wyczerpany – jutro znowu
+2927	AI nie jest jeszcze skonfigurowana na serwerze (Workers AI → powiązanie AI)
+2928	AI teraz nie odpowiada
+2929	Najpierw ustaw adres Post – AI działa przez ten sam serwer

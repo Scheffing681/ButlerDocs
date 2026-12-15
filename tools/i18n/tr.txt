@@ -2919,3 +2919,12 @@
 2918	Şimdi geri getir
 2919	Mektup o zamana kadar gelen kutusundan çıkar ve sonra en üstte geri gelir.
 2920	Yazışma
+2921	Butler YZ (test)
+2922	Sunucumuz üzerinden ücretsiz YZ (Cloudflare Workers AI, verileriniz eğitimde kullanılmaz). Ücretli olandan daha zayıf – denemek için.
+2923	Açık
+2924	Kapalı
+2925	Bugün: %n / %m istek
+2926	Günlük YZ sınırı doldu – yarın yeniden
+2927	YZ sunucuda henüz kurulmadı (Workers AI → AI bağlantısı)
+2928	YZ şu anda yanıt vermiyor
+2929	Önce Post adresini kurun – YZ aynı sunucu üzerinden çalışır

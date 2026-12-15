@@ -12198,6 +12198,69 @@
    "kauf-gesund.js"
   ]
  },
+ "Butler AI (test)": {
+  "ru": "Butler-ИИ (тест)",
+  "de": "Butler KI (Test)",
+  "files": [
+   "ki-test.js"
+  ]
+ },
+ "Free AI through our server (Cloudflare Workers AI, no training on your data). Weaker than the paid one – for trying out.": {
+  "ru": "Бесплатный ИИ через наш сервер (Cloudflare Workers AI, данные не идут на обучение). Слабее платного – для проверки.",
+  "de": "Kostenlose KI über unseren Server (Cloudflare Workers AI, Daten werden nicht zum Training genutzt). Schwächer als die bezahlte – zum Ausprobieren.",
+  "files": [
+   "ki-test.js"
+  ]
+ },
+ "On": {
+  "ru": "Включён",
+  "de": "Eingeschaltet",
+  "files": [
+   "ki-test.js"
+  ]
+ },
+ "Off": {
+  "ru": "Выключен",
+  "de": "Ausgeschaltet",
+  "files": [
+   "ki-test.js"
+  ]
+ },
+ "Today: %n of %m requests": {
+  "ru": "Сегодня: %n из %m запросов",
+  "de": "Heute: %n von %m Anfragen",
+  "files": [
+   "ki-test.js"
+  ]
+ },
+ "Daily AI limit reached – again tomorrow": {
+  "ru": "Дневной лимит ИИ исчерпан – завтра снова",
+  "de": "KI-Tageslimit erreicht – morgen wieder",
+  "files": [
+   "ki-test.js"
+  ]
+ },
+ "AI is not set up on the server yet (Workers AI → binding AI)": {
+  "ru": "ИИ на сервере ещё не подключён (Workers AI → привязка AI)",
+  "de": "KI ist auf dem Server noch nicht eingerichtet (Workers AI → Bindung AI)",
+  "files": [
+   "ki-test.js"
+  ]
+ },
+ "The AI isn’t answering right now": {
+  "ru": "ИИ сейчас не отвечает",
+  "de": "Die KI antwortet gerade nicht",
+  "files": [
+   "ki-test.js"
+  ]
+ },
+ "Set up the Post address first – the AI runs through the same server": {
+  "ru": "Нужен адрес Post – ИИ работает через тот же сервер",
+  "de": "Erst die Post-Adresse einrichten – die KI läuft über denselben Server",
+  "files": [
+   "ki-test.js"
+  ]
+ },
  "＋ more fields: title, middle name, website, department …": {
   "ru": "＋ ещё поле: титул, отчество, сайт, отдел …",
   "de": "＋ weiteres Feld: Titel, Vatersname, Website, Abteilung …",

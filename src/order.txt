@@ -157,3 +157,4 @@ docs/stabil.js
 docs/versionen.js
 docs/schutz.js
 docs/briefe.js
+docs/ki-test.js

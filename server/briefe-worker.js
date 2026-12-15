@@ -4,7 +4,8 @@
    the server keeps only ciphertext and cannot read it. The app fetches the letters, decrypts them on the phone
    and deletes them here. Letters that are never fetched are deleted after 30 days.
 
-   Bindings (wrangler.toml): KV namespace BOX · var DOMAIN · optional secret REG_CODE (then a new address needs it).
+   Bindings (wrangler.toml): KV namespace BOX · var DOMAIN · optional secret REG_CODE (then a new address needs it)
+   · optional Workers AI binding AI (then /api/ai works; model in AI_MODEL, daily limit per address in AI_DAY).
    API (JSON, CORS open – everything is protected by the box token):
      GET  /api/check?n=name                 → {valid, free}
      POST /api/register {n,pub,code}        → {addr, tok, slug}
@@ -14,12 +15,16 @@
      POST /api/slug           (auth)        → {slug}   new QR link, the old one stops working
      POST /api/rename {n2}    (auth)        → {addr}
      POST /api/drop           (auth)        → {ok}     address and everything stored are deleted
+     POST /api/ai {messages,images?,max?} (auth) → {text,used,max}   Butler KI (test) via Workers AI, a daily limit per address
    auth = headers  X-Box: <name>  ·  Authorization: Bearer <token>                                              */
 
 const TTL = 30 * 24 * 3600;            // unfetched letters: 30 days
 const MAX = 24 * 1024 * 1024;          // KV value limit is 25 MiB
 const NAME = /^[a-z0-9](?:[a-z0-9._-]{1,38}[a-z0-9])$/;
 const RESERVED = new Set(['admin', 'postmaster', 'abuse', 'hostmaster', 'webmaster', 'root', 'info', 'support', 'noreply', 'no-reply', 'mail', 'butler', 'butlerx', 'security', 'datenschutz', 'impressum', 'kontakt', 'service', 'upload']);
+
+const AI_MODEL = '@cf/meta/llama-4-scout-17b-16e-instruct';   // function calling + vision, zero data retention
+const AI_DAY = 150;                                               // requests per address and day (free tier: 10 000 neurons/day)
 
 const enc = new TextEncoder();
 const b64u = a => btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
@@ -170,6 +175,24 @@ export default {
       const A = await auth(req, env);
       if (!A) return json({ err: 'auth' }, 401);
       const pre = 'm:' + A.name + ':';
+      if (p === '/api/ai') {
+        if (!env.AI) return json({ err: 'noai' }, 503);
+        const day = new Date().toISOString().slice(0, 10), ck = 'ai:' + A.name + ':' + day, used = +(await env.BOX.get(ck) || 0);
+        if (used >= AI_DAY) return json({ err: 'limit', used, max: AI_DAY }, 429);
+        await env.BOX.put(ck, String(used + 1), { expirationTtl: 2 * 86400 });
+        const R = new Set(['system', 'user', 'assistant']);
+        const messages = (Array.isArray(body.messages) ? body.messages : []).slice(-30)
+          .map(m => ({ role: R.has(m && m.role) ? m.role : 'user', content: String(m && m.content || '').slice(0, 24000) })).filter(m => m.content);
+        if (!messages.length) return json({ err: 'empty' }, 400);
+        const imgs = (Array.isArray(body.images) ? body.images : []).filter(u => typeof u === 'string' && /^data:image\/(png|jpe?g|webp);base64,/.test(u) && u.length < 3e6).slice(0, 4);
+        if (imgs.length) { const last = messages.map(m => m.role).lastIndexOf('user'); if (last >= 0) messages[last] = { role: 'user', content: [{ type: 'text', text: messages[last].content }, ...imgs.map(u => ({ type: 'image_url', image_url: { url: u } }))] }; }
+        let r;
+        try { r = await env.AI.run(AI_MODEL, { messages, max_tokens: Math.min(Math.max(+body.max || 1200, 100), 2500), temperature: 0.2 }); }
+        catch (e) { return json({ err: 'ai', msg: String(e && e.message || e).slice(0, 200) }, 502); }
+        let text = r && (r.response ?? (r.result && r.result.response) ?? (r.choices && r.choices[0] && r.choices[0].message && r.choices[0].message.content));
+        if (typeof text !== 'string') text = text == null ? '' : JSON.stringify(text);
+        return json({ text, used: used + 1, max: AI_DAY });
+      }
       if (p === '/api/list') {
         const keys = await listAll(env, pre);
         return json({ items: keys.map(k => ({ id: k.name.slice(pre.length), ...(k.metadata || {}) })) });

@@ -2967,3 +2967,43 @@
 2966	Günlük konuşma sınırına ulaşıldı
 2967	Mikrofona erişim yok
 2968	Konuşmak için daireye dokunun
+2969	klasör
+2970	İhtiyacım olanlar
+2971	Butler · durum
+2972	Süre %d – %n gün kaldı
+2973	Süre %d – bugün!
+2974	Mevcut
+2975	🎙 Butler’a sor
+2976	📷 Mektup tara
+2977	＋ Posta’dan
+2978	Bu konuyla ilgili mektuplar burada toplanır. Kâğıt mektubu tarayın veya Posta’dan ekleyin.
+2979	📂 Klasöre koy
+2980	“%m” klasörüne konsun mu?
+2981	📂 “%m” klasöründe
+2982	“%m” klasörüne kondu
+2983	＋ Yeni klasör …
+2984	Ad, ör. “Arbeitsagentur – ALG I”
+2985	Oluştur
+2986	🎩 Butler kontrol eder: ne isteniyor, ne eksik?
+2987	Butler mektubu okuyor …
+2988	Butler kontrol etti
+2989	Ne istiyorlar
+2990	Butler-KI’yi “Posta → adres” altında açın
+2991	Konuyu kapat …
+2992	Konu kapatılsın mı?
+2993	%n mektup silinecek. Butler işaretlileri “Belgeler”de tutmanızı öneriyor:
+2994	İşaretlileri tut, gerisini sil
+2995	Konu kapatıldı
+2996	Posta’daki mektuplar
+2997	Mektup yok
+2998	%m: süre %d. %x
+2999	Eksik: %x.
+3000	Klasörü aç
+3001	Butler’ın hatırladıkları
+3002	Henüz bir şey yok. Örneğin: “Hatırla: Zeugnis benim Arbeitszeugnis’im”.
+3003	🧠 Hatırlandı: “%t” → %d
+3004	“%d” belgesi bulunamadı
+3005	Hangisi?
+3006	Mektubu fotoğraflayın – “%m” klasörüne gider
+3007	Mektup silinecek. İşaretlileri Butler “Belgeler”de tutar:
+3008	Olmadı

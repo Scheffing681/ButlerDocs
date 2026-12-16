@@ -2967,3 +2967,43 @@
 2966	Limite vocale du jour atteinte
 2967	Pas d’accès au micro
 2968	Touchez le cercle pour parler
+2969	dossier
+2970	Ce qu’il me faut
+2971	Butler · état du dossier
+2972	Échéance %d – encore %n jours
+2973	Échéance %d – aujourd’hui !
+2974	Disponible
+2975	🎙 Demander à Butler
+2976	📷 Scanner une lettre
+2977	＋ Depuis Courrier
+2978	Les lettres de cette affaire arrivent ici. Scannez une lettre papier ou ajoutez-en une depuis Courrier.
+2979	📂 Classer dans un dossier
+2980	Classer dans « %m » ?
+2981	📂 Dans le dossier « %m »
+2982	Classé dans « %m »
+2983	＋ Nouveau dossier …
+2984	Nom, p. ex. « Arbeitsagentur – ALG I »
+2985	Créer
+2986	🎩 Butler vérifie : que demande-t-on, que manque-t-il ?
+2987	Butler lit la lettre …
+2988	Butler a vérifié
+2989	Ce qu’ils veulent
+2990	Activez Butler-KI sous « Courrier → adresse »
+2991	Clore l’affaire …
+2992	Clore l’affaire ?
+2993	%n lettres seront supprimées. Butler conseille de garder celles cochées dans « Documents » :
+2994	Garder la sélection, supprimer le reste
+2995	Affaire close
+2996	Lettres du Courrier
+2997	Aucune lettre
+2998	%m : échéance %d. %x
+2999	Il manque : %x.
+3000	Ouvrir le dossier
+3001	Ce que Butler a retenu
+3002	Rien pour l’instant. Dites p. ex. : « Retiens : Zeugnis, c’est mon Arbeitszeugnis ».
+3003	🧠 Retenu : « %t » → %d
+3004	Document « %d » introuvable
+3005	Lequel ?
+3006	Photographiez la lettre – elle va dans « %m »
+3007	La lettre sera supprimée. Butler garde la sélection dans « Documents » :
+3008	Échec

@@ -2967,3 +2967,43 @@
 2966	Osiągnięto dzienny limit mowy
 2967	Brak dostępu do mikrofonu
 2968	Stuknij koło, aby mówić
+2969	teczka
+2970	Czego potrzebuję
+2971	Butler · stan sprawy
+2972	Termin %d – zostało %n dni
+2973	Termin %d – dziś!
+2974	Jest
+2975	🎙 Zapytaj Butlera
+2976	📷 Skanuj list
+2977	＋ Z Poczty
+2978	Tu trafiają listy w tej sprawie. Zeskanuj list papierowy lub dodaj z Poczty.
+2979	📂 Do teczki
+2980	Włożyć do „%m”?
+2981	📂 W teczce „%m”
+2982	Włożono do „%m”
+2983	＋ Nowa teczka …
+2984	Nazwa, np. „Arbeitsagentur – ALG I”
+2985	Utwórz
+2986	🎩 Butler sprawdzi: czego żądają, czego brakuje?
+2987	Butler czyta list …
+2988	Butler sprawdził
+2989	Czego chcą
+2990	Włącz Butler-KI w „Poczta → adres”
+2991	Zamknij sprawę …
+2992	Zamknąć sprawę?
+2993	%n listów zostanie usuniętych. Butler radzi zachować zaznaczone w „Dokumentach”:
+2994	Zachowaj zaznaczone, resztę usuń
+2995	Sprawa zamknięta
+2996	Listy z Poczty
+2997	Brak listów
+2998	%m: termin %d. %x
+2999	Brakuje: %x.
+3000	Otwórz teczkę
+3001	Co Butler zapamiętał
+3002	Jeszcze nic. Powiedz np.: „Zapamiętaj: Zeugnis to moje Arbeitszeugnis”.
+3003	🧠 Zapamiętano: „%t” → %d
+3004	Nie znaleziono dokumentu „%d”
+3005	Który?
+3006	Sfotografuj list – trafi do „%m”
+3007	List zostanie usunięty. Zaznaczone Butler zachowa w „Dokumentach”:
+3008	Nie udało się

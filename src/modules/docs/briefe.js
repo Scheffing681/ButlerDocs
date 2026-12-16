@@ -173,7 +173,7 @@ async function brfStore(M,id,meta){const att=[];for(const a of M.att.slice(0,20)
 const BRF_TXT=2500,brfTx={};
 async function brfFull(it){if(!it.tlen)return it.text||'';if(brfTx[it.id])return brfTx[it.id];try{const r=await fl('btx',it.id);if(r&&r.t)return brfTx[it.id]=r.t}catch{}return it.text||''}
 const brfFree=it=>{(it.att||[]).forEach(a=>{if(!a.moved&&a.ref)try{yl(a.ref)}catch{}});if(it.tlen)try{To('btx',it.id)}catch{}};
-function brfTidy(){const B=brfD(),now=Date.now();let n=0;B.items.forEach(it=>{if(it.snz&&it.snz<=now){delete it.snz;it.read=0;delete it.readAt;it.bump=now;n++}});B.items=B.items.filter(it=>{const old=!it.star&&(it.readAt&&now-it.readAt>BRF_KEEP*BRF_DAY)||(it.saved&&now-(it.saved.at||0)>BRF_KEEP*BRF_DAY);if(old){brfFree(it);n++}return!old});
+function brfTidy(){const B=brfD(),now=Date.now();let n=0;B.items.forEach(it=>{if(it.snz&&it.snz<=now){delete it.snz;it.read=0;delete it.readAt;it.bump=now;n++}});B.items=B.items.filter(it=>{const old=!it.mp&&(!it.star&&(it.readAt&&now-it.readAt>BRF_KEEP*BRF_DAY)||(it.saved&&now-(it.saved.at||0)>BRF_KEEP*BRF_DAY));if(old){brfFree(it);n++}return!old});
  for(const k in B.got)if(now-B.got[k]>90*BRF_DAY)delete B.got[k];if(n)$();return n}
 
 /* ---------- fetching ---------- */

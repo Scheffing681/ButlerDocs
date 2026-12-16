@@ -2967,3 +2967,43 @@
 2966	Límite diario de voz alcanzado
 2967	Sin acceso al micrófono
 2968	Toca el círculo para hablar
+2969	carpeta
+2970	Lo que necesito
+2971	Butler · estado del asunto
+2972	Plazo %d – quedan %n días
+2973	Plazo %d – ¡hoy!
+2974	Disponible
+2975	🎙 Preguntar a Butler
+2976	📷 Escanear carta
+2977	＋ Desde Correo
+2978	Aquí llegan las cartas de este asunto. Escanea una carta en papel o añádela desde Correo.
+2979	📂 Guardar en carpeta
+2980	¿Guardar en «%m»?
+2981	📂 En la carpeta «%m»
+2982	Guardado en «%m»
+2983	＋ Nueva carpeta …
+2984	Nombre, p. ej. «Arbeitsagentur – ALG I»
+2985	Crear
+2986	🎩 Butler revisa: ¿qué piden y qué falta?
+2987	Butler está leyendo la carta …
+2988	Butler revisó
+2989	Qué quieren
+2990	Activa Butler-KI en «Correo → dirección»
+2991	Cerrar el asunto …
+2992	¿Cerrar el asunto?
+2993	Se borrarán %n cartas. Butler recomienda conservar las marcadas en «Documentos»:
+2994	Conservar marcadas, borrar el resto
+2995	Asunto cerrado
+2996	Cartas del Correo
+2997	No hay cartas
+2998	%m: plazo %d. %x
+2999	Falta: %x.
+3000	Abrir carpeta
+3001	Lo que Butler recuerda
+3002	Nada aún. Di p. ej.: «Recuerda: Zeugnis es mi Arbeitszeugnis».
+3003	🧠 Recordado: «%t» → %d
+3004	No se encontró el documento «%d»
+3005	¿Cuál?
+3006	Fotografía la carta: irá a «%m»
+3007	La carta se borrará. Butler conserva lo marcado en «Documentos»:
+3008	No funcionó

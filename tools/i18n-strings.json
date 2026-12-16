@@ -520,6 +520,7 @@
    "doc-kompakt.js",
    "familie-dok.js",
    "glas-start.js",
+   "mappe-sache.js",
    "seiten.js",
    "versionen.js"
   ]
@@ -1824,6 +1825,7 @@
    "kalender-nz.js",
    "kauf-gesund.js",
    "kontakte-post.js",
+   "mappe-sache.js",
    "post.js",
    "scan-glas.js",
    "start-glas.js",
@@ -2505,6 +2507,7 @@
    "behoerden.js",
    "familie-dok.js",
    "kalender-nz.js",
+   "mappe-sache.js",
    "nachlass-plus.js"
   ]
  },
@@ -2913,7 +2916,8 @@
   "ru": "Переписка",
   "de": "Kommunikation",
   "files": [
-   "behoerden-kat.js"
+   "behoerden-kat.js",
+   "mappe-sache.js"
   ]
  },
  "Tax return": {
@@ -4651,6 +4655,7 @@
   "de": "%n Briefe",
   "files": [
    "briefe.js",
+   "mappe-sache.js",
    "post.js"
   ]
  },
@@ -4855,7 +4860,8 @@
   "ru": "В какую папку?",
   "de": "In welchen Ordner?",
   "files": [
-   "briefe.js"
+   "briefe.js",
+   "mappe-sache.js"
   ]
  },
  "%n saved": {
@@ -5154,6 +5160,7 @@
    "eingang-smart.js",
    "kalender-nz.js",
    "kontakte-post.js",
+   "mappe-sache.js",
    "raum.js",
    "zentrale.js"
   ]
@@ -5852,7 +5859,8 @@
   "ru": "Подсказка, не юридическая консультация.",
   "de": "Ein Hinweis, keine Rechtsberatung.",
   "files": [
-   "briefe.js"
+   "briefe.js",
+   "mappe-sache.js"
   ]
  },
  "This letter was encrypted for another key and cannot be opened.": {
@@ -8318,7 +8326,8 @@
   "files": [
    "dokumente-butler.js",
    "familie-dok.js",
-   "glas-start.js"
+   "glas-start.js",
+   "mappe-sache.js"
   ]
  },
  "No backup yet": {
@@ -12881,6 +12890,7 @@
   "de": "Ja",
   "files": [
    "kontakte-post.js",
+   "mappe-sache.js",
    "stimme-gespraech.js"
   ]
  },
@@ -13291,6 +13301,7 @@
   "de": "Meine Mappen",
   "files": [
    "mappe-butler.js",
+   "mappe-sache.js",
    "zentrale.js"
   ]
  },
@@ -13426,6 +13437,311 @@
   "de": "Dokument gewählt",
   "files": [
    "mappe-butler.js"
+  ]
+ },
+ "folder": {
+  "ru": "папка",
+  "de": "Mappe",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "1 letter": {
+  "ru": "1 письмо",
+  "de": "1 Brief",
+  "files": [
+   "mappe-sache.js",
+   "post.js"
+  ]
+ },
+ "empty": {
+  "ru": "пусто",
+  "de": "leer",
+  "files": [
+   "mappe-sache.js",
+   "reliability.js",
+   "start-glas.js"
+  ]
+ },
+ "What I need": {
+  "ru": "Что нужно",
+  "de": "Was ich brauche",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Butler · status": {
+  "ru": "Butler · положение дел",
+  "de": "Butler · Stand der Sache",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Deadline %d – %n days left": {
+  "ru": "Срок %d – осталось %n дн.",
+  "de": "Frist %d – noch %n Tage",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Deadline %d – today!": {
+  "ru": "Срок %d – сегодня!",
+  "de": "Frist %d – heute!",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Available": {
+  "ru": "Есть",
+  "de": "Vorhanden",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Missing": {
+  "ru": "Не хватает",
+  "de": "Fehlt",
+  "files": [
+   "mappe-sache.js",
+   "steuerzentrum.js"
+  ]
+ },
+ "🎙 Ask Butler": {
+  "ru": "🎙 Спросить Butler",
+  "de": "🎙 Butler fragen",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "📷 Scan letter": {
+  "ru": "📷 Скан письма",
+  "de": "📷 Brief scannen",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "＋ From Post": {
+  "ru": "＋ Из почты",
+  "de": "＋ Aus Post",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Letters about this matter land here. Scan a paper letter or add one from Post.": {
+  "ru": "Здесь будут письма по этому делу. Отсканируйте бумажное или добавьте из почты.",
+  "de": "Hier landen die Briefe zu dieser Sache. Papierbrief scannen oder aus der Post holen.",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "📂 File in folder": {
+  "ru": "📂 Положить в папку",
+  "de": "📂 In Mappe ablegen",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "File in “%m”?": {
+  "ru": "Положить в «%m»?",
+  "de": "In „%m“ ablegen?",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "📂 In folder “%m”": {
+  "ru": "📂 В папке «%m»",
+  "de": "📂 In Mappe „%m“",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Filed in “%m”": {
+  "ru": "Положено в «%m»",
+  "de": "Abgelegt in „%m“",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "＋ New folder …": {
+  "ru": "＋ Новая папка …",
+  "de": "＋ Neue Mappe …",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Name, e.g. “Employment agency”": {
+  "ru": "Название, напр. «Arbeitsagentur – ALG I»",
+  "de": "Name, z. B. „Arbeitsagentur – ALG I“",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Create": {
+  "ru": "Создать",
+  "de": "Anlegen",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "🎩 Butler checks: what is asked, what is missing?": {
+  "ru": "🎩 Butler проверит: что нужно и чего не хватает",
+  "de": "🎩 Butler prüft: Was wird verlangt, was fehlt?",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Butler is reading …": {
+  "ru": "Butler читает письмо …",
+  "de": "Butler liest den Brief …",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Butler checked": {
+  "ru": "Butler проверил",
+  "de": "Butler hat geprüft",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "What they want": {
+  "ru": "Чего хотят",
+  "de": "Was wollen sie",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Turn on Butler AI under “Post → address”": {
+  "ru": "Включите Butler-KI в «Почта → адрес»",
+  "de": "Butler-KI unter „Post → Adresse“ einschalten",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Close the matter …": {
+  "ru": "Закрыть дело …",
+  "de": "Sache abschließen …",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Close the matter?": {
+  "ru": "Закрыть дело?",
+  "de": "Sache abschließen?",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "%n letters will be deleted. Butler suggests keeping the marked ones in “Documents”:": {
+  "ru": "%n писем будут удалены. Butler советует сохранить отмеченные в «Документы»:",
+  "de": "%n Briefe werden gelöscht. Butler empfiehlt, die markierten in „Dokumente“ zu behalten:",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Keep marked, delete the rest": {
+  "ru": "Сохранить отмеченные, остальное удалить",
+  "de": "Markierte behalten, Rest löschen",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Matter closed": {
+  "ru": "Дело закрыто",
+  "de": "Sache abgeschlossen",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Letters from Post": {
+  "ru": "Письма из почты",
+  "de": "Briefe aus der Post",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "No letters": {
+  "ru": "Нет писем",
+  "de": "Keine Briefe",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "%m: deadline %d. %x": {
+  "ru": "%m: срок %d. %x",
+  "de": "%m: Frist %d. %x",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Missing: %x.": {
+  "ru": "Не хватает: %x.",
+  "de": "Es fehlt: %x.",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Open folder": {
+  "ru": "Открыть папку",
+  "de": "Mappe öffnen",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "What Butler remembers": {
+  "ru": "Что Butler запомнил",
+  "de": "Was Butler sich gemerkt hat",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Nothing yet. Say e.g. “Remember: Zeugnis is my Arbeitszeugnis”.": {
+  "ru": "Пока ничего. Скажите, напр.: «Запомни: Zeugnis — это мой Arbeitszeugnis».",
+  "de": "Noch nichts. Sagen Sie z. B.: „Merk dir: Zeugnis ist mein Arbeitszeugnis“.",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "🧠 Remembered: “%t” → %d": {
+  "ru": "🧠 Запомнил: «%t» → %d",
+  "de": "🧠 Gemerkt: „%t“ → %d",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Document “%d” not found": {
+  "ru": "Не нашёл документ «%d»",
+  "de": "Dokument „%d“ nicht gefunden",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Which one?": {
+  "ru": "Какой именно?",
+  "de": "Welches meinen Sie?",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Photograph the letter – it goes to “%m”": {
+  "ru": "Сфотографируйте письмо – оно попадёт в «%m»",
+  "de": "Brief fotografieren – er landet in „%m“",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "The letter will be deleted. Butler keeps the marked ones in “Documents”:": {
+  "ru": "Письмо будет удалено. Отмеченное Butler сохранит в «Документы»:",
+  "de": "Der Brief wird gelöscht. Markiertes behält Butler in „Dokumente“:",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Did not work": {
+  "ru": "Не получилось",
+  "de": "Hat nicht geklappt",
+  "files": [
+   "mappe-sache.js"
   ]
  },
  "My document sets": {
@@ -15987,13 +16303,6 @@
    "post.js"
   ]
  },
- "1 letter": {
-  "ru": "1 письмо",
-  "de": "1 Brief",
-  "files": [
-   "post.js"
-  ]
- },
  "Profile": {
   "ru": "Профиль",
   "de": "Profil",
@@ -16598,14 +16907,6 @@
   "de": "Erstellt am %d",
   "files": [
    "reliability.js"
-  ]
- },
- "empty": {
-  "ru": "пуст",
-  "de": "leer",
-  "files": [
-   "reliability.js",
-   "start-glas.js"
   ]
  },
  "on the phone: %n": {
@@ -18917,13 +19218,6 @@
  "Tax check": {
   "ru": "Проверка",
   "de": "Steuer-Check",
-  "files": [
-   "steuerzentrum.js"
-  ]
- },
- "Missing": {
-  "ru": "Нет",
-  "de": "Fehlt",
   "files": [
    "steuerzentrum.js"
   ]

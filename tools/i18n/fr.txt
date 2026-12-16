@@ -3016,3 +3016,43 @@
 3015	Nom court pour la tuile
 3016	proposé par Butler
 3017	Voici la tuile
+3018	Formulaire
+3019	Remplir un formulaire avec Butler
+3020	📷 Prendre une photo
+3021	📄 Photo ou PDF
+3022	Chaque page séparément, droite et bien éclairée.
+3023	Langue des explications
+3024	Les formulaires nécessitent Butler-KI : Courrier → adresse → Butler-KI.
+3025	Butler lit le formulaire …
+3026	En général 10 à 30 secondes.
+3027	Lecture impossible. Prenez une photo plus droite et plus claire.
+3028	%n champs
+3029	Ce que Butler sait déjà
+3030	Butler remplit %n champs
+3031	Vérifiez %n champs attentivement
+3032	%n champs : vous seul
+3033	Champ par champ →
+3034	Un conseil de Butler, pas un avis juridique.
+3035	Champ %i sur %n
+3036	✓ de : %s
+3037	Vous seul le savez.
+3038	‹ Retour
+3039	Correct · Suivant ›
+3040	Suivant ›
+3041	✍ Signer
+3042	🖨 Imprimer
+3043	✉ Envoyer
+3044	📂 Vers Documents
+3045	Signer avec le doigt
+3046	Effacer
+3047	Utiliser
+3048	Veuillez signer – ici ou après impression.
+3049	À écrire à la main (emplacement non trouvé sur le scan) :
+3050	Aide au remplissage
+3051	Enregistré dans « Documents »
+3052	Mes formulaires
+3053	Continuer
+3054	Butler traduit les explications …
+3055	Pages : %n
+3056	＋ Autre page
+3057	Lire le formulaire

@@ -3016,3 +3016,43 @@
 3015	Krótka nazwa na kafelek
 3016	propozycja Butlera
 3017	Tak wygląda kafelek
+3018	Formularz
+3019	Wypełnij formularz z Butlerem
+3020	📷 Zrób zdjęcie
+3021	📄 Zdjęcie lub PDF
+3022	Każdą stronę osobno, prosto i w dobrym świetle.
+3023	Język objaśnień
+3024	Formularze wymagają Butler-KI: Poczta → adres → Butler-KI.
+3025	Butler czyta formularz …
+3026	Zwykle 10–30 sekund.
+3027	Nie udało się odczytać. Zrób zdjęcie prościej i jaśniej.
+3028	%n pól
+3029	Co Butler już wie
+3030	%n pól Butler wypełni sam
+3031	%n pól sprawdź dokładnie
+3032	%n pól tylko Ty
+3033	Pole po polu →
+3034	Wskazówka Butlera, nie porada prawna.
+3035	Pole %i z %n
+3036	✓ z: %s
+3037	To wiesz tylko Ty.
+3038	‹ Wstecz
+3039	Zgadza się · Dalej ›
+3040	Dalej ›
+3041	✍ Podpisz
+3042	🖨 Drukuj
+3043	✉ Wyślij
+3044	📂 Do dokumentów
+3045	Podpisz palcem
+3046	Wyczyść
+3047	Użyj
+3048	Podpisz – tutaj lub po wydruku.
+3049	Wpisz ręcznie (nie znaleziono miejsca na skanie):
+3050	Pomoc w wypełnianiu
+3051	Zapisano w „Dokumentach”
+3052	Moje formularze
+3053	Kontynuuj
+3054	Butler tłumaczy objaśnienia …
+3055	Stron: %n
+3056	＋ Kolejna strona
+3057	Odczytaj formularz

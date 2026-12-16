@@ -55,7 +55,7 @@ ${kiToolText(tools)}`};
   msgs=msgs.concat([{role:'assistant',content:raw.slice(0,4000)},{role:'user',content:'Ergebnisse der Werkzeuge:\n'+res.join('\n')+'\nAntworte jetzt dem Nutzer im selben JSON-Format (actions nur, wenn noch etwas zu tun ist).'}])}
  if(!reply||kiLooksJson(reply))reply=reply&&kiRepair(reply)&&kiRepair(reply).reply||kiFallback();try{o.onText&&o.onText({text:reply})}catch{}return{text:reply}}
 /* the structured call: fn.json(prompt,{images}) → object */
-kiFn.json=async(prompt,o)=>{o=o||{};const imgs=await kiImgs(o.images);const raw=await kiCall([{role:'system',content:'Antworte ausschließlich mit gültigem JSON (ein Objekt), ohne Erklärung und ohne Markdown.'},{role:'user',content:String(prompt||'')}],{images:imgs,max:1600,signal:o.signal});
+kiFn.json=async(prompt,o)=>{o=o||{};const imgs=await kiImgs(o.images);const raw=await kiCall([{role:'system',content:'Antworte ausschließlich mit gültigem JSON (ein Objekt), ohne Erklärung und ohne Markdown.'},{role:'user',content:String(prompt||'')}],{images:imgs,max:o.max||1600,signal:o.signal});
  const J=kiParse(raw);if(!J)throw Object.assign(new Error('nojson'),{code:'ki_json'});return J};
 const kiFallback=()=>cv5n(['Готово.','Erledigt.','Done.']);
 kiFn.images={maxCount:4};kiFn.ki=1;

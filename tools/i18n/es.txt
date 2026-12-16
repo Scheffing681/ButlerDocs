@@ -3016,3 +3016,43 @@
 3015	Nombre corto para el mosaico
 3016	sugerido por Butler
 3017	Así se ve el mosaico
+3018	Formulario
+3019	Rellenar un formulario con Butler
+3020	📷 Hacer foto
+3021	📄 Foto o PDF
+3022	Cada página por separado, recta y con buena luz.
+3023	Idioma de las explicaciones
+3024	Los formularios necesitan Butler-KI: Correo → dirección → Butler-KI.
+3025	Butler está leyendo el formulario …
+3026	Normalmente 10–30 segundos.
+3027	No se pudo leer. Haz la foto más recta y con más luz.
+3028	%n campos
+3029	Lo que Butler ya sabe
+3030	Butler rellena %n campos
+3031	Revisa %n campos con cuidado
+3032	%n campos solo tú
+3033	Campo por campo →
+3034	Un consejo de Butler, no asesoría jurídica.
+3035	Campo %i de %n
+3036	✓ de: %s
+3037	Solo tú lo sabes.
+3038	‹ Atrás
+3039	Correcto · Siguiente ›
+3040	Siguiente ›
+3041	✍ Firmar
+3042	🖨 Imprimir
+3043	✉ Enviar
+3044	📂 A Documentos
+3045	Firma con el dedo
+3046	Borrar
+3047	Usar
+3048	Firma, aquí o después de imprimir.
+3049	Escribir a mano (no se encontró el lugar en el escaneo):
+3050	Ayuda para rellenar
+3051	Guardado en «Documentos»
+3052	Mis formularios
+3053	Continuar
+3054	Butler traduce las explicaciones …
+3055	Páginas: %n
+3056	＋ Otra página
+3057	Leer el formulario

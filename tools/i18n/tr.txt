@@ -3016,3 +3016,43 @@
 3015	Kutucuk için kısa ad
 3016	Butler önerir
 3017	Kutucuk böyle görünür
+3018	Form
+3019	Formu Butler ile doldur
+3020	📷 Fotoğraf çek
+3021	📄 Fotoğraf veya PDF
+3022	Her sayfayı ayrı, düz ve iyi ışıkta.
+3023	Açıklamaların dili
+3024	Formlar için Butler-KI gerekir: Posta → adres → Butler-KI.
+3025	Butler formu okuyor …
+3026	Genellikle 10–30 saniye.
+3027	Form okunamadı. Lütfen daha düz ve aydınlık çekin.
+3028	%n alan
+3029	Butler’ın zaten bildikleri
+3030	%n alanı Butler kendisi doldurur
+3031	%n alanı dikkatle kontrol edin
+3032	%n alan yalnızca siz
+3033	Alan alan →
+3034	Butler’dan bir ipucu, hukuki danışmanlık değil.
+3035	Alan %i / %n
+3036	✓ kaynak: %s
+3037	Bunu yalnızca siz bilirsiniz.
+3038	‹ Geri
+3039	Doğru · İleri ›
+3040	İleri ›
+3041	✍ İmzala
+3042	🖨 Yazdır
+3043	✉ Gönder
+3044	📂 Belgelere
+3045	Parmağınızla imzalayın
+3046	Sil
+3047	Kullan
+3048	Lütfen imzalayın – burada veya yazdırdıktan sonra.
+3049	Elle yazın (taramada yer bulunamadı):
+3050	Doldurma yardımı
+3051	“Belgeler”e kaydedildi
+3052	Formlarım
+3053	Devam et
+3054	Butler açıklamaları çeviriyor …
+3055	Sayfa: %n
+3056	＋ Bir sayfa daha
+3057	Formu oku

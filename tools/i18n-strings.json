@@ -1359,6 +1359,7 @@
    "business.js",
    "finanzen.js",
    "finanzen2.js",
+   "formular.js",
    "kauf-gesund.js",
    "nachlass-plus.js",
    "seiten.js",
@@ -3111,6 +3112,7 @@
    "briefe.js",
    "butler-stimme.js",
    "eingang-smart.js",
+   "formular.js",
    "kacheln.js",
    "kontakte-post.js",
    "linkup.js",
@@ -3998,7 +4000,8 @@
   "ru": "Пропустить",
   "de": "Überspringen",
   "files": [
-   "behoerden.js"
+   "behoerden.js",
+   "formular.js"
   ]
  },
  "Done: %n added": {
@@ -7745,6 +7748,7 @@
   "de": "Nochmal",
   "files": [
    "butler-stimme.js",
+   "formular.js",
    "sicherheit.js"
   ]
  },
@@ -10611,6 +10615,294 @@
   "de": "− Weniger",
   "files": [
    "formen-glas.js"
+  ]
+ },
+ "Form": {
+  "ru": "Бланк",
+  "de": "Formular",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Fill in a form with Butler": {
+  "ru": "Заполнить бланк с Butler",
+  "de": "Formular mit Butler ausfüllen",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "📷 Take photo": {
+  "ru": "📷 Сфотографировать",
+  "de": "📷 Fotografieren",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "📄 Photo or PDF": {
+  "ru": "📄 Фото или PDF",
+  "de": "📄 Foto oder PDF",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Each page separately, straight and in good light.": {
+  "ru": "Каждую страницу отдельно, ровно и при хорошем свете.",
+  "de": "Jede Seite einzeln, gerade und bei gutem Licht.",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Language of explanations": {
+  "ru": "Язык объяснений",
+  "de": "Sprache der Erklärungen",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Forms need Butler AI: Post → address → Butler AI.": {
+  "ru": "Для бланков нужен Butler-KI: Почта → адрес → Butler-KI.",
+  "de": "Für Formulare braucht es Butler-KI: Post → Adresse → Butler-KI.",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Butler is reading the form …": {
+  "ru": "Butler читает бланк …",
+  "de": "Butler liest das Formular …",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Usually 10–30 seconds.": {
+  "ru": "Обычно 10–30 секунд.",
+  "de": "Meist 10–30 Sekunden.",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Could not read the form. Please take a straighter, brighter photo.": {
+  "ru": "Не получилось прочитать. Сфотографируйте ровнее и светлее.",
+  "de": "Konnte das Formular nicht lesen. Bitte gerader und heller fotografieren.",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Recognised": {
+  "ru": "Распознан",
+  "de": "Erkannt",
+  "files": [
+   "formular.js",
+   "mappen.js"
+  ]
+ },
+ "%n fields": {
+  "ru": "%n полей",
+  "de": "%n Felder",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "What Butler already knows": {
+  "ru": "Что Butler уже знает",
+  "de": "Was Butler schon weiß",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Butler fills %n fields": {
+  "ru": "%n поле(й) Butler заполнит сам",
+  "de": "%n Felder füllt Butler selbst aus",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Check %n fields carefully": {
+  "ru": "%n поле(й) проверьте внимательно",
+  "de": "%n Felder bitte genau prüfen",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "%n fields only you": {
+  "ru": "%n поле(й) – только вы",
+  "de": "%n Felder nur Sie",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Field by field →": {
+  "ru": "Поле за полем →",
+  "de": "Feld für Feld starten →",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "A hint from Butler, not legal advice.": {
+  "ru": "Подсказка, не юридическая консультация.",
+  "de": "Ein Hinweis von Butler, keine Rechtsberatung.",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Field %i of %n": {
+  "ru": "Поле %i из %n",
+  "de": "Feld %i von %n",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "✓ from: %s": {
+  "ru": "✓ из: %s",
+  "de": "✓ aus: %s",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Only you know this.": {
+  "ru": "Это знаете только вы.",
+  "de": "Das wissen nur Sie.",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "‹ Back": {
+  "ru": "‹ Назад",
+  "de": "‹ Zurück",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Correct · Next ›": {
+  "ru": "Верно · Дальше ›",
+  "de": "Stimmt · Weiter ›",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Next ›": {
+  "ru": "Дальше ›",
+  "de": "Weiter ›",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "✍ Sign": {
+  "ru": "✍ Подписать",
+  "de": "✍ Unterschreiben",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "🖨 Print": {
+  "ru": "🖨 Печать",
+  "de": "🖨 Drucken",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "✉ Send": {
+  "ru": "✉ Отправить",
+  "de": "✉ Senden",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "📂 To Documents": {
+  "ru": "📂 В документы",
+  "de": "📂 In Dokumente",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Sign with your finger": {
+  "ru": "Подпись пальцем",
+  "de": "Unterschrift mit dem Finger",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Clear": {
+  "ru": "Стереть",
+  "de": "Löschen",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Use": {
+  "ru": "Готово",
+  "de": "Übernehmen",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Please sign – here or after printing.": {
+  "ru": "Подпишите бланк – здесь или после печати.",
+  "de": "Bitte unterschreiben – hier oder nach dem Ausdrucken.",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Write by hand (place not found on the scan):": {
+  "ru": "Вписать от руки (Butler не нашёл место на скане):",
+  "de": "Von Hand eintragen (Platz auf dem Scan nicht gefunden):",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Filling help": {
+  "ru": "Ausfüllhilfe",
+  "de": "Ausfüllhilfe",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Saved to “Documents”": {
+  "ru": "Сохранено в «Документы»",
+  "de": "In „Dokumente“ gespeichert",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "My forms": {
+  "ru": "Мои бланки",
+  "de": "Meine Formulare",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Continue": {
+  "ru": "Продолжить",
+  "de": "Weiter ausfüllen",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Butler translates the explanations …": {
+  "ru": "Butler переводит объяснения …",
+  "de": "Butler übersetzt die Erklärungen …",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Pages: %n": {
+  "ru": "Страниц: %n",
+  "de": "Seiten: %n",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "＋ Another page": {
+  "ru": "＋ Ещё страница",
+  "de": "＋ Weitere Seite",
+  "files": [
+   "formular.js"
+  ]
+ },
+ "Read the form": {
+  "ru": "Прочитать бланк",
+  "de": "Formular lesen",
+  "files": [
+   "formular.js"
   ]
  },
  "30 days": {
@@ -14133,13 +14425,6 @@
  "Uploaded": {
   "ru": "Загружен",
   "de": "Hochgeladen",
-  "files": [
-   "mappen.js"
-  ]
- },
- "Recognised": {
-  "ru": "Распознан",
-  "de": "Erkannt",
   "files": [
    "mappen.js"
   ]

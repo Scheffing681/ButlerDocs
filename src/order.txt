@@ -162,3 +162,4 @@ docs/stimme-gespraech.js
 docs/stimme-whisper.js
 docs/mappe-sache.js
 docs/start-ruhig.js
+docs/formular.js

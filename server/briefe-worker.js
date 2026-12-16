@@ -25,9 +25,9 @@ const NAME = /^[a-z0-9](?:[a-z0-9._-]{1,38}[a-z0-9])$/;
 const RESERVED = new Set(['admin', 'postmaster', 'abuse', 'hostmaster', 'webmaster', 'root', 'info', 'support', 'noreply', 'no-reply', 'mail', 'butler', 'butlerx', 'security', 'datenschutz', 'impressum', 'kontakt', 'service', 'upload']);
 
 const AI_MODEL = '@cf/meta/llama-4-scout-17b-16e-instruct';   // function calling + vision, zero data retention
-const AI_DAY = 150;
+const AI_DAY = 150;                                               // requests per address and day (free tier: 10 000 neurons/day)
 const STT_MODEL = '@cf/openai/whisper-large-v3-turbo';             // speech → text, language detected by itself, audio is not stored
-const STT_DAY = 400;                                               // voice phrases per address and day                                               // requests per address and day (free tier: 10 000 neurons/day)
+const STT_DAY = 400;                                               // voice phrases per address and day
 
 const enc = new TextEncoder();
 const b64u = a => btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');

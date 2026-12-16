@@ -2951,3 +2951,13 @@
 2950	Supprimer la lettre « %s » de %f ?
 2951	Réponses à voix haute : oui
 2952	Réponses à voix haute : non
+2953	Langue de reconnaissance
+2954	Que dois-je ouvrir exactement ?
+2955	Rien à annuler
+2956	Annulé : %a
+2957	✉ Ouvrir dans Mail
+2958	Lettre prête – vérifiez et touchez « Envoyer » dans Mail
+2959	Aujourd’hui : %n nouvelles lettres, %f échéances d’ici demain, %c rendez-vous.
+2960	Enregistrer la lettre
+2961	Ajouter une échéance pour la lettre
+2962	Répondre à la lettre

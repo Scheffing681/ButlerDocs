@@ -2951,3 +2951,13 @@
 2950	Usunąć list „%s” od %f?
 2951	Odpowiedzi na głos: wł.
 2952	Odpowiedzi na głos: wył.
+2953	Język rozpoznawania
+2954	Co dokładnie mam otworzyć?
+2955	Nie ma czego cofnąć
+2956	Cofnięto: %a
+2957	✉ Otwórz w Poczcie
+2958	List gotowy – sprawdź i stuknij „Wyślij” w Poczcie
+2959	Dziś: %n nowych listów, %f terminów do jutra, %c spotkań.
+2960	Zapisz list
+2961	Dodaj termin do listu
+2962	Odpowiedz na list

@@ -2951,3 +2951,13 @@
 2950	%f tarafından gelen “%s” mektubu silinsin mi?
 2951	Sesli yanıtlar: açık
 2952	Sesli yanıtlar: kapalı
+2953	Tanıma dili
+2954	Tam olarak neyi açayım?
+2955	Geri alınacak bir şey yok
+2956	Geri alındı: %a
+2957	✉ Postada aç
+2958	Mektup hazır – kontrol edip Posta’da “Gönder”e dokunun
+2959	Bugün: %n yeni mektup, yarına kadar %f süre, %c randevu.
+2960	Mektubu kaydet
+2961	Mektup için süre ekle
+2962	Mektubu yanıtla

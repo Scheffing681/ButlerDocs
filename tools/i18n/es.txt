@@ -2951,3 +2951,13 @@
 2950	¿Borrar la carta «%s» de %f?
 2951	Respuestas en voz alta: sí
 2952	Respuestas en voz alta: no
+2953	Idioma de reconocimiento
+2954	¿Qué debo abrir exactamente?
+2955	Nada que deshacer
+2956	Deshecho: %a
+2957	✉ Abrir en Mail
+2958	Carta lista: revísala y toca «Enviar» en Mail
+2959	Hoy: %n cartas nuevas, %f plazos hasta mañana, %c citas.
+2960	Guardar la carta
+2961	Añadir un plazo para la carta
+2962	Responder a la carta

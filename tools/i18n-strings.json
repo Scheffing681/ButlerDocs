@@ -726,6 +726,7 @@
    "nav-edit.js",
    "sicherheit.js",
    "steuer-plus.js",
+   "stimme-gespraech.js",
    "vertraege-abos.js",
    "vorsorge.js",
    "werkzeuge.js"
@@ -2175,7 +2176,8 @@
   "ru": "Обычной почтой",
   "de": "Brief",
   "files": [
-   "behoerden-briefe.js"
+   "behoerden-briefe.js",
+   "stimme-gespraech.js"
   ]
  },
  "Email": {
@@ -2373,7 +2375,8 @@
    "behoerden.js",
    "briefe.js",
    "kontakt-kompakt.js",
-   "kontakte-post.js"
+   "kontakte-post.js",
+   "stimme-gespraech.js"
   ]
  },
  "Received": {
@@ -3189,7 +3192,8 @@
    "nachlass-plus.js",
    "reliability.js",
    "sicherheit.js",
-   "start-glas.js"
+   "start-glas.js",
+   "stimme-gespraech.js"
   ]
  },
  "Add “%o”": {
@@ -3841,6 +3845,7 @@
    "seiten.js",
    "steuer-plus.js",
    "steuerzentrum.js",
+   "stimme-gespraech.js",
    "werkzeuge.js"
   ]
  },
@@ -3981,7 +3986,8 @@
   "de": "Zurück",
   "files": [
    "behoerden.js",
-   "butler-glas.js"
+   "butler-glas.js",
+   "stimme-gespraech.js"
   ]
  },
  "Skip": {
@@ -4337,7 +4343,8 @@
    "briefe.js",
    "eingang-fristen.js",
    "kacheln.js",
-   "kalender-nz.js"
+   "kalender-nz.js",
+   "stimme-gespraech.js"
   ]
  },
  "Tasks": {
@@ -4984,7 +4991,8 @@
   "ru": "Ответить",
   "de": "Antworten",
   "files": [
-   "briefe.js"
+   "briefe.js",
+   "stimme-gespraech.js"
   ]
  },
  "Share (with attachments)": {
@@ -5619,7 +5627,8 @@
    "glas-kompakt.js",
    "glas-start.js",
    "raum.js",
-   "scan-ergebnis.js"
+   "scan-ergebnis.js",
+   "stimme-gespraech.js"
   ]
  },
  "Doctor": {
@@ -5864,7 +5873,8 @@
   "ru": "Mahnung",
   "de": "Mahnung",
   "files": [
-   "business-plus.js"
+   "business-plus.js",
+   "stimme-gespraech.js"
   ]
  },
  "turned into invoice": {
@@ -12328,6 +12338,14 @@
   "de": "Erst die Post-Adresse einrichten – die KI läuft über denselben Server",
   "files": [
    "ki-test.js"
+  ]
+ },
+ "Done.": {
+  "ru": "Готово.",
+  "de": "Erledigt.",
+  "files": [
+   "ki-test.js",
+   "stimme-gespraech.js"
   ]
  },
  "＋ more fields: title, middle name, website, department …": {
@@ -19085,13 +19103,6 @@
    "stimme-gespraech.js"
   ]
  },
- "Done.": {
-  "ru": "Готово.",
-  "de": "Erledigt.",
-  "files": [
-   "stimme-gespraech.js"
-  ]
- },
  "Cancelled.": {
   "ru": "Отменено.",
   "de": "Abgebrochen.",
@@ -19137,6 +19148,76 @@
  "Answers aloud: off": {
   "ru": "Ответы вслух: выкл.",
   "de": "Antworten laut: aus",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Recognition language": {
+  "ru": "Язык распознавания",
+  "de": "Sprache der Erkennung",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "What exactly shall I open?": {
+  "ru": "Что именно открыть?",
+  "de": "Was genau soll ich öffnen?",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Nothing to undo": {
+  "ru": "Нечего отменять",
+  "de": "Nichts zum Rückgängigmachen",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Undone: %a": {
+  "ru": "Отменено: %a",
+  "de": "Rückgängig: %a",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "✉ Open in Mail": {
+  "ru": "✉ Открыть в почте",
+  "de": "✉ In Mail öffnen",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Letter ready – check it and tap “Send” in Mail": {
+  "ru": "Письмо готово – проверьте и нажмите «Отправить» в почте",
+  "de": "Brief fertig – prüfen und in Mail auf „Senden“ tippen",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Today: %n new letters, %f deadlines until tomorrow, %c appointments.": {
+  "ru": "Сегодня: %n новых писем, %f сроков на сегодня–завтра, %c встреч.",
+  "de": "Heute: %n neue Briefe, %f Fristen bis morgen, %c Termine.",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Save the letter": {
+  "ru": "Сохрани его",
+  "de": "Speichere den Brief",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Add a deadline for the letter": {
+  "ru": "Поставь срок по этому письму",
+  "de": "Lege eine Frist für den Brief an",
+  "files": [
+   "stimme-gespraech.js"
+  ]
+ },
+ "Reply to the letter": {
+  "ru": "Ответь на это письмо",
+  "de": "Beantworte den Brief",
   "files": [
    "stimme-gespraech.js"
   ]

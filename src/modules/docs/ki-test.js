@@ -23,6 +23,12 @@ async function kiCall(messages,o){o=o||{};const B=brfD();if(!B.tok)throw Object.
  const j=await r.json().catch(()=>({}));if(j.used){kiSt.used=j.used;kiSt.max=j.max}
  if(!r.ok){kiSt.err=j.err||'http';const msg=j.err==='limit'?kiT('lim'):j.err==='noai'?kiT('nos'):kiT('err');try{T(msg)}catch{}throw Object.assign(new Error(msg),{code:j.err==='noai'?'capability_disabled':'ki_'+(j.err||r.status)})}
  kiSt.err='';return String(j.text||'')}
+/* weak models sometimes break the JSON ("search_content","args":{…} without "tool":) – rebuild actions and reply from the pieces */
+function kiRepair(t){t=String(t||'');if(!/"actions"|"reply"|"tool"|"args"/.test(t))return null;const A=[];const re=/"([a-z_]{3,40})"\s*,\s*"(?:args|arguments)"\s*:\s*(\{[^{}]*\})/g;let mm;
+ while((mm=re.exec(t))){let a={};try{a=JSON.parse(mm[2])}catch{}if(!A.some(x=>x.tool===mm[1]&&JSON.stringify(x.args)===JSON.stringify(a)))A.push({tool:mm[1],args:a})}
+ const rp=t.match(/"reply"\s*:\s*"((?:\\.|[^"\\])*)"/);let reply='';try{reply=rp?JSON.parse('"'+rp[1]+'"'):''}catch{reply=rp?rp[1]:''}
+ return A.length||reply?{actions:A,reply,_rep:1}:null}
+const kiLooksJson=t=>/^\s*[\[{]/.test(t)||/"actions"\s*:|"tool"\s*:|"args"\s*:/.test(t);
 function kiParse(t){t=String(t||'').replace(/```(?:json)?/gi,'').trim();try{return JSON.parse(t)}catch{}
  for(const[op,cl]of[['{','}'],['[',']']]){const a=t.indexOf(op);if(a<0)continue;let d=0,q=!1,es=!1;for(let k=a;k<t.length;k++){const c=t[k];if(q){if(es)es=!1;else if(c==='\\')es=!0;else if(c==='"')q=!1;continue}if(c==='"')q=!0;else if(c===op)d++;else if(c===cl&&!--d){try{return JSON.parse(t.slice(a,k+1))}catch{break}}}}return null}
 const kiB64=b=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(b)});
@@ -33,19 +39,25 @@ function kiToolText(tools){return(tools||[]).map(t=>{const P=(t.inputSchema&&t.i
 async function kiFn(messages,o){o=o||{};const tools=o.tools||[],sys={role:'system',content:`Du steuerst die App „Butler Docs“ für den Nutzer. Antworte AUSSCHLIESSLICH mit einem JSON-Objekt, ohne Text davor oder danach:
 {"actions":[{"tool":"<Name>","args":{…}}],"reply":"<kurze Antwort an den Nutzer in seiner Sprache>"}
 Nutze Werkzeuge nur, wenn der Nutzer etwas tun lassen will. Wenn nichts zu tun ist: "actions":[]. Erfinde keine Daten.
+"reply": höchstens 2 kurze Sätze, in der SPRACHE DER LETZTEN NUTZERNACHRICHT (Russisch → Russisch, Deutsch → Deutsch …). Nie JSON oder Code im reply.
+Zum Öffnen eines Bereichs oder Ordners nutze open_place (nicht open_area). E-Mails kannst du NICHT selbst senden: nutze email_compose – dann tippt der Nutzer in seiner Mail-App auf Senden. Sage nie „gesendet“.
+Orte in der App: ${typeof bxpList==='function'?bxpList():''}
+${typeof kiCtxText==='function'?kiCtxText():''}
 Werkzeuge:
 ${kiToolText(tools)}`};
  let msgs=[sys].concat((messages||[]).map(x=>({role:x.role==='assistant'?'assistant':'user',content:String(x.content||'')})));let reply='';
- for(let round=0;round<3;round++){const raw=await kiCall(msgs,{signal:o.signal,max:900}),J=kiParse(raw);
-  if(!J||typeof J!=='object'){reply=raw.trim();break}reply=String(J.reply||J.answer||J.text||'').trim();const A=Array.isArray(J.actions)?J.actions:[],res=[];
+ for(let round=0;round<3;round++){const raw=await kiCall(msgs,{signal:o.signal,max:900}),J0=kiParse(raw);
+  let J2=J0;if(!J2||typeof J2!=='object'||Array.isArray(J2))J2=kiRepair(raw);
+  if(!J2){if(kiLooksJson(raw)&&round<2){msgs=msgs.concat([{role:'assistant',content:raw.slice(0,2000)},{role:'user',content:'Das war kein gültiges JSON. Antworte NUR mit {"actions":[{"tool":"…","args":{…}}],"reply":"…"}.'}]);continue}reply=kiLooksJson(raw)?kiFallback():raw.trim();break}const J=J2;reply=String(J.reply||J.answer||J.text||'').trim();const A=Array.isArray(J.actions)?J.actions:[],res=[];
   for(const a of A.slice(0,6)){const t=tools.find(x=>x.name===(a&&(a.tool||a.name)));if(!t){res.push(`${a&&a.tool}: unbekanntes Werkzeug`);continue}
    try{const r=await t.execute((a.args||a.arguments||{}));res.push(`${t.name}: ${typeof r==='string'?r:JSON.stringify(r)}`.slice(0,1500))}catch(e){res.push(`${t.name}: Fehler – ${e&&e.message||e}`)}}
   const needMore=res.some(x=>!/: ok$/.test(x));if(!A.length||!needMore||round===2)break;
   msgs=msgs.concat([{role:'assistant',content:raw.slice(0,4000)},{role:'user',content:'Ergebnisse der Werkzeuge:\n'+res.join('\n')+'\nAntworte jetzt dem Nutzer im selben JSON-Format (actions nur, wenn noch etwas zu tun ist).'}])}
- if(!reply)reply='✓';try{o.onText&&o.onText({text:reply})}catch{}return{text:reply}}
+ if(!reply||kiLooksJson(reply))reply=reply&&kiRepair(reply)&&kiRepair(reply).reply||kiFallback();try{o.onText&&o.onText({text:reply})}catch{}return{text:reply}}
 /* the structured call: fn.json(prompt,{images}) → object */
 kiFn.json=async(prompt,o)=>{o=o||{};const imgs=await kiImgs(o.images);const raw=await kiCall([{role:'system',content:'Antworte ausschließlich mit gültigem JSON (ein Objekt), ohne Erklärung und ohne Markdown.'},{role:'user',content:String(prompt||'')}],{images:imgs,max:1600,signal:o.signal});
  const J=kiParse(raw);if(!J)throw Object.assign(new Error('nojson'),{code:'ki_json'});return J};
+const kiFallback=()=>cv5n(['Готово.','Erledigt.','Done.']);
 kiFn.images={maxCount:4};kiFn.ki=1;
 function kiPlug(){try{if(sn.fn&&!sn.fn.ki)return;if(kiReady()){if(sn.fn!==kiFn){sn.fn=kiFn;sn.state='on'}}else if(sn.fn===kiFn){sn.fn=null;sn.state='off'}}catch(e){Hooks.err('kiplug',e)}}
 try{(sn.ready||Promise.resolve(null)).then(e=>{if(!e)kiPlug()})}catch{}

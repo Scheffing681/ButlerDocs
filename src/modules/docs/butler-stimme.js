@@ -12,7 +12,7 @@ const BXV_S={listen:['Слушаю …','Ich höre zu …','Listening …'],hint
  heard:['Не расслышал. Попробуйте ещё раз или напишите.','Nicht verstanden. Nochmal versuchen oder tippen.','Didn’t catch that. Try again or type.']};
 const bxvt=k=>cv5n(BXV_S[k]||[k]);
 let bxvRec=null,bxvEl=null;
-const bxvLang=()=>{const l=he();return l.startsWith('ru')?'ru-RU':l.startsWith('en')?'en-US':l.startsWith('tr')?'tr-TR':l.startsWith('uk')?'uk-UA':l.startsWith('pl')?'pl-PL':l.startsWith('fr')?'fr-FR':l.startsWith('es')?'es-ES':'de-DE'};
+const bxvLang=()=>{const l=String(g.voiceLang||he());return l.startsWith('ru')?'ru-RU':l.startsWith('en')?'en-US':l.startsWith('tr')?'tr-TR':l.startsWith('uk')?'uk-UA':l.startsWith('pl')?'pl-PL':l.startsWith('fr')?'fr-FR':l.startsWith('es')?'es-ES':'de-DE'};
 function bxvClose(){try{bxvRec&&bxvRec.abort()}catch{}bxvRec=null;try{bxvClr()}catch{}if(bxvEl){bxvEl.remove();bxvEl=null}}
 function bxvOpen(){bxvClose();const w=document.createElement('div');w.className='bxv';bxvEl=w;
  w.innerHTML=`<div class="bxvtop"><button type="button" class="bxvx" data-v="x" aria-label="close">✕</button><span class="bxvwm" role="img" aria-label="Butler Docs X – The Silentium">BUTLER</span><span style="width:40px"></span></div>
@@ -27,7 +27,7 @@ function bxvOpen(){bxvClose();const w=document.createElement('div');w.className=
  w.addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;const a=b.dataset.v;
   if(a==='x')return bxvClose();if(a==='scan'){bxvClose();try{stPick(null)}catch{R('sc9')}return}if(a==='more'){bxvClose();try{bdSheet()}catch{}return}
   if(a==='type'){try{bxvRec&&bxvRec.abort()}catch{}bxvRec=null;bxvClr();return showType()}if(a==='mic'){if(bxvT3)return;bxvListen()}});
- f.onsubmit=ev=>{ev.preventDefault();const t=inp.value.trim();inp.value='';if(t)bxvGo(t)};
+ f.onsubmit=ev=>{ev.preventDefault();const t=inp.value.trim();inp.value='';if(t){window.bxcVia='k';bxvGo(t)}};
  bxvListen()}
 /* v107 – the microphone works again and again, not only once:
    · a tap while Butler listens ends the listening and uses what was heard (no second recognition on top of the first);
@@ -52,7 +52,7 @@ function bxvListen(retry){const w=bxvEl;if(!w)return;const SR=window.SpeechRecog
   if(c==='not-allowed'){bxvRec=null;return noSr()}
   if(/service-not-allowed|audio-capture|network/.test(c)){bxvRec=null;try{r.abort()}catch{}return again()}
   if(c!=='aborted')h.textContent=bxvt('heard')};
- r.onend=()=>{if(bxvRec!==r)return;bxvClr();orb.classList.remove('on');bxvRec=null;const t=(fin||(got?q.textContent.replace(/[„“]/g,''):'')).trim();if(t)return bxvGo(t);try{if(typeof bxcSilent==='function'&&bxcSilent())return}catch{}if(!failed&&got===0&&!w.querySelector('.bxvin:not([hidden])'))h.textContent=bxvt('heard')};
+ r.onend=()=>{if(bxvRec!==r)return;bxvClr();orb.classList.remove('on');bxvRec=null;const t=(fin||(got?q.textContent.replace(/[„“]/g,''):'')).trim();if(t){window.bxcVia='v';return bxvGo(t)}try{if(typeof bxcSilent==='function'&&bxcSilent())return}catch{}if(!failed&&got===0&&!w.querySelector('.bxvin:not([hidden])'))h.textContent=bxvt('heard')};
  bxvT1=setTimeout(()=>{if(bxvRec===r)try{r.stop()}catch{}},10000);
  bxvT2=setTimeout(()=>{if(bxvRec===r){try{r.abort()}catch{}bxvRec=null;orb.classList.remove('on');const t=(fin||'').trim();if(t)bxvGo(t);else h.textContent=bxvt('heard')}},13000);
  const go=()=>{try{r.start()}catch(e){if(bxvRec===r){bxvRec=null;bxvClr();again()}}};

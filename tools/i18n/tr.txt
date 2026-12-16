@@ -3011,3 +3011,8 @@
 3010	Sigortalarınızda henüz prim girilmemiş.
 3011	En pahalı: %n – yılda %y.
 3012	En ucuz: %n – yılda %y.
+3013	1 klasör
+3014	%n klasör
+3015	Kutucuk için kısa ad
+3016	Butler önerir
+3017	Kutucuk böyle görünür

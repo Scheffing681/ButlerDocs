@@ -3011,3 +3011,8 @@
 3010	Aún no hay primas registradas en tus seguros.
 3011	El más caro: %n – %y al año.
 3012	El más barato: %n – %y al año.
+3013	1 carpeta
+3014	%n carpetas
+3015	Nombre corto para el mosaico
+3016	sugerido por Butler
+3017	Así se ve el mosaico

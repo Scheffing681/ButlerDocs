@@ -13737,6 +13737,20 @@
    "mappe-sache.js"
   ]
  },
+ "1 folder": {
+  "ru": "1 папка",
+  "de": "1 Mappe",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "%n folders": {
+  "ru": "%n папок",
+  "de": "%n Mappen",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
  "Did not work": {
   "ru": "Не получилось",
   "de": "Hat nicht geklappt",
@@ -14560,6 +14574,27 @@
  "IBAN – statement or card": {
   "ru": "IBAN – выписка или карта",
   "de": "IBAN – Auszug oder Karte",
+  "files": [
+   "mappen.js"
+  ]
+ },
+ "Short name for the tile": {
+  "ru": "Короткое имя для плитки",
+  "de": "Kurzname für die Kachel",
+  "files": [
+   "mappen.js"
+  ]
+ },
+ "suggested by Butler": {
+  "ru": "Butler предлагает",
+  "de": "Butler schlägt vor",
+  "files": [
+   "mappen.js"
+  ]
+ },
+ "This is the tile": {
+  "ru": "Так выглядит плитка",
+  "de": "So sieht die Kachel aus",
   "files": [
    "mappen.js"
   ]

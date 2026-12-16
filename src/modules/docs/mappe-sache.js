@@ -46,8 +46,13 @@ const mkDaysTo=ts=>Math.ceil((ts-Date.now())/864e5);
 /* --- Dokumente: «Meine Mappen» in glass, right under the important areas --- */
 function mkRow(){const L=mkL();const sc=M=>{const s=mkState(M);return(s.due?1e13-s.due:0)+(M.ts||0)};const top=L.slice().sort((a,b)=>sc(b)-sc(a)).slice(0,3);
  const tile=M=>{const s=mkState(M);let sub,red=0;if(s.due){sub='⏰ '+mkDay(s.due.due).replace(/\.\d{4}$/,'');red=1}else if(s.S.length)sub=mkt('nB',{n:s.S.length});else{let n=0;try{n=mpxSum(M).ok+(M.extra||[]).length}catch{}sub=n?mkt('nD',{n}):mkt('empty')}
-  return`<button type="button" class="gsroom mkroom" data-act="mkopen" data-id="${i(M.id)}">${iknF('fld','#E0A92E')}<b data-tfit="1">${i(mpxName(M))}</b><small${red?' class="mkred"':''}>${i(sub)}</small></button>`};
+  return`<button type="button" class="gsroom mkroom" data-act="mkopen" data-id="${i(M.id)}">${iknF('fld','#E0A92E')}<b>${i(typeof mpxShort==='function'?mpxShort(M):mpxName(M))}</b><small${red?' class="mkred"':''}>${i(sub)}</small></button>`};
  return`<div class="gsar gsdoc mkrow"><div class="gsh"><b>${i(mkt('mine'))}</b><button type="button" data-act="go" data-to="mpx">${i(mkt('all'))} ›</button></div><div class="gsrow">${top.map(tile).join('')}<button type="button" class="gsroom mkroom" data-act="mknew">${iknF('plus','#9AA8A1')}<b>${i(mkt('neu'))}</b><small>${i(mkt('mappe'))}</small></button></div></div>`}
+/* v165: no big block any more – one golden tile «Meine Mappen» first in the row of areas */
+function mkTile(){const L=mkL(),n=L.length;let due=null;for(const M of L){const st=mkState(M);if(st.due&&mkDaysTo(st.due.due)<=14&&(!due||st.due.due<due))due=st.due.due}
+ const sub=due?'⏰ '+mkDay(due).replace(/\.\d{4}$/,''):n?cv5n(n===1?['1 папка','1 Mappe','1 folder']:['%n папок','%n Mappen','%n folders']).replace('%n',n):mkt('empty');
+ return`<button type="button" class="gsroom mkroom mktile" data-act="mkall">${iknF('fld','#E0A92E')}<b>${i(mkt('mine'))}</b><small${due?' class="mkred"':''}>${i(sub)}</small></button>`}
+Hooks.act('mkall',()=>R('mpx'));
 /* --- the Mappe screen: Butler card, tabs, Schriftverkehr --- */
 function mkSvList(M){const S=mkSv(M);if(!S.length)return`<div class="dhcard mknone">${i(mkt('noSv'))}</div>`;
  return S.map(x=>`<button type="button" class="dhcard mksvr" data-act="mksvopen" data-k="${x.k}" data-id="${i(x.id)}"><span class="mksvi">${x.k==='m'?'📷':'✉️'}</span><span class="mksvt"><small>${i(mkDay(x.at))} · ${i(x.s||'')}</small><b>${i(x.t)}</b>${x.due&&x.due>=Date.now()-864e5?`<em class="mkpill">⏰ ${i(mkDay(x.due))}</em>`:''}</span><span class="ch">›</span></button>`).join('')}
@@ -57,14 +62,14 @@ function mkCard(M){const st=mkState(M);if(!st.S.length&&!st.miss.length)return''
  st.miss.forEach(z=>L.push(`<div class="mkl"><i>❌</i><span>${i(z.n)}${z.how?`<small>${i(z.how)}</small>`:''}</span></div>`));
  if(!L.length)return'';return`<div class="dhcard mkcard"><h4>🎩 ${i(mkt('bk'))}</h4>${L.join('')}<div class="mkbtns"><button type="button" class="mkb" data-act="mkask" data-id="${i(M.id)}">${i(mkt('ask'))}</button></div></div>`}
 Hooks.on('screen',h=>{try{if(typeof h!=='string')return h;
- if(m.route==='archive'&&h.includes('class="gkcf"')&&!h.includes('mkrow')){h=h.replace(/<div class="dhcard odl bxmdok">[\s\S]*?<\/button><\/div>/,'');const a=h.indexOf('<div class="gkcf"');if(a>0)h=h.slice(0,a)+mkRow()+h.slice(a)}
+ if(m.route==='archive'&&!h.includes('mktile')){h=h.replace(/<div class="dhcard odl bxmdok">[\s\S]*?<\/button><\/div>/,'');const k='<div class="gsar gsdoc"><div class="gsrow">';const a=h.indexOf(k);if(a>=0)h=h.slice(0,a+k.length)+mkTile()+h.slice(a+k.length)}
  if(m.route==='mpxd'&&h.includes('class="screen dhome mpx mpxd"')&&!h.includes('mktabs')){const M=mkM(mpxCur);if(!M)return h;const st=mkState(M),tab=m.mkTab==='need'?'need':(st.S.length||!(M.tpl)?'sv':'need');let need=0;try{need=mpxSum(M).need}catch{}
   if(!need&&st.S.length){const last=st.S[0];h=h.replace(/<div class="mpxhero">[\s\S]*?<\/small><\/div><\/div>/,`<div class="mpxhero mkhero"><div class="mpxring" style="--p:${st.due?Math.max(8,100-Math.min(100,mkDaysTo(st.due.due)*4)):100}%"><i>${st.S.length}</i></div><div><b>${i(st.due?'⏰ '+mkt('dueIn',{d:mkDay(st.due.due),n:Math.max(0,mkDaysTo(st.due.due))}):mpxName(M))}</b><small>${i(mkt('nB',{n:st.S.length})+' · '+mkDay(last.at))}</small></div></div>`)}
   const tabs=`<div class="mkbtns mktop"><button type="button" class="mkb p" data-act="mkscan" data-id="${i(M.id)}">${i(mkt('scan'))}</button><button type="button" class="mkb" data-act="mkfrompost" data-id="${i(M.id)}">${i(mkt('fromPost'))}</button></div>
   <div class="mktabs"><button type="button" data-act="mktab" data-t="need" class="${tab==='need'?'on':''}">${i(mkt('need'))}</button><button type="button" data-act="mktab" data-t="sv" class="${tab==='sv'?'on':''}">${i(mkt('sv'))} · ${st.S.length}</button></div>`;
   const a=h.indexOf('<div class="dhcard mpxrows">'),b=h.indexOf('<button type="button" class="mpxdel"');if(a<0||b<0)return h;
   const del=st.S.length?`<button type="button" class="mpxdel" data-act="mkclose" data-id="${i(M.id)}">${i(mkt('close'))}</button>`:h.slice(b,h.indexOf('</button>',b)+9);
-  const body=tab==='sv'?mkSvList(M):h.slice(a,b);
+  const mid=h.slice(a,b),m2=(mid.match(/<div class="mpx2">[\s\S]*?<\/div>/)||[''])[0];const body=tab==='sv'?mkSvList(M)+m2:mid;
   h=h.slice(0,a)+mkCard(M)+tabs+body+del+h.slice(h.indexOf('</button>',b)+9)}
  if(m.route==='brfo'&&h.includes('class="brfmg3"')&&!h.includes('mkfile')){const it=brfD().items.find(q=>q.id===m.brfId);if(it){const a=h.indexOf('<div class="brfmg3"');h=h.slice(0,a)+mkLetterBlock(it)+h.slice(a)}}
  if(m.route==='home'&&h.includes('class="stcard krcalm"')){const r=mkRat();if(r)h=h.replace(/(<div class="stcard krcalm">[\s\S]*?<\/div>)<p>[\s\S]*?<\/p>/,`$1${r}`)}

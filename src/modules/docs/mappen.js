@@ -182,8 +182,17 @@ function mpxPdfSheet(M){const D=mpxOrder(M).map(mpxDoc).filter(d=>d&&((d.pages||
    const k={to:String(h.get('to')||'').trim(),ref:String(h.get('ref')||'').trim(),sub:String(h.get('sub')||'').trim(),me:String(h.get('me')||'').trim(),sit:'mpx'};g.pkMe=k.me;$();
    const bt=f.querySelector('[type=submit]');bt.disabled=!0;const before=(g.pkSent||[])[0];
    try{await $1(D,b,k,sh);const now=(g.pkSent||[])[0];if(now&&now!==before){M.sent.unshift({d:mpxToday(),to:k.to,pk:now.id});M.sent=M.sent.slice(0,30);mpxSave()}}catch(er){Hooks.err('mpxpdf',er)}finally{bt.isConnected&&(bt.disabled=!1)}}})}
-function mpxRenSheet(M){H(mpxT('ren'),`<label class="asf"><span>${i(mpxT('name'))}</span><input class="field mpxnm" value="${i(mpxName(M))}" maxlength="60"></label><button type="button" class="dcadd gold" data-ok>${i(mpxT('save'))}</button>`,sh=>{sh.classList.add('bsvsh');
- const inp=sh.querySelector('.mpxnm');setTimeout(()=>inp.focus(),80);sh.querySelector('[data-ok]').onclick=()=>{const n=inp.value.trim();if(n)M.name=n.slice(0,60);mpxSave();sh.remove();v()}})}
+/* v165: a short name for the tile («Kindergeld» for «Kindergeld / Elterngeld»); the full name stays inside */
+const mpxShortAuto=n=>{n=String(n||'').trim();let s=n.split(/\s+(?:\/|–|-|—|\|)\s+|\s*\/\s*/)[0].trim();if(s.length>16){const w=s.split(/\s+/);s='';for(const x of w){if((s+' '+x).trim().length>16)break;s=(s+' '+x).trim()}s=s||n.slice(0,15)+'…'}return s};
+const mpxShort=M=>String(M.short||'').trim()||mpxShortAuto(mpxName(M));
+function mpxRenSheet(M){H(mpxT('ren'),`<label class="asf"><span>${i(mpxT('name'))}</span><input class="field mpxnm" value="${i(mpxName(M))}" maxlength="60"></label>
+ <label class="asf"><span>${i(cv5n(['Короткое имя для плитки','Kurzname für die Kachel','Short name for the tile']))} <em class="mpxsg">· ${i(cv5n(['Butler предлагает','Butler schlägt vor','suggested by Butler']))}</em></span><input class="field mpxsn" value="${i(mpxShort(M))}" maxlength="18"></label>
+ <div class="mpxpv"><div class="gsrow"><span class="gsroom">${typeof iknF==='function'?iknF('fld','#E0A92E'):''}<b class="mpxpvb"></b><small>${i(cv5n(['Так выглядит плитка','So sieht die Kachel aus','This is the tile']))}</small></span></div></div>
+ <button type="button" class="dcadd gold" data-ok>${i(mpxT('save'))}</button>`,sh=>{sh.classList.add('bsvsh');
+ const inp=sh.querySelector('.mpxnm'),sn=sh.querySelector('.mpxsn'),pv=sh.querySelector('.mpxpvb');let touched=!!M.short;const up=()=>{pv.textContent=sn.value.trim()||mpxShortAuto(inp.value)};up();
+ inp.oninput=()=>{if(!touched)sn.value=mpxShortAuto(inp.value);up()};sn.oninput=()=>{touched=!0;up()};
+ setTimeout(()=>inp.focus(),80);sh.querySelector('[data-ok]').onclick=()=>{const n=inp.value.trim();if(n)M.name=n.slice(0,60);const k=sn.value.trim().slice(0,18);M.short=k&&k!==mpxShortAuto(M.name)?k:'';mpxSave();sh.remove();v()}})}
+Hooks.css('docs-mappen-short','.mpxsg{font-style:normal;color:var(--green,#1F7A5A);font-weight:600}.mpxpv{margin:4px 0 14px;padding:12px 6px;border-radius:22px;background:rgba(255,255,255,.55)}.mpxpv .gsrow{justify-content:flex-start}');
 /* no doubles: a template that is already in work opens the existing collection; an untouched copy made by a second tap is removed */
 const mpxBlank=M=>!M.name&&!Object.keys(M.pk||{}).length&&!Object.keys(M.skip||{}).length&&!(M.extra||[]).length&&!(M.sent||[]).length&&!M.ord;
 function mpxDedupe(){const D=mpxD(),seen={};let ch=0;D.list=D.list.slice().reverse().filter(M=>{const k=M.tpl||'';if(!seen[k]){seen[k]=M;return!0}if(mpxBlank(M)){ch=1;return!1}return!0}).reverse();if(ch)mpxSave();return ch}

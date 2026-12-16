@@ -3011,3 +3011,8 @@
 3010	Aucune prime n’est encore saisie pour vos assurances.
 3011	La plus chère : %n – %y par an.
 3012	La moins chère : %n – %y par an.
+3013	1 dossier
+3014	%n dossiers
+3015	Nom court pour la tuile
+3016	proposé par Butler
+3017	Voici la tuile

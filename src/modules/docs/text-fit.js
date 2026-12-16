@@ -3,8 +3,8 @@
 // Sprache mit langen Wörtern, z. B. «всё проверено») bis an den Rand stoßen – mit etwas Luft zum Rand, höchstens
 // auf 88 %, danach dürfen sie umbrechen. Dazu: der «✕» im Butler-Hörfenster ist eine Glas-Taste wie die übrigen,
 // und das Fenster «Auch hier zeigen?» ist im Dunkel-Modus lesbar.
-const TF_SEL = '.krq b,.krq small,.krq em,.brt b,.brt em,.brt small,.fak span,.fak small,.pgk b,.pgk small,.pgs b,.dkk b,.kw b,.gsroom b,.gsroom em,.sgi b,.sgi small,.snw b,.snw small,.dht b,.dht em,.lbrei b,.lbrei small,.ly6row b,.faseg button,.dkchip,.sglday small,.sptools button span,.fztabs>button,.tvmode>button';
-const TF_BOX = '.krq,.brt,.fak,.pgk,.pgs,.dkk,.kw,.gsroom,.sgi,.snw,.dht,.lbrei,.ly6row,.faseg button,.dkchip,.sglday,.sptools button,.fztabs>button,.tvmode>button';
+const TF_SEL = '.krq b,.krq small,.krq em,.brt b,.brt em,.brt small,.fak span,.fak small,.pgk b,.pgk small,.pgs b,.dkk b,.kw b,.sgi b,.sgi small,.snw b,.snw small,.dht b,.dht em,.lbrei b,.lbrei small,.ly6row b,.faseg button,.dkchip,.sglday small,.sptools button span,.fztabs>button,.tvmode>button';
+const TF_BOX = '.krq,.brt,.fak,.pgk,.pgs,.dkk,.kw,.sgi,.snw,.dht,.lbrei,.ly6row,.faseg button,.dkchip,.sglday,.sptools button,.fztabs>button,.tvmode>button';
 const TF_AIR = 6; // px of air on each side
 function tfFit(root) {
   (root || document).querySelectorAll(TF_SEL).forEach(el => {
@@ -31,6 +31,9 @@ Hooks.on('render', () => { clearTimeout(tfT); try { tfFit(); } catch (e) { Hooks
 try { let tfM = 0; new MutationObserver(() => { clearTimeout(tfM); tfM = setTimeout(() => { try { tfFit(document.querySelector('.spov') || document) } catch { } }, 60); }).observe(document.body, { childList: true, subtree: true }); } catch { }
 try { document.fonts && document.fonts.ready.then(() => { document.querySelectorAll('[data-tfit]').forEach(e => { if (!e.style.fontSize) delete e.dataset.tfit; }); tfFit(); }); } catch { }
 Hooks.css('docs-text-fit', `
+/* v165: tile labels get one fixed size from the start (no shrinking after they are shown = no jump): up to 2 lines, then «…» */
+.gsroom b{font-size:14px!important;line-height:1.15!important;white-space:normal!important;text-align:center!important;display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:break-word;max-width:100%;min-height:2.3em}
+.gsroom em,.gsroom small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 /* v140: page tools and segment tabs keep air to the edge and centre their label */
 .sptools button{padding-left:6px!important;padding-right:6px!important;min-width:0!important;overflow:hidden}
 .sptools button span{display:block;max-width:100%;text-align:center}

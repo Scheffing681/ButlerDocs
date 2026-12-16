@@ -3011,3 +3011,8 @@
 3010	Przy ubezpieczeniach nie wpisano jeszcze składek.
 3011	Najdroższe: %n – %y rocznie.
 3012	Najtańsze: %n – %y rocznie.
+3013	1 teczka
+3014	%n teczek
+3015	Krótka nazwa na kafelek
+3016	propozycja Butlera
+3017	Tak wygląda kafelek

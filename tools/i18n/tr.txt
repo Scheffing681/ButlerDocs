@@ -3007,3 +3007,7 @@
 3006	Mektubu fotoğraflayın – “%m” klasörüne gider
 3007	Mektup silinecek. İşaretlileri Butler “Belgeler”de tutar:
 3008	Olmadı
+3009	yıl
+3010	Sigortalarınızda henüz prim girilmemiş.
+3011	En pahalı: %n – yılda %y.
+3012	En ucuz: %n – yılda %y.

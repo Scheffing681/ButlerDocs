@@ -3007,3 +3007,7 @@
 3006	Sfotografuj list – trafi do „%m”
 3007	List zostanie usunięty. Zaznaczone Butler zachowa w „Dokumentach”:
 3008	Nie udało się
+3009	rok
+3010	Przy ubezpieczeniach nie wpisano jeszcze składek.
+3011	Najdroższe: %n – %y rocznie.
+3012	Najtańsze: %n – %y rocznie.

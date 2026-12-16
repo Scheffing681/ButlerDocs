@@ -13744,6 +13744,34 @@
    "mappe-sache.js"
   ]
  },
+ "yr": {
+  "ru": "год",
+  "de": "Jahr",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "No premiums are entered for your insurances yet.": {
+  "ru": "У страховок пока не указаны взносы.",
+  "de": "Bei Ihren Versicherungen sind noch keine Beiträge eingetragen.",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Most expensive: %n – %y a year.": {
+  "ru": "Самая дорогая: %n – %y в год.",
+  "de": "Am teuersten: %n – %y im Jahr.",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
+ "Cheapest: %n – %y a year.": {
+  "ru": "Самая дешёвая: %n – %y в год.",
+  "de": "Am günstigsten: %n – %y im Jahr.",
+  "files": [
+   "mappe-sache.js"
+  ]
+ },
  "My document sets": {
   "ru": "Мои подборки",
   "de": "Meine Mappen",

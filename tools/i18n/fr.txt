@@ -3007,3 +3007,7 @@
 3006	Photographiez la lettre – elle va dans « %m »
 3007	La lettre sera supprimée. Butler garde la sélection dans « Documents » :
 3008	Échec
+3009	an
+3010	Aucune prime n’est encore saisie pour vos assurances.
+3011	La plus chère : %n – %y par an.
+3012	La moins chère : %n – %y par an.

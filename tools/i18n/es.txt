@@ -3007,3 +3007,7 @@
 3006	Fotografía la carta: irá a «%m»
 3007	La carta se borrará. Butler conserva lo marcado en «Documentos»:
 3008	No funcionó
+3009	año
+3010	Aún no hay primas registradas en tus seguros.
+3011	El más caro: %n – %y al año.
+3012	El más barato: %n – %y al año.

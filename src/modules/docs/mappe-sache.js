@@ -136,31 +136,41 @@ Hooks.act('mkfileto',d=>mkFileTo('b',d.id,mkM(d.m)));
 Hooks.act('mkask',d=>{const M=mkM(d.id);try{kiCtx.made='Mappe '+(M?mpxName(M):'')}catch{}bxvOpen()});
 /* ===== Butler voice: your documents first, memory of your choices ===== */
 const mkMem=()=>{g.bxMem=g.bxMem||{last:{},rule:{}};g.bxMem.last=g.bxMem.last||{};g.bxMem.rule=g.bxMem.rule||{};return g.bxMem};
-const mkDocsAll=()=>{try{return Ke().items.filter(d=>d&&!d.del&&!d.trash)}catch{return[]}};
-const mkDocText=d=>{let s=[d.title,d.dtname,d.note,d.notes].filter(Boolean).join(' ');try{for(const k in d.f||{}){const v2=d.f[k];if(typeof v2==='string')s+=' '+v2}}catch{}for(const k of['text','txt','ocr','body'])if(typeof d[k]==='string')s+=' '+d[k].slice(0,3000);return s.toLowerCase()};
+/* only what can really be opened: documents (bdoc) and insurance policies (insopen) – other items (bank, open questions …) are left out */
+const mkDocsAll=()=>{try{return Ke().items.filter(d=>d&&!d.del&&!d.trash&&!d.insId&&(!d.type||d.type==='ins'))}catch{return[]}};
+const MK_PER={m:12,q:4,h:2,y:1,j:1,w:52};
+function mkInsYear(d){const P=(d.prices||[]).slice().sort((a,b)=>String(a.from||'').localeCompare(String(b.from||'')));const p=P[P.length-1];if(!p||!(+p.amt>0))return 0;return Math.round(+p.amt*(MK_PER[p.per||'m']||12))/100}
+const mkEur=n=>{try{return new Intl.NumberFormat(String(he()).slice(0,2),{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n)}catch{return Math.round(n)+' €'}};
+const mkInsAll=()=>mkDocsAll().filter(d=>d.type==='ins'&&!(d.end&&d.end<new Date().toISOString().slice(0,10)));
+const mkDocText=d=>{let s=[d.title,d.dtname,d.note,d.notes,d.co,d.polno,d.cat,d.type==='ins'?'versicherung страховка insurance police':''].filter(Boolean).join(' ');try{for(const k in d.f||{}){const v2=d.f[k];if(typeof v2==='string')s+=' '+v2}}catch{}for(const k of['text','txt','ocr','body'])if(typeof d[k]==='string')s+=' '+d[k].slice(0,3000);return s.toLowerCase()};
 const MK_FILL=/\b(mir|mich|mein|meine|meinen|meinem|meiner|den|die|das|der|dem|bitte|mal|doch|my|the|please|мне|мой|мою|моё|мое|мои|пожалуйста|benim|bana|lütfen|mój|moja|moje|mi|mon|ma|mes|mes|le|la|les|el|los|las)\b/gi;
 function mkTerm(t){return String(t||'').replace(BXO,' ').replace(MK_FILL,' ').replace(/[^\p{L}\p{N} -]+/gu,' ').replace(/\s+/g,' ').trim().toLowerCase()}
 function mkDocFind(term){if(!term||term.length<3)return[];const W=term.split(' ').filter(w=>w.length>2);if(!W.length)return[];const out=[];
- for(const d of mkDocsAll()){const T2=String(d.title||d.dtname||'').toLowerCase(),X=mkDocText(d);let sc=0;for(const w of W){if(T2.includes(w))sc+=10+(T2.startsWith(w)?2:0);else if(X.includes(w))sc+=3}if(sc>=W.length*3)out.push({d,sc})}
+ for(const d of mkDocsAll()){const T2=mkDocName(d).toLowerCase(),X=mkDocText(d);let sc=0;for(const w of W){if(T2.includes(w))sc+=10+(T2.startsWith(w)?2:0);else if(X.includes(w))sc+=3}if(sc>=W.length*3)out.push({d,sc})}
  return out.sort((a,b)=>b.sc-a.sc||(b.d.ts||0)-(a.d.ts||0)).map(x=>x.d)}
-const mkDocLab=d=>{let a='';try{a=zlt('a_'+zlArea(d))}catch{}return(d.title||d.dtname||'—')+(a?' · '+a:'')};
-function mkOpenDoc(d){try{bxvClose()}catch{}m.bdid=d.id;R('bdoc')}
+const mkDocName=d=>d.type==='ins'?[d.co,d.title].filter(Boolean).join(' – ')||'—':(d.title||d.dtname||'—');
+const mkDocLab=d=>{if(d.type==='ins'){const y=mkInsYear(d);return mkDocName(d)+(y?' · '+mkEur(y)+'/'+cv5n(['год','Jahr','yr']):'')}let a='';try{a=zlt('a_'+zlArea(d))}catch{}return mkDocName(d)+(a?' · '+a:'')};
+function mkOpenDoc(d){try{bxvClose()}catch{}if(d.type==='ins'){try{m.insid=d.id;m.insDraft=null;L.insopen({id:d.id});return}catch(e){Hooks.err('mkins',e)}}m.bdid=d.id;R('bdoc')}
 {const _loc=bxcLocal;bxcLocal=function(t){const T=String(t||'').trim();
  const rm=T.match(/^(?:merk dir|merke dir|запомни|remember)[:,]?\s*(?:wenn ich|когда я (?:говорю|скажу)|when i say)?\s*[„"«]?(.+?)[“"»]?(?:\s+sage,?)?(?:\s*(?:=|—|→|-)\s*|\s+(?:meine ich|ist|это|значит|means|is)\s+)(.+)$/i);
  if(rm){const term=mkTerm(rm[1]),L=mkDocFind(mkTerm(rm[2]));if(!L.length)return{say:mkt('memNo',{d:rm[2]})};mkMem().rule[term]=L[0].id;$();return{say:mkt('memOk',{t:term,d:L[0].title||L[0].dtname||''})}}
+ const sup=/(teuerst|höchst|am meisten|дорог|дороже|most expensive|en pahalı|najdroż|plus cher|más car)/i.test(T)?-1:/(billigst|günstigst|дешев|дешёв|cheapest|en ucuz|najtań|moins cher|más barat)/i.test(T)?1:0;
+ if(sup&&/(versicher|страх|insur|sigort|ubezp|assur|segur|police|полис)/i.test(T)){const I=mkInsAll().map(d=>({d,y:mkInsYear(d)})).filter(x=>x.y>0).sort((a,b)=>sup<0?b.y-a.y:a.y-b.y);
+  if(!I.length)return{say:cv5n(['У страховок пока не указаны взносы.','Bei Ihren Versicherungen sind noch keine Beiträge eingetragen.','No premiums are entered for your insurances yet.'])};
+  const t=I[0];return{say:cv5n(sup<0?['Самая дорогая: %n – %y в год.','Am teuersten: %n – %y im Jahr.','Most expensive: %n – %y a year.']:['Самая дешёвая: %n – %y в год.','Am günstigsten: %n – %y im Jahr.','Cheapest: %n – %y a year.']).replace('%n',mkDocName(t.d)).replace('%y',mkEur(t.y)),chips:I.slice(0,3).map(x=>['📄 '+mkDocLab(x.d),'@doc:'+x.d.id])}}
  const isOpen=BXO.test(T)||T.split(/\s+/).length<=2;
  if(isOpen&&!/(neu|new|нов|erstell|созда|add|anleg|schreib|напиш|lösch|удал)/i.test(T)){const term=mkTerm(T),M=mkMem();
-  if(term){const rid=M.rule[term];const rd=rid&&mkDocsAll().find(d=>d.id===rid);if(rd)return{godoc:rd,say:'✓ '+(rd.title||'')};
-   const L=mkDocFind(term);if(L.length===1&&L[0].title&&String(L[0].title).toLowerCase().includes(term.split(' ')[0]))return{godoc:L[0],say:'✓ '+(L[0].title||'')};
+  if(term){const rid=M.rule[term];const rd=rid&&mkDocsAll().find(d=>d.id===rid);if(rd)return{godoc:rd,say:'✓ '+mkDocName(rd)};
+   const L=mkDocFind(term);if(L.length===1&&String(mkDocName(L[0])).toLowerCase().includes(term.split(' ')[0]))return{godoc:L[0],say:'✓ '+mkDocName(L[0])};
    if(L.length>1){const lid=M.last[term];L.sort((a,b)=>(b.id===lid)-(a.id===lid));const pl=bxpFind(T.replace(BXO,' ')).filter(p=>p.zl).slice(0,1);
     return{say:mkt('whichDoc'),chips:L.slice(0,3).map(d=>['📄 '+mkDocLab(d),'@doc:'+d.id+'|'+term]).concat(pl.map(p=>[p.label,'@'+p.key]))}}}}
  return _loc.apply(this,arguments)}}
 /* bxvGo knows {go}; teach it {godoc} without touching it: turn it into a place-like object */
 {const _bpg=bxpGo;bxpGo=function(p){if(p&&p.doc)return mkOpenDoc(p.doc);return _bpg.apply(this,arguments)}}
-{const _loc2=bxcLocal;bxcLocal=function(t){const r=_loc2.apply(this,arguments);if(r&&r.godoc){r.go={doc:r.godoc,label:r.godoc.title||''};delete r.godoc}return r}}
+{const _loc2=bxcLocal;bxcLocal=function(t){const r=_loc2.apply(this,arguments);if(r&&r.godoc){r.go={doc:r.godoc,label:mkDocName(r.godoc)};delete r.godoc}return r}}
 {const _qi3=qi;qi=function(id){id=String(id||'');if(id.startsWith('@doc:')){const[did,term]=id.slice(5).split('|');const d=mkDocsAll().find(x=>x.id===did);if(term){mkMem().last[term]=did;$()}if(d)return mkOpenDoc(d);return}return _qi3.apply(this,arguments)}}
 /* the AI gets the list of documents and two tools */
-{const _ctx=kiCtxText;kiCtxText=function(){let s=_ctx();try{const D=mkDocsAll().slice(-80).map(d=>d.title||d.dtname).filter(Boolean);if(D.length)s+='\nDokumente des Nutzers: '+D.join('; ');const M=mkL().map(z=>mpxName(z));if(M.length)s+='\nMappen: '+M.join('; ')}catch{}return s}}
+{const _ctx=kiCtxText;kiCtxText=function(){let s=_ctx();try{const D=mkDocsAll().slice(-80).map(d=>d.title||d.dtname).filter(Boolean);if(D.length)s+='\nDokumente des Nutzers: '+D.join('; ');const I=mkInsAll().map(d=>mkDocName(d)+(mkInsYear(d)?' ('+mkInsYear(d)+' €/Jahr)':''));if(I.length)s+='\nVersicherungen: '+I.join('; ');const M=mkL().map(z=>mpxName(z));if(M.length)s+='\nMappen: '+M.join('; ')}catch{}return s}}
 {const _is5=is;is=function(s){const L=_is5(s);try{L.push(
  {name:'open_document',description:'Ein Dokument des Nutzers öffnen (Suche in Titeln und Text). Bei mehreren Treffern wählt der Nutzer per Taste.',inputSchema:{type:'object',properties:{query:{type:'string'}},required:['query']},
   execute:a=>{const term=mkTerm(a.query),L=mkDocFind(term);if(!L.length)return'nichts gefunden';const rid=mkMem().rule[term];const one=rid&&L.find(d=>d.id===rid)||(L.length===1?L[0]:null);
@@ -174,7 +184,9 @@ function mkOpenDoc(d){try{bxvClose()}catch{}m.bdid=d.id;R('bdoc')}
 function mkMemCard(){const M=mkMem(),R2=Object.entries(M.rule);const D=mkDocsAll();
  return`<div class="dhcard mkmem"><h4>🧠 ${i(mkt('memH'))}</h4>${R2.length?R2.map(([t,id])=>{const d=D.find(x=>x.id===id);return`<div class="mkmr"><span>„${i(t)}“ → ${i(d?d.title||d.dtname||'—':'?')}</span><button type="button" data-act="mkmemdel" data-t="${i(t)}" aria-label="✕">✕</button></div>`}).join(''):`<small>${i(mkt('memNone'))}</small>`}</div>`}
 Hooks.act('mkmemdel',d=>{const M=mkMem();delete M.rule[d.t];delete M.last[d.t];$();v()});
-Hooks.css('docs-mappe-sache',`.mkrow{margin-top:12px}.mkrow .gsh{display:flex;justify-content:space-between;align-items:baseline;padding:2px 6px 8px}.mkrow .gsh b{font-size:17px}.mkrow .gsh button{border:0;background:none;color:var(--green,#1F7A5A);font-weight:700;font-size:14px}
+Hooks.css('docs-mappe-sache',`html:root .dvov,html:root .dvov .dvtt,html:root .dvov .dvx,html:root .dvov .dvtabs button,html:root .dvov .dvft button,html:root .dvov .dvpg,html:root .dvov .dvz{color:#F6EBCF!important}
+html:root .dvov .dvtt{color:#fff!important}html:root .dvov .dvx,html:root .dvov .dvft button{background:rgba(255,255,255,.12)!important;border-color:rgba(232,205,145,.7)!important}html:root .dvov .dvtabs button{border-color:rgba(232,205,145,.55)!important}html:root .dvov .dvtabs button.on{background:#E8CD91!important;color:#1d1608!important;border-color:#E8CD91!important}html:root .dvov .dvpg,html:root .dvov .dvz{opacity:.9!important}
+.mkrow{margin-top:12px}.mkrow .gsh{display:flex;justify-content:space-between;align-items:baseline;padding:2px 6px 8px}.mkrow .gsh b{font-size:17px}.mkrow .gsh button{border:0;background:none;color:var(--green,#1F7A5A);font-weight:700;font-size:14px}
 .mkred{color:#B23A2B!important;font-weight:800!important}
 .mkcard{padding:14px 15px!important;margin:0 0 10px!important;text-align:left}.mkcard h4{margin:0 0 8px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#A8842F}
 .mkl{display:flex;gap:9px;align-items:flex-start;font-size:14.5px;line-height:1.35;margin:6px 0}.mkl i{font-style:normal;width:20px;flex:none;text-align:center}.mkl small{display:block;opacity:.7;font-size:12.5px}.mkl u{color:var(--green,#1F7A5A);font-weight:700;cursor:pointer}

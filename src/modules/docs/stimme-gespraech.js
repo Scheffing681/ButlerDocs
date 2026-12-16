@@ -146,6 +146,7 @@ function bxcLocal(t){const T=t.trim();
  if(/(was steht (heute )?an|tagesübersicht|was gibt'?s heute|что сегодня|сводк|what'?s (on|up) today|my day)/i.test(T)){let nNew=0,nF=0,nC=0;try{nNew=brfD().items.filter(x=>!x.read).length}catch{}
   try{const td=x(new Date()),tm=x(new Date(Date.now()+864e5));nF=(g.tasks||[]).filter(k=>k.due&&k.due<=tm&&!k.done).length;nC=(g.events||g.cal||[]).filter(e=>String(e.date||e.d||'').slice(0,10)===td).length}catch{}
   return{say:bxc2('today',{n:nNew,f:nF,c:nC}),chips:[[cv5n(['Почта','Post','Post']),'@r:post'],[bxc2('frist'),'@r:fristen'],[bxc2('cal'),'@r:mycal']]}}
+ if(T.split(/\s+/).length<=2&&!BXO.test(T)&&!/(neu|new|нов|erstell|созда|add|anleg|schreib|напиш|lösch|удал)/i.test(T)){const L=bxpFind(T);if(L.length===1||(L.length>1&&L[0].sc>L[1].sc+1))return{go:L[0],say:'✓ '+L[0].label};if(L.length>1)return{say:bxc2('which'),chips:L.slice(0,3).map(p=>[p.label,'@'+p.key])}}
  if(BXO.test(T)){const L=bxpFind(T.replace(BXO,' '));if(L.length===1||(L.length>1&&L[0].sc>L[1].sc+1))return{go:L[0],say:'✓ '+L[0].label};if(L.length>1)return{say:bxc2('which'),chips:L.slice(0,3).map(p=>[p.label,'@'+p.key])}}
  return null}
 /* --- the conversation, now: local first, AI second; typed stays typed; chips under answers --- */
@@ -172,11 +173,11 @@ bxvGo=async function(t){const w=bxvEl;if(!w)return;t=String(t||'').trim();if(!t)
  bxcAfter(via)};
 async function bxcAfter(via){if(via!=='v'){const w=bxvEl;if(!w)return;bxcState('✓',bxct('end'));const f=w.querySelector('.bxvin');f.hidden=!1;setTimeout(()=>{try{f.querySelector('input').focus()}catch{}},80);return}await bxcSpoken();if(bxvEl)bxcListenAgain()}
 /* language of the speech recognition: a button on the voice screen */
-const BXL=['de','ru','en','tr','uk','pl','fr','es'];
-document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.bxv [data-c=lng]');if(!b)return;const cur=g.voiceLang||String(he()).slice(0,2),n=BXL[(BXL.indexOf(cur)+1)%BXL.length]||'de';g.voiceLang=n;$();b.textContent=n.toUpperCase();
+const BXL=['auto','de','ru','en','tr','uk','pl','fr','es'];
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.bxv [data-c=lng]');if(!b)return;const cur=g.voiceLang||(typeof bxwOk==='function'&&bxwOk()?'auto':String(he()).slice(0,2)),n=BXL[(BXL.indexOf(cur)+1)%BXL.length]||'de';g.voiceLang=n;$();b.textContent=n==='auto'?'AUTO':n.toUpperCase();
  try{T(bxc2('lang')+': '+n.toUpperCase())}catch{}try{if(bxvRec){bxvRec.abort();setTimeout(()=>bxvListen(),400)}}catch{}});
-{const _o2=bxvOpen;bxvOpen=function(){_o2.apply(this,arguments);setTimeout(()=>{try{const w=bxvEl;if(!w||w.querySelector('[data-c=lng]'))return;const sp=w.querySelector('.bxcsp');const b=document.createElement('button');b.type='button';b.className='bxvx bxclng';b.dataset.c='lng';b.textContent=(g.voiceLang||String(he()).slice(0,2)).toUpperCase();b.setAttribute('aria-label',bxc2('lang'));
+{const _o2=bxvOpen;bxvOpen=function(){_o2.apply(this,arguments);setTimeout(()=>{try{const w=bxvEl;if(!w||w.querySelector('[data-c=lng]'))return;const sp=w.querySelector('.bxcsp');const b=document.createElement('button');b.type='button';b.className='bxvx bxclng';b.dataset.c='lng';b.textContent=(g.voiceLang||(typeof bxwOk==='function'&&bxwOk()?'auto':String(he()).slice(0,2))).toUpperCase();b.setAttribute('aria-label',bxc2('lang'));
  const box=document.createElement('span');box.className='bxctr';if(sp){sp.replaceWith(box);box.append(b,sp)}else{const top=w.querySelector('.bxvtop');top&&top.append(b)}
- const c=bxcChat();if(c&&!c.children.length)(g.chat||[]).slice(-4).forEach(x=>{if(x&&x.t)bxcAdd(x.r==='me'?'me old':'bot old',i(String(x.t).slice(0,300)))})}catch(e){Hooks.err('bxclng',e)}},10)}}
+ const c=bxcChat();if(c&&!c.children.length)(g.chat||[]).filter(x=>x&&x.t&&!/^\s*[{\[]|"actions"\s*:/.test(String(x.t))).slice(-4).forEach(x=>{if(x&&x.t)bxcAdd(x.r==='me'?'me old':'bot old',i(String(x.t).slice(0,300)))})}catch(e){Hooks.err('bxclng',e)}},10)}}
 Hooks.css('stimme-gespraech2',`.bxctr{display:flex;gap:8px}.bxclng{font:800 13px var(--body,inherit)!important;letter-spacing:.04em}.bxcch{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.bxcch button{border:0;border-radius:12px;background:#fff;color:#1F6B47;font:700 13.5px var(--body,inherit);padding:8px 11px}
 .bxcb.old{opacity:.55}`);

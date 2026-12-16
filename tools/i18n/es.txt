@@ -2961,3 +2961,9 @@
 2960	Guardar la carta
 2961	Añadir un plazo para la carta
 2962	Responder a la carta
+2963	Entendiendo …
+2964	Toca el círculo cuando termines
+2965	El reconocimiento del servidor aún no está activo: uso el del iPhone
+2966	Límite diario de voz alcanzado
+2967	Sin acceso al micrófono
+2968	Toca el círculo para hablar

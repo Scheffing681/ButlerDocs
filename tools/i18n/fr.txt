@@ -2961,3 +2961,9 @@
 2960	Enregistrer la lettre
 2961	Ajouter une échéance pour la lettre
 2962	Répondre à la lettre
+2963	Je comprends …
+2964	Touchez le cercle quand vous avez fini
+2965	Reconnaissance serveur pas encore active – reconnaissance de l’iPhone utilisée
+2966	Limite vocale du jour atteinte
+2967	Pas d’accès au micro
+2968	Touchez le cercle pour parler

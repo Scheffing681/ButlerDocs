@@ -12,7 +12,7 @@ const BXV_S={listen:['Слушаю …','Ich höre zu …','Listening …'],hint
  heard:['Не расслышал. Попробуйте ещё раз или напишите.','Nicht verstanden. Nochmal versuchen oder tippen.','Didn’t catch that. Try again or type.']};
 const bxvt=k=>cv5n(BXV_S[k]||[k]);
 let bxvRec=null,bxvEl=null;
-const bxvLang=()=>{const l=String(g.voiceLang||he());return l.startsWith('ru')?'ru-RU':l.startsWith('en')?'en-US':l.startsWith('tr')?'tr-TR':l.startsWith('uk')?'uk-UA':l.startsWith('pl')?'pl-PL':l.startsWith('fr')?'fr-FR':l.startsWith('es')?'es-ES':'de-DE'};
+const bxvLang=()=>{const l=String((g.voiceLang&&g.voiceLang!=='auto'?g.voiceLang:0)||he());return l.startsWith('ru')?'ru-RU':l.startsWith('en')?'en-US':l.startsWith('tr')?'tr-TR':l.startsWith('uk')?'uk-UA':l.startsWith('pl')?'pl-PL':l.startsWith('fr')?'fr-FR':l.startsWith('es')?'es-ES':'de-DE'};
 function bxvClose(){try{bxvRec&&bxvRec.abort()}catch{}bxvRec=null;try{bxvClr()}catch{}if(bxvEl){bxvEl.remove();bxvEl=null}}
 function bxvOpen(){bxvClose();const w=document.createElement('div');w.className='bxv';bxvEl=w;
  w.innerHTML=`<div class="bxvtop"><button type="button" class="bxvx" data-v="x" aria-label="close">✕</button><span class="bxvwm" role="img" aria-label="Butler Docs X – The Silentium">BUTLER</span><span style="width:40px"></span></div>

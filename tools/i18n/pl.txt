@@ -2961,3 +2961,9 @@
 2960	Zapisz list
 2961	Dodaj termin do listu
 2962	Odpowiedz na list
+2963	Rozpoznaję …
+2964	Stuknij koło, gdy skończysz
+2965	Rozpoznawanie na serwerze jeszcze nieaktywne – używam rozpoznawania iPhone
+2966	Osiągnięto dzienny limit mowy
+2967	Brak dostępu do mikrofonu
+2968	Stuknij koło, aby mówić

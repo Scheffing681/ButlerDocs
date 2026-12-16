@@ -2961,3 +2961,9 @@
 2960	Mektubu kaydet
 2961	Mektup için süre ekle
 2962	Mektubu yanıtla
+2963	Anlıyorum …
+2964	Bitirince daireye dokunun
+2965	Sunucu tanıma henüz etkin değil – iPhone tanıması kullanılıyor
+2966	Günlük konuşma sınırına ulaşıldı
+2967	Mikrofona erişim yok
+2968	Konuşmak için daireye dokunun

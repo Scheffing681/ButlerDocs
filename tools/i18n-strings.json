@@ -19222,6 +19222,48 @@
    "stimme-gespraech.js"
   ]
  },
+ "Understanding …": {
+  "ru": "Распознаю …",
+  "de": "Ich verstehe …",
+  "files": [
+   "stimme-whisper.js"
+  ]
+ },
+ "Tap the circle when you are done": {
+  "ru": "Нажмите на круг, когда закончите",
+  "de": "Tippen Sie auf den Kreis, wenn Sie fertig sind",
+  "files": [
+   "stimme-whisper.js"
+  ]
+ },
+ "Server recognition not active yet – using the iPhone recognition": {
+  "ru": "Серверное распознавание ещё не включено – работаю через iPhone",
+  "de": "Server-Erkennung noch nicht aktiv – nutze die iPhone-Erkennung",
+  "files": [
+   "stimme-whisper.js"
+  ]
+ },
+ "Daily speech limit reached": {
+  "ru": "Лимит распознавания на сегодня исчерпан",
+  "de": "Tageslimit der Spracherkennung erreicht",
+  "files": [
+   "stimme-whisper.js"
+  ]
+ },
+ "No microphone access": {
+  "ru": "Нет доступа к микрофону",
+  "de": "Kein Zugriff auf das Mikrofon",
+  "files": [
+   "stimme-whisper.js"
+  ]
+ },
+ "Tap the circle to speak": {
+  "ru": "Нажмите на круг, чтобы говорить",
+  "de": "Tippen Sie auf den Kreis, um zu sprechen",
+  "files": [
+   "stimme-whisper.js"
+  ]
+ },
  "“%t” in the text": {
   "ru": "«%t» в тексте",
   "de": "„%t“ im Text",

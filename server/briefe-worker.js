@@ -15,6 +15,7 @@
      POST /api/slug           (auth)        → {slug}   new QR link, the old one stops working
      POST /api/rename {n2}    (auth)        → {addr}
      POST /api/drop           (auth)        → {ok}     address and everything stored are deleted
+     POST /api/stt {audio(base64 wav),lang?} (auth) → {text,lang}    Butler Stimme via Whisper
      POST /api/ai {messages,images?,max?} (auth) → {text,used,max}   Butler KI (test) via Workers AI, a daily limit per address
    auth = headers  X-Box: <name>  ·  Authorization: Bearer <token>                                              */
 
@@ -24,7 +25,9 @@ const NAME = /^[a-z0-9](?:[a-z0-9._-]{1,38}[a-z0-9])$/;
 const RESERVED = new Set(['admin', 'postmaster', 'abuse', 'hostmaster', 'webmaster', 'root', 'info', 'support', 'noreply', 'no-reply', 'mail', 'butler', 'butlerx', 'security', 'datenschutz', 'impressum', 'kontakt', 'service', 'upload']);
 
 const AI_MODEL = '@cf/meta/llama-4-scout-17b-16e-instruct';   // function calling + vision, zero data retention
-const AI_DAY = 150;                                               // requests per address and day (free tier: 10 000 neurons/day)
+const AI_DAY = 150;
+const STT_MODEL = '@cf/openai/whisper-large-v3-turbo';             // speech → text, language detected by itself, audio is not stored
+const STT_DAY = 400;                                               // voice phrases per address and day                                               // requests per address and day (free tier: 10 000 neurons/day)
 
 const enc = new TextEncoder();
 const b64u = a => btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
@@ -192,6 +195,22 @@ export default {
         let text = r && (r.response ?? (r.result && r.result.response) ?? (r.choices && r.choices[0] && r.choices[0].message && r.choices[0].message.content));
         if (typeof text !== 'string') text = text == null ? '' : JSON.stringify(text);
         return json({ text, used: used + 1, max: AI_DAY });
+      }
+      if (p === '/api/stt') {
+        if (!env.AI) return json({ err: 'noai' }, 503);
+        const audio = String(body.audio || '');
+        if (audio.length < 2000 || audio.length > 2.5e6 || !/^[A-Za-z0-9+/=]+$/.test(audio.slice(0, 400))) return json({ err: 'audio' }, 400);
+        const day = new Date().toISOString().slice(0, 10), ck = 'stt:' + A.name + ':' + day, used = +(await env.BOX.get(ck) || 0);
+        if (used >= STT_DAY) return json({ err: 'limit', used, max: STT_DAY }, 429);
+        await env.BOX.put(ck, String(used + 1), { expirationTtl: 2 * 86400 });
+        const inp = { audio, task: 'transcribe' }, hint = clean(body.lang).slice(0, 2);
+        if (body.fix && /^[a-z]{2}$/.test(hint)) inp.language = hint;
+        let r;
+        try { r = await env.AI.run(STT_MODEL, inp); }
+        catch (e) { return json({ err: 'ai', msg: String(e && e.message || e).slice(0, 200) }, 502); }
+        const text = String((r && (r.text ?? (r.result && r.result.text))) || '').trim();
+        const lang = String((r && r.transcription_info && r.transcription_info.language) || '').slice(0, 5);
+        return json({ text, lang, used: used + 1, max: STT_DAY });
       }
       if (p === '/api/list') {
         const keys = await listAll(env, pre);

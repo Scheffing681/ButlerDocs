@@ -10,10 +10,13 @@ const GS_S = {
 const gst = k => cv5n(GS_S[k] || [k]);
 const GS_ROOMS = ['beh', 'pers', 'steu', 'vers', 'ges', 'immo', 'fin', 'arb'];
 const GS_SHORT = { beh: ['Ведомства', 'Behörden', 'Offices'], pers: ['Личное', 'Persönlich', 'Personal'], steu: ['Налоги', 'Steuern', 'Taxes'], vers: ['Страховки', 'Versicherung', 'Insurance'],
-  ges: ['Здоровье', 'Gesundheit', 'Health'], immo: ['Жильё', 'Wohnen', 'Home'], fin: ['Финансы', 'Finanzen', 'Finance'], arb: ['Работа', 'Arbeit', 'Work'] };
+  ges: ['Здоровье', 'Gesundheit', 'Health'], immo: ['Жильё', 'Wohnen', 'Home'], fin: ['Финансы', 'Finanzen', 'Finance'], arb: ['Работа', 'Arbeit', 'Work'],
+  /* v167: the other six areas – in Dokumente every area has its tile again */
+  vtr: ['Договоры', 'Verträge', 'Contracts'], fz: ['Транспорт', 'Fahrzeuge', 'Vehicles'], fam: ['Семья', 'Familie', 'Family'], vors: ['Обеспечение', 'Vorsorge', 'Provision'], bild: ['Учёба', 'Bildung', 'Education'], son: ['Прочее', 'Sonstiges', 'Other'] };
+const GS_ALL = ['beh', 'pers', 'steu', 'vers', 'ges', 'immo', 'fin', 'arb', 'vtr', 'fz', 'fam', 'vors', 'bild', 'son'];
 const GS_DOK = ['%n док.', '%n Dok.', '%n docs'];
-function gsRooms() {
-  return GS_ROOMS.map(r => { const z = zlA(r); let n = 0; try { n = zlDocs().filter(d => zlIn(d, r)).length; } catch { }
+function gsRooms(all) {
+  return (all ? GS_ALL.filter(k => { try { return ZL_A.some(a => a[0] === k); } catch { return true; } }) : GS_ROOMS).map(r => { const z = zlA(r); let n = 0; try { n = zlDocs().filter(d => zlIn(d, r)).length; } catch { }
     return `<button type="button" class="gsroom" data-act="zlopen" data-k="${r}">${iknF(z[1], z[2])}<b>${i(cv5n(GS_SHORT[r]))}</b><small>${i(cv5n(GS_DOK).replace('%n', n))}</small></button>`; }).join('');
 }
 Hooks.on('screen', h => {

@@ -26,6 +26,7 @@
   "de": "Familie",
   "files": [
    "abschluss.js",
+   "glas-start.js",
    "nav-edit.js",
    "notizen.js",
    "start.js",
@@ -906,6 +907,7 @@
    "akte.js",
    "behoerden-kat.js",
    "finanz-mappe.js",
+   "glas-start.js",
    "kacheln.js",
    "kalender-nz.js",
    "kontakte-post.js",
@@ -1254,6 +1256,7 @@
    "business.js",
    "familie-dok.js",
    "finanzen.js",
+   "glas-start.js",
    "kontakte-post.js",
    "linkup.js",
    "vertraege-abos.js",
@@ -6187,6 +6190,7 @@
   "de": "Ausbildung",
   "files": [
    "business.js",
+   "glas-start.js",
    "kacheln.js",
    "zentrale.js"
   ]
@@ -9138,6 +9142,7 @@
   "de": "Fahrzeuge",
   "files": [
    "fahrzeuge.js",
+   "glas-start.js",
    "kacheln.js",
    "nachlass-plus.js",
    "zentrale.js"
@@ -11080,6 +11085,14 @@
    "glas-start.js",
    "nachlass-plus.js",
    "zentrale.js"
+  ]
+ },
+ "Provision": {
+  "ru": "Обеспечение",
+  "de": "Vorsorge",
+  "files": [
+   "glas-start.js",
+   "start.js"
   ]
  },
  "＋ Tiles": {
@@ -18935,13 +18948,6 @@
  "My sets": {
   "ru": "Мои подборки",
   "de": "Meine Mappen",
-  "files": [
-   "start.js"
-  ]
- },
- "Provision": {
-  "ru": "Забота",
-  "de": "Vorsorge",
   "files": [
    "start.js"
   ]

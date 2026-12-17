@@ -35,7 +35,7 @@ Hooks.on('screen', h => {
     q = q.replace(/<button[^>]*data-to="sc9"[^>]*>[\s\S]*?<\/button>/, '').replace(/<button[^>]*data-act="ddfile"[^>]*>[\s\S]*?<\/button>/, '');
     const add = `<button type="button" data-act="go" data-to="dsrok" data-gk="1"><svg class="dhi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg><span>${i(cv5n(GK_S.frist))}</span></button>`
       + `<button type="button" data-act="go" data-to="notiz" data-gk="1"><svg class="dhi" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13 7 4 4"/></svg><span>${i(cv5n(GK_S.note))}</span></button>`;
-    const rooms = typeof gsRooms === 'function' ? `<div class="gsar gsdoc"><div class="gsrow">${gsRooms()}</div></div>` : '';
+    const rooms = typeof gsRooms === 'function' ? `<div class="gsar gsdoc"><div class="gsrow">${gsRooms(1)}</div></div>` : '';
     const sw = `<div class="gkcf" role="group" aria-label="${i(cv5n(GK_T.sw))}"><span class="gkkn" aria-hidden="true"></span><button type="button" class="gkl on" data-gk="cam">${GK_CAM}<span>${i(cv5n(GK_T.cam))}</span></button><button type="button" class="gkr" data-gk="file">${GK_FILE}<span>${i(cv5n(GK_T.file))}</span></button></div>`;
     return h.slice(0, a) + rooms + sw + q + add + h.slice(e);
   } catch (er) { Hooks.err('gk', er); return h; }

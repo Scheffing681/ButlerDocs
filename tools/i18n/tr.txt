@@ -3056,3 +3056,36 @@
 3055	Sayfa: %n
 3056	＋ Bir sayfa daha
 3057	Formu oku
+3058	Şifreler
+3059	Her seferinde Face ID veya kodla açın.
+3060	Çok fazla deneme – 30 sn bekleyin
+3061	Şifreleri koru
+3062	4–8 haneli bir kod seçin. Şifreleri o şifreler.
+3063	Kodu tekrarla
+3064	Anladım: kod unutulursa şifreleri kimse açamaz (bu telefondaki Face ID hariç).
+3065	Kodlar eşleşmiyor
+3066	Face ID ile de aç
+3067	Henüz boş. ＋’ya dokunun, ör. online bankacılık veya ELSTER.
+3068	Resmi kurumlar
+3069	Ev ve bilgisayar
+3070	Kullanıcı adı
+3071	Şifre
+3072	Web sitesi
+3073	Oluştur
+3074	✎ Düzenle
+3075	Kayıt silinsin mi?
+3076	%n sn sonra yine gizlenir
+3077	PIN yok, TAN yok
+3078	Kart PIN’i ve TAN kodları buraya yazılmaz.
+3079	🔒 Bu telefonda şifreli · Butler-KI bu kayıtları asla görmez
+3080	Şifre ayarları
+3081	“Daha fazla”da kutucuğu göster
+3082	Her seferinde Face ID
+3083	Şifreyi gizle:
+3084	Kodu değiştir
+3085	Kilitle
+3086	Tüm şifreleri sil
+3087	Tüm şifreler kalıcı olarak silinecek. Silinsin mi?
+3088	Yeni kod
+3089	Nadir ama önemli şifreler için çekmece – kod veya Face ID
+3090	Face ID “Güvenlik”te ayarlı değil.

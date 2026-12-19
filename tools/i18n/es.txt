@@ -3056,3 +3056,36 @@
 3055	Páginas: %n
 3056	＋ Otra página
 3057	Leer el formulario
+3058	Contraseñas
+3059	Desbloquea con Face ID o código, cada vez.
+3060	Demasiados intentos: espera 30 s
+3061	Proteger contraseñas
+3062	Elige un código de 4–8 cifras. Cifra las contraseñas.
+3063	Repite el código
+3064	Entiendo: si olvido el código nadie podrá abrirlas (salvo Face ID en este teléfono).
+3065	Los códigos no coinciden
+3066	Abrir también con Face ID
+3067	Vacío. Toca ＋, p. ej. banca en línea o ELSTER.
+3068	Administración
+3069	Casa y ordenador
+3070	Usuario
+3071	Contraseña
+3072	Sitio web
+3073	Generar
+3074	✎ Editar
+3075	¿Eliminar entrada?
+3076	Se oculta en %n s
+3077	Sin PIN, sin TAN
+3078	Los PIN de tarjeta y los TAN no van aquí.
+3079	🔒 Cifrado en este teléfono · Butler-KI nunca ve estas entradas
+3080	Ajustes de contraseñas
+3081	Mostrar mosaico en «Más»
+3082	Face ID cada vez
+3083	Ocultar contraseña tras
+3084	Cambiar código
+3085	Bloquear
+3086	Borrar todas las contraseñas
+3087	Se borrarán todas las contraseñas para siempre. ¿Borrar?
+3088	Nuevo código
+3089	Cajón para contraseñas raras e importantes: código o Face ID
+3090	Face ID no está configurado en «Seguridad».

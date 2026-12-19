@@ -668,7 +668,8 @@
    "glas-start.js",
    "kauf-gesund.js",
    "kontakte-post.js",
-   "nachlass-plus.js"
+   "nachlass-plus.js",
+   "passwoerter.js"
   ]
  },
  "＋ Link a document": {
@@ -726,6 +727,7 @@
    "mappen.js",
    "nachlass-plus.js",
    "nav-edit.js",
+   "passwoerter.js",
    "sicherheit.js",
    "steuer-plus.js",
    "stimme-gespraech.js",
@@ -1259,6 +1261,7 @@
    "glas-start.js",
    "kontakte-post.js",
    "linkup.js",
+   "passwoerter.js",
    "vertraege-abos.js",
    "zentrale.js"
   ]
@@ -1276,6 +1279,7 @@
   "files": [
    "arbeit-zeit.js",
    "butler-glas.js",
+   "passwoerter.js",
    "sicherheit.js"
   ]
  },
@@ -1365,6 +1369,7 @@
    "formular.js",
    "kauf-gesund.js",
    "nachlass-plus.js",
+   "passwoerter.js",
    "seiten.js",
    "steuer-plus.js",
    "vertraege-abos.js",
@@ -2224,6 +2229,7 @@
    "briefe.js",
    "kauf-gesund.js",
    "kontakte-post.js",
+   "passwoerter.js",
    "reliability.js",
    "schutz.js"
   ]
@@ -3199,6 +3205,7 @@
    "kontakte-post.js",
    "mappe-butler.js",
    "nachlass-plus.js",
+   "passwoerter.js",
    "reliability.js",
    "sicherheit.js",
    "start-glas.js",
@@ -3592,6 +3599,7 @@
    "behoerden.js",
    "briefe.js",
    "business-plus.js",
+   "passwoerter.js",
    "schutz.js"
   ]
  },
@@ -3676,6 +3684,7 @@
    "mappen.js",
    "nachlass-plus.js",
    "notizen.js",
+   "passwoerter.js",
    "seiten.js",
    "sicherheit.js",
    "stimme-gespraech.js"
@@ -3700,7 +3709,8 @@
   "ru": "Группа",
   "de": "Gruppe",
   "files": [
-   "behoerden.js"
+   "behoerden.js",
+   "passwoerter.js"
   ]
  },
  "New group": {
@@ -5665,6 +5675,7 @@
    "briefe.js",
    "business.js",
    "mappe-butler.js",
+   "passwoerter.js",
    "steuer-plus.js"
   ]
  },
@@ -7143,7 +7154,8 @@
   "de": "Suchen …",
   "files": [
    "business.js",
-   "karriere2.js"
+   "karriere2.js",
+   "passwoerter.js"
   ]
  },
  "No other documents": {
@@ -7427,6 +7439,7 @@
   "de": "an",
   "files": [
    "butler-glas.js",
+   "passwoerter.js",
    "sicherheit.js"
   ]
  },
@@ -12517,6 +12530,7 @@
   "de": "Falscher Code",
   "files": [
    "kauf-gesund.js",
+   "passwoerter.js",
    "schutz.js",
    "sicherheit.js"
   ]
@@ -16594,6 +16608,261 @@
    "ordnen.js"
   ]
  },
+ "Passwords": {
+  "ru": "Пароли",
+  "de": "Passwörter",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Unlock with Face ID or code – every time.": {
+  "ru": "Откройте по Face ID или коду – каждый раз.",
+  "de": "Bitte mit Face ID oder Code entsperren – jedes Mal.",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Code": {
+  "ru": "Код",
+  "de": "Code",
+  "files": [
+   "passwoerter.js",
+   "sicherheit.js"
+  ]
+ },
+ "Too many tries – wait 30 s": {
+  "ru": "Слишком много попыток – подождите 30 с",
+  "de": "Zu viele Versuche – 30 s warten",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Protect passwords": {
+  "ru": "Защитить пароли",
+  "de": "Passwörter schützen",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Choose a 4–8 digit code. It encrypts the passwords.": {
+  "ru": "Придумайте код из 4–8 цифр. Он шифрует пароли.",
+  "de": "Wählen Sie einen Code mit 4–8 Ziffern. Er verschlüsselt die Passwörter.",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Repeat code": {
+  "ru": "Повторите код",
+  "de": "Code wiederholen",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "I understand: if the code is forgotten nobody can open them (except Face ID on this phone).": {
+  "ru": "Я понимаю: если забыть код, пароли не откроет никто (кроме Face ID на этом телефоне).",
+  "de": "Ich weiß: Ist der Code vergessen, kann niemand die Passwörter öffnen (außer Face ID auf diesem Telefon).",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Codes do not match": {
+  "ru": "Коды не совпадают",
+  "de": "Die Codes stimmen nicht überein",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "4–8 digits": {
+  "ru": "4–8 цифр",
+  "de": "4–8 Ziffern",
+  "files": [
+   "passwoerter.js",
+   "sicherheit.js"
+  ]
+ },
+ "Also open with Face ID": {
+  "ru": "Также открывать по Face ID",
+  "de": "Auch mit Face ID öffnen",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Empty. Tap ＋, e.g. online banking or ELSTER.": {
+  "ru": "Пока пусто. Нажмите ＋ и добавьте, например, онлайн-банк или ELSTER.",
+  "de": "Noch leer. Tippen Sie auf ＋, z. B. Online-Banking oder ELSTER.",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Authorities": {
+  "ru": "Ведомства",
+  "de": "Behörden",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Home & computer": {
+  "ru": "Дом и компьютер",
+  "de": "Zuhause & Computer",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "User name": {
+  "ru": "Логин",
+  "de": "Benutzername",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Password": {
+  "ru": "Пароль",
+  "de": "Passwort",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Website": {
+  "ru": "Сайт",
+  "de": "Webseite",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Generate": {
+  "ru": "Создать",
+  "de": "Erzeugen",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "✎ Edit": {
+  "ru": "✎ Изменить",
+  "de": "✎ Bearbeiten",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Delete entry?": {
+  "ru": "Удалить запись?",
+  "de": "Eintrag löschen?",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Hidden again in %n s": {
+  "ru": "Скроется через %n с",
+  "de": "Wird in %n s wieder versteckt",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "No PIN, no TAN": {
+  "ru": "Без PIN и TAN",
+  "de": "Keine PIN, keine TAN",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Card PINs and TANs do not belong here.": {
+  "ru": "PIN карты и TAN сюда не записывайте.",
+  "de": "Karten-PIN und TAN-Codes gehören nicht hierher.",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "🔒 Encrypted on this phone · Butler AI never sees these entries": {
+  "ru": "🔒 Зашифровано на этом телефоне · Butler-KI эти записи никогда не видит",
+  "de": "🔒 Verschlüsselt auf diesem Telefon · Butler-KI sieht diese Einträge nie",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Password settings": {
+  "ru": "Настройки паролей",
+  "de": "Einstellungen Passwörter",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Show tile under “More”": {
+  "ru": "Показывать плитку в «Mehr»",
+  "de": "Kachel unter „Mehr“ anzeigen",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Face ID every time": {
+  "ru": "Face ID каждый раз",
+  "de": "Jedes Mal Face ID",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Hide password after": {
+  "ru": "Прятать пароль через",
+  "de": "Passwort verstecken nach",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Change code": {
+  "ru": "Сменить код",
+  "de": "Code ändern",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Lock": {
+  "ru": "Закрыть",
+  "de": "Sperren",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Delete all passwords": {
+  "ru": "Удалить все пароли",
+  "de": "Alle Passwörter löschen",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "All passwords will be deleted for good. Delete?": {
+  "ru": "Все пароли будут удалены навсегда. Удалить?",
+  "de": "Alle Passwörter werden endgültig gelöscht. Löschen?",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "New code": {
+  "ru": "Новый код",
+  "de": "Neuer Code",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Code changed": {
+  "ru": "Код изменён",
+  "de": "Code geändert",
+  "files": [
+   "passwoerter.js",
+   "schutz.js"
+  ]
+ },
+ "Drawer for rare important passwords – code or Face ID": {
+  "ru": "Ящик для редких важных паролей – код или Face ID",
+  "de": "Fach für seltene wichtige Passwörter – Code oder Face ID",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
+ "Face ID is not set up in “Security”.": {
+  "ru": "Face ID не настроен в «Безопасности».",
+  "de": "Face ID ist in „Sicherheit“ nicht eingerichtet.",
+  "files": [
+   "passwoerter.js"
+  ]
+ },
  "With letterhead, envelope – PDF, e-mail or SMS": {
   "ru": "С гербом, конвертом — PDF, e-mail или СМС",
   "de": "Mit Briefkopf, Umschlag – PDF, E-Mail oder SMS",
@@ -17875,13 +18144,6 @@
    "schutz.js"
   ]
  },
- "Code changed": {
-  "ru": "Код изменён",
-  "de": "Code geändert",
-  "files": [
-   "schutz.js"
-  ]
- },
  "New recovery key": {
   "ru": "Новый ключ восстановления",
   "de": "Neuer Wiederherstellungsschlüssel",
@@ -18067,13 +18329,6 @@
  "All in one place – your data stays on this phone.": {
   "ru": "Всё в одном месте — данные остаются на этом телефоне.",
   "de": "Alles an einem Ort – Ihre Daten bleiben auf diesem Telefon.",
-  "files": [
-   "sicherheit.js"
-  ]
- },
- "Code": {
-  "ru": "Код",
-  "de": "Code",
   "files": [
    "sicherheit.js"
   ]
@@ -18376,13 +18631,6 @@
  "test version · as of %d": {
   "ru": "тестовая версия · %d",
   "de": "Testversion · Stand %d",
-  "files": [
-   "sicherheit.js"
-  ]
- },
- "4–8 digits": {
-  "ru": "4–8 цифр",
-  "de": "4–8 Ziffern",
   "files": [
    "sicherheit.js"
   ]

@@ -3056,3 +3056,36 @@
 3055	Stron: %n
 3056	＋ Kolejna strona
 3057	Odczytaj formularz
+3058	Hasła
+3059	Odblokuj Face ID lub kodem – za każdym razem.
+3060	Za dużo prób – odczekaj 30 s
+3061	Chroń hasła
+3062	Wybierz kod 4–8 cyfr. On szyfruje hasła.
+3063	Powtórz kod
+3064	Rozumiem: po zapomnieniu kodu nikt nie otworzy haseł (poza Face ID na tym telefonie).
+3065	Kody się różnią
+3066	Otwieraj też przez Face ID
+3067	Pusto. Stuknij ＋, np. bankowość online lub ELSTER.
+3068	Urzędy
+3069	Dom i komputer
+3070	Nazwa użytkownika
+3071	Hasło
+3072	Strona
+3073	Wygeneruj
+3074	✎ Edytuj
+3075	Usunąć wpis?
+3076	Ukryje się za %n s
+3077	Bez PIN, bez TAN
+3078	PIN karty i kody TAN nie należą tutaj.
+3079	🔒 Zaszyfrowane na tym telefonie · Butler-KI nigdy nie widzi tych wpisów
+3080	Ustawienia haseł
+3081	Pokaż kafelek w „Więcej”
+3082	Face ID za każdym razem
+3083	Ukryj hasło po
+3084	Zmień kod
+3085	Zablokuj
+3086	Usuń wszystkie hasła
+3087	Wszystkie hasła zostaną trwale usunięte. Usunąć?
+3088	Nowy kod
+3089	Szuflada na rzadkie ważne hasła – kod lub Face ID
+3090	Face ID nie jest skonfigurowany w „Bezpieczeństwie”.

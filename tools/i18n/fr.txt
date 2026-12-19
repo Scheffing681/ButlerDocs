@@ -3056,3 +3056,36 @@
 3055	Pages : %n
 3056	＋ Autre page
 3057	Lire le formulaire
+3058	Mots de passe
+3059	Déverrouillez avec Face ID ou le code – à chaque fois.
+3060	Trop d’essais – attendez 30 s
+3061	Protéger les mots de passe
+3062	Choisissez un code de 4 à 8 chiffres. Il chiffre les mots de passe.
+3063	Répéter le code
+3064	Je comprends : code oublié = personne ne peut les ouvrir (sauf Face ID sur ce téléphone).
+3065	Les codes ne correspondent pas
+3066	Ouvrir aussi avec Face ID
+3067	Vide. Touchez ＋, p. ex. banque en ligne ou ELSTER.
+3068	Administrations
+3069	Maison et ordinateur
+3070	Identifiant
+3071	Mot de passe
+3072	Site web
+3073	Générer
+3074	✎ Modifier
+3075	Supprimer l’entrée ?
+3076	Masqué à nouveau dans %n s
+3077	Pas de PIN, pas de TAN
+3078	Les PIN de carte et les TAN n’ont rien à faire ici.
+3079	🔒 Chiffré sur ce téléphone · Butler-KI ne voit jamais ces entrées
+3080	Réglages des mots de passe
+3081	Afficher la tuile sous « Plus »
+3082	Face ID à chaque fois
+3083	Masquer le mot de passe après
+3084	Changer le code
+3085	Verrouiller
+3086	Supprimer tous les mots de passe
+3087	Tous les mots de passe seront supprimés définitivement. Supprimer ?
+3088	Nouveau code
+3089	Tiroir pour mots de passe rares et importants – code ou Face ID
+3090	Face ID n’est pas configuré dans « Sécurité ».

@@ -518,6 +518,7 @@
    "abschluss.js",
    "akte.js",
    "behoerden.js",
+   "brief-aktion.js",
    "doc-kompakt.js",
    "familie-dok.js",
    "glas-start.js",
@@ -559,6 +560,7 @@
   "de": "Akte",
   "files": [
    "akte.js",
+   "brief-aktion.js",
    "dokumente-butler.js",
    "glas-kompakt.js",
    "glas-start.js",
@@ -1343,6 +1345,7 @@
   "de": "Bis",
   "files": [
    "arbeit-zeit.js",
+   "brief-aktion.js",
    "briefe.js"
   ]
  },
@@ -1800,6 +1803,7 @@
    "arbeit-zeit.js",
    "behoerden-termine.js",
    "behoerden.js",
+   "brief-aktion.js",
    "briefe.js",
    "fristen-ampel.js",
    "raum.js",
@@ -2226,6 +2230,7 @@
   "files": [
    "behoerden-briefe.js",
    "behoerden.js",
+   "brief-aktion.js",
    "briefe.js",
    "kauf-gesund.js",
    "kontakte-post.js",
@@ -3020,6 +3025,7 @@
   "files": [
    "behoerden-termine.js",
    "behoerden.js",
+   "brief-aktion.js",
    "briefe.js"
   ]
  },
@@ -3597,6 +3603,7 @@
   "de": "Kopiert",
   "files": [
    "behoerden.js",
+   "brief-aktion.js",
    "briefe.js",
    "business-plus.js",
    "passwoerter.js",
@@ -3662,6 +3669,7 @@
   "de": "Bearbeiten",
   "files": [
    "behoerden.js",
+   "brief-aktion.js",
    "familie-dok.js",
    "finanzen2.js"
   ]
@@ -4443,6 +4451,221 @@
    "bereiche.js"
   ]
  },
+ "In short": {
+  "ru": "Коротко",
+  "de": "Kurz gesagt",
+  "files": [
+   "brief-aktion.js",
+   "briefe.js"
+  ]
+ },
+ "What you need to do": {
+  "ru": "Что нужно сделать",
+  "de": "Was Sie tun müssen",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "Butler is reading the letter …": {
+  "ru": "Butler читает письмо …",
+  "de": "Butler liest den Brief …",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "Pay": {
+  "ru": "Оплатить",
+  "de": "Bezahlen",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "Object": {
+  "ru": "Возразить",
+  "de": "Widersprechen",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "Reply": {
+  "ru": "Ответить",
+  "de": "Antworten",
+  "files": [
+   "brief-aktion.js",
+   "briefe.js",
+   "stimme-gespraech.js"
+  ]
+ },
+ "To calendar": {
+  "ru": "В календарь",
+  "de": "In den Kalender",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "Deadlines in this letter": {
+  "ru": "Сроки из этого письма",
+  "de": "Fristen aus diesem Brief",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "in %n d": {
+  "ru": "через %n дн.",
+  "de": "in %n T.",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "passed": {
+  "ru": "прошёл",
+  "de": "vorbei",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "✓ Already in “Deadlines” · reminder 7, 3 and 1 day before in the calendar": {
+  "ru": "✓ Уже в «Fristen» · напоминание за 7, 3 и 1 день в календаре",
+  "de": "✓ Schon in „Fristen“ · Erinnerung 7, 3 und 1 Tag vorher im Kalender",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "All to calendar": {
+  "ru": "Все в календарь",
+  "de": "Alle in den Kalender",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "Read again": {
+  "ru": "Прочитать заново",
+  "de": "Neu lesen",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "Payment": {
+  "ru": "Оплата",
+  "de": "Zahlung",
+  "files": [
+   "brief-aktion.js",
+   "start-neu.js"
+  ]
+ },
+ "Objection": {
+  "ru": "Возражение",
+  "de": "Widerspruch",
+  "files": [
+   "brief-aktion.js",
+   "kontakte-post.js"
+  ]
+ },
+ "Cancellation": {
+  "ru": "Расторжение",
+  "de": "Kündigung",
+  "files": [
+   "brief-aktion.js",
+   "kontakte-post.js",
+   "vertraege-abos.js"
+  ]
+ },
+ "Deadline": {
+  "ru": "Срок",
+  "de": "Frist",
+  "files": [
+   "brief-aktion.js",
+   "briefe.js",
+   "butler-knopf.js",
+   "doc-kompakt.js",
+   "glas-kompakt.js",
+   "glas-start.js",
+   "raum.js",
+   "scan-ergebnis.js",
+   "stimme-gespraech.js"
+  ]
+ },
+ "Draft": {
+  "ru": "Черновик",
+  "de": "Entwurf",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "Butler is writing …": {
+  "ru": "Butler пишет ответ …",
+  "de": "Butler schreibt die Antwort …",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "Subject": {
+  "ru": "Тема",
+  "de": "Betreff",
+  "files": [
+   "brief-aktion.js",
+   "briefe.js",
+   "kontakte-post.js",
+   "mappen.js"
+  ]
+ },
+ "Open in Mail": {
+  "ru": "Открыть в почте",
+  "de": "In Mail öffnen",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "Send via @butlerx.de · soon": {
+  "ru": "Отправка с @butlerx.de · скоро",
+  "de": "Senden über @butlerx.de · bald",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "Your data stayed on the phone": {
+  "ru": "Ваши данные остались на телефоне",
+  "de": "Ihre Daten blieben auf dem Telefon",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "The AI only saw placeholders like [NAME_1]. Butler put the real data (green) in here.": {
+  "ru": "ИИ видел только метки вроде [NAME_1]. Настоящие данные (зелёным) Butler вставил здесь.",
+  "de": "Die KI sah nur Platzhalter wie [NAME_1]. Die echten Angaben (grün) setzt Butler erst hier ein.",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "A hint, not legal advice. Please check before sending.": {
+  "ru": "Подсказка, не юридическая консультация. Проверьте перед отправкой.",
+  "de": "Ein Hinweis von Butler, keine Rechtsberatung. Bitte vor dem Senden prüfen.",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "Did not work": {
+  "ru": "Не получилось",
+  "de": "Hat nicht geklappt",
+  "files": [
+   "brief-aktion.js",
+   "mappe-sache.js"
+  ]
+ },
+ "New from your letters": {
+  "ru": "Новое из ваших писем",
+  "de": "Neu aus Ihren Briefen",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "from letter of %d": {
+  "ru": "из письма от %d",
+  "de": "aus Brief vom %d",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
  "Letters": {
   "ru": "Письма",
   "de": "Briefe",
@@ -4799,15 +5022,6 @@
    "briefe.js"
   ]
  },
- "Subject": {
-  "ru": "Тема",
-  "de": "Betreff",
-  "files": [
-   "briefe.js",
-   "kontakte-post.js",
-   "mappen.js"
-  ]
- },
  "Attachments": {
   "ru": "Вложения",
   "de": "Anhänge",
@@ -5007,14 +5221,6 @@
   "de": "Loslassen zum Aktualisieren",
   "files": [
    "briefe.js"
-  ]
- },
- "Reply": {
-  "ru": "Ответить",
-  "de": "Antworten",
-  "files": [
-   "briefe.js",
-   "stimme-gespraech.js"
   ]
  },
  "Share (with attachments)": {
@@ -5415,13 +5621,6 @@
    "briefe.js"
   ]
  },
- "In short": {
-  "ru": "Коротко",
-  "de": "Kurz gesagt",
-  "files": [
-   "briefe.js"
-  ]
- },
  "Show the whole letter": {
   "ru": "Показать всё письмо",
   "de": "Ganzen Brief zeigen",
@@ -5638,20 +5837,6 @@
   "de": "In «Fristen» eingetragen",
   "files": [
    "briefe.js"
-  ]
- },
- "Deadline": {
-  "ru": "Срок",
-  "de": "Frist",
-  "files": [
-   "briefe.js",
-   "butler-knopf.js",
-   "doc-kompakt.js",
-   "glas-kompakt.js",
-   "glas-start.js",
-   "raum.js",
-   "scan-ergebnis.js",
-   "stimme-gespraech.js"
   ]
  },
  "Doctor": {
@@ -12968,21 +13153,6 @@
    "kontakte-post.js"
   ]
  },
- "Objection": {
-  "ru": "Возражение",
-  "de": "Einspruch / Widerspruch",
-  "files": [
-   "kontakte-post.js"
-  ]
- },
- "Cancellation": {
-  "ru": "Расторжение",
-  "de": "Kündigung",
-  "files": [
-   "kontakte-post.js",
-   "vertraege-abos.js"
-  ]
- },
  "Bill / reminder": {
   "ru": "Счёт / требование",
   "de": "Rechnung / Mahnung",
@@ -14066,13 +14236,6 @@
  "%n folders": {
   "ru": "%n папок",
   "de": "%n Mappen",
-  "files": [
-   "mappe-sache.js"
-  ]
- },
- "Did not work": {
-  "ru": "Не получилось",
-  "de": "Hat nicht geklappt",
   "files": [
    "mappe-sache.js"
   ]
@@ -16863,6 +17026,20 @@
    "passwoerter.js"
   ]
  },
+ "Personal data stays on the phone": {
+  "ru": "Личные данные остаются на телефоне",
+  "de": "Persönliche Daten bleiben auf dem Telefon",
+  "files": [
+   "pii-mask.js"
+  ]
+ },
+ "Before sending to the AI the phone replaces IBAN, tax ID, phone, e-mail, name and address with placeholders. Photos of forms go as they are.": {
+  "ru": "Перед отправкой в ИИ телефон заменяет IBAN, Steuer-ID, телефон, e-mail, имя и адрес на метки. Фото бланков отправляются как есть.",
+  "de": "Vor dem Senden an die KI ersetzt das Telefon IBAN, Steuer-ID, Telefon, E-Mail, Name und Adresse durch Platzhalter. Fotos von Formularen gehen unverändert.",
+  "files": [
+   "pii-mask.js"
+  ]
+ },
  "With letterhead, envelope – PDF, e-mail or SMS": {
   "ru": "С гербом, конвертом — PDF, e-mail или СМС",
   "de": "Mit Briefkopf, Umschlag – PDF, E-Mail oder SMS",
@@ -19107,13 +19284,6 @@
   "files": [
    "start-neu.js",
    "startplan.js"
-  ]
- },
- "Payment": {
-  "ru": "Оплата",
-  "de": "Zahlung",
-  "files": [
-   "start-neu.js"
   ]
  },
  "%o %a by %d": {

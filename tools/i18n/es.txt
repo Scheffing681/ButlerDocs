@@ -3089,3 +3089,26 @@
 3088	Nuevo código
 3089	Cajón para contraseñas raras e importantes: código o Face ID
 3090	Face ID no está configurado en «Seguridad».
+
+3091	Lo que tiene que hacer
+3092	Butler está leyendo la carta …
+3093	Pagar
+3094	Oponerse
+3095	Al calendario
+3096	Plazos de esta carta
+3097	en %n d
+3098	vencido
+3099	✓ Ya en «Plazos» · aviso 7, 3 y 1 día antes en el calendario
+3100	Todo al calendario
+3101	Leer de nuevo
+3102	Borrador
+3103	Butler está escribiendo …
+3104	Abrir en Mail
+3105	Enviar con @butlerx.de · pronto
+3106	Sus datos se quedaron en el teléfono
+3107	La IA solo vio marcadores como [NAME_1]. Butler puso aquí los datos reales (en verde).
+3108	Una sugerencia, no asesoría legal. Revíselo antes de enviar.
+3109	Nuevo de sus cartas
+3110	de la carta del %d
+3111	Los datos personales se quedan en el teléfono
+3112	Antes de enviar a la IA, el teléfono sustituye IBAN, número fiscal, teléfono, e-mail, nombre y dirección por marcadores. Las fotos de formularios van tal cual.

@@ -3089,3 +3089,26 @@
 3088	Yeni kod
 3089	Nadir ama önemli şifreler için çekmece – kod veya Face ID
 3090	Face ID “Güvenlik”te ayarlı değil.
+
+3091	Ne yapmanız gerekiyor
+3092	Butler mektubu okuyor …
+3093	Öde
+3094	İtiraz et
+3095	Takvime
+3096	Bu mektuptaki süreler
+3097	%n gün içinde
+3098	geçti
+3099	✓ Zaten “Süreler”de · takvimde 7, 3 ve 1 gün önce hatırlatma
+3100	Hepsini takvime
+3101	Yeniden oku
+3102	Taslak
+3103	Butler yazıyor …
+3104	Postada aç
+3105	@butlerx.de ile gönder · yakında
+3106	Verileriniz telefonda kaldı
+3107	Yapay zekâ yalnızca [NAME_1] gibi yer tutucular gördü. Gerçek bilgileri (yeşil) Butler burada ekledi.
+3108	Bir ipucu, hukuki danışmanlık değil. Lütfen göndermeden önce kontrol edin.
+3109	Mektuplarınızdan yeni
+3110	%d tarihli mektuptan
+3111	Kişisel veriler telefonda kalır
+3112	Yapay zekâya göndermeden önce telefon IBAN, vergi numarası, telefon, e-posta, ad ve adresi yer tutucularla değiştirir. Form fotoğrafları olduğu gibi gider.

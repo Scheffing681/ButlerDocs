@@ -3089,3 +3089,26 @@
 3088	Nowy kod
 3089	Szuflada na rzadkie ważne hasła – kod lub Face ID
 3090	Face ID nie jest skonfigurowany w „Bezpieczeństwie”.
+
+3091	Co musisz zrobić
+3092	Butler czyta list …
+3093	Zapłać
+3094	Sprzeciw
+3095	Do kalendarza
+3096	Terminy z tego listu
+3097	za %n dni
+3098	minął
+3099	✓ Już w „Terminach” · przypomnienie 7, 3 i 1 dzień wcześniej w kalendarzu
+3100	Wszystko do kalendarza
+3101	Przeczytaj ponownie
+3102	Szkic
+3103	Butler pisze …
+3104	Otwórz w poczcie
+3105	Wyślij przez @butlerx.de · wkrótce
+3106	Twoje dane zostały w telefonie
+3107	AI widziało tylko symbole jak [NAME_1]. Prawdziwe dane (na zielono) Butler wstawił dopiero tutaj.
+3108	Wskazówka, nie porada prawna. Sprawdź przed wysłaniem.
+3109	Nowe z Twoich listów
+3110	z listu z %d
+3111	Dane osobowe zostają w telefonie
+3112	Przed wysłaniem do AI telefon zastępuje IBAN, numer podatkowy, telefon, e-mail, imię i adres symbolami. Zdjęcia formularzy idą bez zmian.

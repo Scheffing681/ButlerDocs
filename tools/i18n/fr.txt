@@ -3089,3 +3089,26 @@
 3088	Nouveau code
 3089	Tiroir pour mots de passe rares et importants – code ou Face ID
 3090	Face ID n’est pas configuré dans « Sécurité ».
+
+3091	Ce que vous devez faire
+3092	Butler lit la lettre …
+3093	Payer
+3094	Contester
+3095	Au calendrier
+3096	Échéances de cette lettre
+3097	dans %n j
+3098	passé
+3099	✓ Déjà dans « Échéances » · rappel 7, 3 et 1 jour avant dans le calendrier
+3100	Tout au calendrier
+3101	Relire
+3102	Brouillon
+3103	Butler rédige …
+3104	Ouvrir dans Mail
+3105	Envoyer via @butlerx.de · bientôt
+3106	Vos données sont restées sur le téléphone
+3107	L’IA n’a vu que des repères comme [NAME_1]. Butler a inséré les vraies données (en vert) ici.
+3108	Un conseil, pas un avis juridique. Vérifiez avant d’envoyer.
+3109	Nouveau dans vos lettres
+3110	de la lettre du %d
+3111	Les données personnelles restent sur le téléphone
+3112	Avant l’envoi à l’IA, le téléphone remplace IBAN, numéro fiscal, téléphone, e-mail, nom et adresse par des repères. Les photos de formulaires partent telles quelles.

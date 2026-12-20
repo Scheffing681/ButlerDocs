@@ -3112,3 +3112,42 @@
 3110	de la carta del %d
 3111	Los datos personales se quedan en el teléfono
 3112	Antes de enviar a la IA, el teléfono sustituye IBAN, número fiscal, teléfono, e-mail, nombre y dirección por marcadores. Las fotos de formularios van tal cual.
+3113	Su suscripción
+3114	Gratis
+3115	Fase de prueba · todo gratis
+3116	Cartas leídas
+3117	Preguntas a Butler
+3118	El contador ya funciona (para probar). Los límites se aplican cuando empiece la suscripción.
+3119	Se reinicia el %d
+3120	Butler Plus · 4,99 €/mes
+3121	Butler Plus · pronto
+3122	Gestionar suscripción
+3123	Plus hasta el %d
+3124	IA: Claude Haiku
+3125	IA: estándar (Llama)
+3126	Código de prueba
+3127	Código de prueba Plus
+3128	El código solo está en Cloudflare. No lo comparta.
+3129	Plus activado (prueba)
+3130	Desactivar Plus (prueba)
+3131	Su Butler lee su correo
+3132	5 cartas / mes
+3133	20 preguntas a Butler
+3134	Carpetas, plazos, escáner
+3135	IA estándar (Llama)
+3136	200 cartas / mes
+3137	primeros 3 meses, luego 150
+3138	Borradores de respuesta
+3139	Claude Haiku – IA más potente
+3140	al mes · cancelable en cualquier momento
+3141	Fase de prueba: la suscripción aún no está activa. Hasta el lanzamiento en el App Store todo es gratis.
+3142	Suscribirse a Butler Plus
+3143	Pronto
+3144	Cancele con un toque en «Perfil › Suscripción». Sus datos se quedan en el teléfono, también con Plus.
+3145	Sus cartas gratuitas de este mes se han agotado
+3146	Butler vuelve a leer gratis desde el %d, o ya mismo con Butler Plus.
+3147	Sus preguntas gratuitas de este mes se han agotado
+3148	Los borradores de respuesta vienen con Butler Plus
+3149	Ver Butler Plus
+3150	Lo leo yo
+3151	Bienvenido a Butler Plus

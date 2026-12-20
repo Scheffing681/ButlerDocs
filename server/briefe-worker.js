@@ -16,7 +16,15 @@
      POST /api/rename {n2}    (auth)        → {addr}
      POST /api/drop           (auth)        → {ok}     address and everything stored are deleted
      POST /api/stt {audio(base64 wav),lang?} (auth) → {text,lang}    Butler Stimme via Whisper
-     POST /api/ai {messages,images?,max?} (auth) → {text,used,max}   Butler KI (test) via Workers AI, a daily limit per address
+     POST /api/ai {messages,images?,max?,kind?} (auth) → {text,used,max,plan}   Butler KI; kind = brief|draft|ask (counted per month)
+     GET  /api/me             (auth)        → {plan,billing,use,lim,model,pay}   subscription and this month's use
+     POST /api/plus {code}    (auth)        → {plan}   test code (secret PLUS_CODE) switches Plus on; {off:1} back to free
+     POST /api/checkout       (auth)        → {url}    Stripe Checkout (only when STRIPE_KEY + STRIPE_PRICE are set)
+     POST /api/portal         (auth)        → {url}    Stripe customer portal (cancel, card)
+     POST /api/stripe         (Stripe)      → webhook, signed with STRIPE_WH (Plus on / off)
+   Abo: var BILLING = "on" switches the monthly limits on. Without it (test phase) everything is free and only counted.
+   Plus model: secret ANTHROPIC_API_KEY (Claude Haiku 5.5, var PLUS_MODEL to change); without the key Plus also uses Llama.
+   Free always uses Llama on Workers AI. Personal data is masked on the phone before it is sent (pii-mask.js).
    auth = headers  X-Box: <name>  ·  Authorization: Bearer <token>                                              */
 
 const TTL = 30 * 24 * 3600;            // unfetched letters: 30 days
@@ -27,7 +35,48 @@ const RESERVED = new Set(['admin', 'postmaster', 'abuse', 'hostmaster', 'webmast
 const AI_MODEL = '@cf/meta/llama-4-scout-17b-16e-instruct';   // function calling + vision, zero data retention
 const AI_DAY = 150;                                               // requests per address and day (free tier: 10 000 neurons/day)
 const STT_MODEL = '@cf/openai/whisper-large-v3-turbo';             // speech → text, language detected by itself, audio is not stored
-const STT_DAY = 400;                                               // voice phrases per address and day
+const STT_DAY = 400;
+/* --- the subscription: limits per month. Plus: 200 letters in the first 3 months, then 150 --- */
+const LIM = { free: { brief: 5, ask: 20 }, plus: { brief: 150, briefStart: 200, ask: 1500 } };
+const PLUS_DAY = 400;                                              // Plus requests per day (safety cap)
+const month = () => new Date().toISOString().slice(0, 7);
+function planOf(u) { const P = u && u.plus; if (P && P.on && (!P.until || P.until > Date.now())) return 'plus'; return 'free'; }
+function limOf(u, env) {
+  const pl = planOf(u); let L = { ...LIM[pl] };
+  try { const o = env.LIMITS && JSON.parse(env.LIMITS); if (o && o[pl]) L = { ...L, ...o[pl] }; } catch {}
+  if (pl === 'plus') { const since = (u.plus && u.plus.since) || Date.now(); if (Date.now() - since < 92 * 864e5) L.brief = L.briefStart || L.brief; }
+  return { brief: L.brief, ask: L.ask };
+}
+async function useOf(env, name) { return (await env.BOX.get('use:' + name + ':' + month(), 'json')) || { brief: 0, ask: 0, draft: 0 }; }
+/* Stripe: form-encoded calls and the webhook signature */
+async function stripe(env, path, form) {
+  const r = await fetch('https://api.stripe.com/v1/' + path, { method: 'POST', headers: { Authorization: 'Bearer ' + env.STRIPE_KEY, 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(form) });
+  return r.json();
+}
+async function stripeOk(env, raw, sig) {
+  const t = (sig.match(/t=(\d+)/) || [])[1], v1 = [...sig.matchAll(/v1=([0-9a-f]+)/g)].map(m => m[1]);
+  if (!t || !v1.length || Math.abs(Date.now() / 1000 - +t) > 600) return false;
+  const k = await crypto.subtle.importKey('raw', enc.encode(env.STRIPE_WH), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const h = hex(await crypto.subtle.sign('HMAC', k, enc.encode(t + '.' + raw)));
+  return v1.includes(h);
+}
+async function setPlus(env, name, patch) {
+  const u = await env.BOX.get('u:' + name, 'json'); if (!u) return;
+  u.plus = { ...(u.plus || {}), ...patch }; if (patch.on && !u.plus.since) u.plus.since = Date.now();
+  await env.BOX.put('u:' + name, JSON.stringify(u));
+}
+/* Claude (Anthropic Messages API) for Plus; the same message shape as Llama */
+async function claude(env, messages, max) {
+  const sys = messages.filter(m => m.role === 'system').map(m => typeof m.content === 'string' ? m.content : '').join('\n\n');
+  const msgs = messages.filter(m => m.role !== 'system').map(m => ({ role: m.role === 'assistant' ? 'assistant' : 'user',
+    content: typeof m.content === 'string' ? m.content : m.content.map(c => c.type === 'text' ? { type: 'text', text: c.text } : (() => { const mm = /^data:(image\/[a-z]+);base64,(.*)$/.exec(c.image_url.url); return { type: 'image', source: { type: 'base64', media_type: mm[1].replace('jpg', 'jpeg'), data: mm[2] } }; })()) }));
+  while (msgs.length && msgs[0].role !== 'user') msgs.shift();
+  const r = await fetch('https://api.anthropic.com/v1/messages', { method: 'POST', headers: { 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
+    body: JSON.stringify({ model: env.PLUS_MODEL || 'claude-haiku-5-5', max_tokens: max, temperature: 0.2, ...(sys ? { system: sys } : {}), messages: msgs }) });
+  const j = await r.json();
+  if (!r.ok) throw new Error((j.error && j.error.message) || ('claude ' + r.status));
+  return (j.content || []).filter(c => c.type === 'text').map(c => c.text).join('');
+}                                               // voice phrases per address and day
 
 const enc = new TextEncoder();
 const b64u = a => btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
@@ -158,6 +207,26 @@ export default {
         return json({ valid, free: valid && !(await env.BOX.get('u:' + n)) });
       }
       if (req.method !== 'GET' && req.method !== 'POST') return json({ err: 'method' }, 405);
+      if (p === '/api/stripe') {
+        if (!env.STRIPE_WH) return json({ err: 'off' }, 404);
+        const raw = await req.text();
+        if (!(await stripeOk(env, raw, req.headers.get('stripe-signature') || ''))) return json({ err: 'sig' }, 400);
+        const ev = JSON.parse(raw), o = (ev.data && ev.data.object) || {};
+        if (ev.type === 'checkout.session.completed' && o.client_reference_id) {
+          const name = o.client_reference_id;
+          await setPlus(env, name, { on: true, src: 'stripe', cus: o.customer || '', sub: o.subscription || '', until: 0 });
+          if (o.subscription) await env.BOX.put('sub:' + o.subscription, name);
+          if (o.customer) await env.BOX.put('cus:' + o.customer, name);
+        }
+        if (ev.type === 'customer.subscription.updated' || ev.type === 'customer.subscription.deleted') {
+          const name = await env.BOX.get('sub:' + o.id);
+          if (name) {
+            const gone = ev.type === 'customer.subscription.deleted' || ['canceled', 'unpaid', 'incomplete_expired'].includes(o.status);
+            await setPlus(env, name, gone ? { on: false } : { on: true, until: o.cancel_at_period_end && o.current_period_end ? o.current_period_end * 1000 : 0 });
+          }
+        }
+        return json({ ok: true });
+      }
       const body = req.method === 'POST' ? await req.json().catch(() => ({})) : {};
 
       if (p === '/api/register') {
@@ -178,23 +247,62 @@ export default {
       const A = await auth(req, env);
       if (!A) return json({ err: 'auth' }, 401);
       const pre = 'm:' + A.name + ':';
+      if (p === '/api/me') {
+        const use = await useOf(env, A.name), pl = planOf(A.u), P = A.u.plus || {};
+        return json({ plan: pl, billing: env.BILLING === 'on', use, lim: limOf(A.u, env), model: pl === 'plus' && env.ANTHROPIC_API_KEY ? 'claude' : 'llama',
+          pay: !!(env.STRIPE_KEY && env.STRIPE_PRICE), src: P.src || '', until: P.until || 0, since: P.since || 0, test: !!env.PLUS_CODE });
+      }
+      if (p === '/api/plus') {
+        if (body.off) { await setPlus(env, A.name, { on: false }); return json({ plan: 'free' }); }
+        if (!rateOk(ip, 'plus', 5)) return json({ err: 'rate' }, 429);
+        if (!env.PLUS_CODE || String(body.code || '') !== env.PLUS_CODE) return json({ err: 'code' }, 403);
+        await setPlus(env, A.name, { on: true, src: 'test', until: 0 });
+        return json({ plan: 'plus' });
+      }
+      if (p === '/api/checkout') {
+        if (!env.STRIPE_KEY || !env.STRIPE_PRICE) return json({ err: 'soon' }, 503);
+        const back = String(body.back || 'https://' + (env.DOMAIN || 'butlerx.de')).slice(0, 300);
+        const r = await stripe(env, 'checkout/sessions', { mode: 'subscription', 'line_items[0][price]': env.STRIPE_PRICE, 'line_items[0][quantity]': '1', client_reference_id: A.name,
+          success_url: back + (back.includes('?') ? '&' : '?') + 'abo=ok', cancel_url: back, allow_promotion_codes: 'true', ...(env.TRIAL_DAYS ? { 'subscription_data[trial_period_days]': env.TRIAL_DAYS } : {}) });
+        return r.url ? json({ url: r.url }) : json({ err: 'stripe', msg: String((r.error && r.error.message) || '').slice(0, 200) }, 502);
+      }
+      if (p === '/api/portal') {
+        const cus = A.u.plus && A.u.plus.cus;
+        if (!env.STRIPE_KEY || !cus) return json({ err: 'soon' }, 503);
+        const r = await stripe(env, 'billing_portal/sessions', { customer: cus, return_url: String(body.back || 'https://' + (env.DOMAIN || 'butlerx.de')).slice(0, 300) });
+        return r.url ? json({ url: r.url }) : json({ err: 'stripe' }, 502);
+      }
       if (p === '/api/ai') {
         if (!env.AI) return json({ err: 'noai' }, 503);
-        const day = new Date().toISOString().slice(0, 10), ck = 'ai:' + A.name + ':' + day, used = +(await env.BOX.get(ck) || 0);
-        if (used >= AI_DAY) return json({ err: 'limit', used, max: AI_DAY }, 429);
+        const pl = planOf(A.u), kind = ['brief', 'draft'].includes(body.kind) ? body.kind : 'ask';
+        const day = new Date().toISOString().slice(0, 10), ck = 'ai:' + A.name + ':' + day, used = +(await env.BOX.get(ck) || 0), dmax = pl === 'plus' ? PLUS_DAY : AI_DAY;
+        if (used >= dmax) return json({ err: 'limit', used, max: dmax }, 429);
+        const use = await useOf(env, A.name), lim = limOf(A.u, env), billing = env.BILLING === 'on';
+        if (billing) {
+          if (kind === 'draft' && pl !== 'plus') return json({ err: 'plus', use, lim, plan: pl }, 402);
+          const k2 = kind === 'draft' ? 'brief' : kind;
+          if ((use[k2] || 0) >= lim[k2]) return json({ err: 'month', kind: k2, use, lim, plan: pl }, 402);
+        }
         await env.BOX.put(ck, String(used + 1), { expirationTtl: 2 * 86400 });
+        use[kind === 'draft' ? 'brief' : kind] = (use[kind === 'draft' ? 'brief' : kind] || 0) + 1; if (kind === 'draft') use.draft = (use.draft || 0) + 1;
+        await env.BOX.put('use:' + A.name + ':' + month(), JSON.stringify(use), { expirationTtl: 70 * 86400 });
         const R = new Set(['system', 'user', 'assistant']);
         const messages = (Array.isArray(body.messages) ? body.messages : []).slice(-30)
           .map(m => ({ role: R.has(m && m.role) ? m.role : 'user', content: String(m && m.content || '').slice(0, 24000) })).filter(m => m.content);
         if (!messages.length) return json({ err: 'empty' }, 400);
         const imgs = (Array.isArray(body.images) ? body.images : []).filter(u => typeof u === 'string' && /^data:image\/(png|jpe?g|webp);base64,/.test(u) && u.length < 3e6).slice(0, 4);
         if (imgs.length) { const last = messages.map(m => m.role).lastIndexOf('user'); if (last >= 0) messages[last] = { role: 'user', content: [{ type: 'text', text: messages[last].content }, ...imgs.map(u => ({ type: 'image_url', image_url: { url: u } }))] }; }
-        let r;
-        try { r = await env.AI.run(AI_MODEL, { messages, max_tokens: Math.min(Math.max(+body.max || 1200, 100), 2500), temperature: 0.2 }); }
-        catch (e) { return json({ err: 'ai', msg: String(e && e.message || e).slice(0, 200) }, 502); }
-        let text = r && (r.response ?? (r.result && r.result.response) ?? (r.choices && r.choices[0] && r.choices[0].message && r.choices[0].message.content));
-        if (typeof text !== 'string') text = text == null ? '' : JSON.stringify(text);
-        return json({ text, used: used + 1, max: AI_DAY });
+        const max = Math.min(Math.max(+body.max || 1200, 100), 2500);
+        let text, model = 'llama';
+        if (pl === 'plus' && env.ANTHROPIC_API_KEY) { try { text = await claude(env, messages, max); model = 'claude'; } catch (e) { text = undefined; } }
+        if (text === undefined) {
+          let r;
+          try { r = await env.AI.run(AI_MODEL, { messages, max_tokens: max, temperature: 0.2 }); }
+          catch (e) { return json({ err: 'ai', msg: String(e && e.message || e).slice(0, 200) }, 502); }
+          text = r && (r.response ?? (r.result && r.result.response) ?? (r.choices && r.choices[0] && r.choices[0].message && r.choices[0].message.content));
+          if (typeof text !== 'string') text = text == null ? '' : JSON.stringify(text);
+        }
+        return json({ text, used: used + 1, max: dmax, plan: pl, model, use, lim });
       }
       if (p === '/api/stt') {
         if (!env.AI) return json({ err: 'noai' }, 503);

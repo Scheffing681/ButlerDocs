@@ -16,6 +16,7 @@ const PII_RX=[
 function piiWords(){const W=[];const add=(k,v2)=>{v2=String(v2||'').trim();if(v2.length>=3)W.push([k,v2])};
  let u={};try{u=n5()}catch{}try{const me=g.me||{};add('NAME',[me.first||u.first,me.last||u.last].filter(Boolean).join(' '));add('NAME',me.last||u.last);add('NAME',me.first||u.first)}catch{}
  try{add('NAME',u.name);add('GEBURT',u.birth);add('ADRESSE',[u.street,[u.zip,u.city].filter(Boolean).join(' ')].filter(Boolean).join(', '));add('ADRESSE',u.street);add('ADRESSE',[u.zip,u.city].filter(Boolean).join(' '));add('STEUERID',u.taxid);add('IBAN',u.iban)}catch{}
+ try{String((brfD()||{}).name||'').split(/[._-]+/).filter(x=>x.length>=4&&!/^\d+$/.test(x)).forEach(x=>add('NAME',x))}catch{}
  try{(g.contacts||[]).slice(0,300).forEach(c=>{add('PERSON',[c.first,c.last].filter(Boolean).join(' '));if(c.last&&c.last.length>=4)add('PERSON',c.last)})}catch{}
  /* longest first, so «Aleksandr Scheffing» goes before «Scheffing» */
  return W.sort((a,b)=>b[1].length-a[1].length)}

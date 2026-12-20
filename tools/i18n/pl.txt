@@ -3112,3 +3112,42 @@
 3110	z listu z %d
 3111	Dane osobowe zostają w telefonie
 3112	Przed wysłaniem do AI telefon zastępuje IBAN, numer podatkowy, telefon, e-mail, imię i adres symbolami. Zdjęcia formularzy idą bez zmian.
+3113	Twój abonament
+3114	Za darmo
+3115	Faza testowa · wszystko za darmo
+3116	Przeczytane listy
+3117	Pytania do Butlera
+3118	Licznik już działa (do testów). Limity obowiązują dopiero po starcie abonamentu.
+3119	Od nowa %d
+3120	Butler Plus · 4,99 €/mies.
+3121	Butler Plus · wkrótce
+3122	Zarządzaj abonamentem
+3123	Plus do %d
+3124	AI: Claude Haiku
+3125	AI: standardowe (Llama)
+3126	Kod testowy
+3127	Kod testowy Plus
+3128	Kod jest tylko w Cloudflare. Nie przekazuj go dalej.
+3129	Plus włączony (test)
+3130	Wyłącz Plus (test)
+3131	Twój Butler czyta Twoją pocztę
+3132	5 listów / miesiąc
+3133	20 pytań do Butlera
+3134	Foldery, terminy, skan
+3135	Standardowe AI (Llama)
+3136	200 listów / miesiąc
+3137	pierwsze 3 miesiące, potem 150
+3138	Szkice odpowiedzi
+3139	Claude Haiku – mocniejsze AI
+3140	miesięcznie · rezygnacja w każdej chwili
+3141	Faza testowa: abonament jeszcze nieaktywny. Do startu w App Store wszystko za darmo.
+3142	Zamów Butler Plus
+3143	Wkrótce
+3144	Rezygnacja jednym dotknięciem w „Profil › Abonament”. Twoje dane zostają w telefonie – także w Plus.
+3145	Darmowe listy na ten miesiąc się skończyły
+3146	Butler znów czyta za darmo od %d – albo od razu z Butler Plus.
+3147	Darmowe pytania na ten miesiąc się skończyły
+3148	Szkice odpowiedzi są w Butler Plus
+3149	Zobacz Butler Plus
+3150	Przeczytam sam
+3151	Witaj w Butler Plus

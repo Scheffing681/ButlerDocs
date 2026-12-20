@@ -29,7 +29,7 @@ async function axRead(it,force){if(axBusy[it.id]||(!force&&it.ax))return;if(type
  const p=`Brief von ${brfName(it)}${it.at?', erhalten am '+axDE(new Date(it.at).toISOString().slice(0,10)):''}, Betreff: ${it.subj||''}\n---\n${txt}\n---\nHeute ist ${axDE(axToday())}. Antworte NUR mit JSON:
 {"sum":"1–2 einfache Sätze in Sprache '${lg}': was der Brief will","todo":"was der Empfänger konkret tun muss, 1 Satz in '${lg}', leer wenn nichts","act":"eins von pay|cancel|dispute|reply|appointment|archive – die wichtigste Handlung","fr":[{"type":"Zahlung|Widerspruch|Kündigung|Termin|Frist","d":"YYYY-MM-DD","tm":"HH:MM oder leer","amt":Zahl oder null,"t":"kurze Bezeichnung auf Deutsch"}]}
 Nur Fristen und Termine, die wirklich im Brief stehen (auch berechnete wie „innerhalb eines Monats“ ab Briefdatum). Keine erfinden.`;
- let J=null;try{J=await kiFn.json(p,{max:1200})}catch(e){Hooks.err('axread',e)}delete axBusy[it.id];
+ let J=null;try{J=await kiFn.json(p,{max:1200,kind:'brief'})}catch(e){if(e&&e.code==='ki_abo'){it.axLim=Date.now()}else Hooks.err('axread',e)}delete axBusy[it.id];if(it.axLim&&!J){$();if(m.route==='brfo')v();return}
  if(!J||typeof J!=='object'){it.axFail=Date.now();$();if(m.route==='brfo')v();return}
  const fr=(Array.isArray(J.fr)?J.fr:[]).map(f=>({type:AX_TY.includes(f.type)?f.type:'Frist',d:/^\d{4}-\d\d-\d\d$/.test(f.d||'')?f.d:'',tm:/^\d\d:\d\d$/.test(f.tm||'')?f.tm:'',amt:isFinite(+f.amt)&&+f.amt>0?+f.amt:null,t:String(f.t||'').slice(0,80)})).filter(f=>f.d).slice(0,6);
  it.ax={at:Date.now(),sum:String(J.sum||'').slice(0,400),todo:String(J.todo||'').slice(0,300),act:AX_ACT.includes(J.act)?J.act:(fr.some(f=>f.type==='Zahlung')?'pay':'archive'),fr,tk:(it.ax&&it.ax.tk)||{}};
@@ -50,7 +50,7 @@ async function axCal(list,name){if(!list.length)return;const f=new File([axIcs(l
  if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});return}catch{}}const u=URL.createObjectURL(f),a=document.createElement('a');a.href=u;a.download=f.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000)}
 const axList=it=>(it.ax?it.ax.fr:[]).filter(f=>axDays(f.d)>=0).map(f=>({id:it.id+'-'+f.type+f.d,d:f.d,tm:f.tm,title:`${brfNm(it)||''}: ${f.t||f.type}${f.amt?' '+axEur(f.amt):''}`,desc:it.subj||''}));
 /* --- the card on the letter --- */
-function axCard(it){const A=it.ax;if(axBusy[it.id])return`<div class="brfsum axcard"><b>🎩 ${i(axt('read'))}</b></div>`;if(!A)return'';
+function axCard(it){const A=it.ax;if(!A&&it.axLim&&typeof aboLimCard==='function')return aboLimCard();if(axBusy[it.id])return`<div class="brfsum axcard"><b>🎩 ${i(axt('read'))}</b></div>`;if(!A)return'';
  const acts=[A.act].concat(AX_ACT.filter(a=>a!==A.act&&(a!=='pay'||A.fr.some(f=>f.amt)||A.act==='pay')&&(a!=='appointment'||A.fr.some(f=>f.type==='Termin')))).slice(0,5);
  const pay=A.fr.find(f=>f.amt);const main=acts[0]==='pay'&&pay?`${axt('pay')} · ${axEur(pay.amt)}`:axt(acts[0]);
  const fr=A.fr.slice().sort((a,b)=>a.d.localeCompare(b.d)).map(f=>{const n=axDays(f.d);return`<div class="axfr${n<0?' gone':''}"><span class="axic">${AX_IC[f.type]||'⏰'}</span><span class="axft"><b>${i(f.t||axt('t_'+f.type))}</b><small>${i(axDE(f.d))}${f.tm?' · '+i(f.tm):''}${f.amt?` · <em>${i(axEur(f.amt))}</em>`:''}</small></span><span class="axdl${n>=0&&n<=14?' red':''}">${i(n<0?axt('over'):n===0?axt('today'):axt('inD',{n}))}</span></div>`}).join('');
@@ -58,7 +58,7 @@ function axCard(it){const A=it.ax;if(axBusy[it.id])return`<div class="brfsum axc
  <button type="button" class="axmain" data-act="axdo" data-a="${acts[0]}">${i(main)}</button><div class="axacts">${acts.slice(1).map(a=>`<button type="button" class="axb" data-act="axdo" data-a="${a}">${i(axt(a))}</button>`).join('')}</div></div>
  ${A.fr.length?`<div class="brfsum axfrs"><b class="axh">⏰ ${i(axt('frH'))} · ${A.fr.length}</b>${fr}${A.fr.some(f=>axDays(f.d)>=0)?`<p class="axok">${i(axt('inFr'))}</p><div class="axacts"><button type="button" class="axb p" data-act="axcal">${i(axt('allCal'))}</button><button type="button" class="axb" data-act="axagain">${i(axt('again'))}</button></div>`:''}</div>`:''}`}
 Hooks.on('screen',h=>{try{if(typeof h!=='string'||m.route!=='brfo'||h.includes('axcard'))return h;const it=brfD().items.find(q=>q.id===m.brfId);if(!it||it.bad||it.mine)return h;
- if(!it.ax&&!axBusy[it.id]&&!(it.axFail&&Date.now()-it.axFail<6e5)&&typeof kiReady==='function'&&kiReady())setTimeout(()=>axRead(it),50);
+ if(!it.ax&&!axBusy[it.id]&&!(it.axLim&&typeof aboBlocked==='function'&&aboBlocked('brief'))&&!(it.axFail&&Date.now()-it.axFail<6e5)&&typeof kiReady==='function'&&kiReady())setTimeout(()=>axRead(it),50);
  const card=axCard(it);if(!card)return h;const rx=/<div class="brfsum">[\s\S]*?<\/p>(?:<p class="brffacts">[\s\S]*?<\/p>)?<\/div>/;
  if(rx.test(h))return h.replace(rx,card);return h.replace('<div class="brfcard brfbody">','<div class="brfcard brfbody">'+card)}catch(e){Hooks.err('axscreen',e)}return h});
 /* --- actions --- */
@@ -75,7 +75,7 @@ async function axDraft(it,kind){if(typeof kiReady!=='function'||!kiReady()){T(ax
  const what={cancel:'eine Kündigung (fristgerecht, ggf. Sonderkündigung wenn der Brief einen Grund gibt)',dispute:'einen Widerspruch (sachlich, mit Bitte um Überprüfung)',reply:'eine kurze sachliche Antwort'}[kind]||'eine Antwort';
  const me={name:[u.first||(g.me||{}).first,u.last||(g.me||{}).last].filter(Boolean).join(' ')||u.name||'',street:u.street||'',city:[u.zip,u.city].filter(Boolean).join(' '),email:(brfD().addr||'')};
  const p=`Schreibe auf Deutsch ${what} an ${brfName(it)} als Antwort auf diesen Brief (Betreff: ${it.subj||''}):\n---\n${txt}\n---\nAbsender: ${me.name}, ${me.street}, ${me.city}. Übernimm Vertrags-/Kunden-/Aktennummern aus dem Brief. Höflich, kurz, korrekt. Antworte NUR mit JSON {"subj":"Betreff","body":"vollständiger Brieftext mit Anrede und Grußformel und Name des Absenders"}.`;
- let J=null;try{J=await kiFn.json(p,{max:1400})}catch(e){Hooks.err('axdraft',e)}
+ let J=null;try{J=await kiFn.json(p,{max:1400,kind:'draft'})}catch(e){if(!(e&&e.code==='ki_abo'))Hooks.err('axdraft',e)}
  const sh=document.querySelector('.sheet:last-of-type, .dtsheet:last-of-type');if(!J||!J.body){if(sh){m.sheet=null;sh.remove()}T(axt('fail'));return}
  const subj=String(J.subj||('Re: '+(it.subj||''))).slice(0,160),body=String(J.body).slice(0,4000);g.drafts=g.drafts||[];const dr={id:V(),to:it.from||'',subj,text:body,at:Date.now(),sent:!1,brf:it.id,kind};g.drafts.unshift(dr);g.drafts=g.drafts.slice(0,40);$();
  if(sh){m.sheet=null;sh.remove()}axDraftSheet(it,dr)}

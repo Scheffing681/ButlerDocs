@@ -3112,3 +3112,42 @@
 3110	de la lettre du %d
 3111	Les données personnelles restent sur le téléphone
 3112	Avant l’envoi à l’IA, le téléphone remplace IBAN, numéro fiscal, téléphone, e-mail, nom et adresse par des repères. Les photos de formulaires partent telles quelles.
+3113	Votre abonnement
+3114	Gratuit
+3115	Phase de test · tout est gratuit
+3116	Lettres lues
+3117	Questions à Butler
+3118	Le compteur tourne déjà (pour tester). Les limites s’appliquent au lancement de l’abonnement.
+3119	Remise à zéro le %d
+3120	Butler Plus · 4,99 €/mois
+3121	Butler Plus · bientôt
+3122	Gérer l’abonnement
+3123	Plus jusqu’au %d
+3124	IA : Claude Haiku
+3125	IA : standard (Llama)
+3126	Code test
+3127	Code test Plus
+3128	Le code se trouve uniquement dans Cloudflare. Ne le transmettez pas.
+3129	Plus activé (test)
+3130	Désactiver Plus (test)
+3131	Votre Butler lit votre courrier
+3132	5 lettres / mois
+3133	20 questions à Butler
+3134	Dossiers, échéances, scan
+3135	IA standard (Llama)
+3136	200 lettres / mois
+3137	3 premiers mois, puis 150
+3138	Brouillons de réponse
+3139	Claude Haiku – IA plus puissante
+3140	par mois · résiliable à tout moment
+3141	Phase de test : l’abonnement n’est pas encore actif. Jusqu’au lancement sur l’App Store, tout est gratuit.
+3142	S’abonner à Butler Plus
+3143	Bientôt
+3144	Résiliation en un geste dans « Profil › Abonnement ». Vos données restent sur le téléphone – aussi avec Plus.
+3145	Vos lettres gratuites de ce mois sont épuisées
+3146	Butler relit gratuitement à partir du %d – ou tout de suite avec Butler Plus.
+3147	Vos questions gratuites de ce mois sont épuisées
+3148	Les brouillons de réponse sont dans Butler Plus
+3149	Voir Butler Plus
+3150	Je lis moi-même
+3151	Bienvenue dans Butler Plus

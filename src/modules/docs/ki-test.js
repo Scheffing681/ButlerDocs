@@ -18,9 +18,10 @@ const KI_S={t:['Butler-ИИ (тест)','Butler KI (Test)','Butler AI (test)'],
 const kiT=(k,o)=>{let s=cv5n(KI_S[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
 const kiSt={used:0,max:0,err:'',test:''};
 const kiReady=()=>{try{const B=brfD();return!!(B.tok&&B.name)&&g.kiOff!==1&&!g.pvOff}catch{return!1}};
+let kiKind='';async function kiAs(kind,f){const k0=kiKind;kiKind=kind;try{return await f()}finally{kiKind=k0}}
 async function kiCall(messages,o){o=o||{};const B=brfD();if(!B.tok)throw Object.assign(new Error('nobox'),{code:'not_granted'});
- const r=await fetch((B.srv||'https://butlerx.de')+'/api/ai',{method:'POST',headers:{'Content-Type':'application/json','X-Box':B.name,Authorization:'Bearer '+B.tok},body:JSON.stringify({messages,images:o.images||[],max:o.max||1200}),signal:o.signal});
- const j=await r.json().catch(()=>({}));if(j.used){kiSt.used=j.used;kiSt.max=j.max}
+ const r=await fetch((B.srv||'https://butlerx.de')+'/api/ai',{method:'POST',headers:{'Content-Type':'application/json','X-Box':B.name,Authorization:'Bearer '+B.tok},body:JSON.stringify({messages,images:o.images||[],max:o.max||1200,kind:o.kind||kiKind||'ask'}),signal:o.signal});
+ const j=await r.json().catch(()=>({}));if(j.used){kiSt.used=j.used;kiSt.max=j.max}if(j.use&&typeof aboSeen==='function')aboSeen(j);if(r.status===402&&typeof aboHit==='function'){kiSt.err=j.err;aboHit(j);throw Object.assign(new Error('abo'),{code:'ki_abo',abo:j})}
  if(!r.ok){kiSt.err=j.err||'http';const msg=j.err==='limit'?kiT('lim'):j.err==='noai'?kiT('nos'):kiT('err');try{T(msg)}catch{}throw Object.assign(new Error(msg),{code:j.err==='noai'?'capability_disabled':'ki_'+(j.err||r.status)})}
  kiSt.err='';return String(j.text||'')}
 /* weak models sometimes break the JSON ("search_content","args":{…} without "tool":) – rebuild actions and reply from the pieces */
@@ -55,7 +56,7 @@ ${kiToolText(tools)}`};
   msgs=msgs.concat([{role:'assistant',content:raw.slice(0,4000)},{role:'user',content:'Ergebnisse der Werkzeuge:\n'+res.join('\n')+'\nAntworte jetzt dem Nutzer im selben JSON-Format (actions nur, wenn noch etwas zu tun ist).'}])}
  if(!reply||kiLooksJson(reply))reply=reply&&kiRepair(reply)&&kiRepair(reply).reply||kiFallback();try{o.onText&&o.onText({text:reply})}catch{}return{text:reply}}
 /* the structured call: fn.json(prompt,{images}) → object */
-kiFn.json=async(prompt,o)=>{o=o||{};const imgs=await kiImgs(o.images);const raw=await kiCall([{role:'system',content:'Antworte ausschließlich mit gültigem JSON (ein Objekt), ohne Erklärung und ohne Markdown.'},{role:'user',content:String(prompt||'')}],{images:imgs,max:o.max||1600,signal:o.signal});
+kiFn.json=async(prompt,o)=>{o=o||{};const imgs=await kiImgs(o.images);const raw=await kiCall([{role:'system',content:'Antworte ausschließlich mit gültigem JSON (ein Objekt), ohne Erklärung und ohne Markdown.'},{role:'user',content:String(prompt||'')}],{images:imgs,max:o.max||1600,signal:o.signal,kind:o.kind});
  const J=kiParse(raw);if(!J)throw Object.assign(new Error('nojson'),{code:'ki_json'});return J};
 const kiFallback=()=>cv5n(['Готово.','Erledigt.','Done.']);
 kiFn.images={maxCount:4};kiFn.ki=1;
@@ -71,7 +72,7 @@ Hooks.on('render',()=>{try{if(m.route!=='brfa')return;const host=document.queryS
  if(!d){d=document.createElement('div');d.id='kicard';d.className='brfcard brfpad brfw';host.parentNode.insertBefore(d,host)}d.innerHTML=kiCard()}catch(e){Hooks.err('kicard',e)}});
 async function kiTest(){kiSt.test='…';const paint=()=>{const d=document.getElementById('kicard');if(d)d.innerHTML=kiCard()};paint();
  try{const B=brfD(),r=await fetch((B.srv||'https://butlerx.de')+'/api/ai',{method:'POST',headers:{'Content-Type':'application/json','X-Box':B.name,Authorization:'Bearer '+B.tok},body:JSON.stringify({messages:[{role:'user',content:'Antworte nur mit dem Wort: Bereit'}],max:20})});
-  const j=await r.json().catch(()=>({}));if(j.used){kiSt.used=j.used;kiSt.max=j.max}
+  const j=await r.json().catch(()=>({}));if(j.used){kiSt.used=j.used;kiSt.max=j.max}if(j.use&&typeof aboSeen==='function')aboSeen(j);if(r.status===402&&typeof aboHit==='function'){kiSt.err=j.err;aboHit(j);throw Object.assign(new Error('abo'),{code:'ki_abo',abo:j})}
   kiSt.test=r.ok?kiT('okT',{t:String(j.text||'').trim().slice(0,60)}):j.err==='noai'?kiT('nos'):j.err==='auth'?kiT('eAuth'):j.err==='notfound'?kiT('eOld'):j.err==='limit'?kiT('lim'):kiT('err')+' ('+(j.err||r.status)+(j.msg?': '+j.msg:'')+')'}
  catch(e){kiSt.test=kiT('eNet')}if(/^✓/.test(kiSt.test))kiPlug();paint()}
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-kia=test]');if(b)kiTest()});

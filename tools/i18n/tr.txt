@@ -3112,3 +3112,42 @@
 3110	%d tarihli mektuptan
 3111	Kişisel veriler telefonda kalır
 3112	Yapay zekâya göndermeden önce telefon IBAN, vergi numarası, telefon, e-posta, ad ve adresi yer tutucularla değiştirir. Form fotoğrafları olduğu gibi gider.
+3113	Aboneliğiniz
+3114	Ücretsiz
+3115	Test aşaması · her şey ücretsiz
+3116	Okunan mektuplar
+3117	Butler'a sorular
+3118	Sayaç şimdiden çalışıyor (test için). Sınırlar abonelik başlayınca geçerli olur.
+3119	%d tarihinde sıfırlanır
+3120	Butler Plus · 4,99 €/ay
+3121	Butler Plus · yakında
+3122	Aboneliği yönet
+3123	Plus %d tarihine kadar
+3124	YZ: Claude Haiku
+3125	YZ: standart (Llama)
+3126	Test kodu
+3127	Plus test kodu
+3128	Kod yalnızca Cloudflare'de durur. Lütfen paylaşmayın.
+3129	Plus açık (test)
+3130	Plus'ı kapat (test)
+3131	Butler'ınız postanızı okur
+3132	Ayda 5 mektup
+3133	Butler'a 20 soru
+3134	Klasörler, süreler, tarama
+3135	Standart YZ (Llama)
+3136	Ayda 200 mektup
+3137	ilk 3 ay, sonra 150
+3138	Yanıt taslakları
+3139	Claude Haiku – daha güçlü YZ
+3140	aylık · istediğiniz zaman iptal
+3141	Test aşaması: abonelik henüz etkin değil. App Store'daki başlangıca kadar her şey ücretsiz.
+3142	Butler Plus'a abone ol
+3143	Yakında
+3144	“Profil › Abonelik”te tek dokunuşla iptal. Verileriniz telefonda kalır – Plus'ta da.
+3145	Bu ayki ücretsiz mektuplarınız bitti
+3146	Butler %d tarihinden itibaren yine ücretsiz okur – ya da hemen Butler Plus ile.
+3147	Bu ayki ücretsiz sorularınız bitti
+3148	Yanıt taslakları Butler Plus'ta
+3149	Butler Plus'a bak
+3150	Kendim okurum
+3151	Butler Plus'a hoş geldiniz

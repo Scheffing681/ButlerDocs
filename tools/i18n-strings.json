@@ -1,4 +1,319 @@
 {
+ "Your plan": {
+  "ru": "Ваша подписка",
+  "de": "Ihr Abo",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Free": {
+  "ru": "Бесплатно",
+  "de": "Gratis",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Test phase · all free": {
+  "ru": "Тестовая фаза · всё бесплатно",
+  "de": "Testphase · alles frei",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Letters read": {
+  "ru": "Прочитано писем",
+  "de": "Briefe gelesen",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Questions to Butler": {
+  "ru": "Вопросов Butler",
+  "de": "Fragen an Butler",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "%a of %b": {
+  "ru": "%a из %b",
+  "de": "%a von %b",
+  "files": [
+   "abo.js",
+   "business.js",
+   "karriere2.js",
+   "mappen.js",
+   "screens-glas.js",
+   "startplan.js",
+   "steuer-plus.js",
+   "vorsorge.js"
+  ]
+ },
+ "The counter already runs (for testing). Limits apply once the subscription starts.": {
+  "ru": "Счётчик уже идёт (для теста). Лимиты начнут действовать, когда запустится подписка.",
+  "de": "Zähler läuft schon mit (zum Testen). Grenzen gelten erst, wenn das Abo startet.",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Resets on %d": {
+  "ru": "Обновится %d",
+  "de": "Neu am %d",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Butler Plus · €4.99/month": {
+  "ru": "Butler Plus · 4,99 €/мес.",
+  "de": "Butler Plus · 4,99 €/Monat",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Butler Plus · coming soon": {
+  "ru": "Butler Plus · скоро",
+  "de": "Butler Plus · bald verfügbar",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Manage subscription": {
+  "ru": "Управлять подпиской",
+  "de": "Abo verwalten",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Plus until %d": {
+  "ru": "Plus до %d",
+  "de": "Plus bis %d",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "AI: Claude Haiku": {
+  "ru": "ИИ: Claude Haiku",
+  "de": "KI: Claude Haiku",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "AI: standard (Llama)": {
+  "ru": "ИИ: стандартный (Llama)",
+  "de": "KI: Standard (Llama)",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Test code": {
+  "ru": "Тест-код",
+  "de": "Test-Code",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Plus test code": {
+  "ru": "Тест-код Plus",
+  "de": "Test-Code für Plus",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "The code lives only in Cloudflare. Please do not pass it on.": {
+  "ru": "Код хранится только в Cloudflare. Не пересылайте его.",
+  "de": "Der Code liegt nur in Cloudflare. Bitte nicht weitergeben.",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Plus is on (test)": {
+  "ru": "Plus включён (тест)",
+  "de": "Plus ist an (Test)",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Wrong code": {
+  "ru": "Код не подходит",
+  "de": "Code passt nicht",
+  "files": [
+   "abo.js",
+   "kauf-gesund.js",
+   "passwoerter.js",
+   "schutz.js",
+   "sicherheit.js"
+  ]
+ },
+ "Turn Plus off (test)": {
+  "ru": "Выключить Plus (тест)",
+  "de": "Plus ausschalten (Test)",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Your Butler reads your mail": {
+  "ru": "Ваш Butler читает вашу почту",
+  "de": "Ihr Butler liest Ihre Post",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "5 letters / month": {
+  "ru": "5 писем в месяц",
+  "de": "5 Briefe / Monat",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "20 questions to Butler": {
+  "ru": "20 вопросов Butler",
+  "de": "20 Fragen an Butler",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Folders, deadlines, scan": {
+  "ru": "Папки, сроки, скан",
+  "de": "Ordner, Fristen, Scan",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Standard AI (Llama)": {
+  "ru": "Стандартный ИИ (Llama)",
+  "de": "Standard-KI (Llama)",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "200 letters / month": {
+  "ru": "200 писем в месяц",
+  "de": "200 Briefe / Monat",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "first 3 months, then 150": {
+  "ru": "первые 3 месяца, потом 150",
+  "de": "erste 3 Monate, danach 150",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Reply drafts": {
+  "ru": "Черновики ответов",
+  "de": "Antwort-Entwürfe",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Claude Haiku – stronger AI": {
+  "ru": "Claude Haiku – сильнее ИИ",
+  "de": "Claude Haiku – stärkere KI",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "per month · cancel anytime": {
+  "ru": "в месяц · отменить в любой момент",
+  "de": "pro Monat · jederzeit kündbar",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Test phase: the subscription is not active yet. Until the App Store launch everything is free.": {
+  "ru": "Тестовая фаза: подписка ещё не активна. До запуска в App Store всё бесплатно.",
+  "de": "Testphase: Abo noch nicht aktiv. Bis zum Start im App Store ist alles frei.",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Get Butler Plus": {
+  "ru": "Оформить Butler Plus",
+  "de": "Butler Plus abonnieren",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Coming soon": {
+  "ru": "Скоро",
+  "de": "Bald verfügbar",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Cancel with one tap in “Profile › Plan”. Your data stays on the phone – also with Plus.": {
+  "ru": "Отмена одним касанием в «Профиль › Подписка». Ваши данные остаются на телефоне – и в Plus.",
+  "de": "Kündigen mit einem Tipp in „Profil › Abo“. Ihre Daten bleiben auf dem Telefon – auch im Plus.",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Your free letters for this month are used up": {
+  "ru": "Бесплатные письма в этом месяце закончились",
+  "de": "Ihre Gratis-Briefe für diesen Monat sind aufgebraucht",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Butler reads for free again from %d – or right away with Butler Plus.": {
+  "ru": "Butler снова прочитает бесплатно %d – или сразу с Butler Plus.",
+  "de": "Butler liest wieder kostenlos ab %d – oder sofort mit Butler Plus.",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Your free questions for this month are used up": {
+  "ru": "Бесплатные вопросы в этом месяце закончились",
+  "de": "Ihre Gratis-Fragen für diesen Monat sind aufgebraucht",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Reply drafts come with Butler Plus": {
+  "ru": "Черновики ответов – в Butler Plus",
+  "de": "Antwort-Entwürfe gibt es mit Butler Plus",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "See Butler Plus": {
+  "ru": "Посмотреть Butler Plus",
+  "de": "Butler Plus ansehen",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Read it myself": {
+  "ru": "Прочитаю сам",
+  "de": "Selbst lesen",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Welcome to Butler Plus": {
+  "ru": "Добро пожаловать в Butler Plus",
+  "de": "Willkommen bei Butler Plus",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Did not work": {
+  "ru": "Не получилось",
+  "de": "Hat nicht geklappt",
+  "files": [
+   "abo.js",
+   "brief-aktion.js",
+   "mappe-sache.js"
+  ]
+ },
+ "Card": {
+  "ru": "Карта",
+  "de": "Karte",
+  "files": [
+   "abo.js",
+   "finanzen.js"
+  ]
+ },
  "Folder for an adviser": {
   "ru": "Папка для консультанта",
   "de": "Mappe für Berater",
@@ -4644,14 +4959,6 @@
    "brief-aktion.js"
   ]
  },
- "Did not work": {
-  "ru": "Не получилось",
-  "de": "Hat nicht geklappt",
-  "files": [
-   "brief-aktion.js",
-   "mappe-sache.js"
-  ]
- },
  "New from your letters": {
   "ru": "Новое из ваших писем",
   "de": "Neu aus Ihren Briefen",
@@ -7189,19 +7496,6 @@
   "de": "Unterlagen & Fristen",
   "files": [
    "business.js"
-  ]
- },
- "%a of %b": {
-  "ru": "%a из %b",
-  "de": "%a von %b",
-  "files": [
-   "business.js",
-   "karriere2.js",
-   "mappen.js",
-   "screens-glas.js",
-   "startplan.js",
-   "steuer-plus.js",
-   "vorsorge.js"
   ]
  },
  "Deadlines": {
@@ -10516,13 +10810,6 @@
    "finanzen.js"
   ]
  },
- "Card": {
-  "ru": "Карта",
-  "de": "Karte",
-  "files": [
-   "finanzen.js"
-  ]
- },
  "Block the card": {
   "ru": "Заблокировать карту",
   "de": "Karte sperren",
@@ -12708,16 +12995,6 @@
   "de": "Code für „Gesundheit“ eingeben",
   "files": [
    "kauf-gesund.js"
-  ]
- },
- "Wrong code": {
-  "ru": "Неверный код",
-  "de": "Falscher Code",
-  "files": [
-   "kauf-gesund.js",
-   "passwoerter.js",
-   "schutz.js",
-   "sicherheit.js"
   ]
  },
  "Vaccination due: %n": {

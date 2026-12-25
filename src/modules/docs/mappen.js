@@ -46,9 +46,11 @@ const MPX={
  f_name:['Имя','Name','Name'],f_num:['Номер','Nummer','Number'],f_birth:['Дата рождения','Geburtsdatum','Date of birth'],f_valid:['Действителен до','Gültig bis','Valid until'],f_land:['Страна','Land','Country'],
  take:['Перенести в документ','Übernehmen','Apply'],taken:['Данные перенесены','Angaben übernommen','Details applied'],k_P:['Паспорт','Reisepass','Passport'],k_I:['Удостоверение личности','Personalausweis / ID','ID card'],k_A:['Вид на жительство','Aufenthaltstitel','Residence permit'],
  /* template names and slots */
+ t_auto:['Регистрация машины','Auto anmelden','Registering a car'],s_zb1:['Свидетельство, часть I','Fahrzeugschein (Teil I)','Registration certificate, part I'],h_zb1:['Zulassungsbescheinigung Teil I','Zulassungsbescheinigung Teil I','Zulassungsbescheinigung Teil I'],s_zb2:['Свидетельство, часть II','Fahrzeugbrief (Teil II)','Registration certificate, part II'],h_zb2:['Zulassungsbescheinigung Teil II','Zulassungsbescheinigung Teil II','Zulassungsbescheinigung Teil II'],
+ s_hu:['Отчёт о техосмотре (HU/TÜV)','HU-Bericht (TÜV)','Inspection report (HU/TÜV)'],h_hu:['последний, действующий','letzter, noch gültig','latest, still valid'],s_evb:['Номер eVB','eVB-Nummer','eVB number'],h_evb:['даёт ваша автостраховая','kommt von Ihrer Kfz-Versicherung','from your car insurer'],s_sepa:['Мандат SEPA на автоналог','SEPA-Mandat Kfz-Steuer','SEPA mandate for car tax'],h_sepa:['бланк ведомства, нужен ваш IBAN','Formular der Zulassungsstelle, Ihre IBAN nötig','form from the office, your IBAN is needed'],
  t_wohnung:['Аренда квартиры','Wohnung mieten','Renting a flat'],t_bewerb:['Заявление на работу','Bewerbung','Job application'],t_einb:['Гражданство','Einbürgerung','Naturalisation'],
  exists:['Подборка «%n» уже есть — открыл её','Die Mappe „%n“ gibt es schon – geöffnet','The collection “%n” already exists – opened'],t_kind:['Детские пособия (Kindergeld / Elterngeld)','Kindergeld / Elterngeld','Child benefit / parental allowance'],t_kredit:['Кредит / банк','Kredit / Bank','Loan / bank'],
- s_id:['Паспорт или ID','Ausweis oder Pass','ID card or passport'],s_selbst:['Анкета арендатора','Mieterselbstauskunft','Tenant self-disclosure'],h_selbst:['бланк от арендодателя','Formular vom Vermieter','form from the landlord'],
+ s_id:['Паспорт или ID','Ausweis oder Pass','ID card or passport'],h_id:['действующий','gültig','valid'],s_selbst:['Анкета арендатора','Mieterselbstauskunft','Tenant self-disclosure'],h_selbst:['бланк от арендодателя','Formular vom Vermieter','form from the landlord'],
  s_gehalt:['Расчётные листы (3 последних)','Lohnabrechnungen (3 letzte)','Payslips (last 3)'],h_gehalt:['от работодателя, по месяцам','vom Arbeitgeber, monatlich','from the employer, monthly'],
  s_avertrag:['Трудовой договор','Arbeitsvertrag','Employment contract'],h_avertrag:['подписанный','unterschrieben','signed'],
  s_schufa:['Выписка Schufa','Schufa-Auskunft','Schufa report'],h_schufa:['бесплатно: meineschufa.de (копия данных)','kostenlos: meineschufa.de (Datenkopie)','free: meineschufa.de (data copy)'],
@@ -70,6 +72,8 @@ const MPX={
 const mpxT=(k,o)=>{let s=cv5n(MPX[k]||[k,k,k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
 /* slot: k (text key s_k / h_k), dt (document types), re (title/text), kg (job slot), n (how many), age (months), opt */
 const MPX_TPL=[
+ {id:'auto',e:'🚗',s:[{k:'id',dt:['id','passport']},{k:'zb1',re:/fahrzeugschein|zulassungsbescheinigung teil (?:i|1)(?![i\d])|техпаспорт/},{k:'zb2',re:/fahrzeugbrief|zulassungsbescheinigung teil (?:ii|2)(?![i\d])/},
+  {k:'hu',re:/hauptuntersuchung|hu-bericht|t(?:ü|ue)v|dekra|prüfbericht/},{k:'evb',re:/\bevb\b|versicherungsbestätigung/},{k:'sepa',re:/sepa.{0,40}(?:kfz|steuer)|kfz-steuer/},{k:'aufent',dt:['residence'],re:/aufenthalts/,opt:1}]},
  {id:'wohnung',e:'🏠',s:[{k:'id',dt:['id','passport']},{k:'selbst',re:/selbstauskunft|анкета аренд/},{k:'gehalt',kg:'gehalt',re:/gehalt|lohn|entgelt|abrechnung|расчётн|зарплат/,n:3,age:3},
   {k:'avertrag',kg:'vertrag',re:/arbeitsvertrag|трудов\w* договор/},{k:'schufa',re:/schufa/,age:3},{k:'msf',re:/mietschuldenfrei|mietbescheinigung/},{k:'konto',dt:['bankst'],re:/kontoauszug|выписк/,age:3}]},
  {id:'bewerb',e:'💼',s:[{k:'cv',re:/lebenslauf|\bcv\b|резюме|curriculum/},{k:'anschr',re:/anschreiben|bewerbungsschreiben|сопроводит/},{k:'zeugnis',kg:'zeugnis',re:/arbeitszeugnis|zwischenzeugnis/,n:1},
@@ -111,7 +115,7 @@ async function mpxSharp(page){const D=mpxD();if(D.sh[page.id]!=null)return D.sh[
 function mpxSharpLater(pages){for(const p of pages)if(p&&p.id&&mpxD().sh[p.id]==null&&!mpxShQ.some(q=>q.id===p.id))mpxShQ.push(p);if(mpxShRun||!mpxShQ.length)return;mpxShRun=1;
  (async()=>{let ch=0;while(mpxShQ.length){const p=mpxShQ.shift();try{if(await mpxSharp(p)!=null)ch=1}catch{mpxD().sh[p.id]=-1}}mpxShRun=0;if(ch){mpxSave();if(['mpx','mpxd'].includes(m.route))v()}})()}
 /* --- check one slot --- */
-function mpxCheck(M,s){const P=mpxPicked(M,s),n=s.n||1,today=mpxToday(),W=[];if(M.skip[s.k])return{st:'skip',P,W};
+function mpxCheck(M,s){const P=mpxPicked(M,s),n=s.n||1,today=mpxToday(),W=[];if(M.skip[s.k])return{st:'skip',P,W};if(s.k==='evb'&&M.evb)return{st:'ok',P,W,note:M.evb};
  if(!P.length)return{st:s.opt?'opt':'no',P,W};if(P.length<n)W.push(mpxT('few',{a:P.length,b:n}));
  for(const d of P){const nm=mpxDocName(d),vd=d.f&&d.f.valid;if(vd&&vd<today)W.push(mpxT('exp',{t:nm,d:je(vd)}));
   if(s.age){const dd=mpxDate(d);if(dd){const lim=new Date();lim.setMonth(lim.getMonth()-s.age);if(dd<x(lim))W.push(mpxT('old',{t:nm,n:s.age}))}}
@@ -139,7 +143,7 @@ let mpxCur='';
 function mpxRow(r){const s=r.s,P=r.P,ic=r.st==='ok'?'✓':r.st==='wa'?'!':r.st==='skip'?'–':'＋',cls=r.st==='ok'?'ok':r.st==='wa'?'wa':r.st==='skip'||r.st==='opt'?'sk':'no';
  const lab=mpxT('s_'+s.k)+((s.n||1)>1?'':'');let sub;
  if(r.st==='skip')sub=mpxT('skipped');else if(r.st==='opt')sub=mpxT('optL')+' · '+mpxT('h_'+s.k);else if(r.st==='no')sub=mpxT('miss',{h:mpxT('h_'+s.k)});
- else sub=P.map(d=>{const vd=d.f&&d.f.valid;return mpxDocName(d)+(vd&&r.st==='ok'?' · '+je(vd):'')}).join(', ');
+ else if(r.note)sub=r.note;else sub=P.map(d=>{const vd=d.f&&d.f.valid;return mpxDocName(d)+(vd&&r.st==='ok'?' · '+je(vd):'')}).join(', ');
  return`<button type="button" class="mpxr ${cls}" data-act="mpxslot" data-k="${i(s.k)}"><span class="st">${ic}</span><span class="t"><b>${i(lab)}</b><small>${i(sub)}</small>${r.W.map(w=>`<small class="w">${i(w)}</small>`).join('')}</span><span class="ch">›</span></button>`}
 function mpxDetailScreen(){const M=mpxD().list.find(z=>z.id===mpxCur);if(!M){setTimeout(()=>R('mpx',void 0,!0),0);return'<div class="screen"></div>'}
  const S=mpxSum(M),pc=S.need?S.ok/S.need:0,open=S.need-S.ok;const pages=[];S.R.forEach(r=>r.P.forEach(d=>(d.pages||[]).forEach(p=>pages.push(p))));S.X.forEach(d=>(d.pages||[]).forEach(p=>pages.push(p)));setTimeout(()=>mpxSharpLater(pages),200);

@@ -41,14 +41,14 @@ function ffNewSheet(){if(typeof kiReady!=='function'||!kiReady()){T(fft('noKi'))
   const a=b.dataset.ff;if(a==='go'){m.sheet=null;el.remove();ffStart();return}m.sheet=null;el.remove();ffPick(a==='cam')})})}
 function ffUser(){let u={};try{u=n5()}catch{}const o={};for(const k in u)if(u[k]&&typeof u[k]==='string')o[k]=u[k];try{const D=Ke().items.filter(d=>d&&!d.type&&!d.insId&&!d.del).slice(-120).map(d=>(d.title||d.dtname||'')+(d.f&&d.f.number?' Nr. '+d.f.number:'')).filter(Boolean);if(D.length)o.dokumente=D.join('; ')}catch{}
  try{const C=Ke().items.filter(d=>/vertrag|zeugnis|kündigung|bescheid|lohn|gehalt/i.test(d.title||'')&&!d.type).slice(-4);C.forEach(d=>{const t=(typeof Fa!=='undefined'&&Fa.text&&Fa.text[d.id])||'';if(t)o['text: '+(d.title||'')]=String(t).slice(0,1500)})}catch{}return o}
-async function ffStart(){const P=ffNewPages.slice();if(!P.length)return;ffNewPages=[];const it={id:V(),at:Date.now(),title:'',iss:'',pages:P,F:[],lang:g.ffLang||String(he()).slice(0,2),st:'read'};ffD().items.unshift(it);ffD().items=ffD().items.slice(0,6);m.ffId=it.id;m.ffI=0;$();R('ff');ffRead(it)}
+async function ffStart(){const P=ffNewPages.slice();if(!P.length)return;if(!(await fotoAsk()))return;ffNewPages=[];const it={id:V(),at:Date.now(),title:'',iss:'',pages:P,F:[],lang:g.ffLang||String(he()).slice(0,2),st:'read'};ffD().items.unshift(it);ffD().items=ffD().items.slice(0,6);m.ffId=it.id;m.ffI=0;$();R('ff');ffRead(it)}
 async function ffRead(it){it.st='read';v();const lgN=FF_L[it.lang]||it.lang,U=ffUser();
  const p=`Du hilfst beim Ausfüllen eines deutschen Formulars. Bild(er) = Seiten des Formulars (Seite 1..${it.pages.length}).
 Daten des Nutzers (nur diese verwenden, nichts erfinden): ${JSON.stringify(U).slice(0,7000)}
 Aufgabe: Finde ALLE auszufüllenden Felder in Lesereihenfolge. Antworte NUR mit JSON:
 {"title":"Name des Formulars","iss":"Behörde/Firma","F":[{"n":"Feldbezeichnung wie auf dem Formular","pg":1,"box":[x,y,b,h],"hint":"Erklärung in ${lgN}, 1–2 einfache Sätze, was hier gefragt ist","val":"Vorschlag aus den Nutzerdaten oder leer","src":"woher der Vorschlag kommt (z. B. Profil, Arbeitsvertrag) oder leer","own":false,"warn":"nur bei echten Risiken (z. B. Sperrzeit, Fristen, Unterschrift, Wahrheitspflicht) eine kurze Warnung in ${lgN}, sonst leer","opts":["Antwortmöglichkeiten bei Ankreuzfeldern, sonst leer"],"sig":false}]}
 box = Schreibbereich des Feldes auf der Seite in Promille (0–1000) von links/oben: x,y,Breite,Höhe. own=true wenn nur der Nutzer es wissen kann. sig=true für Unterschrift. Höchstens 40 Felder.`;
- let J=null;try{J=await kiFn.json(p,{images:it.pages,max:2500})}catch(e){Hooks.err('ffread',e)}
+ let J=null;try{J=await kiFn.json(p,{images:it.pages,max:2500,fotoOk:1})}catch(e){Hooks.err('ffread',e)}
  const F=J&&Array.isArray(J.F)?J.F:J&&Array.isArray(J.fields)?J.fields:null;
  if(!F||!F.length){Hooks.err('ffread0',(J?JSON.stringify(J):'null').slice(0,160));it.st='fail';$();v();return}
  it.title=String(J.title||'').slice(0,120);it.iss=String(J.iss||J.issuer||'').slice(0,80);

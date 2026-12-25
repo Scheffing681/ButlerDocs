@@ -3151,3 +3151,46 @@
 3149	Ver Butler Plus
 3150	Lo leo yo
 3151	Bienvenido a Butler Plus
+3152	Cancele con un toque en «Perfil › Suscripción».
+3153	Sus datos
+3154	Los documentos están en el teléfono. En los textos para la IA sustituimos nombre, dirección e IBAN por marcadores. Solo enviamos fotos si usted acepta.
+3155	Paso a paso
+3156	Escanear los papeles del coche
+3157	La parte I y la parte II están
+3158	Parte I (Fahrzeugschein) y parte II (Fahrzeugbrief). Coche nuevo: parte II y documento COC.
+3159	Conseguir el número eVB
+3160	Se lo da su seguro del coche
+3161	Butler escribe al seguro
+3162	Introducir el número
+3163	¿En línea o con cita?
+3164	En línea (i-Kfz) necesita el DNI electrónico con PIN y los códigos de seguridad de los papeles. Si no, vaya a la Zulassungsstelle.
+3165	Requisitos en línea
+3166	Ir: todo en un PDF
+3167	Lleve los originales y las matrículas antiguas
+3168	Escanear el nuevo permiso
+3169	Butler lo guarda en «Documentos»
+3170	Fuente: Ministerio Federal de Transporte y hojas de las ciudades, revisado %d. Según el lugar se piden otros papeles. No es asesoría legal.
+3171	Número eVB
+3172	Suelen ser 7 letras y cifras, por correo o teléfono.
+3173	Revise: 7 letras y cifras
+3174	Seguro del coche
+3175	Abro «Matricular un coche»
+3176	Marcar el paso %n
+3177	Los datos personales se sustituyeron
+3178	La IA recibió marcadores como [NAME_1]. Butler puso aquí los datos reales (en verde).
+3179	Butler está leyendo la foto en el teléfono …
+3180	No se pudo leer el texto de la foto.
+3181	Que la IA lea la foto
+3182	Matricular un coche
+3183	Permiso, parte I
+3184	Permiso, parte II
+3185	Informe de inspección (HU/TÜV)
+3186	el último, aún válido
+3187	de su seguro del coche
+3188	Mandato SEPA del impuesto
+3189	formulario de la oficina, hace falta su IBAN
+3190	Los datos personales se sustituyen
+3191	Antes de enviar a la IA, el teléfono sustituye IBAN, número fiscal, teléfono, e-mail, nombre y dirección por marcadores. Las fotos solo van a la IA si usted acepta. La voz se reconoce en el servidor de Butler.
+3192	¿Enviar la foto a la IA?
+3193	En la foto se ve todo lo que hay en la hoja, también nombre y números. Butler no puede sustituirlo en las fotos.
+3194	Sí, enviar

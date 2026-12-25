@@ -3151,3 +3151,46 @@
 3149	Butler Plus'a bak
 3150	Kendim okurum
 3151	Butler Plus'a hoş geldiniz
+3152	“Profil › Abonelik”te tek dokunuşla iptal.
+3153	Verileriniz
+3154	Belgeler telefonda durur. Yapay zekâya giden metinlerde ad, adres ve IBAN’ı yer tutucularla değiştiririz. Fotoğrafları yalnızca onayınızla göndeririz.
+3155	Adım adım
+3156	Araç belgelerini tara
+3157	Bölüm I ve bölüm II var
+3158	Bölüm I (Fahrzeugschein) ve bölüm II (Fahrzeugbrief). Yeni araç: bölüm II ve COC belgesi.
+3159	eVB numarasını al
+3160	Araç sigortanızdan alırsınız
+3161	Butler sigortaya yazsın
+3162	Numarayı gir
+3163	Çevrim içi mi, randevu mu?
+3164	Çevrim içi (i-Kfz) için PIN’li çevrim içi kimlik ve belgelerdeki güvenlik kodları gerekir. Yoksa Zulassungsstelle’ye gidin.
+3165	Çevrim içi koşullar
+3166	Gidiş: her şey tek PDF’de
+3167	Asılları ve eski plakaları yanınıza alın
+3168	Yeni ruhsatı tara
+3169	Butler onu “Belgeler”e koyar
+3170	Kaynak: Federal Ulaştırma Bakanlığı ve belediye bilgi notları, kontrol %d. Yere göre başka belgeler gerekebilir. Hukuki danışmanlık değildir.
+3171	eVB numarası
+3172	Genelde 7 harf ve rakam, e-posta veya telefonla gelir.
+3173	Lütfen kontrol edin: 7 harf ve rakam
+3174	Araç sigortası
+3175	“Araç tescili” açılıyor
+3176	Adım %n’i işaretle
+3177	Kişisel bilgiler değiştirildi
+3178	Yapay zekâya [NAME_1] gibi yer tutucular gitti. Gerçek bilgileri (yeşil) Butler burada ekledi.
+3179	Butler fotoğrafı telefonda okuyor …
+3180	Fotoğraftaki metin okunamadı.
+3181	Fotoğrafı yapay zekâ okusun
+3182	Araç tescili
+3183	Ruhsat (bölüm I)
+3184	Araç belgesi (bölüm II)
+3185	Muayene raporu (HU/TÜV)
+3186	sonuncusu, hâlâ geçerli
+3187	araç sigortanızdan
+3188	Araç vergisi için SEPA yetkisi
+3189	dairenin formu, IBAN’ınız gerekir
+3190	Kişisel bilgiler değiştirilir
+3191	Yapay zekâya göndermeden önce telefon IBAN, vergi numarası, telefon, e-posta, ad ve adresi yer tutucularla değiştirir. Fotoğraflar yalnızca onayınızla gider. Konuşma Butler sunucusunda tanınır.
+3192	Fotoğraf yapay zekâya gönderilsin mi?
+3193	Fotoğrafta kâğıttaki her şey görünür, ad ve numaralar da. Butler bunu fotoğraflarda değiştiremez.
+3194	Evet, gönder

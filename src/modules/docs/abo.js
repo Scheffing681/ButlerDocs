@@ -17,7 +17,8 @@ const AB_S={title:['Ваша подписка','Ihr Abo','Your plan'],free:['Б�
  perM:['в месяц · отменить в любой момент','pro Monat · jederzeit kündbar','per month · cancel anytime'],
  testBox:['Тестовая фаза: подписка ещё не активна. До запуска в App Store всё бесплатно.','Testphase: Abo noch nicht aktiv. Bis zum Start im App Store ist alles frei.','Test phase: the subscription is not active yet. Until the App Store launch everything is free.'],
  buy:['Оформить Butler Plus','Butler Plus abonnieren','Get Butler Plus'],soonBtn:['Скоро','Bald verfügbar','Coming soon'],
- foot:['Отмена одним касанием в «Профиль › Подписка». Ваши данные остаются на телефоне – и в Plus.','Kündigen mit einem Tipp in „Profil › Abo“. Ihre Daten bleiben auf dem Telefon – auch im Plus.','Cancel with one tap in “Profile › Plan”. Your data stays on the phone – also with Plus.'],
+ foot:['Отмена одним касанием в «Профиль › Подписка».','Kündigen mit einem Tipp in „Profil › Abo“.','Cancel with one tap in “Profile › Plan”.'],
+ privT:['Ваши данные','Ihre Daten','Your data'],priv:['Документы лежат на телефоне. В текстах для ИИ мы заменяем имя, адрес и IBAN метками. Фото отправляем, только если вы согласны.','Dokumente liegen auf dem Telefon. In Texten für die KI ersetzen wir Name, Adresse und IBAN durch Platzhalter. Fotos schicken wir nur, wenn Sie zustimmen.','Documents are stored on the phone. In texts for the AI we replace name, address and IBAN with placeholders. We send photos only if you agree.'],
  limT:['Бесплатные письма в этом месяце закончились','Ihre Gratis-Briefe für diesen Monat sind aufgebraucht','Your free letters for this month are used up'],
  limS:['Butler снова прочитает бесплатно %d – или сразу с Butler Plus.','Butler liest wieder kostenlos ab %d – oder sofort mit Butler Plus.','Butler reads for free again from %d – or right away with Butler Plus.'],
  askLim:['Бесплатные вопросы в этом месяце закончились','Ihre Gratis-Fragen für diesen Monat sind aufgebraucht','Your free questions for this month are used up'],draftPlus:['Черновики ответов – в Butler Plus','Antwort-Entwürfe gibt es mit Butler Plus','Reply drafts come with Butler Plus'],
@@ -31,15 +32,16 @@ async function aboLoad(force){const A=g.abo||{};if(aboBusy||(!force&&A.at&&Date.
 function aboSeen(j){g.abo=Object.assign(g.abo||{},{use:j.use,lim:j.lim,plan:j.plan||((g.abo||{}).plan)});if(j.model)g.abo.model=j.model;try{$()}catch{}}
 const aboBlocked=k=>{const A=g.abo||{};return!!(A.billing&&A.plan!=='plus'&&A.use&&A.lim&&(A.use[k]||0)>=(A.lim[k]||0))};
 function aboHit(j){aboSeen(j);g.abo.billing=!0;const why=j.err==='plus'?'draftPlus':j.kind==='ask'?'askLim':'limT';setTimeout(()=>aboSheet(why),60)}
-function aboLimCard(){const it=brfD().items.find(q=>q.id===m.brfId);if(it&&it.axLimOk)return'';return`<div class="bpllim"><b>🎩 ${i(abot('limT'))}</b><p>${i(abot('limS',{d:aboNext()}))}</p><div class="bplbar"><i style="width:100%"></i></div><div class="bplrow"><button type="button" class="bplgold" data-act="aboshow">${i(abot('see'))}</button><button type="button" class="bplghost" data-act="aboself">${i(abot('self'))}</button></div></div>`}
+function aboLimCard(it){if(it&&it.axLimOk)return'';return`<div class="bpllim"><b>🎩 ${i(abot('limT'))}</b><p>${i(abot('limS',{d:aboNext()}))}</p><div class="bplbar"><i style="width:100%"></i></div><div class="bplrow"><button type="button" class="bplgold" data-act="aboshow">${i(abot('see'))}</button><button type="button" class="bplghost" data-act="aboself" data-id="${i(it?it.id:'')}">${i(abot('self'))}</button></div></div>`}
 Hooks.act('aboshow',()=>aboSheet());
-Hooks.act('aboself',()=>{const it=brfD().items.find(q=>q.id===m.brfId);if(it){it.axLimOk=1;$();v()}});
+Hooks.act('aboself',d=>{const it=axItem(d.id||m.brfId);if(it){it.axLimOk=1;$();if(it.pap)xl(it.id);else v()}});
 /* --- the Butler Plus sheet --- */
 function aboSheet(why){const A=g.abo||{},on=!!A.billing,pay=!!A.pay&&A.plan!=='plus';
  H('',`<div class="bplpw">${why?`<div class="bplwhy">${i(abot(why))}</div>`:''}<div class="bplorb">B</div><div class="bplt">Butler Plus</div><div class="bpls">${i(abot('pwSub'))}</div>
  <div class="bplcols"><div class="bplc"><b>${i(abot('free'))}</b>✓ ${i(abot('f1'))}<br>✓ ${i(abot('f2'))}<br>✓ ${i(abot('f3'))}<br>· ${i(abot('f4'))}<span class="bplpr">0 €</span></div>
  <div class="bplc p"><b>Plus ⭐</b>✓ ${i(abot('p1'))}<small>${i(abot('p1s'))}</small>✓ ${i(abot('p2'))}<br>✓ ${i(abot('p3'))}<span class="bplpr">4,99 €</span><small>${i(abot('perM'))}</small></div></div>
  ${on?'':`<div class="bpltest">🧪 ${i(abot('testBox'))}</div>`}
+ <div class="bpltest bplpriv">🛡 <b>${i(abot('privT'))}:</b> ${i(abot('priv'))}</div>
  <button type="button" class="bplmain" data-x="buy"${pay?'':' disabled'}>${i(pay?abot('buy'):A.plan==='plus'?abot('plus'):abot('soonBtn'))}</button>
  <div class="bplpay"><span>Apple Pay</span><span>Google Pay</span><span>${i(cv5n(['Карта','Karte','Card']))}</span><span>PayPal</span></div><p class="bplfoot">${i(abot('foot'))}</p></div>`,el=>{
  el.addEventListener('click',async e=>{const b=e.target.closest('[data-x=buy]');if(!b||b.disabled)return;b.disabled=!0;
@@ -74,7 +76,7 @@ Hooks.css('docs-abo',`.bplcard{border-radius:20px;padding:15px;background:rgba(2
 .bplt{font-size:24px;font-weight:800}.bpls{opacity:.7;font-size:14px;margin-top:4px}.bplcols{display:flex;gap:10px;margin:14px 0;text-align:left}
 .bplc{flex:1;border-radius:18px;padding:13px;background:rgba(255,255,255,.75);border:1.5px solid rgba(0,0,0,.08);font-size:13.5px;line-height:1.55}.bplc.p{border:2px solid #E2BC5C;background:linear-gradient(180deg,#FFF9E8,#fff)}
 .bplc b{display:block;font-size:15px;margin-bottom:6px}.bplc small{display:block;opacity:.65;font-size:12.5px}.bplpr{display:block;white-space:nowrap;font-size:21px;font-weight:800;margin:6px 0 2px}
-.bpltest{background:#E7F2EC;border-radius:14px;padding:10px 12px;font-size:13.5px;margin:0 0 4px;text-align:left}.bplpay{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:10px 0 0;font-size:12.5px;opacity:.7}.bplpay span{border:1px solid rgba(0,0,0,.15);border-radius:8px;padding:3px 8px}
+.bpltest{background:#E7F2EC;border-radius:14px;padding:10px 12px;font-size:13.5px;margin:0 0 4px;text-align:left}.bplpriv{background:#fff;border:1.5px solid rgba(0,0,0,.08);margin-top:8px}.bplpay{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:10px 0 0;font-size:12.5px;opacity:.7}.bplpay span{border:1px solid rgba(0,0,0,.15);border-radius:8px;padding:3px 8px}
 .bplfoot{font-size:12px;opacity:.6;text-align:center;margin:10px 0 0;line-height:1.45}
 .bpllim{border-radius:18px;padding:15px;background:#FFF6DC;border:1.5px solid #EBCB7A;text-align:left;margin:0 0 12px}.bpllim b{display:block;font-size:16px;margin-bottom:4px}.bpllim p{margin:0 0 10px!important;font-size:14px}.bpllim .bplbar i{background:#D9A93A}
 .bplrow{display:flex;gap:8px;margin-top:10px}.bplrow button{border:0;border-radius:13px;padding:10px 13px;font-family:inherit!important;font-weight:800!important;font-size:14px!important}.bplgold{background:linear-gradient(180deg,#F3DE9F,#E2BC5C);color:#3b2a00}.bplghost{background:rgba(255,255,255,.8);color:#1F7A5A}`);

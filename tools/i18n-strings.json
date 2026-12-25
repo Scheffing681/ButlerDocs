@@ -241,9 +241,23 @@
    "abo.js"
   ]
  },
- "Cancel with one tap in “Profile › Plan”. Your data stays on the phone – also with Plus.": {
-  "ru": "Отмена одним касанием в «Профиль › Подписка». Ваши данные остаются на телефоне – и в Plus.",
-  "de": "Kündigen mit einem Tipp in „Profil › Abo“. Ihre Daten bleiben auf dem Telefon – auch im Plus.",
+ "Cancel with one tap in “Profile › Plan”.": {
+  "ru": "Отмена одним касанием в «Профиль › Подписка».",
+  "de": "Kündigen mit einem Tipp in „Profil › Abo“.",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Your data": {
+  "ru": "Ваши данные",
+  "de": "Ihre Daten",
+  "files": [
+   "abo.js"
+  ]
+ },
+ "Documents are stored on the phone. In texts for the AI we replace name, address and IBAN with placeholders. We send photos only if you agree.": {
+  "ru": "Документы лежат на телефоне. В текстах для ИИ мы заменяем имя, адрес и IBAN метками. Фото отправляем, только если вы согласны.",
+  "de": "Dokumente liegen auf dem Telefon. In Texten für die KI ersetzen wir Name, Adresse und IBAN durch Platzhalter. Fotos schicken wir nur, wenn Sie zustimmen.",
   "files": [
    "abo.js"
   ]
@@ -1029,6 +1043,7 @@
   "files": [
    "akte.js",
    "arbeit-zeit.js",
+   "auto-anmelden.js",
    "behoerden-briefe.js",
    "behoerden-termine.js",
    "behoerden.js",
@@ -1101,6 +1116,7 @@
   "files": [
    "akte.js",
    "kontakte-post.js",
+   "pii-mask.js",
    "stimme-gespraech.js"
   ]
  },
@@ -2368,6 +2384,201 @@
    "start.js"
   ]
  },
+ "Step by step": {
+  "ru": "Шаг за шагом",
+  "de": "Schritt für Schritt",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Scan the car papers": {
+  "ru": "Отсканировать документы на машину",
+  "de": "Fahrzeugpapiere scannen",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Part I and part II are there": {
+  "ru": "Часть I и часть II есть",
+  "de": "Teil I und Teil II sind da",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Part I (Fahrzeugschein) and part II (Fahrzeugbrief). New car: part II and the COC paper.": {
+  "ru": "Нужны часть I (Fahrzeugschein) и часть II (Fahrzeugbrief). Новая машина: часть II и документ COC.",
+  "de": "Teil I (Fahrzeugschein) und Teil II (Fahrzeugbrief). Neuwagen: Teil II und COC-Papier.",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Get the eVB number": {
+  "ru": "Получить номер eVB",
+  "de": "eVB-Nummer holen",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Your car insurer gives it to you": {
+  "ru": "Его даёт ваша автостраховая",
+  "de": "Bekommen Sie von Ihrer Kfz-Versicherung",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Butler writes to the insurer": {
+  "ru": "Написать страховой",
+  "de": "Butler schreibt der Versicherung",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Enter the number": {
+  "ru": "Ввести номер",
+  "de": "Nummer eintragen",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Online or appointment?": {
+  "ru": "Онлайн или на приём?",
+  "de": "Online oder Termin?",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Online (i-Kfz) you need the online ID with PIN and the security codes on the papers. Otherwise go to the registration office.": {
+  "ru": "Онлайн (i-Kfz) нужны удостоверение с онлайн-функцией и PIN и коды на документах. Иначе – в Zulassungsstelle.",
+  "de": "Online (i-Kfz) brauchen Sie den Online-Ausweis mit PIN und die Sicherheitscodes auf den Papieren. Sonst zur Zulassungsstelle.",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Online requirements": {
+  "ru": "Условия онлайн",
+  "de": "Online-Voraussetzungen",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Add appointment": {
+  "ru": "Записать приём",
+  "de": "Termin eintragen",
+  "files": [
+   "auto-anmelden.js",
+   "behoerden-kat.js",
+   "behoerden-termine.js",
+   "briefe.js",
+   "korrektur.js"
+  ]
+ },
+ "Go there: everything in one PDF": {
+  "ru": "Идти: всё в одном PDF",
+  "de": "Hingehen: alles in einem PDF",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Take the originals and the old plates": {
+  "ru": "Возьмите оригиналы и старые номерные знаки",
+  "de": "Originale und alte Kennzeichen mitnehmen",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Make the PDF": {
+  "ru": "Сделать PDF",
+  "de": "PDF erstellen",
+  "files": [
+   "auto-anmelden.js",
+   "mappen.js"
+  ]
+ },
+ "Scan the new certificate": {
+  "ru": "Отсканировать новое свидетельство",
+  "de": "Neuen Fahrzeugschein scannen",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Butler files it in “Documents”": {
+  "ru": "Butler сохранит его в «Документах»",
+  "de": "Butler legt ihn in „Dokumente“ ab",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Scan": {
+  "ru": "Сканировать",
+  "de": "Scannen",
+  "files": [
+   "auto-anmelden.js",
+   "butler-knopf.js",
+   "butler-rat.js",
+   "butler-stimme.js",
+   "design.js",
+   "dokumente-butler.js",
+   "glas-start.js",
+   "kacheln.js",
+   "notizen.js",
+   "raum.js",
+   "reisen.js",
+   "scan-glas.js",
+   "screens-glas.js",
+   "start-2.js",
+   "start.js"
+  ]
+ },
+ "Source: Federal Ministry of Transport and city leaflets, checked %d. Your office may ask for more papers. Not legal advice.": {
+  "ru": "Источник: Министерство транспорта и памятки городов, проверено %d. В вашем городе могут понадобиться другие документы. Не юридическая консультация.",
+  "de": "Quelle: Bundesverkehrsministerium und Merkblätter der Städte, geprüft %d. Je nach Ort sind weitere Unterlagen nötig. Keine Rechtsberatung.",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "eVB number": {
+  "ru": "Номер eVB",
+  "de": "eVB-Nummer",
+  "files": [
+   "auto-anmelden.js",
+   "mappen.js"
+  ]
+ },
+ "Usually 7 letters and digits, sent by e-mail or phone.": {
+  "ru": "Обычно 7 букв и цифр, приходит по e-mail или телефону.",
+  "de": "Meist 7 Buchstaben und Ziffern, kommt per E-Mail oder Telefon.",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Please check: 7 letters and digits": {
+  "ru": "Проверьте номер: 7 букв и цифр",
+  "de": "Bitte prüfen: 7 Buchstaben und Ziffern",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Car insurer": {
+  "ru": "Автостраховая",
+  "de": "Kfz-Versicherung",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Opening “Registering a car”": {
+  "ru": "Открываю «Регистрация машины»",
+  "de": "Ich öffne „Auto anmelden“",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
+ "Tick step %n": {
+  "ru": "Отметить шаг %n",
+  "de": "Schritt %n abhaken",
+  "files": [
+   "auto-anmelden.js"
+  ]
+ },
  "Looks like a letter from: %o": {
   "ru": "Похоже на письмо: %o",
   "de": "Schreiben von: %o",
@@ -3141,16 +3352,6 @@
   "de": "Dokument scannen",
   "files": [
    "behoerden-kat.js"
-  ]
- },
- "Add appointment": {
-  "ru": "Записать термин",
-  "de": "Termin eintragen",
-  "files": [
-   "behoerden-kat.js",
-   "behoerden-termine.js",
-   "briefe.js",
-   "korrektur.js"
   ]
  },
  "Add an office": {
@@ -4938,16 +5139,16 @@
    "brief-aktion.js"
   ]
  },
- "Your data stayed on the phone": {
-  "ru": "Ваши данные остались на телефоне",
-  "de": "Ihre Daten blieben auf dem Telefon",
+ "Personal details were replaced": {
+  "ru": "Личные данные были заменены метками",
+  "de": "Persönliche Angaben wurden ersetzt",
   "files": [
    "brief-aktion.js"
   ]
  },
- "The AI only saw placeholders like [NAME_1]. Butler put the real data (green) in here.": {
-  "ru": "ИИ видел только метки вроде [NAME_1]. Настоящие данные (зелёным) Butler вставил здесь.",
-  "de": "Die KI sah nur Platzhalter wie [NAME_1]. Die echten Angaben (grün) setzt Butler erst hier ein.",
+ "The AI got placeholders like [NAME_1]. Butler put the real data (green) in here.": {
+  "ru": "ИИ получил метки вроде [NAME_1]. Настоящие данные (зелёным) Butler вставил здесь.",
+  "de": "Die KI bekam Platzhalter wie [NAME_1]. Die echten Angaben (grün) setzt Butler erst hier ein.",
   "files": [
    "brief-aktion.js"
   ]
@@ -4969,6 +5170,27 @@
  "from letter of %d": {
   "ru": "из письма от %d",
   "de": "aus Brief vom %d",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "Butler is reading the photo on the phone …": {
+  "ru": "Butler читает фото на телефоне …",
+  "de": "Butler liest das Foto auf dem Telefon …",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "The text in the photo could not be read.": {
+  "ru": "Текст на фото не распознан.",
+  "de": "Der Text auf dem Foto war nicht lesbar.",
+  "files": [
+   "brief-aktion.js"
+  ]
+ },
+ "Let the AI read the photo": {
+  "ru": "Дать ИИ прочитать фото",
+  "de": "Foto von der KI lesen lassen",
   "files": [
    "brief-aktion.js"
   ]
@@ -7934,26 +8156,6 @@
   "de": "Dokumente und Fristen bleiben",
   "files": [
    "butler-glas.js"
-  ]
- },
- "Scan": {
-  "ru": "Сканировать",
-  "de": "Scannen",
-  "files": [
-   "butler-knopf.js",
-   "butler-rat.js",
-   "butler-stimme.js",
-   "design.js",
-   "dokumente-butler.js",
-   "glas-start.js",
-   "kacheln.js",
-   "notizen.js",
-   "raum.js",
-   "reisen.js",
-   "scan-glas.js",
-   "screens-glas.js",
-   "start-2.js",
-   "start.js"
   ]
  },
  "Folder": {
@@ -14840,13 +15042,6 @@
    "mappen.js"
   ]
  },
- "Make the PDF": {
-  "ru": "Создать PDF",
-  "de": "PDF erstellen",
-  "files": [
-   "mappen.js"
-  ]
- },
  "Not everything is ready: %n points. Make it anyway?": {
   "ru": "Не всё готово: %n пунктов. Всё равно создать?",
   "de": "Noch nicht alles bereit: %n Punkte. Trotzdem erstellen?",
@@ -14989,6 +15184,62 @@
    "mappen.js"
   ]
  },
+ "Registering a car": {
+  "ru": "Регистрация машины",
+  "de": "Auto anmelden",
+  "files": [
+   "mappen.js"
+  ]
+ },
+ "Registration certificate, part I": {
+  "ru": "Свидетельство, часть I",
+  "de": "Fahrzeugschein (Teil I)",
+  "files": [
+   "mappen.js"
+  ]
+ },
+ "Registration certificate, part II": {
+  "ru": "Свидетельство, часть II",
+  "de": "Fahrzeugbrief (Teil II)",
+  "files": [
+   "mappen.js"
+  ]
+ },
+ "Inspection report (HU/TÜV)": {
+  "ru": "Отчёт о техосмотре (HU/TÜV)",
+  "de": "HU-Bericht (TÜV)",
+  "files": [
+   "mappen.js"
+  ]
+ },
+ "latest, still valid": {
+  "ru": "последний, действующий",
+  "de": "letzter, noch gültig",
+  "files": [
+   "mappen.js"
+  ]
+ },
+ "from your car insurer": {
+  "ru": "даёт ваша автостраховая",
+  "de": "kommt von Ihrer Kfz-Versicherung",
+  "files": [
+   "mappen.js"
+  ]
+ },
+ "SEPA mandate for car tax": {
+  "ru": "Мандат SEPA на автоналог",
+  "de": "SEPA-Mandat Kfz-Steuer",
+  "files": [
+   "mappen.js"
+  ]
+ },
+ "form from the office, your IBAN is needed": {
+  "ru": "бланк ведомства, нужен ваш IBAN",
+  "de": "Formular der Zulassungsstelle, Ihre IBAN nötig",
+  "files": [
+   "mappen.js"
+  ]
+ },
  "Renting a flat": {
   "ru": "Аренда квартиры",
   "de": "Wohnung mieten",
@@ -15037,6 +15288,13 @@
   "files": [
    "mappen.js",
    "start.js"
+  ]
+ },
+ "valid": {
+  "ru": "действующий",
+  "de": "gültig",
+  "files": [
+   "mappen.js"
   ]
  },
  "Tenant self-disclosure": {
@@ -15175,13 +15433,6 @@
  "Certificates, courses": {
   "ru": "Сертификаты, курсы",
   "de": "Zertifikate, Kurse",
-  "files": [
-   "mappen.js"
-  ]
- },
- "valid": {
-  "ru": "действующий",
-  "de": "gültig",
   "files": [
    "mappen.js"
   ]
@@ -17303,16 +17554,37 @@
    "passwoerter.js"
   ]
  },
- "Personal data stays on the phone": {
-  "ru": "Личные данные остаются на телефоне",
-  "de": "Persönliche Daten bleiben auf dem Telefon",
+ "Personal details are replaced": {
+  "ru": "Личные данные заменяются метками",
+  "de": "Persönliche Angaben werden ersetzt",
   "files": [
    "pii-mask.js"
   ]
  },
- "Before sending to the AI the phone replaces IBAN, tax ID, phone, e-mail, name and address with placeholders. Photos of forms go as they are.": {
-  "ru": "Перед отправкой в ИИ телефон заменяет IBAN, Steuer-ID, телефон, e-mail, имя и адрес на метки. Фото бланков отправляются как есть.",
-  "de": "Vor dem Senden an die KI ersetzt das Telefon IBAN, Steuer-ID, Telefon, E-Mail, Name und Adresse durch Platzhalter. Fotos von Formularen gehen unverändert.",
+ "Before sending to the AI the phone replaces IBAN, tax ID, phone, e-mail, name and address with placeholders. Photos go to the AI only after you agree. Speech is recognised on the Butler server.": {
+  "ru": "Перед отправкой в ИИ телефон заменяет IBAN, Steuer-ID, телефон, e-mail, имя и адрес на метки. Фото отправляются только после вашего согласия. Голос распознаётся на сервере Butler.",
+  "de": "Vor dem Senden an die KI ersetzt das Telefon IBAN, Steuer-ID, Telefon, E-Mail, Name und Adresse durch Platzhalter. Fotos gehen nur nach Ihrer Zustimmung an die KI. Sprache wird auf dem Butler-Server erkannt.",
+  "files": [
+   "pii-mask.js"
+  ]
+ },
+ "Send the photo to the AI?": {
+  "ru": "Отправить фото в ИИ?",
+  "de": "Foto an die KI senden?",
+  "files": [
+   "pii-mask.js"
+  ]
+ },
+ "The photo shows everything on the sheet, including name and numbers. Butler cannot replace that in photos.": {
+  "ru": "На фото видно всё, что на листе, включая имя и номера. Заменить это метками на фото нельзя.",
+  "de": "Auf dem Foto ist alles zu sehen, was auf dem Blatt steht, auch Name und Nummern. Auf Fotos kann Butler das nicht ersetzen.",
+  "files": [
+   "pii-mask.js"
+  ]
+ },
+ "Yes, send": {
+  "ru": "Да, отправить",
+  "de": "Ja, senden",
   "files": [
    "pii-mask.js"
   ]

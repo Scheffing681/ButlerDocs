@@ -306,6 +306,8 @@ async function scOcr(cvs,prog){const T3=await WY(),base=new URL('lib/ocr/',locat
    const text=paras.length?paras.join('\n\n'):(dt.text||'').trim();if(!dt.blocks&&dt.words)words=dt.words;
    out.push({text:text.replace(/\n{3,}/g,'\n\n').trim(),conf:cn?cs/cn:(dt.confidence||0),words:words.filter(wd=>wd&&wd.text&&wd.bbox&&wd.confidence>40).map(wd=>({t:wd.text,x:wd.bbox.x0/cv.width,y:wd.bbox.y0/cv.height,w:(wd.bbox.x1-wd.bbox.x0)/cv.width,h:(wd.bbox.y1-wd.bbox.y0)/cv.height}))});done++;prog&&prog(done/cvs.length,done)}}
  finally{try{await wk.terminate()}catch{}}return out}
+/* v172: the reader for other modules (paper letters) */
+Hooks.scOcr=scOcr;
 /* ---------- v241: PDF A4 with an invisible text layer (search and copy) ---------- */
 async function scPdf(imgs,ocr,title){const P=await QY(),doc=await P.PDFDocument.create();let font=null;try{font=await doc.embedFont(P.StandardFonts.Helvetica)}catch{}try{title&&doc.setTitle(title)}catch{}
  for(let k=0;k<imgs.length;k++){const im=imgs[k];const jpg=im.jpg||new Uint8Array(await (await new Promise(r=>im.cv.toBlob(r,'image/jpeg',im.q||.88))).arrayBuffer());const e=await doc.embedJpg(jpg);

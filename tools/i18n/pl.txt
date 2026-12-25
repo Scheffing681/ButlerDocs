@@ -3151,3 +3151,46 @@
 3149	Zobacz Butler Plus
 3150	Przeczytam sam
 3151	Witaj w Butler Plus
+3152	Rezygnacja jednym dotknięciem w „Profil › Abonament”.
+3153	Twoje dane
+3154	Dokumenty są w telefonie. W tekstach dla AI zastępujemy imię, adres i IBAN symbolami. Zdjęcia wysyłamy tylko za Twoją zgodą.
+3155	Krok po kroku
+3156	Zeskanuj dokumenty auta
+3157	Część I i część II są
+3158	Część I (Fahrzeugschein) i część II (Fahrzeugbrief). Nowe auto: część II i dokument COC.
+3159	Zdobądź numer eVB
+3160	Dostaniesz go od ubezpieczyciela auta
+3161	Butler napisze do ubezpieczyciela
+3162	Wpisz numer
+3163	Online czy wizyta?
+3164	Online (i-Kfz) potrzebujesz dowodu z funkcją online i PIN oraz kodów na dokumentach. W innym razie idź do Zulassungsstelle.
+3165	Wymagania online
+3166	Wizyta: wszystko w jednym PDF
+3167	Weź oryginały i stare tablice
+3168	Zeskanuj nowy dowód rejestracyjny
+3169	Butler odłoży go w „Dokumentach”
+3170	Źródło: Federalne Ministerstwo Transportu i ulotki miast, sprawdzono %d. Zależnie od miejsca potrzebne są inne dokumenty. To nie porada prawna.
+3171	Numer eVB
+3172	Zwykle 7 liter i cyfr, przychodzi e-mailem lub telefonicznie.
+3173	Sprawdź: 7 liter i cyfr
+3174	Ubezpieczyciel auta
+3175	Otwieram „Rejestracja auta”
+3176	Odhacz krok %n
+3177	Dane osobowe zostały zastąpione
+3178	AI dostało symbole jak [NAME_1]. Prawdziwe dane (na zielono) Butler wstawił dopiero tutaj.
+3179	Butler czyta zdjęcie w telefonie …
+3180	Nie udało się odczytać tekstu ze zdjęcia.
+3181	Niech AI przeczyta zdjęcie
+3182	Rejestracja auta
+3183	Dowód rejestracyjny (część I)
+3184	Karta pojazdu (część II)
+3185	Raport z przeglądu (HU/TÜV)
+3186	ostatni, jeszcze ważny
+3187	od ubezpieczyciela auta
+3188	Zgoda SEPA na podatek od auta
+3189	formularz urzędu, potrzebny Twój IBAN
+3190	Dane osobowe są zastępowane
+3191	Przed wysłaniem do AI telefon zastępuje IBAN, numer podatkowy, telefon, e-mail, imię i adres symbolami. Zdjęcia trafiają do AI tylko za Twoją zgodą. Mowa jest rozpoznawana na serwerze Butlera.
+3192	Wysłać zdjęcie do AI?
+3193	Na zdjęciu widać wszystko z kartki, także imię i numery. Na zdjęciach Butler nie może tego zastąpić.
+3194	Tak, wyślij

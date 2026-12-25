@@ -44,6 +44,8 @@ Nur Fristen und Termine, die wirklich im Brief stehen (auch berechnete wie „in
 /* deadlines → tasks in «Fristen» (one per date and type, linked to the letter) */
 function axTasks(it){const A=it.ax;if(!A)return;g.tasks=g.tasks||[];const nm=brfNm(it)||brfName(it)||'';
  for(const f of A.fr){if(axDays(f.d)<0)continue;const key=f.type+'|'+f.d;if(A.tk[key]&&g.tasks.some(t=>t.id===A.tk[key]))continue;
+  /* a paper letter already has its own task from letter-to-task.js (t.ml): same day → take that one, no double */
+  const own=it.pap&&g.tasks.find(q=>q.ml===it.id&&q.due===f.d&&!q.brf);if(own){own.brf=it.id;own.src='brief';own.t=`${nm} · ${f.t||f.type}${f.amt?' '+axEur(f.amt):''}`.slice(0,120);A.tk[key]=own.id;continue}
   const t={id:V(),t:`${nm} · ${f.t||f.type}${f.amt?' '+axEur(f.amt):''}`.slice(0,120),due:f.d,prio:axDays(f.d)<=14?1:2,proj:'',done:!1,brf:it.id,src:'brief'};g.tasks.push(t);A.tk[key]=t.id}}
 /* the calendar file: one event per deadline, alarms 7, 3 and 1 day before */
 function axIcs(list){const esc=s=>String(s||'').replace(/[\\;,]/g,m0=>'\\'+m0).replace(/\n/g,'\\n'),stamp=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');

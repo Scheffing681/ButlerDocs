@@ -21,6 +21,10 @@
      POST /api/plus {code}    (auth)        → {plan}   test code (secret PLUS_CODE) switches Plus on; {off:1} back to free
      POST /api/checkout       (auth)        → {url}    Stripe Checkout (only when STRIPE_KEY + STRIPE_PRICE are set)
      POST /api/portal         (auth)        → {url}    Stripe customer portal (cancel, card)
+     GET  /api/push           (auth)        → {key,on}   web push: public VAPID key (made by itself on first use, kept in KV «vapid»)
+     POST /api/push {a:set,sub,on,fr,bk,base,tx} | {a:sync,fr,bk,on} | {a:test} | {a:off,ep?}   (auth)
+          fr = only the DATES of the deadlines (no titles), tx = the texts in the phone's language. Messages never say what it is about.
+          New letter → message at once; deadlines 7, 3, 1 days before and the backup → by the daily Cron Trigger «0 8 * * *» (scheduled).
      POST /api/stripe         (Stripe)      → webhook, signed with STRIPE_WH (Plus on / off)
    Abo: var BILLING = "on" switches the monthly limits on. Without it (test phase) everything is free and only counted.
    Plus model: secret ANTHROPIC_API_KEY (Claude Haiku 5.5, var PLUS_MODEL to change); without the key Plus also uses Llama.
@@ -115,6 +119,80 @@ async function store(env, name, u, bytes, kind) {
   return id;
 }
 
+/* --- web push (RFC 8291 aes128gcm + VAPID RFC 8292), no library --- */
+const pbEnc = b => { const u = b instanceof Uint8Array ? b : new Uint8Array(b); let t = ''; for (const c of u) t += String.fromCharCode(c); return btoa(t).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
+const pbDec = t => Uint8Array.from(atob(String(t).replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+const cat = (...a) => { const o = new Uint8Array(a.reduce((n, x) => n + x.length, 0)); let i = 0; for (const x of a) { o.set(x, i); i += x.length; } return o; };
+/* only the real push services of the browsers – never an address somebody makes up */
+const PUSH_HOST = /^(?:[a-z0-9-]+\.)*(?:push\.apple\.com|fcm\.googleapis\.com|push\.services\.mozilla\.com|notify\.windows\.com)$/;
+async function vapid(env) {
+  let v = await env.BOX.get('vapid', 'json');
+  if (!v) {
+    const k = await crypto.subtle.generateKey({ name: 'ECDSA', namedCurve: 'P-256' }, true, ['sign', 'verify']);
+    v = { jwk: await crypto.subtle.exportKey('jwk', k.privateKey), pub: pbEnc(await crypto.subtle.exportKey('raw', k.publicKey)) };
+    await env.BOX.put('vapid', JSON.stringify(v));
+  }
+  return v;
+}
+async function hkdf(salt, ikm, info, len) {
+  const k = await crypto.subtle.importKey('raw', ikm, 'HKDF', false, ['deriveBits']);
+  return new Uint8Array(await crypto.subtle.deriveBits({ name: 'HKDF', hash: 'SHA-256', salt, info }, k, len * 8));
+}
+async function pushEnc(sub, text) {
+  const ua = pbDec(sub.keys.p256dh), au = pbDec(sub.keys.auth);
+  const kp = await crypto.subtle.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, true, ['deriveBits']);
+  const as = new Uint8Array(await crypto.subtle.exportKey('raw', kp.publicKey));
+  const uk = await crypto.subtle.importKey('raw', ua, { name: 'ECDH', namedCurve: 'P-256' }, false, []);
+  const sec = new Uint8Array(await crypto.subtle.deriveBits({ name: 'ECDH', public: uk }, kp.privateKey, 256));
+  const ikm = await hkdf(au, sec, cat(enc.encode('WebPush: info\0'), ua, as), 32), salt = crypto.getRandomValues(new Uint8Array(16));
+  const cek = await hkdf(salt, ikm, enc.encode('Content-Encoding: aes128gcm\0'), 16), iv = await hkdf(salt, ikm, enc.encode('Content-Encoding: nonce\0'), 12);
+  const k = await crypto.subtle.importKey('raw', cek, 'AES-GCM', false, ['encrypt']);
+  const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, k, cat(enc.encode(text), new Uint8Array([2]))));
+  return cat(salt, new Uint8Array([0, 0, 16, 0, 65]), as, ct);
+}
+async function pushOne(env, sub, msg) {
+  const v = await vapid(env), u = new URL(sub.endpoint);
+  const h = pbEnc(enc.encode(JSON.stringify({ typ: 'JWT', alg: 'ES256' }))), c = pbEnc(enc.encode(JSON.stringify({ aud: u.origin, exp: Math.floor(Date.now() / 1000) + 43200, sub: 'https://' + (env.DOMAIN || 'butlerx.de') })));
+  const k = await crypto.subtle.importKey('jwk', v.jwk, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']);
+  const sg = pbEnc(await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, k, enc.encode(h + '.' + c)));
+  const r = await fetch(sub.endpoint, { method: 'POST', headers: { Authorization: 'vapid t=' + h + '.' + c + '.' + sg + ', k=' + v.pub, 'Content-Encoding': 'aes128gcm', 'Content-Type': 'application/octet-stream', TTL: '172800', Urgency: 'normal' }, body: await pushEnc(sub, JSON.stringify(msg)) });
+  return r.status;
+}
+/* one message to every phone of this address; phones that are gone (404/410) are forgotten. The caller saves P. */
+async function pushAll(env, P, kind, n) {
+  const T = (P.tx && P.tx[kind]) || ['Butler Docs', ''], f = s => String(s || '').replace(/%n/g, String(n || ''));
+  const to = kind === 'mail' ? 'mail' : kind === 'bk' ? 'bk' : kind === 'test' ? '' : 'fr';
+  const msg = { web_push: 8030, notification: { title: f(T[0]), body: f(T[1]), navigate: P.base + (to ? '?pn=' + to : ''), tag: kind, silent: false } };
+  const keep = [], st = [];
+  for (const s of P.subs || []) { let c = 0; try { c = await pushOne(env, s, msg); } catch {} st.push(c); if (c !== 404 && c !== 410) keep.push(s); }
+  P.subs = keep; return st;
+}
+async function pushMail(env, name) {
+  try {
+    const P = await env.BOX.get('pn:' + name, 'json');
+    if (!P || !P.on || !P.on.mail || !(P.subs || []).length || Date.now() - (P.lm || 0) < 12e4) return;
+    P.lm = Date.now(); await pushAll(env, P, 'mail'); await env.BOX.put('pn:' + name, JSON.stringify(P));
+  } catch {}
+}
+const berlinDay = (add) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(Date.now() + (add || 0) * 864e5));
+async function pushDaily(env) {
+  const day = berlinDay();
+  for (const k of await listAll(env, 'pn:')) {
+    try {
+      const P = await env.BOX.get(k.name, 'json');
+      if (!P || !(P.subs || []).length || P.day === day) continue;
+      P.day = day; const left = d => Math.round((Date.parse(d) - Date.parse(day)) / 864e5);
+      if (P.on.fr) {
+        const N = (P.fr || []).map(left).filter(n => n === 7 || n === 3 || n === 1).sort((a, b) => a - b);
+        if (N.length > 1) await pushAll(env, P, 'frn', N.length); else if (N.length) await pushAll(env, P, N[0] === 1 ? 'fr1' : 'fr', N[0]);
+      }
+      if (P.on.bk && P.bk && left(P.bk) <= 0) { await pushAll(env, P, 'bk'); P.bk = berlinDay(30); }
+      await env.BOX.put(k.name, JSON.stringify(P));
+    } catch {}
+  }
+}
+const cleanFr = a => [...new Set((Array.isArray(a) ? a : []).filter(d => /^\d{4}-\d\d-\d\d$/.test(d)))].sort().slice(0, 80);
+
 /* --- auth --- */
 async function auth(req, env) {
   const name = clean(req.headers.get('X-Box')), tok = (req.headers.get('Authorization') || '').replace(/^Bearer\s+/i, '');
@@ -177,7 +255,11 @@ export default {
     if (message.rawSize > MAX) return message.setReject('Message too large (max 24 MB)');
     const raw = new Uint8Array(await new Response(message.raw).arrayBuffer());
     await store(env, name, u, raw, 'mail');
+    await pushMail(env, name);
   },
+
+  /* Cloudflare → Settings → Triggers → Cron: 0 8 * * *  (9:00 in winter, 10:00 in summer) */
+  async scheduled(ev, env) { await pushDaily(env); },
 
   async fetch(req, env) {
     const url = new URL(req.url), p = url.pathname, ip = req.headers.get('CF-Connecting-IP') || '?';
@@ -196,6 +278,7 @@ export default {
         if (!m.n) return upForm(slug, 'Bitte eine Datei auswählen.');
         if (m.bytes.length > MAX) return upForm(slug, 'Zu groß – höchstens 20 MB.');
         await store(env, name, u, m.bytes, 'up');
+        await pushMail(env, name);
         return page('Gesendet', '<div class="card"><div class="ok">✓</div><h1 style="text-align:center">Gesendet</h1><p style="text-align:center">Vielen Dank. Die Datei ist sicher angekommen.</p></div>');
       }
       if (!p.startsWith('/api/')) return page('Butler X', '<h1>Butler X</h1><p>Ihre Dokumente. Ihr Telefon. Sonst niemand.</p>');
@@ -251,6 +334,26 @@ export default {
         const use = await useOf(env, A.name), pl = planOf(A.u), P = A.u.plus || {};
         return json({ plan: pl, billing: env.BILLING === 'on', use, lim: limOf(A.u, env), model: pl === 'plus' && env.ANTHROPIC_API_KEY ? 'claude' : 'llama',
           pay: !!(env.STRIPE_KEY && env.STRIPE_PRICE), src: P.src || '', until: P.until || 0, since: P.since || 0, test: !!env.PLUS_CODE });
+      }
+      if (p === '/api/push') {
+        const kn = 'pn:' + A.name, P = (await env.BOX.get(kn, 'json')) || { subs: [], on: {}, fr: [] };
+        if (req.method === 'GET') return json({ key: (await vapid(env)).pub, on: P.on, n: P.subs.length, day: P.day || '' });
+        const onOf = o => ({ mail: !!(o && o.mail), fr: !!(o && o.fr), bk: !!(o && o.bk) }), bkOf = d => /^\d{4}-\d\d-\d\d$/.test(d || '') ? d : '';
+        if (body.a === 'set') {
+          const s = body.sub || {}, k = s.keys || {}; let u; try { u = new URL(s.endpoint); } catch {}
+          if (!u || u.protocol !== 'https:' || !PUSH_HOST.test(u.hostname) || String(s.endpoint).length > 1000) return json({ err: 'sub' }, 400);
+          try { if (pbDec(k.p256dh).length !== 65 || pbDec(k.auth).length !== 16) throw 0; } catch { return json({ err: 'sub' }, 400); }
+          if (!/^(?:https:\/\/|http:\/\/localhost)[^\s?#]{3,200}$/.test(body.base || '')) return json({ err: 'base' }, 400);
+          P.subs = P.subs.filter(x => x.endpoint !== s.endpoint).concat({ endpoint: s.endpoint, keys: { p256dh: k.p256dh, auth: k.auth } }).slice(-5);
+          P.base = body.base; P.tx = {};
+          for (const q of ['mail', 'fr', 'fr1', 'frn', 'bk', 'test']) { const t = (body.tx || {})[q]; P.tx[q] = [String(t && t[0] || 'Butler Docs').slice(0, 80), String(t && t[1] || '').slice(0, 160)]; }
+          P.on = onOf(body.on); P.fr = cleanFr(body.fr); P.bk = bkOf(body.bk);
+        } else if (body.a === 'sync') { if (!P.subs.length) return json({ n: 0 }); P.fr = cleanFr(body.fr); P.bk = bkOf(body.bk); if (body.on) P.on = onOf(body.on); }
+        else if (body.a === 'test') { if (!rateOk(ip, 'pt', 5)) return json({ err: 'rate' }, 429); const st = await pushAll(env, P, 'test'); await env.BOX.put(kn, JSON.stringify(P)); return json({ n: P.subs.length, st }); }
+        else if (body.a === 'off') { P.subs = body.ep ? P.subs.filter(x => x.endpoint !== body.ep) : []; if (!P.subs.length) { await env.BOX.delete(kn); return json({ n: 0 }); } }
+        else return json({ err: 'a' }, 400);
+        await env.BOX.put(kn, JSON.stringify(P));
+        return json({ n: P.subs.length });
       }
       if (p === '/api/plus') {
         if (body.off) { await setPlus(env, A.name, { on: false }); return json({ plan: 'free' }); }
@@ -348,13 +451,14 @@ export default {
         if (await env.BOX.get('u:' + n2)) return json({ err: 'taken' }, 409);
         if ((await listAll(env, pre)).length) return json({ err: 'notempty' }, 409);
         await env.BOX.put('u:' + n2, JSON.stringify(A.u)); await env.BOX.put('s:' + A.u.slug, n2); await env.BOX.delete('u:' + A.name);
+        for (const q of ['pn:']) { const o = await env.BOX.get(q + A.name); if (o) { await env.BOX.put(q + n2, o); await env.BOX.delete(q + A.name); } }
         return json({ addr: n2 + '@' + (env.DOMAIN || 'butlerx.de') });
       }
       if (p === '/api/drop') {
         const keys = await listAll(env, pre);
         await Promise.all(keys.map(k => env.BOX.delete(k.name)));
         if (A.u.slug) await env.BOX.delete('s:' + A.u.slug);
-        await env.BOX.delete('u:' + A.name);
+        await env.BOX.delete('u:' + A.name); await env.BOX.delete('pn:' + A.name);
         return json({ ok: true });
       }
       return json({ err: 'notfound' }, 404);

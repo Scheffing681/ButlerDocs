@@ -3194,3 +3194,45 @@
 3192	¿Enviar la foto a la IA?
 3193	En la foto se ve todo lo que hay en la hoja, también nombre y números. Butler no puede sustituirlo en las fotos.
 3194	Sí, enviar
+3195	Bienvenido
+3196	Tres fotos y Butler puede empezar.
+3197	Butler avisa antes de que caduque.
+3198	Fotografiar el documento
+3199	Una carta
+3200	Butler la explica y recuerda el plazo.
+3201	Un contrato
+3202	Así ve el coste y el plazo de cancelación.
+3203	Fotografiar el contrato
+3204	%n documentos nuevos sin copia
+3205	Si pierde el teléfono, se pierden.
+3206	Hacer copia ahora
+3207	Cifrado con su contraseña. Mejor en iCloud Drive.
+3208	¿Puede Butler avisarle?
+3209	También con la app cerrada.
+3210	Cartas nuevas
+3211	en cuanto llegue algo
+3212	7, 3 y 1 día antes
+3213	una vez al mes
+3214	El aviso nunca dice de qué se trata. El servidor solo conoce la fecha de un plazo, nunca el título.
+3215	Sí, por favor
+3216	No, gracias
+3217	Activar avisos
+3218	Desactivar en este teléfono
+3219	Enviar una prueba
+3220	Los avisos están activados
+3221	Los avisos están desactivados
+3222	Enviado. Cierre la app y espere un momento.
+3223	El teléfono bloquea los avisos. Permítalos en Ajustes del iPhone → Notificaciones → Butler.
+3224	Primero añada Butler a la pantalla de inicio: Compartir → «Añadir a pantalla de inicio». Hace falta iOS 16.4 o posterior.
+3225	Primero cree una dirección Butler en «Correo»: los avisos llegan por ella.
+3226	El servidor de Butler aún no está actualizado. Los avisos todavía no funcionan.
+3227	Ha llegado una carta nueva
+3228	Toque y Butler la explica.
+3229	Un plazo en %n días
+3230	Mañana vence un plazo
+3231	Se acercan %n plazos
+3232	Toque para verlo.
+3233	Hora de hacer una copia
+3234	Un toque y todo está a salvo.
+3235	Butler puede avisarle
+3236	Los avisos funcionan.

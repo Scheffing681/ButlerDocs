@@ -3194,3 +3194,45 @@
 3192	Envoyer la photo à l’IA ?
 3193	La photo montre tout ce qui est sur la feuille, nom et numéros compris. Butler ne peut pas les remplacer sur une photo.
 3194	Oui, envoyer
+3195	Bienvenue
+3196	Trois photos et Butler peut commencer.
+3197	Butler vous prévient avant l’expiration.
+3198	Photographier la pièce d’identité
+3199	Une lettre
+3200	Butler l’explique et retient l’échéance.
+3201	Un contrat
+3202	Vous voyez alors le coût et le délai de résiliation.
+3203	Photographier le contrat
+3204	%n nouveaux documents non sauvegardés
+3205	Si le téléphone est perdu, ils le sont aussi.
+3206	Sauvegarder maintenant
+3207	Chiffré avec votre mot de passe. De préférence dans iCloud Drive.
+3208	Butler peut-il vous prévenir ?
+3209	Même quand l’app est fermée.
+3210	Nouvelles lettres
+3211	dès que quelque chose arrive
+3212	7, 3 et 1 jour avant
+3213	une fois par mois
+3214	Le message ne dit jamais de quoi il s’agit. Le serveur ne connaît que la date d’une échéance, jamais son titre.
+3215	Oui, volontiers
+3216	Non, merci
+3217	Activer les notifications
+3218	Désactiver sur ce téléphone
+3219	Envoyer un test
+3220	Notifications activées
+3221	Notifications désactivées
+3222	Envoyé. Fermez l’app et attendez un instant.
+3223	Le téléphone bloque les notifications. Autorisez-les dans Réglages iPhone → Notifications → Butler.
+3224	Ajoutez d’abord Butler à l’écran d’accueil : Partager → « Sur l’écran d’accueil ». iOS 16.4 ou plus récent est nécessaire.
+3225	Créez d’abord une adresse Butler dans « Courrier » : les notifications passent par elle.
+3226	Le serveur Butler n’est pas encore à jour. Les notifications ne marchent pas encore.
+3227	Une nouvelle lettre est arrivée
+3228	Touchez et Butler l’explique.
+3229	Une échéance dans %n jours
+3230	Une échéance est demain
+3231	%n échéances approchent
+3232	Touchez pour voir.
+3233	C’est l’heure d’une sauvegarde
+3234	Un geste et tout est en sécurité.
+3235	Butler peut vous joindre
+3236	Les notifications fonctionnent.

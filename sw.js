@@ -1,12 +1,12 @@
 /* The page: network first (3 s), so every update arrives at once; versioned app files and pictures come from the phone for a fast start.
    Program libraries (PDF viewer, camera model) are kept on the phone after the first use.
    In «fully offline» mode nothing leaves the phone: every request to another site is refused here. */
-const C='bdocs-v173',LIBS='bdocs-libs',PV='bdocs-pv';
+const C='bdocs-v174',LIBS='bdocs-libs',PV='bdocs-pv';
 const LIB_RE=/^https:\/\/(cdn\.jsdelivr\.net|cdnjs\.cloudflare\.com|unpkg\.com|storage\.googleapis\.com\/mediapipe-)/;
 let OFF=null;
 const offNow=()=>OFF!==null?Promise.resolve(OFF):caches.open(PV).then(c=>c.match('/__pv')).then(m=>m?m.text():'0').then(t=>(OFF=t==='1')).catch(()=>(OFF=false));
 self.addEventListener('message',e=>{const d=e.data||{};if('pvOff' in d){OFF=!!d.pvOff;caches.open(PV).then(c=>c.put('/__pv',new Response(OFF?'1':'0'))).catch(()=>{})}});
-self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['./','index.html','app.css?v=173','app.js?v=173','manifest.webmanifest','icons/icon-192.png','img/ic3.webp','img/clockhero.webp','img/butler.webp','fonts/fonts.css']).then(()=>c.addAll(['img/c_c49be66298.webp','img/c_a7436d1635.webp','img/c_caeee9c5b1.webp','lib/pdf.min.mjs','lib/pdf.worker.min.mjs','lib/d3geo.js','geo/world.json']).catch(()=>{}))).catch(()=>{}))});
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['./','index.html','app.css?v=174','app.js?v=174','manifest.webmanifest','icons/icon-192.png','img/ic3.webp','img/clockhero.webp','img/butler.webp','fonts/fonts.css']).then(()=>c.addAll(['img/c_c49be66298.webp','img/c_a7436d1635.webp','img/c_caeee9c5b1.webp','lib/pdf.min.mjs','lib/pdf.worker.min.mjs','lib/d3geo.js','geo/world.json']).catch(()=>{}))).catch(()=>{}))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>/^bdocs-/.test(x)&&x!==C&&x!=='bdocs-books'&&x!=='bdocs-ics'&&x!=='bdocs-ocr'&&x!==LIBS&&x!==PV).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 offNow();
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);
@@ -28,3 +28,10 @@ self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);
   e.respondWith(new Promise(res=>{let done=0;const fb=()=>caches.match(r).then(m=>m||caches.match('index.html'));
     const t=setTimeout(()=>fb().then(m=>{if(m&&!done){done=1;res(m)}}),3000);
     fetch(r).then(put).then(x=>{clearTimeout(t);if(!done){done=1;res(x)}}).catch(()=>{clearTimeout(t);fb().then(m=>{if(!done){done=1;res(m||Response.error())}})})}))});
+/* v174 – messages from the Butler server (web push). The payload has the «Declarative Web Push» shape, so new iPhones can show it
+   without this code; everyone else gets it here. It never says what a letter or a deadline is about. */
+self.addEventListener('push',e=>{let n={};try{n=(e.data&&e.data.json()||{}).notification||{}}catch{}
+  e.waitUntil(self.registration.showNotification(n.title||'Butler Docs',{body:n.body||'',tag:n.tag||'butler',icon:'icons/icon-192.png',badge:'icons/icon-192.png',data:{u:n.navigate||'./'}}))});
+self.addEventListener('notificationclick',e=>{e.notification.close();const u=new URL((e.notification.data||{}).u||'./',self.registration.scope);
+  const to=u.origin===location.origin?u.href:self.registration.scope,pn=u.searchParams.get('pn')||'';
+  e.waitUntil(self.clients.matchAll({type:'window',includeUncontrolled:true}).then(l=>{const c=l.find(x=>x.url.startsWith(self.registration.scope));if(c){c.postMessage({pn});return c.focus()}return self.clients.openWindow(to)}))});

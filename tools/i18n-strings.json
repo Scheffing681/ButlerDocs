@@ -707,6 +707,7 @@
   "de": "Sicherung",
   "files": [
    "abschluss.js",
+   "butler-meldet.js",
    "reliability.js",
    "sicherheit.js"
   ]
@@ -5330,6 +5331,7 @@
   "de": "Später",
   "files": [
    "briefe.js",
+   "butler-meldet.js",
    "butler-rat.js",
    "eingang-fristen.js",
    "fristen-ampel.js",
@@ -7725,6 +7727,7 @@
   "de": "Fristen",
   "files": [
    "business.js",
+   "butler-meldet.js",
    "kontakte-post.js",
    "raum.js",
    "search-places.js",
@@ -8181,6 +8184,326 @@
   "files": [
    "butler-knopf.js",
    "doc-kompakt.js"
+  ]
+ },
+ "Welcome": {
+  "ru": "Добро пожаловать",
+  "de": "Willkommen",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Three photos and Butler can start.": {
+  "ru": "Три фото — и Butler начнёт работать.",
+  "de": "Drei Fotos, dann kann Butler loslegen.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "ID card": {
+  "ru": "Удостоверение",
+  "de": "Ausweis",
+  "files": [
+   "butler-meldet.js",
+   "mappen.js",
+   "reisen.js"
+  ]
+ },
+ "Butler tells you before it expires.": {
+  "ru": "Butler напомнит, когда он истекает.",
+  "de": "Butler sagt Bescheid, bevor er abläuft.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Photograph the ID": {
+  "ru": "Сфотографировать удостоверение",
+  "de": "Ausweis fotografieren",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "A letter": {
+  "ru": "Письмо",
+  "de": "Ein Brief",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Butler explains it and remembers the deadline.": {
+  "ru": "Butler объяснит его и запомнит срок.",
+  "de": "Butler erklärt ihn und merkt sich die Frist.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Photograph the letter": {
+  "ru": "Сфотографировать письмо",
+  "de": "Brief fotografieren",
+  "files": [
+   "butler-meldet.js",
+   "dokumente-butler.js"
+  ]
+ },
+ "A contract": {
+  "ru": "Договор",
+  "de": "Ein Vertrag",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Then you see costs and notice period.": {
+  "ru": "Тогда видны расходы и срок расторжения.",
+  "de": "Dann sehen Sie Kosten und Kündigungsfrist.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Photograph the contract": {
+  "ru": "Сфотографировать договор",
+  "de": "Vertrag fotografieren",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "%n new documents, not backed up": {
+  "ru": "Новых документов без копии: %n",
+  "de": "%n neue Dokumente, nicht gesichert",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "If the phone is lost, they are gone.": {
+  "ru": "Если телефон потеряется, они пропадут.",
+  "de": "Geht das Telefon verloren, sind sie weg.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Back up now": {
+  "ru": "Сохранить сейчас",
+  "de": "Jetzt sichern",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Encrypted with your password. Best in iCloud Drive.": {
+  "ru": "Зашифровано Вашим паролем. Лучше всего в iCloud Drive.",
+  "de": "Verschlüsselt mit Ihrem Passwort. Am besten in iCloud Drive.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "May Butler notify you?": {
+  "ru": "Можно Butler будет сообщать?",
+  "de": "Darf Butler sich melden?",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Even when the app is closed.": {
+  "ru": "Даже когда приложение закрыто.",
+  "de": "Auch wenn die App zu ist.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "New letters": {
+  "ru": "Новые письма",
+  "de": "Neue Briefe",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "as soon as something arrives": {
+  "ru": "как только что-то придёт",
+  "de": "sobald etwas ankommt",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "7, 3 and 1 day before": {
+  "ru": "за 7, 3 и 1 день",
+  "de": "7, 3 und 1 Tag vorher",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "once a month": {
+  "ru": "раз в месяц",
+  "de": "einmal im Monat",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "A message never says what it is about. The server only knows the date of a deadline, never the title.": {
+  "ru": "В сообщении никогда не написано, о чём речь. Сервер знает только дату срока, но не название.",
+  "de": "In der Nachricht steht nie, worum es geht. Der Server kennt nur das Datum einer Frist, nie den Titel.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Yes, please": {
+  "ru": "Да, пожалуйста",
+  "de": "Ja, bitte",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "No, thanks": {
+  "ru": "Нет, спасибо",
+  "de": "Nein, danke",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Notifications": {
+  "ru": "Уведомления",
+  "de": "Meldungen",
+  "files": [
+   "butler-meldet.js",
+   "kalender-nz.js",
+   "profil-glas.js"
+  ]
+ },
+ "Turn on notifications": {
+  "ru": "Включить уведомления",
+  "de": "Meldungen einschalten",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Turn off on this phone": {
+  "ru": "Выключить на этом телефоне",
+  "de": "Auf diesem Telefon ausschalten",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Send a test": {
+  "ru": "Отправить пробное",
+  "de": "Testnachricht senden",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Notifications are on": {
+  "ru": "Уведомления включены",
+  "de": "Meldungen sind an",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Notifications are off": {
+  "ru": "Уведомления выключены",
+  "de": "Meldungen sind aus",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Sent. Close the app and wait a moment.": {
+  "ru": "Отправлено. Закройте приложение и подождите пару секунд.",
+  "de": "Gesendet. App schließen und kurz warten.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "The phone blocks notifications. Please allow them in iPhone Settings → Notifications → Butler.": {
+  "ru": "Телефон запрещает уведомления. Разрешите их в настройках iPhone → Уведомления → Butler.",
+  "de": "Das Telefon blockiert Meldungen. Bitte in iPhone-Einstellungen → Mitteilungen → Butler erlauben.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "First add Butler to the Home Screen: Share → “Add to Home Screen”. iOS 16.4 or newer is needed.": {
+  "ru": "Сначала добавьте Butler на экран «Домой»: «Поделиться» → «На экран „Домой“». Нужна iOS 16.4 или новее.",
+  "de": "Bitte zuerst Butler zum Home-Bildschirm hinzufügen: Teilen → „Zum Home-Bildschirm“. Nötig ist iOS 16.4 oder neuer.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "First create a Butler address under “Mail”: notifications come through it.": {
+  "ru": "Сначала создайте адрес Butler в «Письмах»: через него приходят уведомления.",
+  "de": "Bitte zuerst unter „Post“ eine Butler-Adresse anlegen: Darüber kommen die Meldungen.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "The Butler server is not updated yet. Notifications are not available.": {
+  "ru": "Сервер Butler ещё не обновлён. Уведомления пока недоступны.",
+  "de": "Der Butler-Server ist noch nicht aktualisiert. Meldungen gehen noch nicht.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "A new letter has arrived": {
+  "ru": "Пришло новое письмо",
+  "de": "Ein neuer Brief ist da",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Tap and Butler explains it.": {
+  "ru": "Нажмите, и Butler объяснит его.",
+  "de": "Tippen, dann erklärt Butler ihn.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "A deadline in %n days": {
+  "ru": "Срок через %n дн.",
+  "de": "Eine Frist in %n Tagen",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "A deadline is tomorrow": {
+  "ru": "Срок завтра",
+  "de": "Eine Frist ist morgen",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "%n deadlines are coming up": {
+  "ru": "Ближайших сроков: %n",
+  "de": "%n Fristen stehen bald an",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Tap to see.": {
+  "ru": "Нажмите, чтобы посмотреть.",
+  "de": "Tippen, um sie zu sehen.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Time for a backup": {
+  "ru": "Пора сделать копию",
+  "de": "Zeit für eine Sicherung",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "One tap and everything is safe.": {
+  "ru": "Одно нажатие, и всё в безопасности.",
+  "de": "Ein Tipp, und alles ist sicher.",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Butler can reach you": {
+  "ru": "Butler на связи",
+  "de": "Butler kann sich melden",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "Notifications work.": {
+  "ru": "Уведомления работают.",
+  "de": "Die Meldungen funktionieren.",
+  "files": [
+   "butler-meldet.js"
   ]
  },
  "Butler suggests": {
@@ -9240,13 +9563,6 @@
  "Take a photo of the letter: Butler finds sender, date and deadline – without internet. Explaining a letter in its own words needs the online AI; that comes later and only with your consent.": {
   "ru": "Сфотографируйте письмо: Батлер найдёт отправителя, дату и срок — без интернета. Объяснить письмо своими словами Батлер сможет с онлайн-ИИ: это будет позже и только с Вашего согласия.",
   "de": "Fotografieren Sie den Brief: Butler findet Absender, Datum und Frist – ohne Internet. Einen Brief in eigenen Worten erklären kann Butler erst mit der Online-KI; die kommt später und nur mit Ihrer Zustimmung.",
-  "files": [
-   "dokumente-butler.js"
-  ]
- },
- "Photograph the letter": {
-  "ru": "Сфотографировать письмо",
-  "de": "Brief fotografieren",
   "files": [
    "dokumente-butler.js"
   ]
@@ -11959,13 +12275,6 @@
  "Tomorrow": {
   "ru": "Завтра",
   "de": "Morgen",
-  "files": [
-   "kalender-nz.js"
-  ]
- },
- "Notifications": {
-  "ru": "Уведомления",
-  "de": "Mitteilungen",
   "files": [
    "kalender-nz.js"
   ]
@@ -15164,14 +15473,6 @@
  "Passport": {
   "ru": "Паспорт",
   "de": "Reisepass",
-  "files": [
-   "mappen.js",
-   "reisen.js"
-  ]
- },
- "ID card": {
-  "ru": "Удостоверение личности",
-  "de": "Personalausweis / ID",
   "files": [
    "mappen.js",
    "reisen.js"

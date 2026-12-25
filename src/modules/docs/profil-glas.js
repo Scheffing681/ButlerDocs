@@ -9,6 +9,7 @@ const PG_S = {
   dat: ['Данные', 'Daten', 'Data'], dat_s: ['Резервная копия · переезд · защита', 'Sicherung · Umzug · Datenschutz', 'Backup · move · privacy'],
   but: ['Батлер', 'Butler', 'Butler'], but_s: ['Права · журнал · правила', 'Rechte · Verlauf · Regeln', 'Rights · history · rules'],
   lang: ['Язык', 'Sprache', 'Language'], tarif: ['Тариф', 'Tarif', 'Plan'], tour: ['Введение', 'Einführung', 'Intro'], upd: ['Обновления', 'Updates', 'Updates'],
+  meld: ['Уведомления', 'Meldungen', 'Notifications'],
   bk: ['Нет резервной копии', 'Sicherung fehlt', 'No backup yet'], bk_go: ['сохранить ›', 'jetzt sichern ›', 'back up ›'],
   out: ['Выйти', 'Abmelden', 'Sign out'],
   hapt: ['Вибрация при нажатии', 'Vibration beim Antippen', 'Vibrate on tap'],
@@ -24,12 +25,13 @@ const PG_G = {
   tarif: '<path d="M4 8l4 4 4-7 4 7 4-4-2 11H6z"/>',
   tour: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/>',
   upd: '<path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/>',
+  meld: '<path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.500a2 2 0 0 0 4 0"/>',
   warn: '<path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17h.01"/>',
   out: '<path d="M14 4h5v16h-5M10 8l-4 4 4 4M6 12h10"/>',
 };
 const pgSv = (k, w) => `<svg viewBox="0 0 24 24" width="${w}" height="${w}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${PG_G[k]}</svg>`;
 let pgTab = '';
-const PG_SM = { lang: { a: 'sheet', s: 'lang' }, tarif: { a: 'plopen' }, tour: { a: 'td9help' }, upd: { a: 'upchk' } };
+const PG_SM = { meld: { a: 'pnsheet' }, lang: { a: 'sheet', s: 'lang' }, tarif: { a: 'plopen' }, tour: { a: 'td9help' }, upd: { a: 'upchk' } };
 const PG_GRP = ['aus', 'sich', 'dat', 'but'];
 /* which existing part belongs to which key */
 const pgOf = e => {

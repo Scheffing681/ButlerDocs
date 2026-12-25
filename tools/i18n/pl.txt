@@ -3194,3 +3194,45 @@
 3192	Wysłać zdjęcie do AI?
 3193	Na zdjęciu widać wszystko z kartki, także imię i numery. Na zdjęciach Butler nie może tego zastąpić.
 3194	Tak, wyślij
+3195	Witamy
+3196	Trzy zdjęcia i Butler może zacząć.
+3197	Butler da znać, zanim straci ważność.
+3198	Sfotografuj dowód
+3199	List
+3200	Butler go wyjaśni i zapamięta termin.
+3201	Umowa
+3202	Wtedy widać koszty i termin wypowiedzenia.
+3203	Sfotografuj umowę
+3204	Nowe dokumenty bez kopii: %n
+3205	Jeśli zgubisz telefon, przepadną.
+3206	Zrób kopię teraz
+3207	Zaszyfrowane Twoim hasłem. Najlepiej w iCloud Drive.
+3208	Czy Butler może się odzywać?
+3209	Także gdy aplikacja jest zamknięta.
+3210	Nowe listy
+3211	gdy tylko coś przyjdzie
+3212	7, 3 i 1 dzień wcześniej
+3213	raz w miesiącu
+3214	W powiadomieniu nigdy nie ma treści sprawy. Serwer zna tylko datę terminu, nigdy tytuł.
+3215	Tak, proszę
+3216	Nie, dziękuję
+3217	Włącz powiadomienia
+3218	Wyłącz na tym telefonie
+3219	Wyślij test
+3220	Powiadomienia są włączone
+3221	Powiadomienia są wyłączone
+3222	Wysłano. Zamknij aplikację i chwilę poczekaj.
+3223	Telefon blokuje powiadomienia. Zezwól w Ustawieniach iPhone’a → Powiadomienia → Butler.
+3224	Najpierw dodaj Butlera do ekranu początkowego: Udostępnij → „Do ekranu początkowego”. Potrzebny iOS 16.4 lub nowszy.
+3225	Najpierw utwórz adres Butlera w „Poczcie”: przez niego przychodzą powiadomienia.
+3226	Serwer Butlera nie jest jeszcze zaktualizowany. Powiadomienia na razie nie działają.
+3227	Przyszedł nowy list
+3228	Dotknij, a Butler go wyjaśni.
+3229	Termin za %n dni
+3230	Jutro mija termin
+3231	Zbliżające się terminy: %n
+3232	Dotknij, aby zobaczyć.
+3233	Czas na kopię
+3234	Jedno dotknięcie i wszystko jest bezpieczne.
+3235	Butler może się odezwać
+3236	Powiadomienia działają.

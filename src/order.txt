@@ -168,3 +168,4 @@ docs/pii-mask.js
 docs/brief-aktion.js
 docs/abo.js
 docs/auto-anmelden.js
+docs/butler-meldet.js

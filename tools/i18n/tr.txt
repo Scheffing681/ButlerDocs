@@ -3194,3 +3194,45 @@
 3192	Fotoğraf yapay zekâya gönderilsin mi?
 3193	Fotoğrafta kâğıttaki her şey görünür, ad ve numaralar da. Butler bunu fotoğraflarda değiştiremez.
 3194	Evet, gönder
+3195	Hoş geldiniz
+3196	Üç fotoğraf, sonra Butler başlayabilir.
+3197	Butler, süresi dolmadan haber verir.
+3198	Kimliği fotoğrafla
+3199	Bir mektup
+3200	Butler onu açıklar ve süreyi aklında tutar.
+3201	Bir sözleşme
+3202	Böylece maliyeti ve fesih süresini görürsünüz.
+3203	Sözleşmeyi fotoğrafla
+3204	%n yeni belge yedeklenmedi
+3205	Telefon kaybolursa onlar da gider.
+3206	Şimdi yedekle
+3207	Parolanızla şifrelenir. En iyisi iCloud Drive.
+3208	Butler size haber verebilir mi?
+3209	Uygulama kapalıyken de.
+3210	Yeni mektuplar
+3211	bir şey gelir gelmez
+3212	7, 3 ve 1 gün önce
+3213	ayda bir
+3214	Bildirimde konunun ne olduğu asla yazmaz. Sunucu yalnızca sürenin tarihini bilir, başlığını asla.
+3215	Evet, lütfen
+3216	Hayır, teşekkürler
+3217	Bildirimleri aç
+3218	Bu telefonda kapat
+3219	Deneme bildirimi gönder
+3220	Bildirimler açık
+3221	Bildirimler kapalı
+3222	Gönderildi. Uygulamayı kapatıp biraz bekleyin.
+3223	Telefon bildirimleri engelliyor. Lütfen iPhone Ayarlar → Bildirimler → Butler bölümünden izin verin.
+3224	Önce Butler’ı ana ekrana ekleyin: Paylaş → “Ana Ekrana Ekle”. iOS 16.4 veya üstü gerekir.
+3225	Önce “Posta” bölümünde bir Butler adresi oluşturun: bildirimler onun üzerinden gelir.
+3226	Butler sunucusu henüz güncellenmedi. Bildirimler şimdilik çalışmıyor.
+3227	Yeni bir mektup geldi
+3228	Dokunun, Butler açıklasın.
+3229	%n gün içinde bir süre doluyor
+3230	Yarın bir süre doluyor
+3231	%n süre yaklaşıyor
+3232	Görmek için dokunun.
+3233	Yedekleme zamanı
+3234	Tek dokunuş, her şey güvende.
+3235	Butler size ulaşabiliyor
+3236	Bildirimler çalışıyor.

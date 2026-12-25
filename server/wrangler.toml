@@ -5,6 +5,10 @@ compatibility_date = "2026-12-01"
 
 routes = [ { pattern = "butlerx.de/*", zone_name = "butlerx.de" } ]
 
+# Daily messages (deadlines 7/3/1 days before, backup). Dashboard: Settings → Triggers → Cron Triggers
+[triggers]
+crons = ["0 8 * * *"]
+
 [vars]
 DOMAIN = "butlerx.de"
 

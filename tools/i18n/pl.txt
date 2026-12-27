@@ -3339,3 +3339,84 @@
 3337	Poprzedni widok
 3338	Nowy prosty widok
 3339	Dokumenty na wypadek nagły
+3340	Portfel
+3341	Pana/Pani portfel jest gotowy
+3342	Dotknij, aby otworzyć
+3343	Znaleziono kart: %n
+3344	Butler znalazł je w dokumentach. Czego nie wkładać, wystarczy dotknąć.
+3345	Włóż do portfela
+3346	Nie ma jeszcze kart
+3347	Proszę sfotografować pierwszą kartę, resztę uzupełni Butler.
+3348	Znaleziono nowych kart: %n
+3349	Karty
+3350	Kopie, nie są to dokumenty urzędowe
+3351	Kopia, nie jest dokumentem urzędowym
+3352	Moje
+3353	Nowa karta
+3354	Karta ubezpieczenia zdrowotnego
+3355	Dowód rejestracyjny
+3356	Karta członkowska
+3357	Karta klienta
+3358	Ubezpieczenie społeczne
+3359	Legitymacja osoby niepełnosprawnej
+3360	Inna karta
+3361	Czyja
+3362	Jaka karta?
+3363	Zobacz zdjęcie
+3364	Wyślij kopię
+3365	Wyjmij z portfela
+3366	Dokument zostaje w „Dokumentach”.
+3367	jeszcze %n tyg.
+3368	Proszę rozjaśnić ekran
+3369	Nie ma jeszcze zdjęcia
+3370	Sfotografuj kartę
+3371	Butler czyta ją bezpośrednio w telefonie
+3372	Wpisz ręcznie
+3373	Z moich dokumentów
+3374	Butler czyta kartę …
+3375	Rozpoznano: %n. Zgadza się?
+3376	Proszę sprawdzić
+3377	Sfotografuj tył
+3378	Tył dodany
+3379	Kod kreskowy odczytany
+3380	Pokazuj jako kod kreskowy
+3381	Do portfela
+3382	Kart bankowych lepiej tu nie trzymać
+3383	Potrzebny numer lub zdjęcie
+3384	Traci ważność za %n dni.
+3385	Już nieważny.
+3386	Co dalej:
+3387	Wpisz termin
+3388	Znajdź stronę mojego miasta
+3389	Termin w Bürgeramt
+3390	Do Führerscheinstelle
+3391	Termin w Ausländerbehörde
+3392	Zapytać wystawcę
+3393	Kasa zwykle sama przysyła nową
+3394	Zdjęcie biometryczne
+3395	cyfrowe: u fotografa lub w urzędzie
+3396	Zabrać stary dokument
+3397	co jeszcze potrzebne, powie urząd
+3398	Wpisano do kalendarza
+3399	Na co?
+3400	U lekarza
+3401	Samochodem
+3402	W podróży
+3403	Na zakupach
+3404	W urzędzie
+3405	Proszę powiedzieć, dokąd Pan/Pani idzie
+3406	Brakuje jeszcze: %l
+3407	Nie zrozumiano. Proszę wybrać.
+3408	Bezpieczna kopia
+3409	Dla kogo jest kopia?
+3410	np. Hausverwaltung Meier
+3411	Zakryj numer
+3412	Butler zakryje go, jeśli go znajdzie. Potem Pan/Pani sprawdza i zakrywa resztę palcem.
+3413	Zrób kopię
+3414	Tworzenie kopii …
+3415	Oryginał zostaje w telefonie.
+3416	Kopia zapisana jako plik
+3417	Kopia jest gotowa
+3418	Duże karty
+3419	pojedynczo, z dużymi przyciskami
+3420	Jako stos

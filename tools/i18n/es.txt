@@ -3339,3 +3339,84 @@
 3337	Vista anterior
 3338	Nueva vista sencilla
 3339	Documentos de emergencia
+3340	Cartera
+3341	Su cartera está lista
+3342	Toque para abrir
+3343	%n tarjetas encontradas
+3344	Butler las encontró en sus documentos. Toque las que no quiera incluir.
+3345	Guardar
+3346	Aún no hay tarjetas
+3347	Fotografíe la primera tarjeta y Butler rellena el resto.
+3348	%n tarjetas nuevas encontradas
+3349	Tarjetas
+3350	Copias, no documentos oficiales
+3351	Copia, no es un documento oficial
+3352	Mías
+3353	Tarjeta nueva
+3354	Tarjeta sanitaria
+3355	Permiso de circulación
+3356	Carné de socio
+3357	Tarjeta de cliente
+3358	Seguridad social
+3359	Tarjeta de discapacidad
+3360	Otra tarjeta
+3361	De quién
+3362	¿Qué tarjeta?
+3363	Ver la foto
+3364	Enviar una copia
+3365	Sacar de la cartera
+3366	El documento permanece en «Documentos».
+3367	quedan %n semanas
+3368	Suba el brillo de la pantalla
+3369	Aún no hay foto
+3370	Fotografiar la tarjeta
+3371	Butler la lee en el propio teléfono
+3372	Introducir a mano
+3373	De mis documentos
+3374	Butler está leyendo la tarjeta …
+3375	Reconocido: %n. ¿Es correcto?
+3376	Compruébelo, por favor
+3377	Fotografiar el reverso
+3378	Reverso añadido
+3379	Código de barras leído
+3380	Mostrar como código de barras
+3381	A la cartera
+3382	Mejor no guardar aquí tarjetas bancarias
+3383	Hace falta un número o una foto
+3384	Caduca en %n días.
+3385	Ya ha caducado.
+3386	Siguientes pasos:
+3387	Anotar una cita
+3388	Buscar la web de mi ciudad
+3389	Cita en el Bürgeramt
+3390	Ir a la Führerscheinstelle
+3391	Cita en la Ausländerbehörde
+3392	Preguntar al emisor
+3393	La aseguradora suele enviar una nueva
+3394	Foto biométrica
+3395	digital: en un estudio o en la oficina
+3396	Llevar el documento antiguo
+3397	la oficina le dirá qué más hace falta
+3398	Anotado en el calendario
+3399	¿Para qué?
+3400	En el médico
+3401	En coche
+3402	De viaje
+3403	De compras
+3404	En una oficina
+3405	Diga adónde va
+3406	Falta todavía: %l
+3407	No entendido. Elija, por favor.
+3408	Copia segura
+3409	¿Para quién es la copia?
+3410	p. ej. Hausverwaltung Meier
+3411	Ocultar el número
+3412	Butler lo oculta si lo encuentra. Después usted revisa y tapa lo demás con el dedo.
+3413	Hacer la copia
+3414	Preparando la copia …
+3415	El original se queda en su teléfono.
+3416	Copia guardada como archivo
+3417	La copia está lista
+3418	Tarjetas grandes
+3419	una a una, con botones grandes
+3420	En montón

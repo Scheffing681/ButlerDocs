@@ -422,6 +422,7 @@
    "glas-start.js",
    "kacheln.js",
    "nachlass-plus.js",
+   "wallet.js",
    "zentrale.js"
   ]
  },
@@ -1283,6 +1284,7 @@
    "search-places.js",
    "start.js",
    "ueberblick.js",
+   "wallet.js",
    "werkzeuge.js",
    "zentrale.js"
   ]
@@ -1657,7 +1659,8 @@
    "finanzen.js",
    "kontakte-post.js",
    "notizen.js",
-   "vertraege-abos.js"
+   "vertraege-abos.js",
+   "wallet.js"
   ]
  },
  "Shift": {
@@ -2323,7 +2326,8 @@
   "ru": "Прививочный паспорт",
   "de": "Impfpass",
   "files": [
-   "areas-glas.js"
+   "areas-glas.js",
+   "wallet.js"
   ]
  },
  "every page with entries": {
@@ -3566,7 +3570,8 @@
   "de": "Uhrzeit",
   "files": [
    "behoerden-termine.js",
-   "briefe.js"
+   "briefe.js",
+   "wallet.js"
   ]
  },
  "What for": {
@@ -3672,6 +3677,7 @@
    "start-einfach.js",
    "start-glas.js",
    "startplan.js",
+   "wallet.js",
    "zentrale.js"
   ]
  },
@@ -4143,7 +4149,8 @@
    "briefe.js",
    "business-plus.js",
    "passwoerter.js",
-   "schutz.js"
+   "schutz.js",
+   "wallet.js"
   ]
  },
  "Show": {
@@ -4152,7 +4159,8 @@
   "files": [
    "behoerden.js",
    "start-einfach.js",
-   "ueberblick.js"
+   "ueberblick.js",
+   "wallet.js"
   ]
  },
  "secret – in the vault": {
@@ -4208,7 +4216,8 @@
    "behoerden.js",
    "brief-aktion.js",
    "familie-dok.js",
-   "finanzen2.js"
+   "finanzen2.js",
+   "wallet.js"
   ]
  },
  "Deleted": {
@@ -4232,7 +4241,8 @@
    "passwoerter.js",
    "seiten.js",
    "sicherheit.js",
-   "stimme-gespraech.js"
+   "stimme-gespraech.js",
+   "wallet.js"
   ]
  },
  "e.g. Ausländerbehörde": {
@@ -4365,7 +4375,8 @@
   "files": [
    "behoerden.js",
    "eingang-smart.js",
-   "mappen.js"
+   "mappen.js",
+   "wallet.js"
   ]
  },
  "secret": {
@@ -4544,7 +4555,8 @@
   "files": [
    "behoerden.js",
    "schutz.js",
-   "start-einfach.js"
+   "start-einfach.js",
+   "wallet.js"
   ]
  },
  "Back": {
@@ -4553,7 +4565,8 @@
   "files": [
    "behoerden.js",
    "butler-glas.js",
-   "stimme-gespraech.js"
+   "stimme-gespraech.js",
+   "wallet.js"
   ]
  },
  "Skip": {
@@ -5883,7 +5896,8 @@
   "files": [
    "briefe.js",
    "design.js",
-   "post-gespraech.js"
+   "post-gespraech.js",
+   "wallet.js"
   ]
  },
  "As draft": {
@@ -8241,7 +8255,8 @@
   "files": [
    "butler-meldet.js",
    "mappen.js",
-   "reisen.js"
+   "reisen.js",
+   "wallet.js"
   ]
  },
  "Butler tells you before it expires.": {
@@ -9247,7 +9262,8 @@
   "de": "Gültig bis",
   "files": [
    "doc-kompakt.js",
-   "mappen.js"
+   "mappen.js",
+   "wallet.js"
   ]
  },
  "%n pages": {
@@ -15563,14 +15579,16 @@
   "de": "Reisepass",
   "files": [
    "mappen.js",
-   "reisen.js"
+   "reisen.js",
+   "wallet.js"
   ]
  },
  "Residence permit": {
   "ru": "Вид на жительство",
   "de": "Aufenthaltstitel",
   "files": [
-   "mappen.js"
+   "mappen.js",
+   "wallet.js"
   ]
  },
  "Registering a car": {
@@ -18574,7 +18592,8 @@
   "ru": "истёк",
   "de": "abgelaufen",
   "files": [
-   "raum.js"
+   "raum.js",
+   "wallet.js"
   ]
  },
  "Ask Butler": {
@@ -18630,7 +18649,8 @@
   "ru": "Водительские права",
   "de": "Führerschein",
   "files": [
-   "reisen.js"
+   "reisen.js",
+   "wallet.js"
   ]
  },
  "European health card (EHIC)": {
@@ -20667,7 +20687,8 @@
   "de": "noch %n Tage",
   "files": [
    "start-einfach.js",
-   "vertraege-abos.js"
+   "vertraege-abos.js",
+   "wallet.js"
   ]
  },
  "%n new to check": {
@@ -20724,6 +20745,14 @@
   "de": "Auf den Start passen drei Ordner",
   "files": [
    "start-einfach.js"
+  ]
+ },
+ "Wallet": {
+  "ru": "Кошелёк",
+  "de": "Wallet",
+  "files": [
+   "start-einfach.js",
+   "wallet.js"
   ]
  },
  "%n more folders": {
@@ -23253,6 +23282,566 @@
   "de": "%a von %b · wo die Originale liegen",
   "files": [
    "vorsorge.js"
+  ]
+ },
+ "Your wallet is ready": {
+  "ru": "Ваш кошелёк готов",
+  "de": "Ihre Wallet ist bereit",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Tap to open": {
+  "ru": "Нажмите, чтобы открыть",
+  "de": "Zum Öffnen tippen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "%n cards found": {
+  "ru": "Найдено карт: %n",
+  "de": "%n Karten gefunden",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Butler found them in your documents. Tap what you do not want inside.": {
+  "ru": "Butler нашёл их в Ваших документах. Ненужную карту просто нажмите.",
+  "de": "Butler hat sie in Ihren Dokumenten gefunden. Was nicht hinein soll, einfach antippen.",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Put them in": {
+  "ru": "Положить в кошелёк",
+  "de": "Übernehmen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "No cards yet": {
+  "ru": "Карт пока нет",
+  "de": "Noch keine Karten",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Photograph the first card, Butler fills in the rest.": {
+  "ru": "Сфотографируйте первую карту, Butler заполнит остальное.",
+  "de": "Fotografieren Sie die erste Karte, Butler füllt den Rest aus.",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "%n new cards found": {
+  "ru": "Найдены новые карты: %n",
+  "de": "%n neue Karten gefunden",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Cards": {
+  "ru": "Карты",
+  "de": "Karten",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Copies, not official documents": {
+  "ru": "Копии, не официальные документы",
+  "de": "Kopien, keine amtlichen Ausweise",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Copy, not an official document": {
+  "ru": "Копия, не официальный документ",
+  "de": "Kopie, kein amtlicher Ausweis",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Mine": {
+  "ru": "Мои",
+  "de": "Meine",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "New card": {
+  "ru": "Новая карта",
+  "de": "Neue Karte",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Health card": {
+  "ru": "Карта медстраховки",
+  "de": "Gesundheitskarte",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Vehicle papers": {
+  "ru": "Техпаспорт авто",
+  "de": "Fahrzeugschein",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Membership card": {
+  "ru": "Клуб, членство",
+  "de": "Mitgliedskarte",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Loyalty card": {
+  "ru": "Карта магазина",
+  "de": "Kundenkarte",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Social security": {
+  "ru": "Номер соцстрахования",
+  "de": "Sozialversicherung",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Disability card": {
+  "ru": "Удостоверение инвалида",
+  "de": "Schwerbehindertenausweis",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Other card": {
+  "ru": "Другая карта",
+  "de": "Andere Karte",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Whose": {
+  "ru": "Чья",
+  "de": "Von wem",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Which card?": {
+  "ru": "Какая карта?",
+  "de": "Welche Karte?",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "View photo": {
+  "ru": "Фото",
+  "de": "Foto ansehen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Send a copy": {
+  "ru": "Отправить копию",
+  "de": "Kopie senden",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Take out of the wallet": {
+  "ru": "Убрать из кошелька",
+  "de": "Aus der Wallet nehmen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "The document stays in “Documents”.": {
+  "ru": "Документ останется в «Документах».",
+  "de": "Das Dokument bleibt in „Dokumente“.",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "%n weeks left": {
+  "ru": "ещё %n нед.",
+  "de": "noch %n Wochen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Please turn the brightness up": {
+  "ru": "Сделайте экран ярче",
+  "de": "Bildschirm bitte hell stellen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "No photo yet": {
+  "ru": "Фото ещё нет",
+  "de": "Noch kein Foto",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Photograph the card": {
+  "ru": "Сфотографировать карту",
+  "de": "Karte fotografieren",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Butler reads it right on the phone": {
+  "ru": "Butler прочитает её прямо на телефоне",
+  "de": "Butler liest sie direkt auf dem Telefon",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Enter by hand": {
+  "ru": "Ввести вручную",
+  "de": "Von Hand eingeben",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "From my documents": {
+  "ru": "Взять из документов",
+  "de": "Aus meinen Dokumenten",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Butler is reading the card …": {
+  "ru": "Butler читает карту …",
+  "de": "Butler liest die Karte …",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Recognised: %n. Is that right?": {
+  "ru": "Узнал: %n. Всё верно?",
+  "de": "%n erkannt. Stimmt das?",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Please check": {
+  "ru": "Проверьте, пожалуйста",
+  "de": "Bitte prüfen Sie",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Photograph the back": {
+  "ru": "Снять обратную сторону",
+  "de": "Rückseite fotografieren",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Back side added": {
+  "ru": "Обратная сторона есть",
+  "de": "Rückseite ist dabei",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Barcode read": {
+  "ru": "Штрихкод прочитан",
+  "de": "Strichcode gelesen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Show as a barcode": {
+  "ru": "Показывать как штрихкод",
+  "de": "Als Strichcode zeigen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Into the wallet": {
+  "ru": "В кошелёк",
+  "de": "In die Wallet",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Bank cards are better kept elsewhere": {
+  "ru": "Банковские карты лучше сюда не класть",
+  "de": "Bankkarten gehören besser nicht hierher",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "A number or a photo is needed": {
+  "ru": "Нужен номер или фото",
+  "de": "Bitte Nummer oder Foto",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Expires in %n days.": {
+  "ru": "Заканчивается через %n дн.",
+  "de": "Läuft in %n Tagen ab.",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Has already expired.": {
+  "ru": "Срок уже прошёл.",
+  "de": "Ist schon abgelaufen.",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "What to do next:": {
+  "ru": "Что делать дальше:",
+  "de": "So geht es weiter:",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Enter an appointment": {
+  "ru": "Записать встречу",
+  "de": "Termin eintragen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Find my city’s website": {
+  "ru": "Найти сайт моего города",
+  "de": "Seite meiner Stadt suchen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Appointment at the Bürgeramt": {
+  "ru": "Записаться в Bürgeramt",
+  "de": "Termin im Bürgeramt",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Go to the Führerscheinstelle": {
+  "ru": "Обратиться в Führerscheinstelle",
+  "de": "Zur Führerscheinstelle",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Appointment at the Ausländerbehörde": {
+  "ru": "Записаться в Ausländerbehörde",
+  "de": "Termin bei der Ausländerbehörde",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Ask the issuer": {
+  "ru": "Спросить там, где выдали карту",
+  "de": "Beim Aussteller nachfragen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "The insurer usually sends a new one": {
+  "ru": "Касса обычно присылает новую сама",
+  "de": "Die Kasse schickt meist selbst eine neue",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Biometric photo": {
+  "ru": "Биометрическое фото",
+  "de": "Biometrisches Foto",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "digital: from a photo studio or at the office": {
+  "ru": "цифровое: у фотографа или в ведомстве",
+  "de": "digital: vom Fotostudio oder im Amt",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Bring the old document": {
+  "ru": "Взять старый документ",
+  "de": "Alten Ausweis mitnehmen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "the office will tell you what else is needed": {
+  "ru": "что ещё нужно, скажет ведомство",
+  "de": "was noch nötig ist, sagt das Amt",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Entered in the calendar": {
+  "ru": "Записано в календарь",
+  "de": "Im Kalender eingetragen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "What for?": {
+  "ru": "Для чего?",
+  "de": "Wofür?",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "At the doctor": {
+  "ru": "К врачу",
+  "de": "Beim Arzt",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "By car": {
+  "ru": "За рулём",
+  "de": "Mit dem Auto",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Travelling": {
+  "ru": "В поездку",
+  "de": "Auf Reisen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Shopping": {
+  "ru": "В магазин",
+  "de": "Einkaufen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "At an office": {
+  "ru": "В ведомство",
+  "de": "Im Amt",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Say where you are going": {
+  "ru": "Скажите, куда Вы идёте",
+  "de": "Sagen Sie, wohin Sie gehen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Still missing: %l": {
+  "ru": "Ещё не хватает: %l",
+  "de": "Es fehlt noch: %l",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Not understood. Please choose.": {
+  "ru": "Не понял. Выберите, пожалуйста.",
+  "de": "Nicht verstanden. Bitte auswählen.",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Safe copy": {
+  "ru": "Безопасная копия",
+  "de": "Sichere Kopie",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Who is the copy for?": {
+  "ru": "Для кого копия?",
+  "de": "Für wen ist die Kopie?",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "e.g. property management Meier": {
+  "ru": "например, Hausverwaltung Meier",
+  "de": "z. B. Hausverwaltung Meier",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Cover the number": {
+  "ru": "Закрыть номер",
+  "de": "Nummer verdecken",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Butler covers it if he finds it. Then you check and cover more with your finger.": {
+  "ru": "Butler закроет его, если найдёт. Потом Вы сами проверите и закроете лишнее пальцем.",
+  "de": "Butler verdeckt sie, wenn er sie findet. Danach prüfen Sie selbst und streichen weiteres mit dem Finger.",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Make the copy": {
+  "ru": "Сделать копию",
+  "de": "Kopie machen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Making the copy …": {
+  "ru": "Копия готовится …",
+  "de": "Kopie wird gemacht …",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "The original stays on your phone.": {
+  "ru": "Оригинал остаётся на Вашем телефоне.",
+  "de": "Das Original bleibt auf Ihrem Telefon.",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Copy saved as a file": {
+  "ru": "Копия сохранена как файл",
+  "de": "Kopie als Datei gespeichert",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "The copy is ready": {
+  "ru": "Копия готова",
+  "de": "Kopie ist fertig",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "Large cards": {
+  "ru": "Крупные карты",
+  "de": "Große Karten",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "one by one, with large buttons": {
+  "ru": "по одной, с большими кнопками",
+  "de": "einzeln, mit großen Knöpfen",
+  "files": [
+   "wallet.js"
+  ]
+ },
+ "As a stack": {
+  "ru": "Стопкой",
+  "de": "Als Stapel",
+  "files": [
+   "wallet.js"
   ]
  },
  "Personal details": {

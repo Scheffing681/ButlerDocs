@@ -27,7 +27,7 @@ function bnEditor(){const D=m.bnD||bdNavSlots(),sel=m.bnSel==null?-1:+m.bnSel,di
 function bnPaint(){const sc=document.querySelector('.screen.ly6');if(!sc)return;let ed=sc.querySelector('.bned');const h=bnEditor();if(ed){ed.outerHTML=h;return}
  const a=sc.querySelector('#ly6nav');if(!a)return;a.insertAdjacentHTML('beforebegin',h);sc.classList.add('bnon')}
 Hooks.on('render',()=>{try{if(typeof bdOn!=='function'||!bdOn()||m.route!=='ly6'){m.bnD=null;m.bnSel=null;return}bnPaint()}catch(e){Hooks.err('bned',e)}});
-document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-bn]');if(!b)return;e.preventDefault();e.stopPropagation();const a=b.dataset.bn,D=(m.bnD||bdNavSlots()).slice();
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-bn=sel],[data-bn=put],[data-bn=reset],[data-bn=save]');if(!b)return;e.preventDefault();e.stopPropagation();const a=b.dataset.bn,D=(m.bnD||bdNavSlots()).slice();
  if(a==='sel'){const j=+b.dataset.i;if(D[j]==='mehr'){m.bnSel=null}else m.bnSel=m.bnSel===j?null:j}
  else if(a==='put'){let j=m.bnSel;const k=b.dataset.k,ex=D.indexOf(k);if(j==null||j<0){j=D.findIndex(x=>x!=='mehr'&&x!=='home');if(j<0)j=0}
   if(D[j]==='mehr')return;if(ex>=0&&ex!==j)D[ex]=D[j];D[j]=k;m.bnD=D;m.bnSel=null}

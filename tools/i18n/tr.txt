@@ -3339,3 +3339,84 @@
 3337	Önceki görünüm
 3338	Yeni sade görünüm
 3339	Acil durum belgeleri
+3340	Cüzdan
+3341	Cüzdanınız hazır
+3342	Açmak için dokunun
+3343	%n kart bulundu
+3344	Butler bunları belgelerinizde buldu. İçinde olmasını istemediğinize dokunun.
+3345	Cüzdana koy
+3346	Henüz kart yok
+3347	İlk kartın fotoğrafını çekin, gerisini Butler doldurur.
+3348	%n yeni kart bulundu
+3349	Kartlar
+3350	Kopyalar, resmî belge değildir
+3351	Kopya, resmî belge değildir
+3352	Benim
+3353	Yeni kart
+3354	Sağlık sigortası kartı
+3355	Araç ruhsatı
+3356	Üyelik kartı
+3357	Müşteri kartı
+3358	Sosyal sigorta
+3359	Engelli kimliği
+3360	Başka kart
+3361	Kimin
+3362	Hangi kart?
+3363	Fotoğrafı gör
+3364	Kopya gönder
+3365	Cüzdandan çıkar
+3366	Belge “Belgeler”de kalır.
+3367	%n hafta kaldı
+3368	Lütfen ekranı parlaklaştırın
+3369	Henüz fotoğraf yok
+3370	Kartın fotoğrafını çek
+3371	Butler onu doğrudan telefonda okur
+3372	Elle gir
+3373	Belgelerimden
+3374	Butler kartı okuyor …
+3375	Tanındı: %n. Doğru mu?
+3376	Lütfen kontrol edin
+3377	Arka yüzünü çek
+3378	Arka yüz eklendi
+3379	Barkod okundu
+3380	Barkod olarak göster
+3381	Cüzdana
+3382	Banka kartlarını buraya koymamak daha iyidir
+3383	Numara veya fotoğraf gerekli
+3384	%n gün içinde süresi doluyor.
+3385	Süresi dolmuş.
+3386	Şimdi ne yapmalı:
+3387	Randevu gir
+3388	Şehrimin sayfasını bul
+3389	Bürgeramt’tan randevu
+3390	Führerscheinstelle’ye başvurun
+3391	Ausländerbehörde’den randevu
+3392	Kartı veren yere sorun
+3393	Sigorta yenisini genellikle kendisi gönderir
+3394	Biyometrik fotoğraf
+3395	dijital: fotoğrafçıdan veya dairede
+3396	Eski belgeyi götürün
+3397	başka ne gerektiğini daire söyler
+3398	Takvime yazıldı
+3399	Ne için?
+3400	Doktorda
+3401	Arabayla
+3402	Yolculukta
+3403	Alışverişte
+3404	Resmî dairede
+3405	Nereye gittiğinizi söyleyin
+3406	Eksik: %l
+3407	Anlaşılmadı. Lütfen seçin.
+3408	Güvenli kopya
+3409	Kopya kimin için?
+3410	ör. Hausverwaltung Meier
+3411	Numarayı kapat
+3412	Butler bulursa kapatır. Sonra siz kontrol eder, gerisini parmağınızla kapatırsınız.
+3413	Kopyayı yap
+3414	Kopya hazırlanıyor …
+3415	Aslı telefonunuzda kalır.
+3416	Kopya dosya olarak kaydedildi
+3417	Kopya hazır
+3418	Büyük kartlar
+3419	tek tek, büyük düğmelerle
+3420	Deste olarak

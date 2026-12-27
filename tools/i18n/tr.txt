@@ -3420,3 +3420,6 @@
 3418	Büyük kartlar
 3419	tek tek, büyük düğmelerle
 3420	Deste olarak
+3421	kontrol edildi
+3422	Kutucuklu yeni görünüm
+3423	Önlem

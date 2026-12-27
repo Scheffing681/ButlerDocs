@@ -3420,3 +3420,6 @@
 3418	Grandes cartes
 3419	une par une, avec de grands boutons
 3420	En pile
+3421	vérifié
+3422	Nouvelle vue en tuiles
+3423	Prévoyance

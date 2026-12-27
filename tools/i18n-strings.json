@@ -45,7 +45,8 @@
    "screens-glas.js",
    "startplan.js",
    "steuer-plus.js",
-   "vorsorge.js"
+   "vorsorge.js",
+   "zart.js"
   ]
  },
  "The counter already runs (for testing). Limits apply once the subscription starts.": {
@@ -475,6 +476,7 @@
    "kontakte-post.js",
    "notizen.js",
    "start.js",
+   "zart.js",
    "zentrale.js"
   ]
  },
@@ -1370,7 +1372,8 @@
    "arbeit-zeit.js",
    "eingang-fristen.js",
    "fristen-ampel.js",
-   "start-neu.js"
+   "start-neu.js",
+   "zart.js"
   ]
  },
  "Worked": {
@@ -2185,6 +2188,7 @@
    "post.js",
    "scan-glas.js",
    "start-glas.js",
+   "zart.js",
    "zentrale.js"
   ]
  },
@@ -3877,7 +3881,8 @@
    "kontakte-post.js",
    "layout-docs.js",
    "search-places.js",
-   "start.js"
+   "start.js",
+   "zart.js"
   ]
  },
  "Offices & services": {
@@ -4002,7 +4007,8 @@
   "de": "Notfall",
   "files": [
    "behoerden.js",
-   "start-kreise.js"
+   "start-kreise.js",
+   "zart.js"
   ]
  },
  "Police": {
@@ -4556,7 +4562,8 @@
    "behoerden.js",
    "schutz.js",
    "start-einfach.js",
-   "wallet.js"
+   "wallet.js",
+   "zart.js"
   ]
  },
  "Back": {
@@ -5489,7 +5496,8 @@
    "start-2.js",
    "start-glas.js",
    "start-kreise.js",
-   "start-neu.js"
+   "start-neu.js",
+   "zart.js"
   ]
  },
  "Drafts": {
@@ -5940,7 +5948,8 @@
   "ru": "%n новых",
   "de": "%n neu",
   "files": [
-   "briefe.js"
+   "briefe.js",
+   "zart.js"
   ]
  },
  "1 new": {
@@ -6458,7 +6467,8 @@
    "kontakte-post.js",
    "notizen.js",
    "search-places.js",
-   "start.js"
+   "start.js",
+   "zart.js"
   ]
  },
  "Private": {
@@ -8605,7 +8615,8 @@
   "files": [
    "butler-rat.js",
    "eingang-smart.js",
-   "start-kreise.js"
+   "start-kreise.js",
+   "zart.js"
   ]
  },
  "«%t» runs out on %d – renew in time.": {
@@ -10872,7 +10883,8 @@
   "ru": "Книга жизни",
   "de": "Lebensbuch",
   "files": [
-   "farben.js"
+   "farben.js",
+   "zart.js"
   ]
  },
  "Memories, history": {
@@ -11157,7 +11169,8 @@
    "nav-edit.js",
    "notizen.js",
    "search-places.js",
-   "start.js"
+   "start.js",
+   "zart.js"
   ]
  },
  "Tax folder, costs": {
@@ -12140,7 +12153,8 @@
   "de": "Ihre Bereiche",
   "files": [
    "glas-start.js",
-   "start-neu.js"
+   "start-neu.js",
+   "zart.js"
   ]
  },
  "All ›": {
@@ -12170,7 +12184,8 @@
   "de": "Persönlich",
   "files": [
    "glas-start.js",
-   "kontakte-post.js"
+   "kontakte-post.js",
+   "zart.js"
   ]
  },
  "Taxes": {
@@ -14372,7 +14387,8 @@
   "de": "Reisen",
   "files": [
    "lesbar.js",
-   "notizen.js"
+   "notizen.js",
+   "zart.js"
   ]
  },
  "Show here too? (no copy)": {
@@ -18428,7 +18444,8 @@
   "de": "Profil",
   "files": [
    "profil-glas.js",
-   "start.js"
+   "start.js",
+   "zart.js"
   ]
  },
  "Theme · layout · speed · vibration": {
@@ -20766,7 +20783,8 @@
   "ru": "Старый вид приложения",
   "de": "Frühere Ansicht",
   "files": [
-   "start-einfach.js"
+   "start-einfach.js",
+   "zart.js"
   ]
  },
  "New simple view": {
@@ -24528,6 +24546,27 @@
   "de": "Sperrcode im Profil, Tresor für wichtige Dokumente, eigener Code für „Gesundheit“.",
   "files": [
    "werkzeuge.js"
+  ]
+ },
+ "checked": {
+  "ru": "проверено",
+  "de": "geprüft",
+  "files": [
+   "zart.js"
+  ]
+ },
+ "New view with tiles": {
+  "ru": "Новый вид с плитками",
+  "de": "Neue Ansicht mit Kacheln",
+  "files": [
+   "zart.js"
+  ]
+ },
+ "Precaution": {
+  "ru": "Забота о будущем",
+  "de": "Vorsorge",
+  "files": [
+   "zart.js"
   ]
  },
  "Personal documents": {

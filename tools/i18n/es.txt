@@ -3420,3 +3420,6 @@
 3418	Tarjetas grandes
 3419	una a una, con botones grandes
 3420	En montón
+3421	revisado
+3422	Nueva vista con mosaicos
+3423	Previsión

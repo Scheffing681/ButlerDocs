@@ -3420,3 +3420,6 @@
 3418	Duże karty
 3419	pojedynczo, z dużymi przyciskami
 3420	Jako stos
+3421	sprawdzone
+3422	Nowy widok z kafelkami
+3423	Zabezpieczenie

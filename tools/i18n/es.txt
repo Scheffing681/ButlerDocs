@@ -3236,3 +3236,44 @@
 3234	Un toque y todo está a salvo.
 3235	Butler puede avisarle
 3236	Los avisos funcionan.
+3237	Toque el lápiz para escribir o fotografíe una carta en papel.
+3238	Buscar en el correo
+3239	Usted
+3240	Cartas sin destinatario
+3241	quedan %n d
+3242	Ver la carta
+3243	Butler responde
+3244	Responder …
+3245	Escribir …
+3246	Carta viva
+3247	Mostrar anteriores
+3248	Adjuntar un documento
+3249	Dirección copiada. Péguela en el correo.
+3250	Este teléfono no puede enviar archivos desde aquí
+3251	Hable en su idioma
+3252	Butler lo convierte en una carta formal en alemán. La verá antes de enviarla.
+3253	Dicte su carta
+3254	Usted dijo
+3255	Butler está escribiendo la carta …
+3256	¿A quién?
+3257	Nombre o correo
+3258	Escribir a %a
+3259	Fotografiar una carta en papel
+3260	Carta oficial (PDF) o SMS
+3261	Para %n
+3262	con sello, para hojear
+3263	Mejor como correo normal
+3264	Mejor como carta viva
+3265	Diseñar el sobre
+3266	Mi dirección Butler
+3267	Crear una dirección Butler
+3268	Vista clásica
+3269	Correo como conversaciones
+3270	Trámites y solicitudes
+3271	Todo leído
+3272	Eliminar conversación
+3273	¿Eliminar de verdad? %n cartas
+3274	Las guardadas en «Documentos» se conservan.
+3275	Enviar de nuevo
+3276	Escriba algo primero
+3277	Sin correo electrónico: elija cómo enviar

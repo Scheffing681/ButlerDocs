@@ -332,7 +332,7 @@ function brfAddrScreen(){const B=brfD();
  <button type="button" class="brfbtn p wide" data-bra="sync">${i(brfT('fetch'))}</button>
  ${Object.keys(B.block||{}).length?`<div class="brfcard brfpad"><div class="brfh">${i(brfT('blockL'))}</div>${Object.keys(B.block).map(a=>`<div class="brfblk"><span>${i(a)}</span><button type="button" class="brflink" data-bra="unblock" data-a="${i(a)}">${i(brfT('unblock'))}</button></div>`).join('')}</div>`:''}
  <p class="brfnote">🔒 ${i(brfT('lock'))}</p><button type="button" class="brflink danger" data-bra="drop">${i(m.brfDropQ?brfT('dropQ'):brfT('drop'))}</button></div>`}
-(Hooks.h.screen=Hooks.h.screen||[]).unshift(()=>{try{if(m.route==='brf'||m.route==='post')return brfScreen();if(m.route==='brfo')return brfOpenScreen();if(m.route==='brfa')return brfAddrScreen();if(m.route==='brfpdf')return brfPdfScreen();if(m.route==='brfr')return brfReaderScreen();if(m.route==='brft')return brfThrScreen()}catch(e){Hooks.err('brfscreen',e)}});
+(Hooks.h.screen=Hooks.h.screen||[]).unshift(()=>{try{if(m.route==='brf'||m.route==='post')return pcHall();if(m.route==='brfo')return brfOpenScreen();if(m.route==='brfa')return brfAddrScreen();if(m.route==='brfpdf')return brfPdfScreen();if(m.route==='brfr')return brfReaderScreen();if(m.route==='brft')return brfThrScreen()}catch(e){Hooks.err('brfscreen',e)}});
 
 /* ---------- v151: select several, swipe, pull to refresh, search, reply, menu ---------- */
 let brfSwT=0,brfSwOpen=null;
@@ -693,7 +693,7 @@ function brfCalSheet(it){const d0=it.term||it.due||x(new Date()),t0=it.term?it.t
 
 /* ---------- entrances: Post screen, Mehr, Start badge, search ---------- */
 /* the Post screen itself is drawn by post.js (poScreen) on several paths – it becomes the one «Post» */
-try{poScreen=function(){return brfScreen()}}catch(e){Hooks.err('brfpo',e)}
+try{poScreen=function(){return pcHall()}}catch(e){Hooks.err('brfpo',e)}
 /* entrances: «Mehr» – badge on the one «Post», Profil gets its own icon; Start «Eingang» counts new letters too */
 Hooks.on('render',()=>{try{const n=brfNew();
  const t=document.querySelector('.screen.brall [data-to="post"]');if(t){let e=t.querySelector('.brfbdg');if(n){if(!e){e=document.createElement('em');e.className='brfbdg';t.appendChild(e)}e.textContent=n}else if(e)e.remove()}

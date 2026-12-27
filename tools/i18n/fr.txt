@@ -3236,3 +3236,44 @@
 3234	Un geste et tout est en sécurité.
 3235	Butler peut vous joindre
 3236	Les notifications fonctionnent.
+3237	Touchez le stylo pour écrire, ou photographiez une lettre papier.
+3238	Rechercher dans le courrier
+3239	Vous
+3240	Lettres sans destinataire
+3241	encore %n j
+3242	Voir la lettre
+3243	Butler répond
+3244	Répondre …
+3245	Écrire …
+3246	Lettre vivante
+3247	Afficher les plus anciennes
+3248	Joindre un document
+3249	Adresse copiée. Veuillez la coller dans l’e-mail.
+3250	Ce téléphone ne peut pas envoyer de fichiers d’ici
+3251	Parlez dans votre langue
+3252	Butler en fait une lettre polie en allemand. Vous la voyez avant l’envoi.
+3253	Dictez votre lettre
+3254	Vous avez dit
+3255	Butler rédige la lettre …
+3256	À qui ?
+3257	Nom ou e-mail
+3258	Écrire à %a
+3259	Photographier une lettre papier
+3260	Lettre officielle (PDF) ou SMS
+3261	À %n
+3262	avec sceau, pages à tourner
+3263	Plutôt en simple e-mail
+3264	Plutôt en lettre vivante
+3265	Personnaliser l’enveloppe
+3266	Mon adresse Butler
+3267	Créer une adresse Butler
+3268	Vue classique
+3269	Courrier en conversations
+3270	Dossiers et demandes
+3271	Tout est lu
+3272	Supprimer la conversation
+3273	Vraiment supprimer ? %n lettres
+3274	Celles enregistrées dans « Documents » restent.
+3275	Renvoyer
+3276	Veuillez d’abord écrire quelque chose
+3277	Pas d’adresse e-mail : choisissez comment envoyer

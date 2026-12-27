@@ -9,7 +9,7 @@ const bnS={t:['Нижняя панель','Untere Leiste','Bottom bar'],s:['На
 const bnt=k=>cv5n(bnS[k]||[k]);
 try{const ic=p=>`<svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
  const add=(k,lab,p,on)=>{if(!ly6EXT[k])ly6EXT[k]={lab:()=>cv5n(lab),ic:()=>ic(p),open:()=>R(k),on:on||(r=>r===k)};OD_OK.add(k)};
- add('post',['Почта','Post','Mail'],'<rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.8 7l8.2 6 8.2-6"/>',r=>r==='post'||r==='letters');
+ add('post',['Почта','Post','Mail'],'<rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.8 7l8.2 6 8.2-6"/>',r=>r==='letters'||/^(post|brf|brfo|brfr|brft|pc|pcn|pcw)$/.test(r));
  add('scan',['Сканер','Scanner','Scanner'],'<path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M4 12h16"/>');
  add('people',['Семья','Familie','Family'],'<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5M14.5 15.2c.8-.7 1.6-1 2.5-1 2 0 3.4 1.4 4 4"/>');
  add('fzm',['Финансы','Finanzen','Finances'],'<circle cx="12" cy="12" r="8.5"/><path d="M15 8.6a4 4 0 1 0 0 6.8M7 11h6M7 13.4h6"/>');

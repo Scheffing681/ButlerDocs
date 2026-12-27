@@ -30,7 +30,7 @@ function axPap(a){let o=axPapC[a.id];if(!o||o.raw!==a){o=axPapC[a.id]={id:a.id,p
  o.fromN=a.from||'';o.text=a.text||'';o.at=a.date?Date.parse(a.date+'T12:00:00'):a.ts;o.subj=a.ref?'Aktenzeichen '+a.ref:a.date?'Schreiben vom '+axDE(a.date):'Schreiben';o.due=a.due||'';o.term=a.appt&&a.appt.d||'';o.tm=a.appt&&a.appt.t||'';return o}
 const axItem=id=>{const b=brfD().items.find(q=>q.id===id);if(b)return b;const a=(g.mail||[]).find(q=>q&&q.id===id);return a?axPap(a):null};
 const axOpenPap=id=>!!document.querySelector('.dtsheet .mlv[data-axid="'+id+'"]');
-const axShow=it=>{if(it.pap){if(axOpenPap(it.id))xl(it.id)}else if(m.route==='brfo'&&m.brfId===it.id)v()};
+const axShow=it=>{if(it.pap){if(axOpenPap(it.id))xl(it.id)}else if(m.route==='brfo'&&m.brfId===it.id)v();if(m.route==='pc'&&!document.querySelector('.dtsheet')&&!(document.activeElement&&document.activeElement.id==='pgin'))v()};
 async function axRead(it,force){if(axBusy[it.id]||(!force&&it.ax))return;if(typeof kiReady!=='function'||!kiReady())return;axBusy[it.id]=1;axShow(it);
  let txt='';try{txt=(await brfFull(it))||''}catch{}txt=String(txt||it.text||'').slice(0,7000);const lg=String(he()).slice(0,2);
  const p=`Brief von ${brfName(it)}${it.at?', erhalten am '+axDE(new Date(it.at).toISOString().slice(0,10)):''}, Betreff: ${it.subj||''}\n---\n${txt}\n---\nHeute ist ${axDE(axToday())}. Antworte NUR mit JSON:
@@ -89,14 +89,14 @@ async function axDraft(it,kind){if(typeof kiReady!=='function'||!kiReady()){T(ax
  const subj=String(J.subj||('Re: '+(it.subj||''))).slice(0,160),body=String(J.body).slice(0,4000);g.drafts=g.drafts||[];const dr={id:V(),to:it.from||'',subj,text:body,at:Date.now(),sent:!1,brf:it.id,kind};g.drafts.unshift(dr);g.drafts=g.drafts.slice(0,40);$();
  if(sh){m.sheet=null;sh.remove()}axDraftSheet(it,dr)}
 function axMark(text){let s=i(text);const V2=(piiLast||[]).filter(x=>x&&x.length>=3).sort((a,b)=>b.length-a.length);for(const val of V2){const e=i(val);if(e&&s.includes(e))s=s.split(e).join(`<mark class="axpii">${e}</mark>`)}return s}
-function axDraftSheet(it,dr){H(dr.subj,`<div class="axmeta">${i(axt('to'))}: ${i(brfName(it))}${dr.to?' &lt;'+i(dr.to)+'&gt;':''}</div><div class="dhcard axbody">${axMark(dr.text)}</div>
+function axDraftSheet(it,dr){H(dr.subj,`<div class="axmeta">${i(axt('to'))}: ${i(brfName(it))}${dr.to?' &lt;'+i(dr.to)+'&gt;':''}</div>${dr.said?`<p class="axsaid">🎤 ${i(pct('said'))}: „${i(dr.said)}“</p>`:''}<div class="dhcard axbody">${axMark(dr.text)}</div>
  ${(piiLast||[]).length?`<div class="dhcard axsafe"><b>🛡 ${i(axt('safe'))}</b><small>${i(axt('safeS'))}</small></div>`:''}
  <div class="axacts"><button type="button" class="axb" data-x="edit" data-keep="1">${i(axt('edit'))}</button><button type="button" class="axb" data-x="copy" data-keep="1">${i(axt('copy'))}</button></div>
  <div class="axacts"><button type="button" class="axb p" data-x="mail" data-keep="1">${i(axt('mail'))}</button><button type="button" class="axb" disabled>${i(axt('soon'))}</button></div><p class="axhint">${i(axt('hint'))}</p>`,el=>{
  el.addEventListener('click',async e=>{const b=e.target.closest('[data-x]');if(!b)return;const x2=b.dataset.x;const body=el.querySelector('.axbody');
   if(x2==='edit'){if(body.tagName!=='TEXTAREA'){const ta=document.createElement('textarea');ta.className='field axbody axta';ta.value=dr.text;ta.oninput=()=>{dr.text=ta.value;$()};body.replaceWith(ta);ta.focus()}return}
   if(x2==='copy'){try{await navigator.clipboard.writeText(dr.subj+'\n\n'+dr.text);T(axt('copied'))}catch{T('✕')}return}
-  if(x2==='mail'){const a=document.createElement('a');a.href='mailto:'+encodeURIComponent(dr.to||'').replace('%40','@')+'?subject='+encodeURIComponent(dr.subj)+'&body='+encodeURIComponent(dr.text);a.target='_top';document.body.appendChild(a);a.click();a.remove()}})})}
+  if(x2==='mail'){dr.sent=!0;dr.at=Date.now();$();if(m.route==='pc')setTimeout(()=>{el.remove();v()},400);const a=document.createElement('a');a.href='mailto:'+encodeURIComponent(dr.to||'').replace('%40','@')+'?subject='+encodeURIComponent(dr.subj)+'&body='+encodeURIComponent(dr.text);a.target='_top';document.body.appendChild(a);a.click();a.remove()}})})}
 /* --- «Fristen»: new from your letters --- */
 Hooks.on('render',()=>{try{if(m.route!=='dsrok')return;const sc=document.querySelector('.screen');if(!sc||sc.querySelector('.axnews'))return;
  const L=(g.tasks||[]).filter(t=>t.src==='brief'&&!t.done&&t.due&&axDays(t.due)>=0).sort((a,b)=>a.due.localeCompare(b.due)).slice(0,5);if(!L.length)return;

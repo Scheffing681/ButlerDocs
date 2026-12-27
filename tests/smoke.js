@@ -995,7 +995,7 @@ check('saving the Steuerbescheid makes a task a week before the end of the Einsp
  await T(()=>window.__T.R('letters'));await p.waitForTimeout(400);
  check('Glas Briefe: header, no old hub tabs, the letter form stays',await T(()=>!!document.querySelector('.screen.splet>.bghd')&&getComputedStyle(document.querySelector('.screen>.h9tabs')).display==='none'&&!!document.querySelector('.screen .lform')));
  await T(()=>window.__T.R('home'))}
- where='post';{await T(()=>{document.querySelectorAll('.dtsheet,.lnqbar,.bdtip').forEach(x=>x.remove());window.__T.R('home')});await p.waitForTimeout(400);
+ where='post';{await T(()=>{document.querySelectorAll('.dtsheet,.lnqbar,.bdtip').forEach(x=>x.remove());window.__T.g().pcOld=1;window.__T.R('home')});await p.waitForTimeout(400);
  check('Glas Start: the tile «Dokumente» became «Post»',await T(()=>!!document.querySelector('.sga[data-k=post][data-to=post]')&&!document.querySelector('.sga[data-k=docs]')));
  await T(()=>document.querySelector('.sga[data-k=post]').click());await p.waitForTimeout(400);
  check('Post (v149: one Post): Brief hinzufügen · Brief schreiben · own address · one list, Glas header',await T(()=>{const sc=document.querySelector('.screen.powr.brfw');return!!sc&&!!sc.querySelector('[data-poa=write]')&&!!sc.querySelector('[data-poa=photo]')&&!!sc.querySelector('.brfaddr')&&!!sc.querySelector(':scope>.bghd [data-act=bgback]')}));
@@ -1581,7 +1581,7 @@ check('saving the Steuerbescheid makes a task a week before the end of the Einsp
  /* v148: «Briefe» – letters to the own address: MIME reading, QR, the hall, saving into an area */
  {const r=await T(async()=>{const Tt=window.__T,B=window.__brf;const L2=['From: =?utf-8?Q?Praxis_Dr=2E_M=C3=BCller?= <praxis@dr-mueller.de>','Subject: =?utf-8?B?SWhyIEJlZnVuZCDigJMgQmx1dGJpbGQ=?=','Date: Mon, 14 Dec 2026 09:12:00 +0100','MIME-Version: 1.0','Content-Type: multipart/mixed; boundary="XY"','','--XY','Content-Type: text/plain; charset=utf-8','Content-Transfer-Encoding: quoted-printable','','Sehr geehrter Herr Scheffing,','','alle Werte liegen im Normbereich, eine Behandlung ist nicht n=C3=B6tig. Ihr n=C3=A4chster Termin am 15.06.2027 um 9:30 Uhr ist reserv=','iert.','--XY','Content-Type: application/pdf',"Content-Disposition: attachment; filename*=utf-8''Befund_M%C3%BCller.pdf",'Content-Transfer-Encoding: base64','','JVBERi0xLjQK','--XY--',''];
   const M=B.parse(new TextEncoder().encode(L2.join('\r\n')));const qr=B.qr('https://butlerx.de/u/abc123XYZ');
-  const G=Tt.g();G.brf={items:[]};G.brf.items.push(B.under({id:'bsm1',sid:'x',at:Date.now(),from:M.from,fromN:M.fromN,subj:M.subj,text:M.text,att:[],read:0}));Tt.save();
+  const G=Tt.g();G.pcOld=1;G.brf={items:[]};G.brf.items.push(B.under({id:'bsm1',sid:'x',at:Date.now(),from:M.from,fromN:M.fromN,subj:M.subj,text:M.text,att:[],read:0}));Tt.save();
   G.mail=G.mail||[];G.mail.unshift({id:'pm149',ts:Date.now()-5e3,doc:'',text:'Finanzamt ТЕСТ Bescheid',status:'open',from:'Finanzamt ТЕСТ',due:'2027-01-18',kinds:['pay'],req:[]});
   Tt.R('post');Tt.v();await new Promise(z=>setTimeout(z,200));const rows=[...document.querySelectorAll('.brflist .brfrow')].filter(b=>/Müller|Finanzamt ТЕСТ/.test(b.textContent)).length,setup=!!document.querySelector('.brfaddr.set');
   [...document.querySelectorAll('.brfrow')].find(b=>/Müller/.test(b.textContent)).click();await new Promise(z=>setTimeout(z,200));const open=Tt.m().route==='brfo'&&!!document.querySelector('.brfsum');
@@ -1604,6 +1604,18 @@ check('saving the Steuerbescheid makes a task a week before the end of the Einsp
   const blocked=!!(G.brf.block||{})['spam@werbung151.net']&&!G.brf.items.some(x=>x.id==='b151b');document.querySelectorAll('.dtsheet').forEach(x=>x.remove());Tt.m().sheet=null;
   return{chip,me,hits,gone,selOff,txt,sig,blocked}});
  check('v151: Post – «Eingegangen» first, own address shows «Ich», search filters, several letters selected and deleted, signature hidden, sender blocked',/Eingegangen/.test(r.chip)&&r.me&&r.hits===1&&r.gone&&r.selOff&&r.txt==='Alles klar?'&&r.sig&&r.blocked,JSON.stringify(r))}
+/* v175: Post as conversations */
+{const r=await T(async()=>{document.querySelectorAll('.dtsheet').forEach(x=>x.remove());const Tt=window.__T,G=Tt.g(),W=ms=>new Promise(z=>setTimeout(z,ms)),q=s=>document.querySelector(s),row=rx=>[...document.querySelectorAll('.pclist .pcr')].find(b=>rx.test(b.textContent));G.pcOld=0;
+ const due=new Date(Date.now()+5*864e5).toISOString().slice(0,10),D0=G.drafts,I0=G.brf.items,S0=G.pcS;G.pcS=[];G.brf.items=[{id:'p175a',at:Date.now()-2e5,from:'info@allianz175.de',fromN:'Allianz 175',subj:'Beitrag',text:'Bitte zahlen Sie.',due,att:[],read:0},{id:'p175b',at:Date.now()-1e5,from:'rechnung@post.allianz175.de',fromN:'Allianz Rechnung',subj:'Nachtrag',text:'Noch etwas.',att:[],read:0},{id:'p175c',at:Date.now()-3e5,from:'ivan175@gmail.com',fromN:'Ivan 175',subj:'Hi',text:'Hallo, wie geht es?',att:[],read:0}];
+ G.drafts=[{id:'d175',to:'ivan175@gmail.com',subj:'Re: Hi',text:'Gut, danke!',at:Date.now()-5e4,sent:true}];Tt.save();Tt.R('post');Tt.v();await W(300);
+ const one=[...document.querySelectorAll('.pclist .pcr')].filter(b=>/Allianz/.test(b.textContent)).length,badge=!!row(/Allianz/).querySelector('.pcdl.r'),you=/Gut, danke!/.test(row(/Ivan/).textContent);
+ row(/Allianz/).click();await W(300);const card=!!q('.pgcard')&&q('.pgcard').textContent.length>5,noEnv=!q('.pcenv'),read=G.brf.items[0].read===1;
+ q('.pgcard [data-pc=view]').click();await W(300);const full=Tt.m().route==='brfo';Tt.R('post');Tt.v();await W(200);
+ row(/Ivan/).click();await W(300);const talk=document.querySelectorAll('.pcb').length===2&&!!q('.pcb.me')&&!!q('.pcenv');q('.pcenv').click();await W(300);const live=Tt.m().route==='pcw'&&!!q('.pclive');q('[data-pc=mode]').click();await W(200);const plain=!q('.pclive')&&!!q('#pcws');
+ for(let k=0;k<35;k++)G.drafts.unshift({id:'x175'+k,to:'a@b175.de',subj:'s',text:'t',at:Date.now()-9e8,sent:true});Tt.save();G.drafts=G.drafts.slice(0,30);Tt.save();Tt.R('post');Tt.v();await W(500);const kept=/Gut, danke!/.test(row(/Ivan/).textContent);
+ q('[data-pc=menu]').click();await W(200);q('[data-pgk=old]').click();await W(300);const old=!!q('.brftabs')&&!!q('.pcnew');q('.pcnew').click();await W(300);const back=!!q('.pclist');
+ G.brf.items=I0;G.drafts=D0;G.pcS=S0||[];Tt.save();return{one,badge,you,card,noEnv,read,full,talk,live,plain,kept,old,back}});
+check('v175: Post as conversations – one row per office, deadline badge, card with «Brief ansehen», my answers in the row, living letter preselected for people, old letters kept, classic view reachable',r.one===1&&Object.entries(r).every(([k,x])=>k==='one'||x===true),JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

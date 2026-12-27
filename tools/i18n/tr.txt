@@ -3236,3 +3236,44 @@
 3234	Tek dokunuş, her şey güvende.
 3235	Butler size ulaşabiliyor
 3236	Bildirimler çalışıyor.
+3237	Yazmak için kaleme dokunun ya da kâğıt bir mektubun fotoğrafını çekin.
+3238	Postada ara
+3239	Siz
+3240	Alıcısı olmayan mektuplar
+3241	%n gün kaldı
+3242	Mektubu aç
+3243	Butler yanıtlasın
+3244	Yanıtla …
+3245	Yaz …
+3246	Canlı mektup
+3247	Daha eskileri göster
+3248	Belge ekle
+3249	Adres kopyalandı. Lütfen e-postaya yapıştırın.
+3250	Bu telefon buradan dosya gönderemiyor
+3251	Kendi dilinizde konuşun
+3252	Butler bundan kibar bir Almanca mektup yazar. Göndermeden önce görürsünüz.
+3253	Mektubunuzu söyleyin
+3254	Söyledikleriniz
+3255	Butler mektubu yazıyor …
+3256	Kime?
+3257	Ad veya e-posta
+3258	%a kişisine yaz
+3259	Kâğıt mektubu fotoğrafla
+3260	Resmî mektup (PDF) veya SMS
+3261	Alıcı: %n
+3262	mühürlü, sayfaları çevrilir
+3263	Sade e-posta olarak gönder
+3264	Canlı mektup olarak gönder
+3265	Zarfı tasarla
+3266	Butler adresim
+3267	Butler adresi oluştur
+3268	Klasik görünüm
+3269	Posta sohbet olarak
+3270	İşlemler ve başvurular
+3271	Tümü okundu
+3272	Sohbeti sil
+3273	Gerçekten silinsin mi? %n mektup
+3274	“Belgeler”e kaydedilenler kalır.
+3275	Yeniden gönder
+3276	Lütfen önce bir şey yazın
+3277	E-posta adresi yok: neyle göndereceğinizi seçin

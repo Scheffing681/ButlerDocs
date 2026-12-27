@@ -3236,3 +3236,44 @@
 3234	Jedno dotknięcie i wszystko jest bezpieczne.
 3235	Butler może się odezwać
 3236	Powiadomienia działają.
+3237	Dotknij pióra, aby napisać, lub sfotografuj papierowy list.
+3238	Szukaj w poczcie
+3239	Pan/Pani
+3240	Listy bez adresata
+3241	jeszcze %n dni
+3242	Zobacz list
+3243	Butler odpowie
+3244	Odpowiedz …
+3245	Napisz …
+3246	Żywy list
+3247	Pokaż starsze
+3248	Dołącz dokument
+3249	Adres skopiowany. Proszę wkleić go do e-maila.
+3250	Ten telefon nie może stąd wysyłać plików
+3251	Proszę mówić w swoim języku
+3252	Butler napisze z tego uprzejmy list po niemiecku. Zobaczy go Pan/Pani przed wysłaniem.
+3253	Proszę podyktować list
+3254	Powiedziano
+3255	Butler pisze list …
+3256	Do kogo?
+3257	Imię lub e-mail
+3258	Napisz do: %a
+3259	Sfotografuj papierowy list
+3260	List oficjalny (PDF) lub SMS
+3261	Do: %n
+3262	z pieczęcią, z kartkami do przewracania
+3263	Lepiej jako zwykły e-mail
+3264	Lepiej jako żywy list
+3265	Zaprojektuj kopertę
+3266	Mój adres Butler
+3267	Utwórz adres Butler
+3268	Widok klasyczny
+3269	Poczta jako rozmowy
+3270	Sprawy i wnioski
+3271	Wszystko przeczytane
+3272	Usuń rozmowę
+3273	Na pewno usunąć? Listów: %n
+3274	Zapisane w „Dokumentach” pozostaną.
+3275	Wyślij ponownie
+3276	Proszę najpierw coś napisać
+3277	Brak adresu e-mail: proszę wybrać sposób wysłania

@@ -33,7 +33,7 @@ const BD_NAV=['home','archive','fristen','mehr'];
 const bdJ0=j0;
 j0=function(){if(!bdOn())return bdJ0.apply(this,arguments);
  const S=(typeof bdNavSlots==='function')?bdNavSlots():BD_NAV;
- let c='mehr';try{const r=m.route;if(r==='concierge')c='orb';else{const x=S.find(k=>k!=='mehr'&&(k===r||(ly6EXT[k]&&ly6EXT[k].on&&ly6EXT[k].on(r))));if(x)c=x;else if(S.includes('home')&&(r==='home'||r==='eing'||r==='post'))c='home'}}catch{}
+ let c='mehr';try{const r=m.route;if(r==='concierge')c='orb';else{const x=S.find(k=>k!=='mehr'&&(k===r||(ly6EXT[k]&&ly6EXT[k].on&&ly6EXT[k].on(r))));if(x)c=x;else if(S.includes('home')&&(r==='home'||r==='eing'||/^(post|brf|brfo|brfr|brft|pc|pcn|pcw)$/.test(r)))c='home'}}catch{}
  const b=k=>`<button data-act="ly6go" data-k="${k}" data-to="${k}" class="${c===k?'on':''}" ${c===k?'aria-current="page"':''}>${ly6ic(k)}<span>${i(ly6lab(k))}</span></button>`;
  return`<nav class="nav bdnav">${b(S[0])}${b(S[1])}<button type="button" class="bdorb${c==='orb'?' on':''}${g.bdOrbSeen?'':' new'}" data-act="bdorb" aria-label="${i(bdt('butler'))}"><i class="bdob" aria-hidden="true"></i><span>${i(bdt('butler'))}</span></button>${b(S[2])}${b(S[3])}</nav>`};
 /* hold the orb = scanner at once */

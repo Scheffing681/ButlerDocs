@@ -2138,6 +2138,7 @@
    "brief-aktion.js",
    "briefe.js",
    "fristen-ampel.js",
+   "post-gespraech.js",
    "raum.js",
    "scan-ergebnis.js",
    "sicherheit.js",
@@ -2154,6 +2155,7 @@
    "arbeit-zeit.js",
    "behoerden-termine.js",
    "behoerden.js",
+   "post-gespraech.js",
    "scan-ergebnis.js",
    "start-glas.js"
   ]
@@ -2920,6 +2922,7 @@
    "briefe.js",
    "kontakt-kompakt.js",
    "kontakte-post.js",
+   "post-gespraech.js",
    "stimme-gespraech.js"
   ]
  },
@@ -3611,7 +3614,8 @@
   "files": [
    "behoerden-termine.js",
    "finanzen2.js",
-   "karriere2.js"
+   "karriere2.js",
+   "post-gespraech.js"
   ]
  },
  "Please enter a date": {
@@ -4444,7 +4448,8 @@
   "files": [
    "behoerden.js",
    "briefe.js",
-   "familie-dok.js"
+   "familie-dok.js",
+   "post-gespraech.js"
   ]
  },
  "Wife": {
@@ -5106,7 +5111,8 @@
   "ru": "Черновик",
   "de": "Entwurf",
   "files": [
-   "brief-aktion.js"
+   "brief-aktion.js",
+   "post-gespraech.js"
   ]
  },
  "Butler is writing …": {
@@ -5123,7 +5129,8 @@
    "brief-aktion.js",
    "briefe.js",
    "kontakte-post.js",
-   "mappen.js"
+   "mappen.js",
+   "post-gespraech.js"
   ]
  },
  "Open in Mail": {
@@ -5852,7 +5859,8 @@
   "de": "Senden",
   "files": [
    "briefe.js",
-   "design.js"
+   "design.js",
+   "post-gespraech.js"
   ]
  },
  "As draft": {
@@ -6449,6 +6457,7 @@
   "de": "gestern",
   "files": [
    "briefe.js",
+   "post-gespraech.js",
    "suche-smart.js"
   ]
  },
@@ -8183,7 +8192,8 @@
   "de": "Schließen",
   "files": [
    "butler-knopf.js",
-   "doc-kompakt.js"
+   "doc-kompakt.js",
+   "post-gespraech.js"
   ]
  },
  "Welcome": {
@@ -8615,6 +8625,7 @@
    "familie-dok.js",
    "kontakte-post.js",
    "korrektur.js",
+   "post-gespraech.js",
    "werkzeuge.js"
   ]
  },
@@ -10755,6 +10766,7 @@
    "farben.js",
    "kalender-nz.js",
    "nav-edit.js",
+   "post-gespraech.js",
    "post.js",
    "scan-glas.js",
    "zentrale.js"
@@ -12673,7 +12685,8 @@
   "de": "passt",
   "files": [
    "karriere2.js",
-   "nachlass-plus.js"
+   "nachlass-plus.js",
+   "post-gespraech.js"
   ]
  },
  "Linked ✓": {
@@ -17506,7 +17519,8 @@
   "ru": "Прикрепить",
   "de": "Anhängen",
   "files": [
-   "notizen.js"
+   "notizen.js",
+   "post-gespraech.js"
   ]
  },
  "Photo / scan": {
@@ -17890,6 +17904,309 @@
    "pii-mask.js"
   ]
  },
+ "No letters yet": {
+  "ru": "Писем пока нет",
+  "de": "Noch keine Briefe",
+  "files": [
+   "post-gespraech.js",
+   "post.js"
+  ]
+ },
+ "Tap the pen to write, or photograph a paper letter.": {
+  "ru": "Нажмите на карандаш, чтобы написать, или сфотографируйте бумажное письмо.",
+  "de": "Tippen Sie auf den Stift zum Schreiben, oder fotografieren Sie einen Papierbrief.",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Search": {
+  "ru": "Поиск",
+  "de": "Suchen",
+  "files": [
+   "post-gespraech.js",
+   "raum.js"
+  ]
+ },
+ "Search mail": {
+  "ru": "Искать в почте",
+  "de": "In der Post suchen",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "You": {
+  "ru": "Вы",
+  "de": "Sie",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Letters without recipient": {
+  "ru": "Письма без адресата",
+  "de": "Briefe ohne Empfänger",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "%n d left": {
+  "ru": "ещё %n дн.",
+  "de": "noch %n T.",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "View letter": {
+  "ru": "Открыть письмо",
+  "de": "Brief ansehen",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Butler replies": {
+  "ru": "Butler ответит",
+  "de": "Butler antwortet",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Reply …": {
+  "ru": "Ответить …",
+  "de": "Antworten …",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Write …": {
+  "ru": "Написать …",
+  "de": "Schreiben …",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Living letter": {
+  "ru": "Живое письмо",
+  "de": "Lebendiger Brief",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Show older": {
+  "ru": "Показать более старые",
+  "de": "Ältere anzeigen",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Attach a document": {
+  "ru": "Приложить документ",
+  "de": "Dokument anhängen",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Address copied. Please paste it into the e-mail.": {
+  "ru": "Адрес скопирован. Вставьте его в письмо.",
+  "de": "Adresse kopiert. Bitte in der E-Mail einfügen.",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "This phone cannot send files from here": {
+  "ru": "Этот телефон не может отправить файлы отсюда",
+  "de": "Dieses Telefon kann von hier keine Dateien senden",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Speak in your language": {
+  "ru": "Скажите на своём языке",
+  "de": "Sprechen Sie in Ihrer Sprache",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Butler turns it into a polite German letter. You see it before sending.": {
+  "ru": "Butler напишет вежливое письмо на немецком. Вы увидите его до отправки.",
+  "de": "Butler schreibt daraus einen höflichen deutschen Brief. Sie sehen ihn vor dem Senden.",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Speak your letter": {
+  "ru": "Скажите текст письма",
+  "de": "Sprechen Sie Ihren Brief",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "You said": {
+  "ru": "Вы сказали",
+  "de": "Sie sagten",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Butler is writing the letter …": {
+  "ru": "Butler пишет письмо …",
+  "de": "Butler schreibt den Brief …",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "To whom?": {
+  "ru": "Кому?",
+  "de": "An wen?",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Name or e-mail": {
+  "ru": "Имя или e-mail",
+  "de": "Name oder E-Mail",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Write to %a": {
+  "ru": "Написать на %a",
+  "de": "An %a schreiben",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Photograph a paper letter": {
+  "ru": "Сфотографировать бумажное письмо",
+  "de": "Papierbrief fotografieren",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Official letter (PDF) or SMS": {
+  "ru": "Официальное письмо (PDF) или SMS",
+  "de": "Offizieller Brief (PDF) oder SMS",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "To %n": {
+  "ru": "Для: %n",
+  "de": "An %n",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "with a seal, pages turn": {
+  "ru": "с печатью, листается",
+  "de": "mit Siegel, zum Blättern",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Rather as a plain e-mail": {
+  "ru": "Лучше просто как E-Mail",
+  "de": "Lieber einfach als E-Mail",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Rather as a living letter": {
+  "ru": "Лучше как живое письмо",
+  "de": "Lieber als lebendigen Brief",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Design the envelope": {
+  "ru": "Оформить конверт",
+  "de": "Umschlag gestalten",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "My Butler address": {
+  "ru": "Мой адрес Butler",
+  "de": "Meine Butler-Adresse",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Create a Butler address": {
+  "ru": "Создать адрес Butler",
+  "de": "Butler-Adresse anlegen",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Classic view": {
+  "ru": "Классический вид",
+  "de": "Klassische Ansicht",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Mail as conversations": {
+  "ru": "Почта как переписка",
+  "de": "Post als Gespräche",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Matters and applications": {
+  "ru": "Дела и заявления",
+  "de": "Vorgänge und Anträge",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Mark all read": {
+  "ru": "Всё прочитано",
+  "de": "Alles gelesen",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Delete conversation": {
+  "ru": "Удалить переписку",
+  "de": "Gespräch löschen",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Really delete? %n letters": {
+  "ru": "Точно удалить? Писем: %n",
+  "de": "Wirklich löschen? %n Briefe",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Those saved in “Documents” stay.": {
+  "ru": "Сохранённые в «Документы» останутся.",
+  "de": "In „Dokumente“ gespeicherte bleiben.",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Send again": {
+  "ru": "Отправить ещё раз",
+  "de": "Nochmals senden",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Please write something first": {
+  "ru": "Сначала напишите текст",
+  "de": "Bitte zuerst etwas schreiben",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "No e-mail address: please choose how to send": {
+  "ru": "Нет e-mail: выберите, чем отправить",
+  "de": "Keine E-Mail-Adresse: bitte wählen, womit Sie senden",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
  "With letterhead, envelope – PDF, e-mail or SMS": {
   "ru": "С гербом, конвертом — PDF, e-mail или СМС",
   "de": "Mit Briefkopf, Umschlag – PDF, E-Mail oder SMS",
@@ -17935,13 +18252,6 @@
  "My letters": {
   "ru": "Мои письма",
   "de": "Meine Briefe",
-  "files": [
-   "post.js"
-  ]
- },
- "No letters yet": {
-  "ru": "Писем пока нет",
-  "de": "Noch keine Briefe",
   "files": [
    "post.js"
   ]
@@ -18135,13 +18445,6 @@
  "Ask Butler": {
   "ru": "Спросить Butler",
   "de": "Butler fragen",
-  "files": [
-   "raum.js"
-  ]
- },
- "Search": {
-  "ru": "Поиск",
-  "de": "Suchen",
   "files": [
    "raum.js"
   ]

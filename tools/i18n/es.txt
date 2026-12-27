@@ -3277,3 +3277,13 @@
 3275	Enviar de nuevo
 3276	Escriba algo primero
 3277	Sin correo electrónico: elija cómo enviar
+3278	Correo normal
+3279	Sobre
+3280	Sello
+3281	Saludo
+3282	Color del sobre
+3283	Firma
+3284	Nueva firma
+3285	Color del papel
+3286	El PDF está listo
+3287	No se pudo crear el PDF

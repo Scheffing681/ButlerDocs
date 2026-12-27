@@ -3277,3 +3277,13 @@
 3275	Renvoyer
 3276	Veuillez d’abord écrire quelque chose
 3277	Pas d’adresse e-mail : choisissez comment envoyer
+3278	Simple e-mail
+3279	Enveloppe
+3280	Sceau
+3281	Vœux
+3282	Couleur de l’enveloppe
+3283	Signature
+3284	Nouvelle signature
+3285	Couleur du papier
+3286	Le PDF est prêt
+3287	Le PDF n’a pas pu être créé

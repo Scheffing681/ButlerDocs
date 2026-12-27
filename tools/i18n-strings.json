@@ -516,6 +516,7 @@
   "files": [
    "abschluss.js",
    "business.js",
+   "post-gespraech.js",
    "reliability.js"
   ]
  },
@@ -2668,6 +2669,7 @@
    "dokumente-butler.js",
    "glas-start.js",
    "kontakte-post.js",
+   "post-gespraech.js",
    "raum.js",
    "start-2.js"
   ]
@@ -3654,6 +3656,7 @@
    "linkup.js",
    "mappen.js",
    "ordnen.js",
+   "post-gespraech.js",
    "reliability.js",
    "seiten.js",
    "start-glas.js",
@@ -5498,7 +5501,8 @@
   "ru": "Как PDF",
   "de": "Als PDF",
   "files": [
-   "briefe.js"
+   "briefe.js",
+   "post-gespraech.js"
   ]
  },
  "Print": {
@@ -18102,23 +18106,79 @@
    "post-gespraech.js"
   ]
  },
- "Rather as a plain e-mail": {
-  "ru": "Лучше просто как E-Mail",
-  "de": "Lieber einfach als E-Mail",
-  "files": [
-   "post-gespraech.js"
-  ]
- },
- "Rather as a living letter": {
-  "ru": "Лучше как живое письмо",
-  "de": "Lieber als lebendigen Brief",
-  "files": [
-   "post-gespraech.js"
-  ]
- },
  "Design the envelope": {
   "ru": "Оформить конверт",
   "de": "Umschlag gestalten",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "As a plain e-mail": {
+  "ru": "Просто e-mail",
+  "de": "Einfach als E-Mail",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Envelope": {
+  "ru": "Конверт",
+  "de": "Umschlag",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Seal": {
+  "ru": "Печать",
+  "de": "Siegel",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Greeting": {
+  "ru": "Приветствие",
+  "de": "Gruß",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Envelope colour": {
+  "ru": "Цвет конверта",
+  "de": "Farbe des Umschlags",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Signature": {
+  "ru": "Подпись",
+  "de": "Unterschrift",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "New signature": {
+  "ru": "Новая подпись",
+  "de": "Neue Unterschrift",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "Paper colour": {
+  "ru": "Цвет бумаги",
+  "de": "Papierfarbe",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "The PDF is ready": {
+  "ru": "PDF готов",
+  "de": "PDF ist fertig",
+  "files": [
+   "post-gespraech.js"
+  ]
+ },
+ "The PDF did not work": {
+  "ru": "PDF не получился",
+  "de": "PDF hat nicht geklappt",
   "files": [
    "post-gespraech.js"
   ]

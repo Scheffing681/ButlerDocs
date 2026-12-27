@@ -3277,3 +3277,13 @@
 3275	Wyślij ponownie
 3276	Proszę najpierw coś napisać
 3277	Brak adresu e-mail: proszę wybrać sposób wysłania
+3278	Zwykły e-mail
+3279	Koperta
+3280	Pieczęć
+3281	Życzenia
+3282	Kolor koperty
+3283	Podpis
+3284	Nowy podpis
+3285	Kolor papieru
+3286	PDF jest gotowy
+3287	Nie udało się utworzyć PDF

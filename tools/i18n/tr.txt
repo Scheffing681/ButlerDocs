@@ -3277,3 +3277,13 @@
 3275	Yeniden gönder
 3276	Lütfen önce bir şey yazın
 3277	E-posta adresi yok: neyle göndereceğinizi seçin
+3278	Sade e-posta
+3279	Zarf
+3280	Mühür
+3281	Selam
+3282	Zarfın rengi
+3283	İmza
+3284	Yeni imza
+3285	Kâğıt rengi
+3286	PDF hazır
+3287	PDF oluşturulamadı

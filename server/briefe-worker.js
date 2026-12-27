@@ -22,9 +22,10 @@
      POST /api/checkout       (auth)        → {url}    Stripe Checkout (only when STRIPE_KEY + STRIPE_PRICE are set)
      POST /api/portal         (auth)        → {url}    Stripe customer portal (cancel, card)
      GET  /api/push           (auth)        → {key,on}   web push: public VAPID key (made by itself on first use, kept in KV «vapid»)
-     POST /api/push {a:set,sub,on,fr,bk,base,tx} | {a:sync,fr,bk,on} | {a:test} | {a:off,ep?}   (auth)
+     POST /api/push {a:set,sub,on,fr,ev,bk,base,tx} | {a:sync,fr,ev,bk,on,tx} | {a:test} | {a:off,ep?}   (auth)
           fr = only the DATES of the deadlines (no titles), tx = the texts in the phone's language. Messages never say what it is about.
-          New letter → message at once; deadlines 7, 3, 1 days before and the backup → by the daily Cron Trigger «0 8 * * *» (scheduled).
+          New letter → message at once; deadlines 7, 3, 1 days before and the backup → by the Cron Trigger (scheduled), once a day from 9 o'clock.
+          ev = [[minutes since 1970, hours before]] of the appointments (v177): needs the Cron Trigger every 15 minutes (see README of the server) instead of once a day.
      POST /api/stripe         (Stripe)      → webhook, signed with STRIPE_WH (Plus on / off)
    Abo: var BILLING = "on" switches the monthly limits on. Without it (test phase) everything is free and only counted.
    Plus model: secret ANTHROPIC_API_KEY (Claude Haiku 5.5, var PLUS_MODEL to change); without the key Plus also uses Llama.
@@ -161,7 +162,7 @@ async function pushOne(env, sub, msg) {
 /* one message to every phone of this address; phones that are gone (404/410) are forgotten. The caller saves P. */
 async function pushAll(env, P, kind, n) {
   const T = (P.tx && P.tx[kind]) || ['Butler Docs', ''], f = s => String(s || '').replace(/%n/g, String(n || ''));
-  const to = kind === 'mail' ? 'mail' : kind === 'bk' ? 'bk' : kind === 'test' ? '' : 'fr';
+  const to = kind === 'mail' ? 'mail' : /^ev/.test(kind) ? 'ev' : kind === 'bk' ? 'bk' : kind === 'test' ? '' : 'fr';
   const msg = { web_push: 8030, notification: { title: f(T[0]), body: f(T[1]), navigate: P.base + (to ? '?pn=' + to : ''), tag: kind, silent: false } };
   const keep = [], st = [];
   for (const s of P.subs || []) { let c = 0; try { c = await pushOne(env, s, msg); } catch {} st.push(c); if (c !== 404 && c !== 410) keep.push(s); }
@@ -191,6 +192,21 @@ async function pushDaily(env) {
     } catch {}
   }
 }
+/* appointments: [[minutes since 1970, hours before], …] – sent by the 15-minute cron; no titles are known here */
+async function pushTimes(env) {
+  const now = Date.now() / 6e4;
+  for (const k of await listAll(env, 'pn:')) {
+    try {
+      const P = await env.BOX.get(k.name, 'json');
+      if (!P || !(P.subs || []).length || !(P.ev || []).length || P.ev[0][0] > now) continue;
+      const due = P.ev.filter(e => e[0] <= now), L = due[due.length - 1]; P.ev = P.ev.filter(e => e[0] > now); P.evd = Math.floor(now);
+      await env.BOX.put(k.name, JSON.stringify(P)); /* first noted, then sent: never twice */
+      if (P.on.ev !== false && L[0] > now - 90) { const h = L[1]; await pushAll(env, P, h === 0 ? 'evt' : h === 1 ? 'ev1' : h < 24 ? 'ev' : h < 48 ? 'evm' : 'evd', h < 24 ? h : Math.round(h / 24)); }
+    } catch {}
+  }
+}
+const cleanEv = (a, from) => (Array.isArray(a) ? a : []).filter(e => Array.isArray(e) && Number.isInteger(e[0]) && Number.isInteger(e[1]) && e[1] >= 0 && e[1] <= 2400 && e[0] > Math.max(from || 0, Date.now() / 6e4 - 20)).map(e => [e[0], e[1]]).sort((x, y) => x[0] - y[0]).slice(0, 80);
+const cleanTx = t0 => { const o = {}; for (const q of ['mail', 'fr', 'fr1', 'frn', 'bk', 'test', 'ev', 'ev1', 'evt', 'evm', 'evd']) { const t = (t0 || {})[q]; o[q] = [String(t && t[0] || 'Butler Docs').slice(0, 80), String(t && t[1] || '').slice(0, 160)]; } return o; };
 const cleanFr = a => [...new Set((Array.isArray(a) ? a : []).filter(d => /^\d{4}-\d\d-\d\d$/.test(d)))].sort().slice(0, 80);
 
 /* --- auth --- */
@@ -259,7 +275,12 @@ export default {
   },
 
   /* Cloudflare → Settings → Triggers → Cron: 0 8 * * *  (9:00 in winter, 10:00 in summer) */
-  async scheduled(ev, env) { await pushDaily(env); },
+  async scheduled(ev, env) {
+    await pushTimes(env);
+    /* the daily part once a day, from 9 o'clock on (the cron comes by every 15 minutes) */
+    const h = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Berlin', hour: '2-digit', hourCycle: 'h23' }).format(new Date());
+    if (!ev || !ev.cron || ev.cron === '0 8 * * *' || h >= 9) await pushDaily(env);
+  },
 
   async fetch(req, env) {
     const url = new URL(req.url), p = url.pathname, ip = req.headers.get('CF-Connecting-IP') || '?';
@@ -338,17 +359,16 @@ export default {
       if (p === '/api/push') {
         const kn = 'pn:' + A.name, P = (await env.BOX.get(kn, 'json')) || { subs: [], on: {}, fr: [] };
         if (req.method === 'GET') return json({ key: (await vapid(env)).pub, on: P.on, n: P.subs.length, day: P.day || '' });
-        const onOf = o => ({ mail: !!(o && o.mail), fr: !!(o && o.fr), bk: !!(o && o.bk) }), bkOf = d => /^\d{4}-\d\d-\d\d$/.test(d || '') ? d : '';
+        const onOf = o => ({ mail: !!(o && o.mail), fr: !!(o && o.fr), ev: !(o && (o.ev === 0 || o.ev === false)), bk: !!(o && o.bk) }), bkOf = d => /^\d{4}-\d\d-\d\d$/.test(d || '') ? d : '';
         if (body.a === 'set') {
           const s = body.sub || {}, k = s.keys || {}; let u; try { u = new URL(s.endpoint); } catch {}
           if (!u || u.protocol !== 'https:' || !PUSH_HOST.test(u.hostname) || String(s.endpoint).length > 1000) return json({ err: 'sub' }, 400);
           try { if (pbDec(k.p256dh).length !== 65 || pbDec(k.auth).length !== 16) throw 0; } catch { return json({ err: 'sub' }, 400); }
           if (!/^(?:https:\/\/|http:\/\/localhost)[^\s?#]{3,200}$/.test(body.base || '')) return json({ err: 'base' }, 400);
           P.subs = P.subs.filter(x => x.endpoint !== s.endpoint).concat({ endpoint: s.endpoint, keys: { p256dh: k.p256dh, auth: k.auth } }).slice(-5);
-          P.base = body.base; P.tx = {};
-          for (const q of ['mail', 'fr', 'fr1', 'frn', 'bk', 'test']) { const t = (body.tx || {})[q]; P.tx[q] = [String(t && t[0] || 'Butler Docs').slice(0, 80), String(t && t[1] || '').slice(0, 160)]; }
+          P.base = body.base; P.tx = cleanTx(body.tx); P.ev = cleanEv(body.ev, P.evd);
           P.on = onOf(body.on); P.fr = cleanFr(body.fr); P.bk = bkOf(body.bk);
-        } else if (body.a === 'sync') { if (!P.subs.length) return json({ n: 0 }); P.fr = cleanFr(body.fr); P.bk = bkOf(body.bk); if (body.on) P.on = onOf(body.on); }
+        } else if (body.a === 'sync') { if (!P.subs.length) return json({ n: 0 }); P.fr = cleanFr(body.fr); if (body.ev) P.ev = cleanEv(body.ev, P.evd); if (body.tx) P.tx = cleanTx(body.tx); P.bk = bkOf(body.bk); if (body.on) P.on = onOf(body.on); }
         else if (body.a === 'test') { if (!rateOk(ip, 'pt', 5)) return json({ err: 'rate' }, 429); const st = await pushAll(env, P, 'test'); await env.BOX.put(kn, JSON.stringify(P)); return json({ n: P.subs.length, st }); }
         else if (body.a === 'off') { P.subs = body.ep ? P.subs.filter(x => x.endpoint !== body.ep) : []; if (!P.subs.length) { await env.BOX.delete(kn); return json({ n: 0 }); } }
         else return json({ err: 'a' }, 400);

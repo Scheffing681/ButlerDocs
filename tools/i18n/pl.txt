@@ -3287,3 +3287,55 @@
 3285	Kolor papieru
 3286	PDF jest gotowy
 3287	Nie udało się utworzyć PDF
+3288	tyle godzin wcześniej, ile Pan/Pani chce
+3289	Termin za %n godz.
+3290	Termin za godzinę
+3291	Dziś ma Pan/Pani termin
+3292	Jutro ma Pan/Pani termin
+3293	Termin za %n dni
+3294	W powiadomieniu nigdy nie ma, czego dotyczy. Serwer zna tylko datę i godzinę, nigdy tytuł.
+3295	Inny odbiorca
+3296	Teraz ważne
+3297	Wszystko spokojnie
+3298	Butler da znać, gdy będzie coś do zrobienia.
+3299	Usuń
+3300	Mniej
+3301	Przesuń w lewo
+3302	Zrób kopię
+3303	Ostatnia %n dni temu
+3304	Nowych dokumentów bez kopii: %n
+3305	Zawsze pod ręką
+3306	Wybierz do trzech dokumentów
+3307	Najwyżej trzy
+3308	Proszę najpierw dodać dokument
+3309	Dostosuj Start
+3310	Przytrzymaj i przesuń
+3311	Szybkie przyciski
+3312	trzy najbliższe
+3313	nowe listy
+3314	Ulubione foldery
+3315	do trzech
+3316	dokumenty rodziny
+3317	Na razie nic
+3318	rano
+3319	1 godz. wcześniej
+3320	%n godz. wcześniej
+3321	Kiedy przypomnieć?
+3322	Karta pojawi się wtedy na Starcie. Powiadomienie przyjdzie, jeśli są włączone.
+3323	Teraz
+3324	za %n godz.
+3325	za %n min
+3326	termin dzisiaj
+3327	termin jutro
+3328	Nowych do sprawdzenia: %n
+3329	Pokaż mniej
+3330	Ukryte: %l
+3331	Dokumenty zostają, wyszukiwarka je znajdzie.
+3332	Pokaż ponownie
+3333	Umieść na Starcie
+3334	Usuń ze Startu
+3335	Na Starcie mieszczą się trzy foldery
+3336	Jeszcze %n folderów
+3337	Poprzedni widok
+3338	Nowy prosty widok
+3339	Dokumenty na wypadek nagły

@@ -3287,3 +3287,55 @@
 3285	Couleur du papier
 3286	Le PDF est prêt
 3287	Le PDF n’a pas pu être créé
+3288	autant d’heures avant que vous voulez
+3289	Un rendez-vous dans %n heures
+3290	Un rendez-vous dans une heure
+3291	Vous avez un rendez-vous aujourd’hui
+3292	Vous avez un rendez-vous demain
+3293	Un rendez-vous dans %n jours
+3294	Le message ne dit jamais de quoi il s’agit. Le serveur ne connaît que la date et l’heure, jamais le titre.
+3295	Autre destinataire
+3296	Important maintenant
+3297	Tout est calme
+3298	Butler vous préviendra s’il y a quelque chose à faire.
+3299	Retirer
+3300	Moins
+3301	Glisser à gauche
+3302	Faire une sauvegarde
+3303	La dernière il y a %n jours
+3304	%n nouveaux documents sans sauvegarde
+3305	Toujours à portée de main
+3306	Choisir jusqu’à trois documents
+3307	Trois au maximum
+3308	Veuillez d’abord ajouter un document
+3309	Personnaliser l’accueil
+3310	Maintenir et déplacer
+3311	Boutons rapides
+3312	les trois prochains
+3313	nouvelles lettres
+3314	Dossiers favoris
+3315	jusqu’à trois
+3316	documents de la famille
+3317	Rien pour l’instant
+3318	le matin
+3319	1 h avant
+3320	%n h avant
+3321	Quand rappeler ?
+3322	La carte apparaît alors sur l’accueil. Une notification arrive si elles sont activées.
+3323	Maintenant
+3324	dans %n h
+3325	dans %n min
+3326	échéance aujourd’hui
+3327	échéance demain
+3328	%n nouveaux à vérifier
+3329	Afficher moins
+3330	Masqués : %l
+3331	Les documents restent, la recherche les trouve.
+3332	Réafficher
+3333	Mettre sur l’accueil
+3334	Retirer de l’accueil
+3335	Trois dossiers tiennent sur l’accueil
+3336	Encore %n dossiers
+3337	Ancienne vue
+3338	Nouvelle vue simple
+3339	Documents d’urgence

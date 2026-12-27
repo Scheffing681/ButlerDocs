@@ -3287,3 +3287,55 @@
 3285	Kâğıt rengi
 3286	PDF hazır
 3287	PDF oluşturulamadı
+3288	istediğiniz kadar saat önce
+3289	%n saat sonra bir randevu
+3290	Bir saat sonra bir randevu
+3291	Bugün randevunuz var
+3292	Yarın randevunuz var
+3293	%n gün sonra bir randevu
+3294	Bildirimde konunun ne olduğu asla yazmaz. Sunucu yalnızca tarihi ve saati bilir, başlığı asla.
+3295	Başka alıcı
+3296	Şimdi önemli
+3297	Her şey sakin
+3298	Yapılacak bir şey olunca Butler haber verir.
+3299	Kaldır
+3300	Daha az
+3301	Sola kaydırın
+3302	Yedek al
+3303	Sonuncusu %n gün önce
+3304	%n yeni belge yedeksiz
+3305	Hep elinizin altında
+3306	En fazla üç belge seçin
+3307	En fazla üç
+3308	Lütfen önce bir belge ekleyin
+3309	Başlangıcı düzenle
+3310	Basılı tutup taşıyın
+3311	Hızlı düğmeler
+3312	sıradaki üç
+3313	yeni mektuplar
+3314	Favori klasörler
+3315	en fazla üç
+3316	aile belgeleri
+3317	Şu anda bir şey yok
+3318	sabah
+3319	1 saat önce
+3320	%n saat önce
+3321	Ne zaman hatırlatalım?
+3322	Kart o zaman Başlangıç’ta görünür. Bildirimler açıksa bildirim de gelir.
+3323	Şimdi
+3324	%n saat sonra
+3325	%n dk sonra
+3326	süre bugün doluyor
+3327	süre yarın doluyor
+3328	%n yeni, kontrol edin
+3329	Daha az göster
+3330	Gizli: %l
+3331	Belgeler kalır, arama onları bulur.
+3332	Yeniden göster
+3333	Başlangıca koy
+3334	Başlangıçtan kaldır
+3335	Başlangıca üç klasör sığar
+3336	%n klasör daha
+3337	Önceki görünüm
+3338	Yeni sade görünüm
+3339	Acil durum belgeleri

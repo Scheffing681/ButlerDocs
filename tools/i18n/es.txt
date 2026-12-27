@@ -3287,3 +3287,55 @@
 3285	Color del papel
 3286	El PDF está listo
 3287	No se pudo crear el PDF
+3288	tantas horas antes como quiera
+3289	Una cita en %n horas
+3290	Una cita en una hora
+3291	Hoy tiene una cita
+3292	Mañana tiene una cita
+3293	Una cita en %n días
+3294	El aviso nunca dice de qué se trata. El servidor solo conoce la fecha y la hora, nunca el título.
+3295	Otro destinatario
+3296	Importante ahora
+3297	Todo tranquilo
+3298	Butler le avisará cuando haya algo que hacer.
+3299	Quitar
+3300	Menos
+3301	Deslice a la izquierda
+3302	Hacer una copia
+3303	La última hace %n días
+3304	%n documentos nuevos sin copia
+3305	Siempre a mano
+3306	Elija hasta tres documentos
+3307	Tres como máximo
+3308	Añada primero un documento
+3309	Personalizar Inicio
+3310	Mantener y mover
+3311	Botones rápidos
+3312	los tres próximos
+3313	cartas nuevas
+3314	Carpetas favoritas
+3315	hasta tres
+3316	documentos de la familia
+3317	Nada por ahora
+3318	por la mañana
+3319	1 h antes
+3320	%n h antes
+3321	¿Cuándo recordar?
+3322	La tarjeta aparece entonces en Inicio. Llega un aviso si están activados.
+3323	Ahora
+3324	en %n h
+3325	en %n min
+3326	vence hoy
+3327	vence mañana
+3328	%n nuevos por revisar
+3329	Mostrar menos
+3330	Ocultas: %l
+3331	Los documentos se conservan, la búsqueda los encuentra.
+3332	Mostrar de nuevo
+3333	Poner en Inicio
+3334	Quitar de Inicio
+3335	En Inicio caben tres carpetas
+3336	%n carpetas más
+3337	Vista anterior
+3338	Nueva vista sencilla
+3339	Documentos de emergencia

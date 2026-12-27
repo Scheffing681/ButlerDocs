@@ -358,6 +358,7 @@
    "glas-start.js",
    "nav-edit.js",
    "notizen.js",
+   "start-einfach.js",
    "start.js",
    "ueberblick.js",
    "zentrale.js"
@@ -679,14 +680,16 @@
   "ru": "за %n дн.",
   "de": "%n Tage vorher",
   "files": [
-   "abschluss.js"
+   "abschluss.js",
+   "start-einfach.js"
   ]
  },
  "1 day before": {
   "ru": "за 1 день",
   "de": "1 Tag vorher",
   "files": [
-   "abschluss.js"
+   "abschluss.js",
+   "start-einfach.js"
   ]
  },
  "Push notifications": {
@@ -1063,6 +1066,7 @@
    "nav-edit.js",
    "passwoerter.js",
    "sicherheit.js",
+   "start-einfach.js",
    "steuer-plus.js",
    "stimme-gespraech.js",
    "vertraege-abos.js",
@@ -1679,7 +1683,8 @@
   "files": [
    "arbeit-zeit.js",
    "brief-aktion.js",
-   "briefe.js"
+   "briefe.js",
+   "start-einfach.js"
   ]
  },
  "Break (min)": {
@@ -2530,6 +2535,7 @@
    "scan-glas.js",
    "screens-glas.js",
    "start-2.js",
+   "start-einfach.js",
    "start.js"
   ]
  },
@@ -3055,7 +3061,8 @@
    "familie-dok.js",
    "kalender-nz.js",
    "mappe-sache.js",
-   "nachlass-plus.js"
+   "nachlass-plus.js",
+   "start-einfach.js"
   ]
  },
  "Other date": {
@@ -3290,7 +3297,8 @@
   "de": "Alle anzeigen",
   "files": [
    "behoerden-kat.js",
-   "nachlass-plus.js"
+   "nachlass-plus.js",
+   "start-einfach.js"
   ]
  },
  "Frequently used": {
@@ -3342,7 +3350,9 @@
   "de": "Termine",
   "files": [
    "behoerden-kat.js",
-   "korrektur.js"
+   "butler-meldet.js",
+   "korrektur.js",
+   "start-einfach.js"
   ]
  },
  "Apply": {
@@ -3659,6 +3669,7 @@
    "post-gespraech.js",
    "reliability.js",
    "seiten.js",
+   "start-einfach.js",
    "start-glas.js",
    "startplan.js",
    "zentrale.js"
@@ -3761,6 +3772,7 @@
   "de": "Ausblenden",
   "files": [
    "behoerden-termine.js",
+   "start-einfach.js",
    "startplan.js"
   ]
  },
@@ -4139,6 +4151,7 @@
   "de": "Zeigen",
   "files": [
    "behoerden.js",
+   "start-einfach.js",
    "ueberblick.js"
   ]
  },
@@ -4530,7 +4543,8 @@
   "de": "Weiter",
   "files": [
    "behoerden.js",
-   "schutz.js"
+   "schutz.js",
+   "start-einfach.js"
   ]
  },
  "Back": {
@@ -4717,7 +4731,8 @@
   "files": [
    "behoerden.js",
    "kontakt-kompakt.js",
-   "post.js"
+   "post.js",
+   "start-einfach.js"
   ]
  },
  "data-act=\"go\" data-to=\"bsv\"": {
@@ -4885,7 +4900,8 @@
    "design.js",
    "dokumente-butler.js",
    "kacheln.js",
-   "screens-glas.js"
+   "screens-glas.js",
+   "start-einfach.js"
   ]
  },
  "Calendar": {
@@ -4897,6 +4913,7 @@
    "eingang-fristen.js",
    "kacheln.js",
    "kalender-nz.js",
+   "start-einfach.js",
    "stimme-gespraech.js"
   ]
  },
@@ -5349,6 +5366,7 @@
    "move-phone.js",
    "seiten.js",
    "sicherung.js",
+   "start-einfach.js",
    "start-glas.js"
   ]
  },
@@ -5727,7 +5745,8 @@
   "files": [
    "briefe.js",
    "kalender-nz.js",
-   "sicherheit.js"
+   "sicherheit.js",
+   "start-einfach.js"
   ]
  },
  "Delete (%n)": {
@@ -7140,6 +7159,7 @@
    "fristen-ampel.js",
    "kalender-nz.js",
    "scan-ergebnis.js",
+   "start-einfach.js",
    "start-glas.js",
    "start.js"
   ]
@@ -7744,6 +7764,7 @@
    "kontakte-post.js",
    "raum.js",
    "search-places.js",
+   "start-einfach.js",
    "start.js",
    "suche-smart.js",
    "ueberblick.js"
@@ -8298,7 +8319,8 @@
   "ru": "Сохранить сейчас",
   "de": "Jetzt sichern",
   "files": [
-   "butler-meldet.js"
+   "butler-meldet.js",
+   "start-einfach.js"
   ]
  },
  "Encrypted with your password. Best in iCloud Drive.": {
@@ -8343,6 +8365,48 @@
    "butler-meldet.js"
   ]
  },
+ "as many hours before as you like": {
+  "ru": "за сколько часов – решаете Вы",
+  "de": "so viele Stunden vorher, wie Sie wollen",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "An appointment in %n hours": {
+  "ru": "Встреча через %n ч",
+  "de": "Ein Termin in %n Stunden",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "An appointment in one hour": {
+  "ru": "Встреча через час",
+  "de": "Ein Termin in einer Stunde",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "You have an appointment today": {
+  "ru": "Сегодня у Вас встреча",
+  "de": "Heute haben Sie einen Termin",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "You have an appointment tomorrow": {
+  "ru": "Завтра у Вас встреча",
+  "de": "Morgen haben Sie einen Termin",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
+ "An appointment in %n days": {
+  "ru": "Встреча через %n дн.",
+  "de": "Ein Termin in %n Tagen",
+  "files": [
+   "butler-meldet.js"
+  ]
+ },
  "once a month": {
   "ru": "раз в месяц",
   "de": "einmal im Monat",
@@ -8350,9 +8414,9 @@
    "butler-meldet.js"
   ]
  },
- "A message never says what it is about. The server only knows the date of a deadline, never the title.": {
-  "ru": "В сообщении никогда не написано, о чём речь. Сервер знает только дату срока, но не название.",
-  "de": "In der Nachricht steht nie, worum es geht. Der Server kennt nur das Datum einer Frist, nie den Titel.",
+ "A message never says what it is about. The server only knows date and time, never the title.": {
+  "ru": "В сообщении никогда не написано, о чём речь. Сервер знает только дату и время, но не название.",
+  "de": "In der Nachricht steht nie, worum es geht. Der Server kennt nur Datum und Uhrzeit, nie den Titel.",
   "files": [
    "butler-meldet.js"
   ]
@@ -8630,6 +8694,7 @@
    "kontakte-post.js",
    "korrektur.js",
    "post-gespraech.js",
+   "start-einfach.js",
    "werkzeuge.js"
   ]
  },
@@ -9166,7 +9231,8 @@
   "de": "Fragen",
   "files": [
    "doc-kompakt.js",
-   "glas-start.js"
+   "glas-start.js",
+   "start-einfach.js"
   ]
  },
  "Butler has read": {
@@ -9376,6 +9442,7 @@
   "files": [
    "dokumente-butler.js",
    "profil-glas.js",
+   "start-einfach.js",
    "werkzeuge.js"
   ]
  },
@@ -10013,7 +10080,8 @@
   "files": [
    "eingang-smart.js",
    "kalender-nz.js",
-   "layout-docs.js"
+   "layout-docs.js",
+   "start-einfach.js"
   ]
  },
  "Yesterday": {
@@ -10773,6 +10841,7 @@
    "post-gespraech.js",
    "post.js",
    "scan-glas.js",
+   "start-einfach.js",
    "zentrale.js"
   ]
  },
@@ -12292,7 +12361,8 @@
   "ru": "Завтра",
   "de": "Morgen",
   "files": [
-   "kalender-nz.js"
+   "kalender-nz.js",
+   "start-einfach.js"
   ]
  },
  "Today: %a deadlines · %b payments · %c events": {
@@ -15246,7 +15316,8 @@
   "ru": "Переименовать",
   "de": "Umbenennen",
   "files": [
-   "mappen.js"
+   "mappen.js",
+   "start-einfach.js"
   ]
  },
  "Delete set": {
@@ -17104,7 +17175,8 @@
   "ru": "Посмотреть",
   "de": "Ansehen",
   "files": [
-   "no-doubles.js"
+   "no-doubles.js",
+   "start-einfach.js"
   ]
  },
  "Keep both": {
@@ -17119,6 +17191,7 @@
   "de": "Notizen",
   "files": [
    "notizen.js",
+   "start-einfach.js",
    "start.js"
   ]
  },
@@ -17373,7 +17446,8 @@
   "ru": "Открыть календарь",
   "de": "Kalender öffnen",
   "files": [
-   "notizen.js"
+   "notizen.js",
+   "start-einfach.js"
   ]
  },
  "A point with a date goes to the calendar by itself. «Into the iPhone calendar» in the profile – with sound.": {
@@ -17622,7 +17696,8 @@
   "ru": "Пароли",
   "de": "Passwörter",
   "files": [
-   "passwoerter.js"
+   "passwoerter.js",
+   "start-einfach.js"
   ]
  },
  "Unlock with Face ID or code – every time.": {
@@ -20340,6 +20415,345 @@
    "start-2.js"
   ]
  },
+ "Other recipient": {
+  "ru": "Другой получатель",
+  "de": "Anderer Empfänger",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Important now": {
+  "ru": "Сейчас важно",
+  "de": "Jetzt wichtig",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "All calm": {
+  "ru": "Всё спокойно",
+  "de": "Alles ruhig",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Butler will tell you when there is something to do.": {
+  "ru": "Butler сообщит, когда будет что-то важное.",
+  "de": "Butler meldet sich, wenn etwas zu tun ist.",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Away": {
+  "ru": "Убрать",
+  "de": "Weg",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "%n more": {
+  "ru": "Ещё %n",
+  "de": "Noch %n",
+  "files": [
+   "start-einfach.js",
+   "start.js"
+  ]
+ },
+ "Less": {
+  "ru": "Свернуть",
+  "de": "Weniger",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Swipe left": {
+  "ru": "Можно смахнуть влево",
+  "de": "Nach links wischen",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Make a backup": {
+  "ru": "Сделать копию",
+  "de": "Sicherung machen",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Last one %n days ago": {
+  "ru": "Последняя %n дн. назад",
+  "de": "Letzte vor %n Tagen",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "%n new documents without a backup": {
+  "ru": "Новых документов без копии: %n",
+  "de": "%n neue Dokumente ohne Sicherung",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Always at hand": {
+  "ru": "Всегда под рукой",
+  "de": "Immer griffbereit",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Choose up to three documents": {
+  "ru": "Выбрать до трёх документов",
+  "de": "Bis zu drei Dokumente wählen",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Three at most": {
+  "ru": "Не больше трёх",
+  "de": "Höchstens drei",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Please add a document first": {
+  "ru": "Сначала добавьте документ",
+  "de": "Bitte zuerst ein Dokument hinzufügen",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Customise": {
+  "ru": "Настроить",
+  "de": "Anpassen",
+  "files": [
+   "start-einfach.js",
+   "ueberblick.js"
+  ]
+ },
+ "Customise Start": {
+  "ru": "Настроить Start",
+  "de": "Start anpassen",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Hold and move": {
+  "ru": "Держите и передвигайте",
+  "de": "Halten und verschieben",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Quick buttons": {
+  "ru": "Быстрые кнопки",
+  "de": "Schnelle Knöpfe",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "the next three": {
+  "ru": "ближайшие три",
+  "de": "die nächsten drei",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "new letters": {
+  "ru": "новые письма",
+  "de": "neue Briefe",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Favourite folders": {
+  "ru": "Любимые папки",
+  "de": "Lieblingsordner",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "up to three": {
+  "ru": "до трёх",
+  "de": "bis zu drei",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "documents of the family": {
+  "ru": "документы близких",
+  "de": "Dokumente der Familie",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Nothing right now": {
+  "ru": "Пока ничего",
+  "de": "Zurzeit nichts",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "in the morning": {
+  "ru": "в начале дня",
+  "de": "am Morgen",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "1 h before": {
+  "ru": "за 1 час",
+  "de": "1 Std. vorher",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "%n h before": {
+  "ru": "за %n ч",
+  "de": "%n Std. vorher",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "When to remind?": {
+  "ru": "Когда напомнить?",
+  "de": "Wann erinnern?",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "The card then appears on Start. A notification comes if they are switched on.": {
+  "ru": "Карточка появится на Start в это время. Уведомление придёт, если они включены.",
+  "de": "Die Karte erscheint dann auf dem Start. Eine Meldung kommt, wenn Meldungen an sind.",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Now": {
+  "ru": "Сейчас",
+  "de": "Jetzt",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "in %n h": {
+  "ru": "через %n ч",
+  "de": "in %n Std.",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "in %n min": {
+  "ru": "через %n мин",
+  "de": "in %n Min.",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "due today": {
+  "ru": "срок сегодня",
+  "de": "Frist heute",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "due tomorrow": {
+  "ru": "срок завтра",
+  "de": "Frist morgen",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "%n days left": {
+  "ru": "ещё %n дн.",
+  "de": "noch %n Tage",
+  "files": [
+   "start-einfach.js",
+   "vertraege-abos.js"
+  ]
+ },
+ "%n new to check": {
+  "ru": "Новых на проверку: %n",
+  "de": "%n neue prüfen",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Show less": {
+  "ru": "Показать меньше",
+  "de": "Weniger anzeigen",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Hidden: %l": {
+  "ru": "Скрыто: %l",
+  "de": "Ausgeblendet: %l",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "The documents stay, search finds them.": {
+  "ru": "Документы останутся, поиск их найдёт.",
+  "de": "Die Dokumente bleiben, die Suche findet sie.",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Show again": {
+  "ru": "Снова показать",
+  "de": "Wieder einblenden",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Put on Start": {
+  "ru": "На Start",
+  "de": "Auf den Start legen",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Take off Start": {
+  "ru": "Убрать со Start",
+  "de": "Vom Start nehmen",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Three folders fit on Start": {
+  "ru": "На Start помещаются три папки",
+  "de": "Auf den Start passen drei Ordner",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "%n more folders": {
+  "ru": "Ещё папок: %n",
+  "de": "Noch %n Ordner",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Previous view": {
+  "ru": "Старый вид приложения",
+  "de": "Frühere Ansicht",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "New simple view": {
+  "ru": "Новый простой вид",
+  "de": "Neue einfache Ansicht",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
+ "Emergency documents": {
+  "ru": "Экстренные документы",
+  "de": "Notfall-Unterlagen",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
  "Remind tomorrow": {
   "ru": "Завтра напомнить",
   "de": "Morgen erinnern",
@@ -20558,13 +20972,6 @@
  "All in hand: no deadlines in the next 60 days": {
   "ru": "Всё под контролем: в ближайшие 60 дней сроков нет",
   "de": "Alles im Griff: keine Fristen in den nächsten 60 Tagen",
-  "files": [
-   "start.js"
-  ]
- },
- "%n more": {
-  "ru": "Ещё %n",
-  "de": "%n weitere",
   "files": [
    "start.js"
   ]
@@ -22006,13 +22413,6 @@
    "ueberblick.js"
   ]
  },
- "Customise": {
-  "ru": "Настроить",
-  "de": "Anpassen",
-  "files": [
-   "ueberblick.js"
-  ]
- },
  "Contracts & subs": {
   "ru": "Договоры и подписки",
   "de": "Verträge & Abos",
@@ -22389,13 +22789,6 @@
  "early, because of the price rise": {
   "ru": "досрочно из-за повышения",
   "de": "Sonderkündigung wegen Preiserhöhung",
-  "files": [
-   "vertraege-abos.js"
-  ]
- },
- "%n days left": {
-  "ru": "осталось %n дн.",
-  "de": "noch %n Tage",
   "files": [
    "vertraege-abos.js"
   ]

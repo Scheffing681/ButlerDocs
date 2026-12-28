@@ -6,7 +6,7 @@
 const DK_S = {
   frist: ['Срок', 'Frist', 'Deadline'], share: ['Поделиться', 'Teilen', 'Share'], print: ['Печать', 'Drucken', 'Print'], vault: ['Сейф', 'Tresor', 'Vault'],
   ask: ['Спросить', 'Fragen', 'Ask'], kdg: ['Расторгнуть', 'Kündigen', 'Cancel'], read: ['Батлер прочитал', 'Butler hat gelesen', 'Butler has read'],
-  art: ['Тип', 'Art', 'Type'], from: ['Отправитель', 'Absender', 'From'], date: ['Дата', 'Datum', 'Date'], until: ['Действует до', 'Gültig bis', 'Valid until'],
+  art: ['Тип', 'Art', 'Type'], from: ['Отправитель', 'Absender', 'From'], date: ['Дата', 'Datum', 'Date'], added: ['Добавлен', 'Hinzugefügt', 'Added'], until: ['Действует до', 'Gültig bis', 'Valid until'],
   pages: ['%n стр.', '%n Seiten', '%n pages'], page1: ['1 стр.', '1 Seite', '1 page'], noEnd: ['без срока', 'ohne Ablauf', 'no expiry'],
   more: ['Страницы, текст и ещё ›', 'Seiten, Text & mehr ›', 'Pages, text & more ›'], less: ['‹ Компактно', '‹ Kompakt', '‹ Compact'],
   tap: ['Нажмите на лист – он откроется крупно.', 'Tippen Sie auf das Blatt – es öffnet sich groß.', 'Tap the page to open it large.'],
@@ -57,7 +57,8 @@ function dkBuild(sc, d) {
   if (d.end) chips.push(`<span class="dkchip">${i(dkt('until'))} ${i(dkDate(d.end))}</span>`);
   else if (d.kzAZ || /zeugnis|urkunde|diplom/i.test(title)) chips.push(`<span class="dkchip ok">✓ ${i(dkt('noEnd'))}</span>`);
   if (n) chips.push(`<span class="dkchip">${i(n === 1 ? dkt('page1') : dkt('pages', { n }))}</span>`);
-  const sub = [d.party, dkDate(d.date)].filter(Boolean).join(' · ');
+  const dAdd = !!d.date && !!d.ts && d.date === x(new Date(d.ts)); /* v185: the day of saving is not the date of the document */
+  const sub = [d.party, dAdd ? dkt('added') + ': ' + dkDate(d.date) : dkDate(d.date)].filter(Boolean).join(' · ');
   const hero = document.createElement('div'); hero.className = 'dkhero';
   hero.innerHTML = `<div class="dkpg"></div><div class="dkht"><h2>${i(title)}</h2>${sub ? `<p>${i(sub)}</p>` : ''}${chips.length ? `<div class="dkchips">${chips.join('')}</div>` : ''}${n ? `<small class="dktap">${i(dkt('tap'))}</small>` : ''}</div>`;
   const pw = sc.querySelector('.dcpw'), slot = hero.querySelector('.dkpg');
@@ -73,7 +74,7 @@ function dkBuild(sc, d) {
   /* «Butler hat gelesen» – only what is known */
   const rows = []; let art = ''; try { art = we('c_' + ho(d)); } catch { }
   if (d.kzAZ) art = kzt('az'); if (art) rows.push([dkt('art'), art]);
-  if (d.party) rows.push([dkt('from'), d.party]); if (d.date) rows.push([dkt('date'), dkDate(d.date)]); if (d.end) rows.push([dkt('until'), dkDate(d.end)]);
+  if (d.party) rows.push([dkt('from'), d.party]); if (d.date) rows.push([dkt(dAdd ? 'added' : 'date'), dkDate(d.date)]); if (d.end) rows.push([dkt('until'), dkDate(d.end)]);
   let after = bar;
   if (rows.length && !b4) {
     const rd = document.createElement('div'); rd.className = 'dhcard dkread';

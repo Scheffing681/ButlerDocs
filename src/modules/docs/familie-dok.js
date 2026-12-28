@@ -32,10 +32,18 @@ const fdRelL = p => { const r = fdRel(p); return FD_S['r_' + r] ? fdt('r_' + r) 
 const fdRemOn = p => p.fdRem === undefined ? (FD_KID.has(fdRel(p)) && !p.fdMem) : (!!p.fdRem && !p.fdMem);
 const fdDocs = id => { try { return Ke().items.filter(d => !d.del && !d.trash && d.who === id); } catch { return []; } };
 const fdIni = p => (fdName(p).split(/\s+/).map(w => w[0] || '').join('').slice(0, 2) || '?').toUpperCase();
+/* v185: people from the old family area keep only photo:true, the picture itself lies in the store – fetch it; until then (or if it is gone) the initials */
+function fdPh(p) {
+  if (!p || p === 'me' || !p.photo) return ''; if (typeof p.photo === 'string') return p.photo.length > 30 ? p.photo : '';
+  const t = wi.photo[p.id]; if (t) return t;
+  if (t === undefined && !wi.busy['fd' + p.id]) { wi.busy['fd' + p.id] = 1; fl('photo', p.id).then(n => { delete wi.busy['fd' + p.id]; wi.photo[p.id] = (n && n.img) || ''; if (wi.photo[p.id]) document.querySelectorAll(`[data-fdav="${CSS.escape(p.id)}"]`).forEach(e => { e.classList.add('ph'); e.style.backgroundImage = `url('${wi.photo[p.id]}')`; }); }).catch(() => { delete wi.busy['fd' + p.id]; wi.photo[p.id] = ''; }); }
+  return '';
+}
 function fdAv(p, s, extra) {
+  const pic = fdPh(p);
   const c = p === 'me' ? '#1F7A47' : (FD_COL[fdRel(p)] || '#6B7A95');
-  const ph = p !== 'me' && p.photo ? ` style="--c:${c};width:${s}px;height:${s}px;background-image:url('${p.photo}')"` : ` style="--c:${c};width:${s}px;height:${s}px"`;
-  const cl = 'fdav' + (p !== 'me' && p.photo ? ' ph' : '') + (p !== 'me' && p.fdMem ? ' mem' : '') + (p !== 'me' && p.photo && p.fdOld ? ' old' : '') + (extra ? ' ' + extra : '');
+  const ph = pic ? ` style="--c:${c};width:${s}px;height:${s}px;background-image:url('${pic}')"` : ` style="--c:${c};width:${s}px;height:${s}px"${p !== 'me' && p.photo ? ` data-fdav="${i(p.id)}"` : ''}`;
+  const cl = 'fdav' + (pic ? ' ph' : '') + (p !== 'me' && p.fdMem ? ' mem' : '') + (p !== 'me' && pic && p.fdOld ? ' old' : '') + (extra ? ' ' + extra : '');
   return `<span class="${cl}"${ph}><b>${i(p === 'me' ? fdt('me') : fdIni(p))}</b></span>`;
 }
 const FD_G = {

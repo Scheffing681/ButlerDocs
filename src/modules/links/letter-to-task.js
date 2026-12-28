@@ -3,7 +3,7 @@
    Letter answered/closed → its task is done; letter deleted → its open task goes too. Off switch: g.lk1off. */
 const lk1T={ru:['Письмо','ответить или оплатить'],de:['Brief','beantworten oder bezahlen'],en:['Letter','reply or pay'],pl:['List','odpowiedzieć lub zapłacić'],tr:['Mektup','yanıtla veya öde'],fr:['Lettre','répondre ou payer'],es:['Carta','responder o pagar']};
 let lk1busy=!1;
-function lk1sync(){if(g.lk1off||lk1busy||!Array.isArray(g.tasks)||!Array.isArray(g.mail))return!1;let ch=!1;const today=x(new Date),t=lk1T[g.lang]||lk1T.en;
+function lk1sync(){if(g.lk1off||lk1busy||!Array.isArray(g.tasks)||!Array.isArray(g.mail))return!1;let ch=!1;const today=x(new Date),t=(()=>{try{return DN_L[dnI()]}catch{return lk1T[g.lang]||lk1T.en}})();
  for(const l of g.mail){if(!l||!l.due)continue;const tk=g.tasks.find(q=>q.ml===l.id);
   if(l.status==='open'){if(!tk&&l.due>=today){g.tasks.push({id:V(),t:`${t[0]}${l.from?' · '+l.from:''} — ${t[1]}`,due:l.due,time:'',prio:1,proj:'',done:!1,ml:l.id});ch=!0}
    else if(tk&&!tk.done&&tk.due!==l.due){tk.due=l.due;ch=!0}}

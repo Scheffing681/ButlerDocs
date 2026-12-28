@@ -332,7 +332,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  check('the deadline banner is gone once a Termin exists',await T(()=>window.__T.bsv.fx().length===0));
  check('Mappe shows the document to bring',await T(()=>!!document.querySelector('.bsvtv [data-act=dzopen][data-id=bsfx1]')));
  await T(()=>{const c=document.querySelector('[data-tvb="1"]');c.checked=true;c.dispatchEvent(new Event('change',{bubbles:true}))});check('ticking «Mitbringen» is kept',await T(()=>window.__T.bsv.D().terms[0].bring[1].ok===true&&/2 /.test(document.querySelector('.bsvrd').innerText)));
- await T(()=>window.__T.R('dsrok'));await p.waitForTimeout(400);check('«Сроки» show the Termin',await T(()=>/Termin: Ausländerbehörde/.test(document.querySelector('.screen').innerText)));
+ await T(()=>window.__T.R('dsrok'));await p.waitForTimeout(400);check('«Сроки» show the Termin',await T(()=>/(Termin|Приём): .*Ausländerbehörde/.test(document.querySelector('.screen').innerText)));
  await T(()=>window.__T.R('home'));await p.waitForTimeout(400);check('home shows the coming Termin',await T(()=>!!document.querySelector('.bsvhm2 [data-act=bsvtopen]')));
  const tid=tm.t.id;await T(id=>window.__T.L.bsvtopen({id}),tid);await p.waitForTimeout(400);await clk('[data-act=bsvtdone]',400);
  check('«Erledigt» takes it out of the calendar and tasks',await T(id=>{const W=window.__T,G=W.g(),t=W.bsv.D().terms.find(z=>z.id===id);return t.done&&!G.events.some(e=>e.bsvT===id)&&!G.tasks.some(k=>k.bsvT===id)},tid));
@@ -380,7 +380,7 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  await T(()=>{const G=window.__T.g();G.drafts=G.drafts||[];G.drafts.unshift({id:'smkd1',to:'poststelle@fa-ab.bayern.de',subj:'Einspruch ТЕСТ-ПИСЬМО',text:'x',at:Date.now(),sent:true});window.__T.save()});
  await T(id=>window.__T.L.bsvopen({id}),fid0);await p.waitForTimeout(400);check('letters sent from «Briefe» show on the card',await T(()=>/Einspruch ТЕСТ-ПИСЬМО/.test(document.querySelector('.screen').innerText)));
  await T(id=>window.__T.L.bsvlog({id,k:'sent'}),fid0);await p.waitForTimeout(400);await T(()=>{document.querySelector('[data-lf=txt]').value='Einspruch per Einschreiben';document.querySelector('[data-lf=trk]').value='RR 1234 5678 9DE';document.querySelector('[data-lsave]').click()});await p.waitForTimeout(500);
- check('the card lists the scanned letter and the Einschreiben in the journal',await T(()=>/Steuerbescheid ТЕСТ/.test(document.querySelector('.screen').innerText)&&!!document.querySelector('[data-act=bsvtrack]')));
+ check('the card lists the scanned letter and the Einschreiben in the journal',await T(()=>/(Steuerbescheid|Налоговое решение ·) ТЕСТ/.test(document.querySelector('.screen').innerText)&&!!document.querySelector('[data-act=bsvtrack]')));
  /* Anträge */
  const fid=await T(()=>window.__T.bsv.D().items.find(z=>z.src==='fa').id);await T(id=>window.__T.L.bsvantadd({id}),fid);await p.waitForTimeout(400);
  await T(()=>{document.querySelector('[data-af=t]').value='Antrag ТЕСТ';document.querySelector('[data-af=az]').value='AZ-1';document.querySelector('[data-asave]').click()});await p.waitForTimeout(400);
@@ -773,14 +773,14 @@ check('saving the Steuerbescheid makes a task a week before the end of the Einsp
   G.tasks=G.tasks||[];G.tasks.push({id:'egt1',t:'Aufgabe Fristtest',due:d(-1),done:false,prio:2});W.save();W.R('eing')});await p.waitForTimeout(500);
  const rowsOf=async k=>{await T(k=>{window.__T.m().egTab=k;window.__T.v()},k);await p.waitForTimeout(250);return T(()=>[...document.querySelectorAll('.eiw .eir')].map(r=>r.querySelector('b').textContent+'|'+(r.querySelector('.eis')||{className:' -'}).className.split(' ')[1]))};
  const e1=(await rowsOf('neu')).concat(await rowsOf('chk'));
- check('Eingang: only documents after the start line; Neu = ready, Prüfen = check / duplicate',e1.length===3&&e1.includes('Rechnung Eingangtest|ok')&&e1.includes('Scan_0042|chk')&&e1.includes('Altvertrag Eingangtest|dup'),JSON.stringify(e1));
+ check('Eingang: only documents after the start line; Neu = ready, Prüfen = check / duplicate',e1.length===3&&e1.includes('Счёт на оплату · Eingangtest|ok')&&e1.includes('Scan_0042|chk')&&e1.includes('Altvertrag Eingangtest|dup'),JSON.stringify(e1));
  await rowsOf('neu');await T(()=>document.querySelector('[data-act=egall]').click());await p.waitForTimeout(400);
  check('«bereite bestätigen» confirms only the ready one; the bar can undo it',await T(()=>{const I=window.__T.Ke().items;return I.find(x=>x.id==='eg1').ok===1&&!I.find(x=>x.id==='eg2').ok&&document.querySelectorAll('.eiw .eir').length===0&&!!document.querySelector('.lnqbar')}));
  await T(()=>document.querySelector('.lnqbar button').click());await p.waitForTimeout(300);check('…undo brings it back into the Eingang',await T(()=>!window.__T.Ke().items.find(x=>x.id==='eg1').ok));await T(()=>{window.__T.m().egTab='neu'});
  await T(()=>{window.__T.R('home')});await p.waitForTimeout(400);check('Start shows «Eingang 3» and it opens the Eingang',await T(()=>(document.querySelector('.stmp em')||{}).textContent==='3')&&await T(()=>{document.querySelector('.stmp').click();return window.__T.m().route})==='eing');
  await T(()=>window.__T.R('dsrok'));await p.waitForTimeout(400);
  const f1=await T(()=>({w:!!document.querySelector('.screen.frw'),t:[...document.querySelectorAll('.frw .frm b')].map(x=>x.textContent),ck:document.querySelectorAll('.frw [data-act=frdone]').length,h:[...document.querySelectorAll('.frw h3.odh')].map(x=>x.textContent)}));
- check('Fristen: one list with the document deadline and the overdue task, grouped',f1.w&&f1.t.includes('Rechnung Eingangtest')&&f1.t.includes('Aufgabe Fristtest')&&f1.ck>=1&&f1.h.length>=2,JSON.stringify(f1));
+ check('Fristen: one list with the document deadline and the overdue task, grouped',f1.w&&f1.t.includes('Счёт на оплату · Eingangtest')&&f1.t.includes('Aufgabe Fristtest')&&f1.ck>=1&&f1.h.length>=2,JSON.stringify(f1));
  await T(()=>document.querySelector('[data-act=frf][data-k=task]').click());await p.waitForTimeout(300);check('the filter «Aufgaben» shows only tasks',await T(()=>[...document.querySelectorAll('.frw .frm b')].every(x=>x.closest('.frr').querySelector('[data-act=frdone]'))));
  await T(()=>document.querySelector('.frw [data-act=frdone][data-id=egt1]').click());await p.waitForTimeout(300);check('a task is ticked off right in Fristen',await T(()=>window.__T.g().tasks.find(x=>x.id==='egt1').done===true));
  await T(()=>{const W=window.__T,G=W.g();W.m().frF='all';W.Ke().items=W.Ke().items.filter(x=>!/^eg\d$/.test(x.id));G.tasks=G.tasks.filter(x=>x.id!=='egt1');W.save();document.querySelectorAll('.lnqbar,.ndbar').forEach(x=>x.remove());W.R('home')})}
@@ -1116,7 +1116,7 @@ check('saving the Steuerbescheid makes a task a week before the end of the Einsp
   check('search: empty state shows examples',await T(()=>!!document.querySelector('#sres .zqex button')));
   await T(()=>{const x=document.querySelector('.screen input');x.value='Strom';x.dispatchEvent(new Event('input',{bubbles:true}))});await p.waitForTimeout(400);
   const st=await T(()=>document.getElementById('sres').innerText);
-  check('«Strom» finds the contract (Stadtwerke) and the text inside a document',/Stadtwerke ZQ/.test(st)&&/Rechnung Energie ZQ/.test(st),st.slice(0,300));
+  check('«Strom» finds the contract (Stadtwerke) and the text inside a document',/Stadtwerke ZQ/.test(st)&&/Счёт на оплату · Energie ZQ/.test(st),st.slice(0,300));
   const a1=await T(()=>{const a=window.__T.zq.ans('Was zahle ich für Abos?');return a&&{t:a.t,big:a.big,n:a.rows.length}});
   check('question «Was zahle ich für Abos?» → total of the subscriptions with sources',a1&&/13,99/.test(a1.big)===false?/€/.test(a1.big)&&a1.n>=1:!!a1,JSON.stringify(a1));
   const a2=await T(()=>{const a=window.__T.zq.ans('Was kostet mein Auto im Jahr?');return a&&{rows:a.rows.map(r=>r.t).join('|')}});
@@ -1137,7 +1137,7 @@ check('saving the Steuerbescheid makes a task a week before the end of the Einsp
   check('inbox reads amount, due date and number and finds the contract by its number',r1.amt===9200&&!!r1.due&&/70 112 845/.test(r1.num)&&r1.m&&r1.m.id==='eic1'&&r1.m.why==='num',JSON.stringify(r1));
   const r2=await T(()=>window.__T.ei.read(window.__T.Ke().items.find(x=>x.id==='eid2')));check('…a price change letter: new price and date',r2.newP===9900&&r2.newFrom==='2027-03-01',JSON.stringify(r2));
   await T(()=>{window.__T.m().egTab='neu';window.__T.R('eing')});await p.waitForTimeout(400);
-  check('the inbox list says «Passt zu: Vertrag …»',await T(()=>[...document.querySelectorAll('.eir')].some(r=>/Rechnung Strom EI/.test(r.textContent)&&r.querySelector('.eifit'))));
+  check('the inbox list says «Passt zu: Vertrag …»',await T(()=>[...document.querySelectorAll('.eir')].some(r=>/Счёт на оплату · Strom EI/.test(r.textContent)&&r.querySelector('.eifit'))));
   await T(()=>document.querySelector('[data-act=eiopen][data-id=eid1]').click());await p.waitForTimeout(400);
   const o1=await T(()=>({route:window.__T.m().route,link:document.querySelector('[data-eio=link]')?.checked,rem:document.querySelector('[data-eio=rem]')?.checked,aus:document.querySelector('[data-eio=aus]')?.disabled}));
   check('the card suggests link + reminder; «Ausgaben» is off because the contract already counts it',o1.route==='eik'&&o1.link&&o1.rem&&o1.aus,JSON.stringify(o1));
@@ -1168,7 +1168,7 @@ check('saving the Steuerbescheid makes a task a week before the end of the Einsp
   await T(()=>{document.querySelectorAll('.dtsheet').forEach(x=>x.remove());const b=document.querySelector('[data-act=akun]');b&&b.click()});await p.waitForTimeout(300);
   check('✕ removes the link, the document stays',await T(()=>{const d=window.__T.Ke().items.find(x=>x.id==='akd2');return d&&!d.ctr}));
   await T(()=>{document.querySelectorAll('.dtsheet').forEach(x=>x.remove());document.querySelector('.screen').insertAdjacentHTML('beforeend','<button id="akb2" data-act="akw" data-k="car"></button>');document.getElementById('akb2').click()});await p.waitForTimeout(500);
-  check('«Alles zum Auto» gathers the vehicle document',await T(()=>window.__T.m().route==='akw'&&/Fahrzeugschein AK/.test(document.querySelector('.screen').textContent)));
+  check('«Alles zum Auto» gathers the vehicle document',await T(()=>window.__T.m().route==='akw'&&/(Fahrzeugschein|часть I ·) AK/.test(document.querySelector('.screen').textContent)));
   await T(()=>{const W=window.__T,it=W.Ke().items;for(const id of['akc1','akd1','akd2','akd3']){const j=it.findIndex(z=>z.id===id);j>=0&&it.splice(j,1)}W.save();W.R('home')})}
 
  where='v78 overview';{await T(()=>{const W=window.__T,it=W.Ke().items,d=n=>{const x=new Date();x.setDate(x.getDate()+n);return ((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(x))},de=k=>k.split('-').reverse().join('.');
@@ -1686,6 +1686,15 @@ check('v181: Start on one screen with the real week; Dokumente without empty fol
  Tt.R('dall');Tt.m().klAll=1;Tt.v();await W(300);q('[data-cr=off]').click();await W(300);const off=!!q('.klh .ztq')&&!document.documentElement.dataset.cr;Tt.R('dall');Tt.m().klAll=1;Tt.v();await W(300);q('[data-cr=on]').click();await W(300);const on=!!q('.crg');
  G.stOld=1;G.events=E0;G.tasks=TK;G.mail=ML;G.brf.items=BI;G.pn=P0;G.fs=F0;G.nz=N0;G.wg=W0;Tt.save();Tt.R('home');Tt.v();return{start,badge,wide,hot,fold,open,done,later,back,cat,read,zero,dark,off,on}});
 check('v184: one design – six tiles, one line; the bell: important on top, letters folded, done/later/back, categories, all read without touching the letters, dark, previous view',Object.values(r).every(x=>x===true),JSON.stringify(r))}
+/* v185: names of documents, lists and Butler's own tasks follow the language */
+{const r=await T(async()=>{document.querySelectorAll('.dtsheet,.sc9').forEach(x=>x.remove());const Tt=window.__T,G=Tt.g(),W=ms=>new Promise(z=>setTimeout(z,ms)),q=s=>document.querySelector(s),K=Tt.Ke().items,n0=K.length,L0=G.lang,TK=G.tasks,ML=G.mail,BI=G.brf.items,today=new Date().toLocaleDateString('sv');
+ K.push({id:'n185',title:'Führerschein',dtype:'license',f:{},files:[],pages:[],ts:Date.now(),date:today,folder:'f1'},{id:'o185',title:'Mein eigenes Heft',f:{},files:[],pages:[],ts:Date.now(),date:'2020-02-03',folder:'f1'});G.tasks=[{id:'l185',ml:'x185',t:'Brief · Amt 185 — beantworten oder bezahlen',due:today,done:false}];G.mail=[{id:'x185',from:'Amt 185',due:today,status:'open',ts:Date.now()}];
+ const show=async(l,id)=>{G.lang=l;Tt.save();Tt.v();for(let k=0;k<40&&!['ru','de','en'].includes(l)&&!(window.I18N&&window.I18N[l]);k++)await W(200);Tt.m().bdid=id;Tt.R('bdoc');Tt.v();await W(900);document.querySelectorAll('.dtsheet').forEach(x=>x.remove());return(q('.dkhero h2')||{textContent:''}).textContent};
+ const ru=await show('ru','n185'),added=/Добавлен: /.test(q('.dkhero').textContent),task=G.tasks[0].t.startsWith('Письмо · Amt 185 — ответить'),tr=await show('tr','n185'),own=await show('tr','o185'),de=await show('de','n185'),dt=!/Hinzugefügt/.test((await show('de','o185'),q('.dkhero').textContent));
+ G.lang='ru';Tt.save();Tt.R('archive');Tt.v();await W(400);const e=q('#ddq');e.value='водительск';e.dispatchEvent(new Event('input',{bubbles:true}));await W(900);const find=/Водительские права/.test((q('#ddres')||{}).textContent||'');Tt.m().ddq='';
+ const kept=K.find(d=>d.id==='n185').title==='Führerschein';K.splice(n0);G.tasks=TK;G.mail=ML;G.brf.items=BI;G.lang=L0;Tt.save();Tt.R('home');Tt.v();await W(300);
+ return{ru:ru==='Водительские праваFührerschein'||ru,tr:tr==='Sürücü belgesiFührerschein'||tr,own:own==='Mein eigenes Heft'||own,de:de==='Führerschein'||de,added,dt,task,find,kept}});
+check('v185: a stored German document name is shown in the app language with the German word below, own names stay, Butler’s letter task follows, search finds both, the day of saving is called «added»',Object.values(r).every(x=>x===true),JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

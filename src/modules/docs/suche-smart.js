@@ -110,7 +110,7 @@ function zqCar(q){const P=zqPeriod(q,'ytd'),Mo=zqMonths(P.from,P.to),rows=[];let
  return{t:zqt('aCar',{p:P.lab}),big:zqEur(tot),sub:Mo.length?zqt('perMo',{a:zqEur(tot/Mo.length)}):'',rows,warn:W.join(' '),how:zqt('how',{t:zqt('howCar')})}}
 function zqDocs(){try{return(Ke().items||[]).filter(d=>!d.type)}catch{return[]}}
 const zqDocDate=d=>d.date||(d.ts?bdYmd(new Date(d.ts)):'');
-function zqLast(rest){const{T}=zqTerms(rest);if(!T.length)return null;const D=zqDocs().filter(d=>zqHit([d.title,d.party,d.kind,d.snip].join(' '),T)).sort((a,b)=>zqDocDate(b).localeCompare(zqDocDate(a)));if(!D.length)return null;const d=D[0];
+function zqLast(rest){const{T}=zqTerms(rest);if(!T.length)return null;const D=zqDocs().filter(d=>zqHit([d.title,dnAll(d.title),d.party,d.kind,d.snip].join(' '),T)).sort((a,b)=>zqDocDate(b).localeCompare(zqDocDate(a)));if(!D.length)return null;const d=D[0];
  return{t:zqt('aLast'),big:d.title||'—',sub:[d.party,zqDocDate(d)?vaDate(zqDocDate(d)):''].filter(Boolean).join(' · '),rows:D.slice(1,4).map(x=>({ic:'📄',t:x.title||'—',s:zqDocDate(x)?vaDate(zqDocDate(x)):'',a:'',act:`data-act="dzopen" data-id="${x.id}"`})),open:`data-act="dzopen" data-id="${d.id}"`,zqall:1}}
 function zqNext(){let L2=[];try{L2=stDlAll().filter(t=>vaDays(t.k)>=0)}catch{}if(!L2.length)return null;const t=L2[0],n=vaDays(t.k);
  return{t:zqt('aNext'),big:t.t,sub:vaDate(t.k)+' · '+(n===0?zqt('today'):zqt('inD',{n})),rows:L2.slice(1,4).map(x=>({ic:'⏰',t:x.t,s:vaDate(x.k),a:'',act:x.act||'data-act="go" data-to="dsrok"'})),open:t.act||'data-act="go" data-to="dsrok"',zqall:1}}
@@ -128,7 +128,7 @@ const zqF0=td9find;td9find=function(q){let G=[];try{G=zqF0.apply(this,arguments)
   /* the text inside documents (titles are found by the core already) */
   const have=new Set();G.forEach(gr=>gr.rows.forEach(r=>{const m1=String(r.act||'').match(/data-id="([^"]+)"/);if(m1)have.add(m1[1])}));
   const txt=d=>{try{return(typeof Fa!=='undefined'&&Fa.text&&Fa.text[d.id])||d.snip||''}catch{return d.snip||''}};
-  const TR=zqDocs().filter(d=>!have.has(d.id)&&zqHit([d.title,d.party,d.note,d.kind,txt(d)].join(' '),T)).map(d=>{const t=txt(d),k=zqHit(t,T);let ex='';if(k){const lt=zqLow(t),p=lt.indexOf(k);ex='…'+t.slice(Math.max(0,p-30),p+50).replace(/\s+/g,' ').trim()+'…'}
+  const TR=zqDocs().filter(d=>!have.has(d.id)&&zqHit([d.title,dnAll(d.title),d.party,d.note,d.kind,txt(d)].join(' '),T)).map(d=>{const t=txt(d),k=zqHit(t,T);let ex='';if(k){const lt=zqLow(t),p=lt.indexOf(k);ex='…'+t.slice(Math.max(0,p-30),p+50).replace(/\s+/g,' ').trim()+'…'}
    return{ic:'doc',t:d.title||'—',s:ex?zqt('inText',{t:ex}):(d.party||''),act:`data-act="dzopen" data-id="${d.id}"`}});
   if(TR.length){const gd=G.find(gr=>gr.k==='sDocs');if(gd)gd.rows=gd.rows.concat(TR).slice(0,10);else add('sDocs',TR)}
   add('sAus',vaAD().e.filter(x=>zqHit([x.w,vat('c_'+x.c),x.c].join(' '),T)).sort((a,b)=>String(b.d).localeCompare(String(a.d))).map(x=>({ic:'note',t:x.w||vat('c_'+x.c),s:vaDate(x.d)+' · '+vat('c_'+x.c)+' · '+zqEur(x.a),act:'data-act="zqaus"'})));

@@ -175,3 +175,4 @@ docs/wallet.js
 docs/zart.js
 docs/klar.js
 docs/creme.js
+docs/namen.js

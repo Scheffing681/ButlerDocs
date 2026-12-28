@@ -9,7 +9,7 @@ const TF_AIR = 6; // px of air on each side
 function tfFit(root) {
   (root || document).querySelectorAll(TF_SEL).forEach(el => {
     try {
-      if (el.dataset.tfit) return; const box = el.matches(TF_BOX) ? el : el.closest(TF_BOX); if (!box) return;
+      if (el.dataset.tfit || document.documentElement.dataset.cr && el.closest('.dkk')) return; const box = el.matches(TF_BOX) ? el : el.closest(TF_BOX); if (!box) return;
       const bs = getComputedStyle(box), avail = box.clientWidth - (parseFloat(bs.paddingLeft) || 0) - (parseFloat(bs.paddingRight) || 0) - TF_AIR * 2;
       if (avail <= 20) return;
       const r = document.createRange(); r.selectNodeContents(el);

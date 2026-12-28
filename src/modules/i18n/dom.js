@@ -9,6 +9,8 @@ const I18_NAT={it:'Italiano',uk:'Українська',ro:'Română',bg:'Бъл�
 function i18Tr(s){const D=(window.I18N||{})[g.lang];if(!D)return null;const t=s.trim();if(!t||t.length>600)return null;
  /* «Sprache: Deutsch» – the old core has no own word for a new language */
  const lm=t.match(/^(Sprache|Language|Язык|Dil|Język|Langue|Idioma): \S+$/);if(lm)return s.replace(t,(D.Language||'Language')+': '+I18_NAT[g.lang]);
+ /* v185: names of documents belong to namen.js (the alias table knew some of them wrongly) */
+ try{const n=DN_X.get(dnKey(t));if(n!=null&&dnKey(DN_T[n].l[1])===dnKey(t))return null}catch{}
  let v=D[t];
  if(v==null&&typeof I18N_AL!=='undefined'){const e=I18N_AL[t];if(e!=null)v=D[e]}
  return v==null||v===t?null:s.replace(t,v)}

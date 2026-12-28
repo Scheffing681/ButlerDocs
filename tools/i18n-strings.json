@@ -3572,7 +3572,8 @@
    "behoerden-termine.js",
    "behoerden.js",
    "brief-aktion.js",
-   "briefe.js"
+   "briefe.js",
+   "namen.js"
   ]
  },
  "Time": {
@@ -9495,6 +9496,14 @@
    "doc-kompakt.js"
   ]
  },
+ "Added": {
+  "ru": "Добавлен",
+  "de": "Hinzugefügt",
+  "files": [
+   "doc-kompakt.js",
+   "mappe-butler.js"
+  ]
+ },
  "Valid until": {
   "ru": "Действует до",
   "de": "Gültig bis",
@@ -15231,13 +15240,6 @@
  "Folder created": {
   "ru": "Подборка создана",
   "de": "Mappe erstellt",
-  "files": [
-   "mappe-butler.js"
-  ]
- },
- "Added": {
-  "ru": "Добавлено",
-  "de": "Hinzugefügt",
   "files": [
    "mappe-butler.js"
   ]
@@ -21640,7 +21642,7 @@
   ]
  },
  "%a more to 1,230 € – up to that the tax office counts it itself": {
-  "ru": "Ещё %a до 1.230 € – до этого Finanzamt считает сам",
+  "ru": "Ещё %a до 1.230 € – до этого налоговая считает сама",
   "de": "Noch %a bis 1.230 € – bis dahin rechnet das Finanzamt selbst",
   "files": [
    "steuer-plus.js"
@@ -21654,7 +21656,7 @@
   ]
  },
  "Not entered – km, days, home office": {
-  "ru": "Не указано – км, дни, Homeoffice",
+  "ru": "Не указано – км, дни, работа из дома",
   "de": "Noch nicht eingetragen – km, Tage, Homeoffice",
   "files": [
    "steuer-plus.js"
@@ -21892,14 +21894,14 @@
   ]
  },
  "Tax ID & ELSTER": {
-  "ru": "Steuer-ID и ELSTER",
+  "ru": "Налоговый номер и ELSTER",
   "de": "Steuer-ID & ELSTER",
   "files": [
    "steuer-plus.js"
   ]
  },
  "Number in the vault, access via elster.de": {
-  "ru": "Номер – в Tresor, вход – на elster.de",
+  "ru": "Номер – в сейфе, вход – на elster.de",
   "de": "Nummer im Tresor, Zugang über elster.de",
   "files": [
    "steuer-plus.js"
@@ -21934,7 +21936,7 @@
   ]
  },
  "Way to work / home office": {
-  "ru": "Дорога на работу / Homeoffice",
+  "ru": "Дорога на работу / работа из дома",
   "de": "Weg zur Arbeit / Homeoffice",
   "files": [
    "steuer-plus.js"
@@ -21948,7 +21950,7 @@
   ]
  },
  "Service charges / craftsmen": {
-  "ru": "Nebenkostenabrechnung / мастера",
+  "ru": "Расчёт коммунальных (Nebenkostenabrechnung) / мастера",
   "de": "Nebenkostenabrechnung / Handwerker",
   "files": [
    "steuer-plus.js"

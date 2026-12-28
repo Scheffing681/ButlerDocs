@@ -11,13 +11,13 @@
      not a bookkeeping statement.
    Data: g.bzx.ang[], g.bzx.prod [{id,t,u,p,r,stock,min}], g.bzx.lager (bool), inv.mahn [{lvl,d,frist,fee}] */
 const bzpS={
- ang:['Предложение','Angebot','Quote'],mahn:['Mahnung','Mahnung','Reminder'],neu:['НОВОЕ','NEU','NEW'],
+ ang:['Предложение','Angebot','Quote'],mahn:['Напоминание об оплате (Mahnung)','Mahnung','Reminder'],neu:['НОВОЕ','NEU','NEW'],
  conv:['счёт создан','in Rechnung umgewandelt','turned into invoice'],more:['Ещё для бизнеса','Mehr für Ihr Geschäft','More for your business'],angs:['Предложения: %n','Angebote: %n','Quotes: %n'],angsS:['не считаются доходом','zählen nicht als Einnahme','not counted as income'],
  prod:['Товары и услуги','Produkte & Leistungen','Products & services'],prodS:['для строк счёта в одно касание','für Rechnungszeilen mit einem Tipp','for invoice lines in one tap'],
  lager:['Склад','Lager','Stock'],lagerOpt:['по желанию','optional','optional'],lagerS:['остаток, минимум, «заканчивается»','Bestand, Mindestmenge, „wird knapp“','stock, minimum, “running low”'],low:['заканчивается: %n','knapp: %n','running low: %n'],
  rep:['Отчёт PDF','Bericht als PDF','Report as PDF'],repS:['месяц · квартал · год','Monat · Quartal · Jahr','month · quarter · year'],
  noOver:['Просроченных счетов нет','Keine überfälligen Rechnungen','No overdue invoices'],pickInv:['Какой счёт?','Welche Rechnung?','Which invoice?'],
- lvl:['Ступень','Stufe','Level'],l_ze:['Напоминание об оплате','Zahlungserinnerung','Payment reminder'],l_m1:['1-я Mahnung','1. Mahnung','1st reminder'],l_m2:['2-я Mahnung','2. Mahnung','2nd reminder'],
+ lvl:['Ступень','Stufe','Level'],l_ze:['Напоминание об оплате','Zahlungserinnerung','Payment reminder'],l_m1:['1-е напоминание об оплате (Mahnung)','1. Mahnung','1st reminder'],l_m2:['2-е напоминание об оплате (Mahnung)','2. Mahnung','2nd reminder'],
  frist:['Новый срок','Neue Frist','New deadline'],fee:['Плата за напоминание (если договорено)','Mahngebühr (falls vereinbart)','Reminder fee (if agreed)'],
  feeNote:['Плату указывайте, только если это допустимо и соразмерно — проверьте. Батлер ничего не отправляет.','Gebühr nur, wenn zulässig und angemessen – bitte prüfen. Butler sendet nichts.','Add a fee only if allowed and reasonable – please check. Butler sends nothing.'],
  pdf:['PDF','PDF','PDF'],copy:['Копировать текст','Text kopieren','Copy text'],copied:['Скопировано','Kopiert','Copied'],hist:['Уже: %h','Bisher: %h','So far: %h'],taskT:['Проверить оплату: %n','Zahlung prüfen: %n','Check payment: %n'],

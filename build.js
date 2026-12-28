@@ -5,7 +5,7 @@ const mods=fs.readFileSync(path.join(S,'order.txt'),'utf8').split('\n').map(l=>l
 {const listed=new Set(mods),walkd=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walkd(path.join(d,e.name)):[path.relative(path.join(S,'modules'),path.join(d,e.name))]);const loose=walkd(path.join(S,'modules')).filter(f=>f.endsWith('.js')&&!listed.has(f));if(loose.length){console.error('not in src/order.txt: '+loose.join(', '));process.exit(1)}}
 /* v147 – the translations of the extra languages are not in app.js: each is its own file i18n/<lang>.js, loaded only for that
    language (index.html before the app, or on switching). German, Russian and English are in the core. ~17 % less to load. */
-const SPLIT=/^i18n\/(tr|pl|fr|es|it|uk|ro|bg|sr|hr|alias)\.js$/;
+const SPLIT=/^i18n\/(tr|pl|fr|es|it|uk|ro|bg|sr|hr|alias|back)\.js$/;
 const glob=t=>t.replace(/var I18N=typeof I18N!=='undefined'\?I18N:\{\};I18N\.(\w+)=/,'window.I18N=window.I18N||{};window.I18N.$1=').replace(/^var I18N_AL=/m,'window.I18N_AL=');
 const side=mods.filter(f=>SPLIT.test(f)).map(f=>[path.join(__dirname,'i18n',path.basename(f)),glob(fs.readFileSync(path.join(S,'modules',f),'utf8'))]);
 const out=[fs.readFileSync(path.join(S,'00-core.js'),'utf8'),...mods.filter(f=>!SPLIT.test(f)).map(f=>fs.readFileSync(path.join(S,'modules',f),'utf8')),fs.readFileSync(path.join(S,'99-end.js'),'utf8')].join('');

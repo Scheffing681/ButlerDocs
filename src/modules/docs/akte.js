@@ -26,7 +26,7 @@ const akS={
  besitz:['Имущество','Besitz','Property'],costY:['%a с января','%a seit Januar','%a since January'],perMo:['≈ %a в месяц','≈ %a / Monat','≈ %a / month'],
  soon:['Скоро','Bald','Soon'],every:['Всё по теме','Alles dazu','Everything'],ctrs:['Договоры','Verträge','Contracts'],docs:['Документы','Dokumente','Documents'],spend:['Расходы с января','Ausgaben seit Januar','Spending since January'],
  addDoc:['＋ Добавить документ','＋ Dokument hinzufügen','＋ Add a document'],rm:['Не относится','Gehört nicht dazu','Not related'],tuv:['TÜV до %d','TÜV bis %d','TÜV until %d'],
- emptyA:['Пока ничего не найдено. Добавьте документ (Fahrzeugschein, страховку, TÜV) — Батлер соберёт остальное.','Noch nichts gefunden. Fügen Sie ein Dokument hinzu (Fahrzeugschein, Versicherung, TÜV) – Butler sammelt den Rest.','Nothing found yet. Add a document (registration, insurance, TÜV) – Butler gathers the rest.']};
+ emptyA:['Пока ничего не найдено. Добавьте документ (свидетельство на автомобиль, страховку, отчёт техосмотра) — Батлер соберёт остальное.','Noch nichts gefunden. Fügen Sie ein Dokument hinzu (Fahrzeugschein, Versicherung, TÜV) – Butler sammelt den Rest.','Nothing found yet. Add a document (registration, insurance, TÜV) – Butler gathers the rest.']};
 const akt=(k,o)=>{let s=cv5n(akS[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
 const akDocs=()=>{try{return(Ke().items||[]).filter(d=>d&&!d.type&&!d.del)}catch{return[]}};
 const akDate=d=>{const o=(()=>{try{return eiRead(d)}catch{return{}}})();return d.date||o.due||(d.ts?bdYmd(new Date(d.ts)):'')};

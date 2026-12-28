@@ -22,7 +22,7 @@ const bsvS2={
  yrFor:['Ведомство','Behörde','Office'],none:['—','—','—'],yrDone:['Сделано — следующий срок %d','Erledigt – nächste Frist %d','Done – next date %d'],
  yrChk:['Сроки взяты из общих правил — проверьте их для себя.','Fristen nach allgemeinen Regeln – bitte für sich prüfen.','Dates follow general rules – please check them for you.'],
  save:['Сохранить','Speichern','Save'],del:['Удалить','Löschen','Delete'],delQ:['Точно удалить? Нажмите ещё раз','Wirklich löschen? Nochmals tippen','Really delete? Tap again'],
- home:['Ведомства','Behörden','Offices'],nach:['Ведомства и службы','Behörden & Dienste','Offices & services'],nachS:['Куда сообщить: пенсионная, больничная касса, Finanzamt…','Wen benachrichtigen: Rente, Krankenkasse, Finanzamt …','Whom to notify: pension, health insurer, tax office …'],
+ home:['Ведомства','Behörden','Offices'],nach:['Ведомства и службы','Behörden & Dienste','Offices & services'],nachS:['Куда сообщить: пенсионная, больничная касса, налоговая…','Wen benachrichtigen: Rente, Krankenkasse, Finanzamt …','Whom to notify: pension, health insurer, tax office …'],
  sGrp:['Ведомства и службы','Behörden & Dienste','Offices & services'],
  aSec:['%t лежит в сейфе — откройте карточку «%n» и нажмите «Показать».','%t liegt im Tresor – Karte „%n“ öffnen und „Zeigen“ tippen.','%t is in the vault – open “%n” and tap “Show”.'],
  aNum:['%t (%n): %v','%t (%n): %v','%t (%n): %v'],aTel:['%n: телефон %v','%n: Telefon %v','%n: phone %v'],aNext:['Ближайший термин: %n, %d','Nächster Termin: %n, %d','Next appointment: %n, %d'],aNoT:['Терминов нет','Keine Termine','No appointments']};

@@ -53,20 +53,20 @@ const MPX={
  s_id:['Паспорт или ID','Ausweis oder Pass','ID card or passport'],h_id:['действующий','gültig','valid'],s_selbst:['Анкета арендатора','Mieterselbstauskunft','Tenant self-disclosure'],h_selbst:['бланк от арендодателя','Formular vom Vermieter','form from the landlord'],
  s_gehalt:['Расчётные листы (3 последних)','Lohnabrechnungen (3 letzte)','Payslips (last 3)'],h_gehalt:['от работодателя, по месяцам','vom Arbeitgeber, monatlich','from the employer, monthly'],
  s_avertrag:['Трудовой договор','Arbeitsvertrag','Employment contract'],h_avertrag:['подписанный','unterschrieben','signed'],
- s_schufa:['Выписка Schufa','Schufa-Auskunft','Schufa report'],h_schufa:['бесплатно: meineschufa.de (копия данных)','kostenlos: meineschufa.de (Datenkopie)','free: meineschufa.de (data copy)'],
+ s_schufa:['Выписка о кредитной истории (Schufa)','Schufa-Auskunft','Schufa report'],h_schufa:['бесплатно: meineschufa.de (копия данных)','kostenlos: meineschufa.de (Datenkopie)','free: meineschufa.de (data copy)'],
  s_msf:['Справка об отсутствии долгов по аренде','Mietschuldenfreiheit','Rent arrears clearance'],h_msf:['от прежнего арендодателя','vom bisherigen Vermieter','from the previous landlord'],
  s_konto:['Выписка со счёта','Kontoauszug','Bank statement'],h_konto:['не старше 3 месяцев','nicht älter als 3 Monate','not older than 3 months'],
  s_cv:['Резюме','Lebenslauf','CV'],h_cv:['с датой и подписью','mit Datum und Unterschrift','with date and signature'],s_anschr:['Сопроводительное письмо','Anschreiben','Cover letter'],h_anschr:['под эту вакансию','für diese Stelle','for this job'],
  s_zeugnis:['Отзывы с работы','Arbeitszeugnisse','Job references'],h_zeugnis:['от прежних работодателей','von früheren Arbeitgebern','from previous employers'],
  s_dipl:['Дипломы и аттестаты','Zeugnisse & Abschlüsse','Diplomas & certificates'],h_dipl:['школа, обучение, вуз','Schule, Ausbildung, Studium','school, training, degree'],s_cert:['Сертификаты, курсы','Zertifikate, Kurse','Certificates, courses'],h_cert:['если есть','falls vorhanden','if any'],
  s_aufent:['Вид на жительство','Aufenthaltstitel','Residence permit'],h_aufent:['действующий','gültig','valid'],s_birth:['Свидетельство о рождении','Geburtsurkunde','Birth certificate'],h_birth:['с переводом, если не на немецком','mit Übersetzung, falls nicht deutsch','with a translation if not German'],
- s_marr:['Свидетельство о браке','Heiratsurkunde','Marriage certificate'],h_marr:['если в браке','falls verheiratet','if married'],s_meld:['Справка о регистрации','Meldebescheinigung','Registration certificate'],h_meld:['из Bürgeramt','vom Bürgeramt','from the Bürgeramt'],
+ s_marr:['Свидетельство о браке','Heiratsurkunde','Marriage certificate'],h_marr:['если в браке','falls verheiratet','if married'],s_meld:['Справка о регистрации','Meldebescheinigung','Registration certificate'],h_meld:['из ведомства по делам жителей (Bürgeramt)','vom Bürgeramt','from the Bürgeramt'],
  s_rv:['Выписка пенсионного страхования','Rentenversicherungsverlauf','Pension insurance record'],h_rv:['Deutsche Rentenversicherung','Deutsche Rentenversicherung','Deutsche Rentenversicherung'],
  s_sprach:['Сертификат по языку (B1)','Sprachzertifikat (B1)','Language certificate (B1)'],h_sprach:['telc, Goethe, DTZ …','telc, Goethe, DTZ …','telc, Goethe, DTZ …'],
  s_test:['Тест на гражданство','Einbürgerungstest','Naturalisation test'],h_test:['«Жизнь в Германии»','«Leben in Deutschland»','«Leben in Deutschland»'],
  s_kv:['Медицинская страховка','Krankenversicherung','Health insurance'],h_kv:['карта или справка кассы','Karte oder Bescheinigung der Kasse','card or insurer’s certificate'],
  s_steuer:['Налоговое решение','Steuerbescheid','Tax assessment'],h_steuer:['последнее','letzter','latest'],
- s_kbirth:['Свидетельство о рождении ребёнка','Geburtsurkunde des Kindes','Child’s birth certificate'],h_kbirth:['для Elterngeld – из ЗАГСа','für Elterngeld – vom Standesamt','for Elterngeld – from the registry'],
+ s_kbirth:['Свидетельство о рождении ребёнка','Geburtsurkunde des Kindes','Child’s birth certificate'],h_kbirth:['для родительского пособия (Elterngeld) – из ЗАГСа','für Elterngeld – vom Standesamt','for Elterngeld – from the registry'],
  s_taxid:['Налоговый номер (Steuer-ID)','Steuer-ID','Tax ID'],h_taxid:['ваш и ребёнка','Ihre und die des Kindes','yours and the child’s'],s_bank:['Банковские реквизиты','Bankverbindung','Bank details'],h_bank:['IBAN – выписка или карта','IBAN – Auszug oder Karte','IBAN – statement or card']
 };
 const mpxT=(k,o)=>{let s=cv5n(MPX[k]||[k,k,k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};

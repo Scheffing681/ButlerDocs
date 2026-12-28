@@ -9,7 +9,7 @@
 const AX_S={sum:['Коротко','Kurz gesagt','In short'],todo:['Что нужно сделать','Was Sie tun müssen','What you need to do'],read:['Butler читает письмо …','Butler liest den Brief …','Butler is reading the letter …'],
  pay:['Оплатить','Bezahlen','Pay'],cancel:['Расторгнуть','Kündigen','Cancel'],dispute:['Возразить','Widersprechen','Object'],reply:['Ответить','Antworten','Reply'],appointment:['В календарь','In den Kalender','To calendar'],archive:['Убрать в папку','Ablegen','File'],
  frH:['Сроки из этого письма','Fristen aus diesem Brief','Deadlines in this letter'],inD:['через %n дн.','in %n T.','in %n d'],today:['сегодня','heute','today'],over:['прошёл','vorbei','passed'],
- inFr:['✓ Уже в «Fristen» · напоминание за 7, 3 и 1 день в календаре','✓ Schon in „Fristen“ · Erinnerung 7, 3 und 1 Tag vorher im Kalender','✓ Already in “Deadlines” · reminder 7, 3 and 1 day before in the calendar'],
+ inFr:['✓ Уже в «Сроках» · напоминание за 7, 3 и 1 день в календаре','✓ Schon in „Fristen“ · Erinnerung 7, 3 und 1 Tag vorher im Kalender','✓ Already in “Deadlines” · reminder 7, 3 and 1 day before in the calendar'],
  allCal:['Все в календарь','Alle in den Kalender','All to calendar'],again:['Прочитать заново','Neu lesen','Read again'],
  t_Zahlung:['Оплата','Zahlung','Payment'],t_Widerspruch:['Возражение','Widerspruch','Objection'],t_Kündigung:['Расторжение','Kündigung','Cancellation'],t_Termin:['Встреча','Termin','Appointment'],t_Frist:['Срок','Frist','Deadline'],
  draftT:['Черновик','Entwurf','Draft'],drafting:['Butler пишет ответ …','Butler schreibt die Antwort …','Butler is writing …'],to:['Кому','An','To'],subj:['Тема','Betreff','Subject'],

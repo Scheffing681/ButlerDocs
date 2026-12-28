@@ -959,7 +959,7 @@
 958	Louer un logement
 959	Candidature
 960	Naturalisation
-961	Kindergeld / Elterngeld
+961	Allocations familiales (Kindergeld / Elterngeld)
 962	Crédit / banque
 963	Carte d’identité ou passeport
 964	Fiche de renseignements du locataire (Mieterselbstauskunft)
@@ -988,7 +988,7 @@
 987	Acte de mariage
 988	si marié(e)
 989	Attestation de domicile (Meldebescheinigung)
-990	du Bürgeramt
+990	du bureau des citoyens (Bürgeramt)
 991	Relevé de l’assurance retraite
 992	Certificat de langue (B1)
 993	Test de naturalisation
@@ -2071,9 +2071,9 @@
 2070	Bonjour,\n\nveuillez trouver ci-joint notre devis %n d’un montant de %s.\n\nCordialement\n%f
 2071	Ville et services aux citoyens
 2072	Finances et impôts
-2073	Finanzamt, Familienkasse, banque
+2073	Service des impôts, caisse familiale, banque
 2074	Travail et social
-2075	Jobcenter, Agentur für Arbeit, retraite
+2075	Agence pour l’emploi (Jobcenter, Agentur für Arbeit), retraite
 2076	Santé et soins
 2077	Krankenkasse, médecin traitant, dentiste
 2078	Droit et sécurité
@@ -2109,7 +2109,7 @@
 2108	Correspondance
 2109	Déclaration d’impôts
 2110	Impôt sur salaire et paie
-2111	Kindergeld
+2111	Allocations familiales (Kindergeld)
 2112	Identité et séjour
 2113	Déclaration de domicile
 2114	Résultats et lettres médicales
@@ -2410,7 +2410,7 @@
 2409	Le dossier est prêt
 2410	Seulement des liens – les originaux restent à leur place.
 2411	%n documents · à l’instant
-2412	Où : Documents → Mappen (en haut) et sur Start.
+2412	Où : Documents → Dossiers (en haut) et sur l’accueil.
 2413	trouvé
 2414	%n trouvés – lequel ?
 2415	introuvable
@@ -3388,9 +3388,9 @@
 3386	La suite :
 3387	Noter un rendez-vous
 3388	Trouver le site de ma ville
-3389	Rendez-vous au Bürgeramt
-3390	Aller à la Führerscheinstelle
-3391	Rendez-vous à l’Ausländerbehörde
+3389	Rendez-vous au bureau des citoyens (Bürgeramt)
+3390	Aller au service des permis (Führerscheinstelle)
+3391	Rendez-vous à l’office des étrangers (Ausländerbehörde)
 3392	Demander à l’émetteur
 3393	La caisse en envoie en général une nouvelle
 3394	Photo biométrique
@@ -3477,3 +3477,6 @@
 3475	Plus tard (%n)
 3476	Tout est calme aujourd’hui
 3477	Nouvelle vue « Crème »
+3478	Mairie, office des étrangers, état civil
+3479	Caisse maladie (Krankenkasse)
+3480	Assureur

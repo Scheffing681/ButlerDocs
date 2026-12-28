@@ -34,7 +34,7 @@ const awzS={
  /* Gehalt */
  m:['Месяц','Monat','Month'],br:['Брутто','Brutto','Gross'],ne:['Нетто (к выплате)','Netto (Auszahlung)','Net (paid out)'],doc:['Расчётный лист','Abrechnung','Payslip'],docPick:['Из документа (необязательно)','Aus Dokument (optional)','From a document (optional)'],
  found:['Найдено в документе — проверьте цифры','Im Dokument gefunden – bitte Zahlen prüfen','Found in the document – please check the figures'],notFound:['В документе суммы не найдены — впишите сами','Im Dokument keine Beträge gefunden – bitte selbst eintragen','No amounts found in the document – please enter them'],
- avg:['В среднем нетто: %a','Durchschnitt netto: %a','Average net: %a'],ySum:['Брутто за %y: %a','Brutto %y: %a','Gross %y: %a'],yHint:['сравните с Lohnsteuerbescheinigung','mit der Lohnsteuerbescheinigung vergleichen','compare with the wage tax certificate'],
+ avg:['В среднем нетто: %a','Durchschnitt netto: %a','Average net: %a'],ySum:['Брутто за %y: %a','Brutto %y: %a','Gross %y: %a'],yHint:['сравните со справкой о налоге с зарплаты (Lohnsteuerbescheinigung)','mit der Lohnsteuerbescheinigung vergleichen','compare with the wage tax certificate'],
  payNone:['Месяцев пока нет. Внесите сумму сами или из расчётного листа.','Noch keine Monate. Selbst eintragen oder aus der Abrechnung übernehmen.','No months yet. Enter yourself or take from a payslip.'],addPay:['＋ Месяц','＋ Monat','＋ Month'],
  /* Urlaub */
  urT:['Отпуск %y','Urlaub %y','Holiday %y'],urTage:['Дней отпуска в году','Urlaubstage pro Jahr','Holiday days per year'],urRest:['Остаток с прошлого года','Rest aus dem Vorjahr','Left from last year'],
@@ -45,7 +45,7 @@ const awzS={
  co:['Фирма','Firma','Company'],pos:['Должность','Position','Position'],url:['Ссылка на вакансию','Link zur Stelle','Link to the job'],dSent:['Дата заявки','Beworben am','Applied on'],st:['Статус','Status','Status'],talk:['Собеседование','Gespräch','Interview'],note:['Заметка','Notiz','Note'],
  s_int:['Интересно','Interessant','Interesting'],s_prep:['Готовлю','Vorbereiten','Preparing'],s_sent:['Отправлено','Beworben','Applied'],s_talk:['Собеседование','Gespräch','Interview'],s_wait:['Жду ответа','Rückmeldung ausstehend','Awaiting reply'],s_yes:['Предложение','Zusage','Offer'],s_no:['Отказ','Absage','Rejected'],s_done:['Закрыто','Erledigt','Closed'],
  wait:['Ждут ответа','Wartet auf Antwort','Awaiting reply'],waitD:['%n дн. без ответа','seit %n Tagen ohne Antwort','%n days without reply'],talkEv:['Собеседование: %c','Vorstellungsgespräch: %c','Interview: %c'],need:['Впишите фирму','Bitte die Firma eintragen','Please enter the company'],
- mappe:['Bewerbungsmappe (PDF)','Bewerbungsmappe (PDF)','Application folder (PDF)'],bwAdd:['＋ Заявка','＋ Bewerbung','＋ Application'],delQ:['Точно удалить? Ещё раз','Wirklich löschen? Nochmals','Really delete? Again']};
+ mappe:['Папка для заявления на работу (PDF)','Bewerbungsmappe (PDF)','Application folder (PDF)'],bwAdd:['＋ Заявка','＋ Bewerbung','＋ Application'],delQ:['Точно удалить? Ещё раз','Wirklich löschen? Nochmals','Really delete? Again']};
 const awt=(k,o)=>{let s=cv5n(awzS[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
 const awD=()=>{const o=g.awz=g.awz&&typeof g.awz==='object'?g.awz:{};['wk','bw'].forEach(k=>{if(!Array.isArray(o[k]))o[k]=[]});if(!o.seen)o.seen=Date.now();return o};
 const awNeu=()=>Date.now()-awD().seen<21*864e5?`<span class="awneu">${i(awt('neu'))}</span>`:'';

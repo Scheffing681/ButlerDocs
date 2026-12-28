@@ -20,7 +20,7 @@ const FF_S={btn:['Бланк','Formular','Form'],newT:['Заполнить бл�
  signT:['Подпись пальцем','Unterschrift mit dem Finger','Sign with your finger'],clear:['Стереть','Löschen','Clear'],use:['Готово','Übernehmen','Use'],
  signN:['Подпишите бланк – здесь или после печати.','Bitte unterschreiben – hier oder nach dem Ausdrucken.','Please sign – here or after printing.'],
  hand:['Вписать от руки (Butler не нашёл место на скане):','Von Hand eintragen (Platz auf dem Scan nicht gefunden):','Write by hand (place not found on the scan):'],
- help:['Ausfüllhilfe','Ausfüllhilfe','Filling help'],saved:['Сохранено в «Документы»','In „Dokumente“ gespeichert','Saved to “Documents”'],
+ help:['Помощь с бланком','Ausfüllhilfe','Filling help'],saved:['Сохранено в «Документы»','In „Dokumente“ gespeichert','Saved to “Documents”'],
  list:['Мои бланки','Meine Formulare','My forms'],del:['Удалить','Löschen','Delete'],cont:['Продолжить','Weiter ausfüllen','Continue'],
  relang:['Butler переводит объяснения …','Butler übersetzt die Erklärungen …','Butler translates the explanations …'],pages:['Страниц: %n','Seiten: %n','Pages: %n'],add:['＋ Ещё страница','＋ Weitere Seite','＋ Another page'],go:['Прочитать бланк','Formular lesen','Read the form']};
 const fft=(k,o)=>{let s=cv5n(FF_S[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};

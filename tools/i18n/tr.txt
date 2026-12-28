@@ -988,7 +988,7 @@
 987	Evlilik belgesi
 988	evliyseniz
 989	İkamet belgesi (Meldebescheinigung)
-990	Bürgeramt’tan
+990	Vatandaşlık dairesinden (Bürgeramt)
 991	Emeklilik sigortası dökümü
 992	Dil sertifikası (B1)
 993	Vatandaşlık testi
@@ -2071,15 +2071,15 @@
 2070	Merhaba,\n\nekte %s tutarındaki %n numaralı teklifimizi bulabilirsiniz.\n\nSaygılarımızla\n%f
 2071	Şehir ve vatandaş hizmetleri
 2072	Finans ve vergiler
-2073	Finanzamt, Familienkasse, banka
+2073	Vergi dairesi, aile kasası, banka
 2074	Çalışma ve sosyal
-2075	Jobcenter, Agentur für Arbeit, emeklilik
+2075	İş merkezi (Jobcenter), iş ajansı, emeklilik
 2076	Sağlık ve bakım
 2077	Krankenkasse, aile hekimi, diş hekimi
 2078	Hukuk ve güvenlik
 2079	Polis, mahkeme, avukat
 2080	Araç ve trafik
-2081	Kfz-Zulassung, TÜV, ehliyet
+2081	Araç tescil, muayene, ehliyet
 2082	Konut ve enerji
 2083	ev sahibi, Stadtwerke, yayın katkı payı
 2084	sorumluluk, ev eşyası, araç sigortası
@@ -2109,7 +2109,7 @@
 2108	Yazışmalar
 2109	Vergi beyannamesi
 2110	Ücret vergisi ve maaş
-2111	Kindergeld
+2111	Çocuk parası (Kindergeld)
 2112	Kimlik ve oturum
 2113	Adres kaydı
 2114	Bulgular ve doktor mektupları
@@ -2410,7 +2410,7 @@
 2409	Klasör hazır
 2410	Yalnızca bağlantılar – asıllar yerinde kalır.
 2411	%n belge · az önce
-2412	Nerede: Belgeler → Mappen (üstte) ve Başlangıç’ta.
+2412	Nerede: Belgeler → Dosyalar (üstte) ve ana ekranda.
 2413	bulundu
 2414	%n bulundu – hangisi?
 2415	bulunamadı
@@ -3388,9 +3388,9 @@
 3386	Şimdi ne yapmalı:
 3387	Randevu gir
 3388	Şehrimin sayfasını bul
-3389	Bürgeramt’tan randevu
-3390	Führerscheinstelle’ye başvurun
-3391	Ausländerbehörde’den randevu
+3389	Vatandaşlık dairesinden (Bürgeramt) randevu
+3390	Ehliyet dairesine (Führerscheinstelle) başvurun
+3391	Yabancılar dairesinden (Ausländerbehörde) randevu
 3392	Kartı veren yere sorun
 3393	Sigorta yenisini genellikle kendisi gönderir
 3394	Biyometrik fotoğraf
@@ -3477,3 +3477,6 @@
 3475	Sonra (%n)
 3476	Bugün her şey sakin
 3477	Yeni “Krem” görünümü
+3478	Kayıt, yabancılar dairesi, nüfus müdürlüğü
+3479	Sağlık sigortası (Krankenkasse)
+3480	Sigorta şirketi

@@ -959,7 +959,7 @@
 958	Alquilar un piso
 959	Candidatura de empleo
 960	Nacionalidad
-961	Kindergeld / Elterngeld
+961	Ayudas por hijos (Kindergeld / Elterngeld)
 962	Crédito / banco
 963	DNI o pasaporte
 964	Autodeclaración del inquilino (Mieterselbstauskunft)
@@ -988,7 +988,7 @@
 987	Certificado de matrimonio
 988	si está casado/a
 989	Certificado de empadronamiento (Meldebescheinigung)
-990	del Bürgeramt
+990	de la oficina ciudadana (Bürgeramt)
 991	Historial del seguro de pensiones
 992	Certificado de idioma (B1)
 993	Test de nacionalidad
@@ -2071,9 +2071,9 @@
 2070	Hola:\n\nadjuntamos nuestro presupuesto %n por %s.\n\nAtentamente\n%f
 2071	Ciudad y servicios ciudadanos
 2072	Finanzas e impuestos
-2073	Finanzamt, Familienkasse, banco
+2073	Hacienda, caja familiar, banco
 2074	Trabajo y asuntos sociales
-2075	Jobcenter, Agentur für Arbeit, pensión
+2075	Oficina de empleo (Jobcenter, Agentur für Arbeit), pensión
 2076	Salud y cuidados
 2077	Krankenkasse, médico de cabecera, dentista
 2078	Derecho y seguridad
@@ -2109,7 +2109,7 @@
 2108	Correspondencia
 2109	Declaración de la renta
 2110	Impuesto salarial y nómina
-2111	Kindergeld
+2111	Ayuda por hijos (Kindergeld)
 2112	Identidad y residencia
 2113	Empadronamiento
 2114	Resultados e informes médicos
@@ -2410,7 +2410,7 @@
 2409	La carpeta está lista
 2410	Solo enlaces: los originales se quedan donde están.
 2411	%n documentos · ahora mismo
-2412	Dónde: Documentos → Mappen (arriba) y en Start.
+2412	Dónde: Documentos → Carpetas (arriba) y en el inicio.
 2413	encontrado
 2414	%n encontrados: ¿cuál?
 2415	no encontrado
@@ -3388,9 +3388,9 @@
 3386	Siguientes pasos:
 3387	Anotar una cita
 3388	Buscar la web de mi ciudad
-3389	Cita en el Bürgeramt
-3390	Ir a la Führerscheinstelle
-3391	Cita en la Ausländerbehörde
+3389	Cita en la oficina ciudadana (Bürgeramt)
+3390	Ir a la oficina de permisos de conducir (Führerscheinstelle)
+3391	Cita en la oficina de extranjería (Ausländerbehörde)
 3392	Preguntar al emisor
 3393	La aseguradora suele enviar una nueva
 3394	Foto biométrica
@@ -3477,3 +3477,6 @@
 3475	Más tarde (%n)
 3476	Hoy todo está tranquilo
 3477	Nueva vista «Crema»
+3478	Oficina ciudadana, extranjería, registro civil
+3479	Seguro médico (Krankenkasse)
+3480	Aseguradora

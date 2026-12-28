@@ -9,7 +9,7 @@
    Data: an own Mappe in g.mpx.list with bx:{ts, q:[{term,ids,pick}]} ; g.bxLast = id of the last one. */
 const BXM_S={
  ready:['Подборка готова','Mappe ist bereit','Folder is ready'],readyS:['Только ссылки — оригиналы остаются на своих местах.','Nur Verknüpfungen – die Originale bleiben, wo sie sind.','Links only – the originals stay where they are.'],
- nDoc:['%n док. · только что','%n Dokumente · gerade erstellt','%n documents · just created'],where:['Где найти: Документы → Mappen (вверху) и на Start.','Zu finden: Dokumente → Mappen (oben) und auf Start.','Where: Documents → Mappen (on top) and on Start.'],
+ nDoc:['%n док. · только что','%n Dokumente · gerade erstellt','%n documents · just created'],where:['Где найти: Документы → Подборки (вверху) и на главном экране.','Zu finden: Dokumente → Mappen (oben) und auf Start.','Where: Documents → Mappen (on top) and on Start.'],
  found:['найдено','gefunden','found'],two:['найдено %n — какой?','%n gefunden – welche?','%n found – which one?'],miss:['не найдено','nicht gefunden','not found'],
  scan:['Сканировать','Jetzt scannen','Scan now'],pick:['Выбрать имеющийся','Vorhandenes wählen','Choose existing'],which:['Какой документ?','Welches Dokument?','Which document?'],
  open:['Открыть','Öffnen','Open'],pdf:['Один PDF','Ein PDF','One PDF'],send:['Отправить …','Senden …','Send …'],undo:['Отменить','Rückgängig','Undo'],undone:['Подборка удалена — документы на месте','Mappe entfernt – die Dokumente bleiben','Folder removed – the documents stay'],

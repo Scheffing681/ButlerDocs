@@ -12,6 +12,7 @@ i18n/bg.js
 i18n/sr.js
 i18n/hr.js
 i18n/alias.js
+i18n/back.js
 i18n/dom.js
 clocks/thirty-more-clocks.js
 seal/seal-and-signature.js

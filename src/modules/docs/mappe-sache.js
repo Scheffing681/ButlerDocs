@@ -28,7 +28,7 @@ const MK_S={mine:['Мои папки','Meine Mappen','My folders'],all:['Все'
  cancel:['Отмена','Abbrechen','Cancel'],closeGo:['Сохранить отмеченные, остальное удалить','Markierte behalten, Rest löschen','Keep marked, delete the rest'],closed:['Дело закрыто','Sache abgeschlossen','Matter closed'],
  addPost:['Письма из почты','Briefe aus der Post','Letters from Post'],add:['Добавить','Hinzufügen','Add'],none:['Нет писем','Keine Briefe','No letters'],
  rat:['%m: срок %d. %x','%m: Frist %d. %x','%m: deadline %d. %x'],ratMiss:['Не хватает: %x.','Es fehlt: %x.','Missing: %x.'],open:['Открыть папку','Mappe öffnen','Open folder'],
- memH:['Что Butler запомнил','Was Butler sich gemerkt hat','What Butler remembers'],memNone:['Пока ничего. Скажите, напр.: «Запомни: Zeugnis — это мой Arbeitszeugnis».','Noch nichts. Sagen Sie z. B.: „Merk dir: Zeugnis ist mein Arbeitszeugnis“.','Nothing yet. Say e.g. “Remember: Zeugnis is my Arbeitszeugnis”.'],
+ memH:['Что Butler запомнил','Was Butler sich gemerkt hat','What Butler remembers'],memNone:['Пока ничего. Скажите, напр.: «Запомни: договор — это мой договор аренды».','Noch nichts. Sagen Sie z. B.: „Merk dir: Zeugnis ist mein Arbeitszeugnis“.','Nothing yet. Say e.g. “Remember: Zeugnis is my Arbeitszeugnis”.'],
  memOk:['🧠 Запомнил: «%t» → %d','🧠 Gemerkt: „%t“ → %d','🧠 Remembered: “%t” → %d'],memNo:['Не нашёл документ «%d»','Dokument „%d“ nicht gefunden','Document “%d” not found'],whichDoc:['Какой именно?','Welches meinen Sie?','Which one?'],
  scanGo:['Сфотографируйте письмо – оно попадёт в «%m»','Brief fotografieren – er landet in „%m“','Photograph the letter – it goes to “%m”']};
 try{IKN_G.plus=IKN_G.plus||'<path d="M12 6.5v11M6.5 12h11"/>'}catch{}

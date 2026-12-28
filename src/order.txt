@@ -174,3 +174,4 @@ docs/start-einfach.js
 docs/wallet.js
 docs/zart.js
 docs/klar.js
+docs/creme.js

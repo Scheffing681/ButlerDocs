@@ -3459,3 +3459,21 @@
 3457	Nowy, prosty widok
 3458	Wysłać brakujące dokumenty do %d.
 3459	Urząd prosi o dokumenty.
+3460	Czego Pan/Pani szuka?
+3461	Przeczytane (%n)
+3462	Ukryj przeczytane
+3463	Spotkania: %n
+3464	Uwagi do dokumentów: %n
+3465	Wskazówki od Butlera: %n
+3466	Jeszcze %n ważnych
+3467	Butler da znać, gdy pojawi się coś ważnego.
+3468	Usunięto z powiadomień
+3469	licz tylko ważne
+3470	Ustawienia powiadomień
+3471	Powiadomienia na telefon
+3472	także gdy aplikacja jest zamknięta
+3473	W prawo: gotowe. W lewo: później.
+3474	Butler przypomni: %d
+3475	Później (%n)
+3476	Dziś wszystko spokojnie
+3477	Nowy widok „Krem”

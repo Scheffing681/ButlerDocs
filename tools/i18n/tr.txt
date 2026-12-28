@@ -3459,3 +3459,21 @@
 3457	Yeni, sade görünüm
 3458	Eksik belgeleri %d tarihine kadar gönderin.
 3459	Belge isteniyor.
+3460	Ne arıyorsunuz?
+3461	Okunanlar (%n)
+3462	Okunanları gizle
+3463	%n randevu
+3464	Belgelerle ilgili %n bilgi
+3465	Butler’dan %n ipucu
+3466	%n önemli daha
+3467	Önemli bir şey olunca Butler haber verir.
+3468	Bildirimlerden kaldırıldı
+3469	yalnızca önemli olanları say
+3470	Bildirim ayarları
+3471	Telefona bildirim
+3472	uygulama kapalıyken bile
+3473	Sağa kaydır: tamam. Sola kaydır: sonra.
+3474	Butler hatırlatacak: %d
+3475	Sonra (%n)
+3476	Bugün her şey sakin
+3477	Yeni “Krem” görünümü

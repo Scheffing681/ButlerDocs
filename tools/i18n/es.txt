@@ -3459,3 +3459,21 @@
 3457	Vista nueva y sencilla
 3458	Enviar los documentos que faltan hasta el %d.
 3459	Se piden documentos.
+3460	¿Qué busca?
+3461	Leídos (%n)
+3462	Ocultar los leídos
+3463	%n citas
+3464	%n avisos sobre documentos
+3465	%n avisos de Butler
+3466	%n importantes más
+3467	Butler le avisará cuando algo sea importante.
+3468	Quitado de los avisos
+3469	contar solo lo importante
+3470	Ajustes de avisos
+3471	Avisos en el teléfono
+3472	también con la aplicación cerrada
+3473	A la derecha: hecho. A la izquierda: más tarde.
+3474	Butler se lo recordará: %d
+3475	Más tarde (%n)
+3476	Hoy todo está tranquilo
+3477	Nueva vista «Crema»

@@ -910,7 +910,8 @@
   "ru": "сроков: %n",
   "de": "%n Fristen",
   "files": [
-   "akte.js"
+   "akte.js",
+   "creme.js"
   ]
  },
  "Contract · No. %n": {
@@ -1270,6 +1271,7 @@
    "akte.js",
    "behoerden-kat.js",
    "butler-rechte.js",
+   "creme.js",
    "fahrzeuge.js",
    "familie-dok.js",
    "finanz-mappe.js",
@@ -3362,6 +3364,7 @@
   "files": [
    "behoerden-kat.js",
    "butler-meldet.js",
+   "creme.js",
    "korrektur.js",
    "start-einfach.js"
   ]
@@ -3671,6 +3674,7 @@
    "behoerden.js",
    "briefe.js",
    "butler-stimme.js",
+   "creme.js",
    "eingang-smart.js",
    "formular.js",
    "kacheln.js",
@@ -3786,6 +3790,7 @@
   "de": "Ausblenden",
   "files": [
    "behoerden-termine.js",
+   "creme.js",
    "start-einfach.js",
    "startplan.js"
   ]
@@ -5385,6 +5390,7 @@
    "briefe.js",
    "butler-meldet.js",
    "butler-rat.js",
+   "creme.js",
    "eingang-fristen.js",
    "fristen-ampel.js",
    "linkup.js",
@@ -5770,6 +5776,7 @@
   "de": "Gelesen",
   "files": [
    "briefe.js",
+   "creme.js",
    "kalender-nz.js",
    "sicherheit.js",
    "start-einfach.js"
@@ -5969,6 +5976,7 @@
   "de": "Neu",
   "files": [
    "briefe.js",
+   "creme.js",
    "eingang-smart.js",
    "kalender-nz.js",
    "kontakte-post.js",
@@ -6604,7 +6612,8 @@
   "ru": "%n новых писем",
   "de": "%n Briefe neu",
   "files": [
-   "briefe.js"
+   "briefe.js",
+   "creme.js"
   ]
  },
  "1 new letter": {
@@ -7790,6 +7799,7 @@
   "files": [
    "business.js",
    "butler-meldet.js",
+   "creme.js",
    "kontakte-post.js",
    "raum.js",
    "search-places.js",
@@ -9085,6 +9095,218 @@
    "chip.js"
   ]
  },
+ "What are you looking for?": {
+  "ru": "Что ищете?",
+  "de": "Was suchen Sie?",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "Important now": {
+  "ru": "Сейчас важно",
+  "de": "Jetzt wichtig",
+  "files": [
+   "creme.js",
+   "start-einfach.js"
+  ]
+ },
+ "Read (%n)": {
+  "ru": "Прочитанное (%n)",
+  "de": "Gelesen (%n)",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "Hide read ones": {
+  "ru": "Скрыть прочитанное",
+  "de": "Gelesene ausblenden",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "Mail": {
+  "ru": "Почта",
+  "de": "Post",
+  "files": [
+   "creme.js",
+   "farben.js",
+   "kalender-nz.js",
+   "nav-edit.js",
+   "post-gespraech.js",
+   "post.js",
+   "scan-glas.js",
+   "start-einfach.js",
+   "zentrale.js"
+  ]
+ },
+ "%n appointments": {
+  "ru": "Встреч: %n",
+  "de": "%n Termine",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "%n notes on documents": {
+  "ru": "Документы: %n",
+  "de": "%n Hinweise zu Dokumenten",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "%n hints from Butler": {
+  "ru": "Подсказок от Butler: %n",
+  "de": "%n Hinweise von Butler",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "View": {
+  "ru": "Посмотреть",
+  "de": "Ansehen",
+  "files": [
+   "creme.js",
+   "no-doubles.js",
+   "start-einfach.js"
+  ]
+ },
+ "%n more important": {
+  "ru": "Ещё важное: %n",
+  "de": "Noch %n wichtig",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "Show less": {
+  "ru": "Свернуть",
+  "de": "Weniger zeigen",
+  "files": [
+   "creme.js",
+   "start-einfach.js"
+  ]
+ },
+ "Mark all read": {
+  "ru": "Всё прочитано",
+  "de": "Alle gelesen",
+  "files": [
+   "creme.js",
+   "post-gespraech.js"
+  ]
+ },
+ "All calm": {
+  "ru": "Всё спокойно",
+  "de": "Alles ruhig",
+  "files": [
+   "creme.js",
+   "start-einfach.js"
+  ]
+ },
+ "Butler will let you know when something matters.": {
+  "ru": "Butler сообщит, когда появится что-то важное.",
+  "de": "Butler meldet sich, wenn etwas wichtig wird.",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "Removed from notifications": {
+  "ru": "Убрано из уведомлений",
+  "de": "Aus den Mitteilungen entfernt",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "Undo": {
+  "ru": "Вернуть",
+  "de": "Zurückholen",
+  "files": [
+   "creme.js",
+   "eingang-smart.js",
+   "linkup.js",
+   "mappe-butler.js",
+   "notizen.js",
+   "start-glas.js"
+  ]
+ },
+ "Bring back": {
+  "ru": "Вернуть",
+  "de": "Zurückholen",
+  "files": [
+   "creme.js",
+   "kalender-nz.js"
+  ]
+ },
+ "count only what matters": {
+  "ru": "считать только важное",
+  "de": "nur Wichtiges zählen",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "Notification settings": {
+  "ru": "Настройки уведомлений",
+  "de": "Mitteilungen einstellen",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "Notifications on the phone": {
+  "ru": "Уведомления на телефон",
+  "de": "Meldungen aufs Telefon",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "even when the app is closed": {
+  "ru": "даже когда приложение закрыто",
+  "de": "auch wenn die App zu ist",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "Swipe right: done. Swipe left: later.": {
+  "ru": "Вправо – готово, влево – позже",
+  "de": "Nach rechts: erledigt. Nach links: später.",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "Butler reminds you: %d": {
+  "ru": "Напомню: %d",
+  "de": "Butler erinnert Sie: %d",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "Later (%n)": {
+  "ru": "Отложено (%n)",
+  "de": "Später (%n)",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "All calm today": {
+  "ru": "Сегодня всё спокойно",
+  "de": "Heute ist alles ruhig",
+  "files": [
+   "creme.js"
+  ]
+ },
+ "Previous view": {
+  "ru": "Предыдущий вид",
+  "de": "Vorherige Ansicht",
+  "files": [
+   "creme.js",
+   "klar.js",
+   "start-einfach.js",
+   "zart.js"
+  ]
+ },
+ "New view “Cream”": {
+  "ru": "Новый вид «Кремовый»",
+  "de": "Neue Ansicht „Creme“",
+  "files": [
+   "creme.js"
+  ]
+ },
  "Light": {
   "ru": "Светлое",
   "de": "Hell",
@@ -10131,17 +10353,6 @@
    "seiten.js"
   ]
  },
- "Undo": {
-  "ru": "Отменить",
-  "de": "Rückgängig",
-  "files": [
-   "eingang-smart.js",
-   "linkup.js",
-   "mappe-butler.js",
-   "notizen.js",
-   "start-glas.js"
-  ]
- },
  "Undone": {
   "ru": "Отменено",
   "de": "Rückgängig gemacht",
@@ -10862,20 +11073,6 @@
   "de": "Enkelin",
   "files": [
    "familie-dok.js"
-  ]
- },
- "Mail": {
-  "ru": "Почта",
-  "de": "Post",
-  "files": [
-   "farben.js",
-   "kalender-nz.js",
-   "nav-edit.js",
-   "post-gespraech.js",
-   "post.js",
-   "scan-glas.js",
-   "start-einfach.js",
-   "zentrale.js"
   ]
  },
  "Write and receive letters": {
@@ -12473,13 +12670,6 @@
    "kalender-nz.js"
   ]
  },
- "Bring back": {
-  "ru": "Вернуть",
-  "de": "Zurückholen",
-  "files": [
-   "kalender-nz.js"
-  ]
- },
  "Which notices to show": {
   "ru": "Какие уведомления показывать",
   "de": "Welche Hinweise anzeigen",
@@ -14010,15 +14200,6 @@
   "de": "So geht es weiter",
   "files": [
    "klar.js"
-  ]
- },
- "Previous view": {
-  "ru": "Предыдущий вид",
-  "de": "Vorherige Ansicht",
-  "files": [
-   "klar.js",
-   "start-einfach.js",
-   "zart.js"
   ]
  },
  "New, simple view": {
@@ -17466,14 +17647,6 @@
    "no-doubles.js"
   ]
  },
- "View": {
-  "ru": "Посмотреть",
-  "de": "Ansehen",
-  "files": [
-   "no-doubles.js",
-   "start-einfach.js"
-  ]
- },
  "Keep both": {
   "ru": "Оставить оба",
   "de": "Beide behalten",
@@ -18584,13 +18757,6 @@
  "Matters and applications": {
   "ru": "Дела и заявления",
   "de": "Vorgänge und Anträge",
-  "files": [
-   "post-gespraech.js"
-  ]
- },
- "Mark all read": {
-  "ru": "Всё прочитано",
-  "de": "Alles gelesen",
   "files": [
    "post-gespraech.js"
   ]
@@ -20734,20 +20900,6 @@
    "start-einfach.js"
   ]
  },
- "Important now": {
-  "ru": "Сейчас важно",
-  "de": "Jetzt wichtig",
-  "files": [
-   "start-einfach.js"
-  ]
- },
- "All calm": {
-  "ru": "Всё спокойно",
-  "de": "Alles ruhig",
-  "files": [
-   "start-einfach.js"
-  ]
- },
  "Butler will tell you when there is something to do.": {
   "ru": "Butler сообщит, когда будет что-то важное.",
   "de": "Butler meldet sich, wenn etwas zu tun ist.",
@@ -20986,13 +21138,6 @@
  "%n new to check": {
   "ru": "Новых на проверку: %n",
   "de": "%n neue prüfen",
-  "files": [
-   "start-einfach.js"
-  ]
- },
- "Show less": {
-  "ru": "Показать меньше",
-  "de": "Weniger anzeigen",
   "files": [
    "start-einfach.js"
   ]

@@ -3459,3 +3459,21 @@
 3457	Nouvelle vue simple
 3458	Envoyer les documents manquants avant le %d.
 3459	Des documents sont demandés.
+3460	Que cherchez-vous ?
+3461	Lus (%n)
+3462	Masquer les lus
+3463	%n rendez-vous
+3464	%n remarques sur les documents
+3465	%n conseils de Butler
+3466	Encore %n importants
+3467	Butler vous prévient dès que quelque chose compte.
+3468	Retiré des notifications
+3469	ne compter que l’important
+3470	Réglages des notifications
+3471	Notifications sur le téléphone
+3472	même quand l’application est fermée
+3473	Vers la droite : fait. Vers la gauche : plus tard.
+3474	Butler vous le rappelle : %d
+3475	Plus tard (%n)
+3476	Tout est calme aujourd’hui
+3477	Nouvelle vue « Crème »

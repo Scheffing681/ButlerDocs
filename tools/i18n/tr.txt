@@ -278,7 +278,7 @@
 277	Sahibi (tam adı)
 278	Hukuki şekil
 279	KDV kimlik numarası (varsa)
-280	Küçük işletmeyim (§ 19 UStG, KDV yok)
+280	Küçük işletmeyim (§ 19, KDV yok)
 281	yok
 282	aylık
 283	üç aylık
@@ -310,7 +310,7 @@
 309	＋ Kalem
 310	Net
 311	Toplam
-312	Metin kendiliğinden eklenir: «Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.» Zorunlu bilgiler (ad, adres, vergi no., tarih, no.) «İşim» bölümünden gelir.
+312	KDV muafiyeti cümlesi (§ 19) faturaya kendiliğinden eklenir. Zorunlu bilgiler (ad, adres, vergi no., tarih, no.) «İşim» bölümünden gelir.
 313	Net fiyatları girin; KDV hesaplanır. Zorunlu bilgiler «İşim» bölümünden gelir.
 314	Faturadaki not (isteğe bağlı)
 315	Ödeme tarihi
@@ -330,7 +330,7 @@
 329	Merhaba,\n\n%s tutarındaki %n numaralı fatura ektedir.\n\nSaygılarımla\n%f
 330	PDF indirildi – lütfen e-postaya ekleyin.
 331	Ödemeyi kontrol et: %n · %c
-332	Vergi beyannamesi %y (EÜR) son tarih %d
+332	Vergi beyannamesi %y son tarih %d
 333	Makbuz / gider
 334	Tutar € (brüt)
 335	Kategori
@@ -371,7 +371,7 @@
 370	buradan kaldır (belge kalır)
 371	＋ Daha fazla
 372	%n numaralı faturanın vadesi
-373	Vergi beyannamesi %y (EÜR)
+373	Vergi beyannamesi %y
 374	mali müşavir olmadan
 375	mali müşavirle
 376	%y makbuz ve faturalarını sakla
@@ -843,7 +843,7 @@
 842	Vergi kimlik no., müşteri no., dosya no. …
 843	data-act="go" data-to="bsv"
 844	<div class="dhcard dhq">
-845	Küçük işletme § 19 UStG
+845	Küçük işletme § 19
 846	KDV ön beyannamesi
 847	Vergi numarası
 848	E-posta
@@ -928,7 +928,7 @@
 927	Şablondaki gibi
 928	Sette sayfası olan belge yok.
 929	Kime
-930	örn. Hausverwaltung Müller
+930	örn. site yönetimi Müller
 931	Dosya no / ilan
 932	Konu
 933	Gönderen
@@ -962,12 +962,12 @@
 961	Çocuk parası / ebeveyn parası
 962	Kredi / banka
 963	Kimlik veya pasaport
-964	Kiracı bilgi formu (Mieterselbstauskunft)
+964	Kiracı bilgi formu
 965	ev sahibinin formu
 966	Maaş bordroları (son 3)
 967	işverenden, aylık
 968	imzalı
-969	Schufa raporu
+969	Kredi kayıt raporu
 970	ücretsiz: meineschufa.de (veri kopyası)
 971	Kira borcu yoktur belgesi
 972	önceki ev sahibinden
@@ -987,8 +987,8 @@
 986	Almanca değilse çevirisiyle
 987	Evlilik belgesi
 988	evliyseniz
-989	İkamet belgesi (Meldebescheinigung)
-990	Vatandaşlık dairesinden (Bürgeramt)
+989	İkamet belgesi
+990	Vatandaşlık dairesinden
 991	Emeklilik sigortası dökümü
 992	Dil sertifikası (B1)
 993	Vatandaşlık testi
@@ -998,8 +998,8 @@
 997	Vergi tahakkuku
 998	son
 999	Çocuğun doğum belgesi
-1000	Elterngeld için – nüfus dairesinden
-1001	Vergi kimlik no (Steuer-ID)
+1000	Ebeveyn parası için – nüfus dairesinden
+1001	Vergi kimlik no
 1002	sizin ve çocuğun
 1003	Banka bilgileri
 1004	IBAN – döküm veya kart
@@ -1502,8 +1502,8 @@
 1501	Ocaktan beri harcamalar
 1502	＋ Belge ekle
 1503	İlgili değil
-1504	TÜV %d tarihine kadar
-1505	Henüz bir şey bulunamadı. Bir belge ekleyin (ruhsat, sigorta, TÜV) – Butler gerisini toplar.
+1504	Araç muayenesi %d tarihine kadar
+1505	Henüz bir şey bulunamadı. Bir belge ekleyin (ruhsat, sigorta, muayene) – Butler gerisini toplar.
 1506	Haftanız
 1507	Genel bakış
 1508	Ödemeler · %a
@@ -1524,7 +1524,7 @@
 1523	Aylık abonelikler
 1524	Bu dönemde
 1525	Açık görevler
-1526	Araç TÜV
+1526	Araç muayenesi
 1527	Ocaktan beri araba
 1528	Ocaktan beri ev
 1529	Doğum günü: %n
@@ -1697,7 +1697,7 @@
 1696	%d tarihine kadar itiraz – lütfen kararda kontrol edin
 1697	İtirazı hazırla
 1698	Yıl CSV olarak (Excel)
-1699	ELSTER: uygulamalar için açık arayüz yok. Butler hazırlar – siz Mein ELSTER'e girersiniz.
+1699	ELSTER: uygulamalar için açık arayüz yok. Butler hazırlar – siz ELSTER hesabınıza girersiniz.
 1700	Vergi merkezini aç
 1701	Liste
 1702	ör. “5.12. saat 15 ev sahibiyle görüşme”
@@ -2073,9 +2073,9 @@
 2072	Finans ve vergiler
 2073	Vergi dairesi, aile kasası, banka
 2074	Çalışma ve sosyal
-2075	İş merkezi (Jobcenter), iş ajansı, emeklilik
+2075	İş merkezi, iş ajansı, emeklilik
 2076	Sağlık ve bakım
-2077	Krankenkasse, aile hekimi, diş hekimi
+2077	Sağlık sigortası, aile hekimi, diş hekimi
 2078	Hukuk ve güvenlik
 2079	Polis, mahkeme, avukat
 2080	Araç ve trafik
@@ -2084,7 +2084,7 @@
 2083	ev sahibi, Stadtwerke, yayın katkı payı
 2084	sorumluluk, ev eşyası, araç sigortası
 2085	Eğitim ve aile
-2086	okul, kreş, Jugendamt
+2086	okul, kreş, gençlik dairesi
 2087	dernekler, kilise, diğer kurumlar
 2088	Kategoriler
 2089	Tümünü göster
@@ -2103,13 +2103,13 @@
 2102	Hangi kurum için?
 2103	Kategori seçin
 2104	otomatik atandı
-2105	Kararlar (Bescheide)
+2105	Kararlar
 2106	Başvurular
 2107	Faturalar
 2108	Yazışmalar
 2109	Vergi beyannamesi
 2110	Ücret vergisi ve maaş
-2111	Çocuk parası (Kindergeld)
+2111	Çocuk parası
 2112	Kimlik ve oturum
 2113	Adres kaydı
 2114	Bulgular ve doktor mektupları
@@ -2140,7 +2140,7 @@
 2139	Güvenilen kişiler aynı mı?
 2140	Hepsi kontrol edildi – sonraki bir yıl sonra
 2141	Kontrol: %d
-2142	Vasiyetleri kontrol et (Vorsorge & Nachlass)
+2142	Vasiyetleri kontrol et
 2143	henüz kontrol edilmedi
 2144	kodla korunuyor
 2145	Önemli kişiler
@@ -2200,7 +2200,7 @@
 2199	İrtibat kişisi
 2200	Alt kategori
 2201	Garanti bitişi
-2202	TÜV / muayene
+2202	Araç muayenesi
 2203	Yağ değişimi / bakım
 2204	Lastik değişimi
 2205	Sigorta tarihi
@@ -2286,7 +2286,7 @@
 2285	Masraflar
 2286	araç
 2287	servis yakında
-2288	TÜV yakında
+2288	Araç muayenesi yakında
 2289	Ocak’tan beri masraf
 2290	Araçlarım
 2291	Satıldı
@@ -2299,7 +2299,7 @@
 2298	Kilometre ve geçmiş
 2299	Diğer belgeler
 2300	＋ Kayıt
-2301	Sonraki TÜV 24 ay sonrasına girildi
+2301	Sonraki araç muayenesi 24 ay sonrasına girildi
 2302	Henüz kayıt yok.
 2303	Şu an takılı
 2304	Yazlık
@@ -2315,7 +2315,7 @@
 2314	Bilgileri düzenle
 2315	Henüz belge yok.
 2316	Ruhsat Bölüm I ve II, satış sözleşmesi
-2317	Butler TÜV, servis ve lastikleri hatırlatır ve masrafları sayar – kayıtlarınızdan.
+2317	Butler araç muayenesini, servis ve lastikleri hatırlatır ve masrafları sayar – kayıtlarınızdan.
 2318	Hangi araç için?
 2319	İlk tescil
 2320	Yakıt / motor
@@ -2381,7 +2381,7 @@
 2380	çift onayla
 2381	Bu telefondaki tüm belgeler, süreler ve ayarlar silinecek. Bu geri alınamaz.
 2382	Önce yedek kaydet
-2383	Onay için LÖSCHEN yazın
+2383	Onay için SİL yazın
 2384	Gizlilik politikası
 2385	test sürümü · %d itibarıyla
 2386	Yeni kod (4–8 rakam)
@@ -2422,7 +2422,7 @@
 2421	Klasör kaldırıldı – belgeler yerinde
 2422	Sonra örneğin: “pasaportu ekle”, “… çıkar”, “… olarak yeniden adlandır”, “PDF yap”.
 2423	Tamam: “%n” klasörü, %k belge.%m Açıyorum.
-2424	 Bulunamadı: %l.
+2424	Bulunamadı: %l.
 2425	Belgelerden hiçbiri bulunamadı (%l). “%n” klasörü yine de oluşturuldu – tarayarak veya listeden ekleyin.
 2426	“%n” klasörüne eklendi: %l.
 2427	“%n” klasöründen çıkarıldı: %l.
@@ -2854,7 +2854,7 @@
 2853	Bu benim adresim
 2854	Benim adresim değil
 2855	Göndereni engelle
-2856	%a adresinden gelen mektuplar artık Post'a gelmeyecek; mevcut olanlar silinir. Onaylamak için tekrar dokunun.
+2856	%a adresinden gelen mektuplar artık postanıza gelmeyecek; mevcut olanlar silinir. Onaylamak için tekrar dokunun.
 2857	Gönderen engellendi
 2858	Engellenen gönderenler
 2859	Engeli kaldır
@@ -2927,11 +2927,11 @@
 2926	Günlük YZ sınırı doldu – yarın yeniden
 2927	YZ sunucuda henüz kurulmadı (Workers AI → AI bağlantısı)
 2928	YZ şu anda yanıt vermiyor
-2929	Önce Post adresini kurun – YZ aynı sunucu üzerinden çalışır
+2929	Önce posta adresini kurun – YZ aynı sunucu üzerinden çalışır
 2930	YZ’yi şimdi test et
 2931	Test ediliyor …
 2932	✓ YZ yanıtlıyor: “%t”
-2933	Sunucu Post adresini tanımıyor – lütfen adresi kontrol edin
+2933	Sunucu posta adresini tanımıyor – lütfen adresi kontrol edin
 2934	Sunucuda hâlâ eski kod çalışıyor – yeni kodu yapıştırıp «Deploy»a dokunun
 2935	butlerx.de ile bağlantı yok
 2936	Kapalı – açmak için dokunun
@@ -2988,7 +2988,7 @@
 2987	Butler mektubu okuyor …
 2988	Butler kontrol etti
 2989	Ne istiyorlar
-2990	Butler-KI’yi “Posta → adres” altında açın
+2990	Butler YZ’yi “Posta → adres” altında açın
 2991	Konuyu kapat …
 2992	Konu kapatılsın mı?
 2993	%n mektup silinecek. Butler işaretlileri “Belgeler”de tutmanızı öneriyor:
@@ -3000,7 +3000,7 @@
 2999	Eksik: %x.
 3000	Klasörü aç
 3001	Butler’ın hatırladıkları
-3002	Henüz bir şey yok. Örneğin: “Hatırla: Zeugnis benim Arbeitszeugnis’im”.
+3002	Henüz bir şey yok. Örneğin: “Hatırla: sözleşme, kira sözleşmem demek”.
 3003	🧠 Hatırlandı: “%t” → %d
 3004	“%d” belgesi bulunamadı
 3005	Hangisi?
@@ -3022,7 +3022,7 @@
 3021	📄 Fotoğraf veya PDF
 3022	Her sayfayı ayrı, düz ve iyi ışıkta.
 3023	Açıklamaların dili
-3024	Formlar için Butler-KI gerekir: Posta → adres → Butler-KI.
+3024	Formlar için Butler YZ gerekir: Posta → adres → Butler YZ.
 3025	Butler formu okuyor …
 3026	Genellikle 10–30 saniye.
 3027	Form okunamadı. Lütfen daha düz ve aydınlık çekin.
@@ -3077,7 +3077,7 @@
 3076	%n sn sonra yine gizlenir
 3077	PIN yok, TAN yok
 3078	Kart PIN’i ve TAN kodları buraya yazılmaz.
-3079	🔒 Bu telefonda şifreli · Butler-KI bu kayıtları asla görmez
+3079	🔒 Bu telefonda şifreli · Butler YZ bu kayıtları asla görmez
 3080	Şifre ayarları
 3081	“Daha fazla”da kutucuğu göster
 3082	Her seferinde Face ID
@@ -3157,20 +3157,20 @@
 3155	Adım adım
 3156	Araç belgelerini tara
 3157	Bölüm I ve bölüm II var
-3158	Bölüm I (Fahrzeugschein) ve bölüm II (Fahrzeugbrief). Yeni araç: bölüm II ve COC belgesi.
-3159	eVB numarasını al
+3158	Bölüm I ve bölüm II. Yeni araç: bölüm II ve COC belgesi.
+3159	Sigorta onay numarasını al
 3160	Araç sigortanızdan alırsınız
 3161	Butler sigortaya yazsın
 3162	Numarayı gir
 3163	Çevrim içi mi, randevu mu?
-3164	Çevrim içi (i-Kfz) için PIN’li çevrim içi kimlik ve belgelerdeki güvenlik kodları gerekir. Yoksa Zulassungsstelle’ye gidin.
+3164	Çevrim içi için PIN’li çevrim içi kimlik ve belgelerdeki güvenlik kodları gerekir. Yoksa araç tescil dairesine gidin.
 3165	Çevrim içi koşullar
 3166	Gidiş: her şey tek PDF’de
 3167	Asılları ve eski plakaları yanınıza alın
 3168	Yeni ruhsatı tara
 3169	Butler onu “Belgeler”e koyar
 3170	Kaynak: Federal Ulaştırma Bakanlığı ve belediye bilgi notları, kontrol %d. Yere göre başka belgeler gerekebilir. Hukuki danışmanlık değildir.
-3171	eVB numarası
+3171	Sigorta onay numarası
 3172	Genelde 7 harf ve rakam, e-posta veya telefonla gelir.
 3173	Lütfen kontrol edin: 7 harf ve rakam
 3174	Araç sigortası
@@ -3184,7 +3184,7 @@
 3182	Araç tescili
 3183	Ruhsat (bölüm I)
 3184	Araç belgesi (bölüm II)
-3185	Muayene raporu (HU/TÜV)
+3185	Muayene raporu
 3186	sonuncusu, hâlâ geçerli
 3187	araç sigortanızdan
 3188	Araç vergisi için SEPA yetkisi
@@ -3388,9 +3388,9 @@
 3386	Şimdi ne yapmalı:
 3387	Randevu gir
 3388	Şehrimin sayfasını bul
-3389	Vatandaşlık dairesinden (Bürgeramt) randevu
-3390	Ehliyet dairesine (Führerscheinstelle) başvurun
-3391	Yabancılar dairesinden (Ausländerbehörde) randevu
+3389	Vatandaşlık dairesinden randevu
+3390	Ehliyet dairesine başvurun
+3391	Yabancılar dairesinden randevu
 3392	Kartı veren yere sorun
 3393	Sigorta yenisini genellikle kendisi gönderir
 3394	Biyometrik fotoğraf
@@ -3409,7 +3409,7 @@
 3407	Anlaşılmadı. Lütfen seçin.
 3408	Güvenli kopya
 3409	Kopya kimin için?
-3410	ör. Hausverwaltung Meier
+3410	ör. site yönetimi Meier
 3411	Numarayı kapat
 3412	Butler bulursa kapatır. Sonra siz kontrol eder, gerisini parmağınızla kapatırsınız.
 3413	Kopyayı yap
@@ -3478,5 +3478,7 @@
 3476	Bugün her şey sakin
 3477	Yeni “Krem” görünümü
 3478	Kayıt, yabancılar dairesi, nüfus müdürlüğü
-3479	Sağlık sigortası (Krankenkasse)
+3479	Sağlık sigortası
 3480	Sigorta şirketi
+3481	Alman emeklilik sigortası
+3482	Cadde 1, 12345 Şehir

@@ -34,7 +34,7 @@ const kpS={
  s_zug:['Доставлено','Zugestellt','Delivered'],s_wart:['Жду ответа','Wartet auf Antwort','Waiting for answer'],s_antw:['Ответ получен','Antwort erhalten','Answer received'],s_rueck:['Нужен доп. запрос','Rückfrage erforderlich','Follow-up needed'],
  s_erl:['Завершено','Erledigt','Done'],s_arch:['В архиве','Archiviert','Archived'],
  zugNeed:['«Доставлено» — только с подтверждением. Привяжите квитанцию или подтверждение.','„Zugestellt“ nur mit Nachweis. Bitte Beleg oder Bestätigung verknüpfen.','“Delivered” only with proof. Please link a receipt or confirmation.'],
- title:['Тема','Betreff','Subject'],who:['С кем','Mit wem','With whom'],az:['Номер дела (Aktenzeichen)','Aktenzeichen','File number'],cat:['Вид','Art','Kind'],
+ title:['Тема','Betreff','Subject'],who:['С кем','Mit wem','With whom'],az:['Номер дела','Aktenzeichen','File number'],cat:['Вид','Art','Kind'],
  k_antrag:['Заявление','Antrag','Application'],k_einspr:['Возражение','Einspruch / Widerspruch','Objection'],k_kuend:['Расторжение','Kündigung','Cancellation'],k_rech:['Счёт / требование','Rechnung / Mahnung','Bill / reminder'],k_anfr:['Запрос / жалоба','Anfrage / Beschwerde','Request / complaint'],k_besch:['Решение / справка','Bescheid / Bestätigung','Decision / certificate'],k_sonst:['Прочее','Sonstiges','Other'],
  st:['Статус','Status','Status'],next:['Следующий шаг','Nächster Schritt','Next step'],nextD:['до','bis','by'],exp:['Ответ ожидается до','Antwort erwartet bis','Answer expected by'],
  anl:['Приложения','Anlagen','Enclosures'],anlAdd:['＋ Приложение','＋ Anlage','＋ Enclosure'],anlPh:['Напр. копия паспорта','z. B. Kopie Ausweis','e.g. copy of ID'],
@@ -44,7 +44,7 @@ const kpS={
  days:['%n дн. назад','vor %n Tagen','%n days ago'],sentOn:['отправлено %d','versendet am %d','sent on %d'],ask:['Напомнить о себе','Nachfragen','Follow up'],
  askT:['Sachstandsanfrage','Sachstandsanfrage','Sachstandsanfrage'],copied:['Текст скопирован','Text kopiert','Text copied'],
  asVg:['Создать дело из этого письма','Als Vorgang anlegen','Create a case from this letter'],asVgOk:['Дело создано','Vorgang angelegt','Case created'],
- fitVg:['Ответ по делу «%t»?','Antwort zum Vorgang „%t“?','Answer to case “%t”?'],fitVgS:['тот же номер дела (Aktenzeichen)','gleiches Aktenzeichen','same file number'],fitVgS2:['тот же отправитель','gleicher Absender','same sender'],
+ fitVg:['Ответ по делу «%t»?','Antwort zum Vorgang „%t“?','Answer to case “%t”?'],fitVgS:['тот же номер дела','gleiches Aktenzeichen','same file number'],fitVgS2:['тот же отправитель','gleicher Absender','same sender'],
  emptyVg:['Дел пока нет. Создайте из письма («Создать дело») или кнопкой ниже.','Noch keine Vorgänge. Aus einem Brief („Als Vorgang anlegen“) oder unten anlegen.','No cases yet. Create one from a letter or below.'],
  needT:['Впишите тему','Bitte einen Betreff eintragen','Please enter a subject'],postRow:['Дела и заявления','Vorgänge & Anträge','Cases & applications'],postRowS:['статус, сроки, ожидаемые ответы','Status, Fristen, erwartete Antworten','status, deadlines, expected answers'],
  konRow:['Все контакты','Alle Kontakte','All contacts'],konRowS:['люди, ведомства, фирмы — с историей','Menschen, Ämter, Firmen – mit Verlauf','people, offices, companies – with history']};

@@ -9,21 +9,21 @@
 const FZG_S={
  t:['Транспорт','Fahrzeuge','Vehicles'],sub:['Мои машины и всё, что с ними связано','Meine Fahrzeuge und alles rund um den Betrieb','My vehicles and everything around them'],
  tb_ov:['Обзор','Überblick','Overview'],tb_veh:['Машины','Fahrzeuge','Vehicles'],tb_cost:['Расходы','Kosten','Costs'],tb_dl:['Сроки','Termine','Dates'],tb_doc:['Документы','Dokumente','Documents'],
- st_n:['машин','Fahrzeuge','vehicles'],st_serv:['сервис скоро','Service bald','service soon'],st_tuv:['TÜV скоро','TÜV / HU bald','MOT soon'],st_cost:['расходы с января','Kosten seit Januar','costs since January'],
+ st_n:['машин','Fahrzeuge','vehicles'],st_serv:['сервис скоро','Service bald','service soon'],st_tuv:['Техосмотр скоро','TÜV / HU bald','MOT soon'],st_cost:['расходы с января','Kosten seit Januar','costs since January'],
  mine:['Мои машины','Meine Fahrzeuge','My vehicles'],active:['Активна','Aktiv','Active'],sold:['Продана','Verkauft','Sold'],add:['＋ Машина','＋ Fahrzeug','＋ Vehicle'],
  none:['Машин пока нет. Добавьте первую — данные из техпаспорта можно вписать вручную.','Noch kein Fahrzeug. Fügen Sie das erste hinzu – die Angaben aus dem Fahrzeugschein tragen Sie selbst ein.','No vehicle yet. Add the first – you type the details from the registration yourself.'],
  s_dat:['Данные машины','Fahrzeugdaten','Vehicle data'],s_zul:['Регистрация и бумаги','Zulassung & Papiere','Registration & papers'],s_tuv:['TÜV / HU / AU','TÜV / HU / AU','MOT'],s_serv:['Обслуживание','Wartung & Service','Service'],
  s_rep:['Ремонт','Reparaturen','Repairs'],s_reif:['Шины','Reifen','Tyres'],s_km:['Пробег и история','Kilometer & Verlauf','Mileage & history'],s_kost:['Расходы','Kosten','Costs'],s_dok:['Другие документы','Weitere Dokumente','Other documents'],
  entry:['＋ Запись','＋ Eintrag','＋ Entry'],date:['Дата','Datum','Date'],km:['Пробег, км','Kilometerstand','Mileage, km'],eur:['Сумма, €','Betrag, €','Amount, €'],note:['Что сделано','Was wurde gemacht','What was done'],
- next:['Следующий срок','Nächster Termin','Next date'],nextTuv:['Следующий TÜV через 24 месяца поставлен','Nächster TÜV in 24 Monaten eingetragen','Next MOT set in 24 months'],
+ next:['Следующий срок','Nächster Termin','Next date'],nextTuv:['Следующий техосмотр через 24 месяца поставлен','Nächster TÜV in 24 Monaten eingetragen','Next MOT set in 24 months'],
  noLog:['Записей пока нет.','Noch keine Einträge.','No entries yet.'],save:['Сохранить','Speichern','Save'],saved:['Сохранено','Gespeichert','Saved'],
  season:['Сейчас стоят','Aktuell montiert','Currently fitted'],sommer:['Летние','Sommerreifen','Summer'],winter:['Зимние','Winterreifen','Winter'],allj:['Всесезонные','Ganzjahresreifen','All-season'],
- thisY:['В этом году','Dieses Jahr','This year'],allT:['Всего','Insgesamt','In total'],fromCar:['Договоры и расходы «Alles zum Auto»','Verträge und Ausgaben aus „Alles zum Auto“','Contracts and expenses from “Alles zum Auto”'],
+ thisY:['В этом году','Dieses Jahr','This year'],allT:['Всего','Insgesamt','In total'],fromCar:['Договоры и расходы «Всё для машины»','Verträge und Ausgaben aus „Alles zum Auto“','Contracts and expenses from “Alles zum Auto”'],
  sell:['Продана / в архив','Verkauft / archivieren','Sold / archive'],unsell:['Снова активна','Wieder aktiv','Active again'],soldOn:['Продана %d','Verkauft am %d','Sold on %d'],
  pdf:['Карточка машины (PDF)','Fahrzeugakte (PDF)','Vehicle file (PDF)'],edit:['Изменить данные','Daten bearbeiten','Edit data'],
  linkDoc:['Связать документ','Dokument verknüpfen','Link a document'],noDoc:['Документов пока нет.','Noch keine Dokumente.','No documents yet.'],
- zulHint:['Техпаспорт (Teil I), ПТС (Teil II), договор купли','Zulassungsbescheinigung Teil I und II, Kaufvertrag','Registration parts I and II, purchase contract'],
- ai:['Butler напоминает о TÜV, сервисе и шинах и считает расходы — по Вашим записям.','Butler erinnert an TÜV, Service und Reifen und zählt die Kosten – aus Ihren Einträgen.','Butler reminds you of MOT, service and tyres and counts the costs – from your entries.'],
+ zulHint:['Техпаспорт, ПТС, договор купли','Zulassungsbescheinigung Teil I und II, Kaufvertrag','Registration parts I and II, purchase contract'],
+ ai:['Butler напоминает о техосмотре, сервисе и шинах и считает расходы — по Вашим записям.','Butler erinnert an TÜV, Service und Reifen und zählt die Kosten – aus Ihren Einträgen.','Butler reminds you of MOT, service and tyres and counts the costs – from your entries.'],
  pick:['Для какой машины?','Für welches Fahrzeug?','For which vehicle?'],due:['через %n дн.','in %n Tagen','in %n days'],over:['просрочено','überfällig','overdue']};
 const fzgt=(k,o)=>{let s=cv5n(FZG_S[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
 const FZG_SEC=zlL('dat|car|#4A84D6 zul|doc|#3F9FA3 tuv|cal|#E3873A serv|wrench|#4E9E5F rep|warn|#D65A69 reif|repeat|#8B6FD0 km|chart|#4A84D6 kost|coins|#E0A92E dok|fld|#8A93A0');

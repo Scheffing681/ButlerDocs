@@ -330,7 +330,7 @@
 329	Bună ziua,\n\nvă trimit atașat factura %n în valoare de %s.\n\nCu stimă\n%f
 330	PDF descărcat – atașați-l la e-mail.
 331	Verifică plata: %n · %c
-332	Declarație fiscală %y (EÜR) până la %d
+332	Declarație fiscală %y până la %d
 333	Bon / cheltuială
 334	Sumă € (brut)
 335	Categorie
@@ -371,7 +371,7 @@
 370	scoate de aici (documentul rămâne)
 371	＋ Mai mult
 372	Factura %n scadentă
-373	Declarație fiscală %y (EÜR)
+373	Declarație fiscală %y
 374	fără consultant fiscal
 375	cu consultant fiscal
 376	Păstrați bonurile și facturile %y
@@ -562,7 +562,7 @@
 561	3 luni la sfârșit de trimestru
 562	altele
 563	perioada de probă s-a încheiat ✓
-564	Înscrieți-vă ca persoană în căutarea unui loc de muncă (Agentur für Arbeit) – până la %d
+564	Înscrieți-vă ca persoană în căutarea unui loc de muncă – până la %d
 565	Înscrieți-vă ca persoană în căutarea unui loc de muncă – acum (în 3 zile)
 566	Regulă generală: cu 3 luni înainte de final; dacă aflați mai târziu – în 3 zile. Verificați.
 567	Contractul se încheie %m? Introduceți data exactă – vă amintesc la timp.
@@ -1618,7 +1618,7 @@
 1617	În această ordine intră documentele în PDF și în lista de anexe.
 1618	Ca în șablon
 1619	Dosarul nu are documente cu pagini.
-1620	de ex. Hausverwaltung Müller
+1620	de ex. administrația Müller
 1621	Număr dosar / anunț
 1622	Expeditor
 1623	Creează PDF
@@ -1649,7 +1649,7 @@
 1648	Kindergeld / Elterngeld
 1649	Credit / bancă
 1650	Buletin sau pașaport
-1651	Fișa chiriașului (Mieterselbstauskunft)
+1651	Fișa chiriașului
 1652	formular de la proprietar
 1653	Fluturași de salariu (ultimii 3)
 1654	de la angajator, lunar
@@ -1674,7 +1674,7 @@
 1673	cu traducere, dacă nu e în germană
 1674	Certificat de căsătorie
 1675	dacă sunteți căsătorit(ă)
-1676	Adeverință de domiciliu (Meldebescheinigung)
+1676	Adeverință de domiciliu
 1677	de la Bürgeramt
 1678	Extras de asigurare de pensie
 1679	Certificat de limbă (B1)
@@ -1686,7 +1686,7 @@
 1685	ultima
 1686	Certificatul de naștere al copilului
 1687	pentru Elterngeld – de la starea civilă
-1688	Cod fiscal (Steuer-ID)
+1688	Cod fiscal
 1689	al dvs. și al copilului
 1690	Date bancare
 1691	IBAN – extras sau card

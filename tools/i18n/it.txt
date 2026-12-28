@@ -330,7 +330,7 @@
 329	Buongiorno,\n\nin allegato la fattura %n di %s.\n\nCordiali saluti\n%f
 330	PDF scaricato – lo alleghi all’e-mail.
 331	Controlla pagamento: %n · %c
-332	Dichiarazione dei redditi %y (EÜR) entro il %d
+332	Dichiarazione dei redditi %y entro il %d
 333	Ricevuta / spesa
 334	Importo € (lordo)
 335	Categoria
@@ -371,7 +371,7 @@
 370	rimuovi da qui (il documento resta)
 371	＋ Altro
 372	Fattura %n in scadenza
-373	Dichiarazione dei redditi %y (EÜR)
+373	Dichiarazione dei redditi %y
 374	senza commercialista
 375	con commercialista
 376	Conservare ricevute e fatture %y
@@ -562,7 +562,7 @@
 561	3 mesi a fine trimestre
 562	altro
 563	prova terminata ✓
-564	Iscriversi come persona in cerca di lavoro (Agentur für Arbeit) – entro il %d
+564	Iscriversi come persona in cerca di lavoro – entro il %d
 565	Iscriversi come persona in cerca di lavoro – ora (entro 3 giorni)
 566	Regola generale: 3 mesi prima della fine; se lo si sa dopo – entro 3 giorni. Verifichi.
 567	Il contratto finisce %m? Inserisca la data esatta – glielo ricorderò in tempo.
@@ -1618,7 +1618,7 @@
 1617	In quest’ordine i documenti vanno nel PDF e nell’elenco allegati.
 1618	Come nel modello
 1619	La cartella non ha documenti con pagine.
-1620	es. Hausverwaltung Müller
+1620	es. amministratore Müller
 1621	Riferimento / annuncio
 1622	Mittente
 1623	Crea il PDF
@@ -1649,7 +1649,7 @@
 1648	Kindergeld / Elterngeld
 1649	Prestito / banca
 1650	Carta d’identità o passaporto
-1651	Autocertificazione dell’inquilino (Mieterselbstauskunft)
+1651	Autocertificazione dell’inquilino
 1652	modulo del locatore
 1653	Buste paga (ultime 3)
 1654	dal datore di lavoro, mensili
@@ -1674,7 +1674,7 @@
 1673	con traduzione se non in tedesco
 1674	Atto di matrimonio
 1675	se sposato/a
-1676	Certificato di residenza (Meldebescheinigung)
+1676	Certificato di residenza
 1677	dal Bürgeramt
 1678	Estratto dell’assicurazione pensionistica
 1679	Certificato di lingua (B1)
@@ -1686,7 +1686,7 @@
 1685	l’ultimo
 1686	Atto di nascita del bambino
 1687	per l’Elterngeld – dall’anagrafe
-1688	Codice fiscale (Steuer-ID)
+1688	Codice fiscale
 1689	suo e del bambino
 1690	Dati bancari
 1691	IBAN – estratto o carta

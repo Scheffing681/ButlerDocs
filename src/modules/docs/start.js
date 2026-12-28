@@ -35,7 +35,7 @@ const stS={
  fIn:['Что обычно нужно в Германии. Галочка — документ уже есть в «Документах».','Was man in Deutschland meist braucht. Haken = schon in «Dokumente».','What one usually needs in Germany. Tick = already in «Documents».'],
  fScan:['Сканировать','Scannen','Scan'],
  k_id:['Паспорт или ID-карта','Personalausweis oder Reisepass','ID card or passport'],k_hc:['Карта больничной кассы','Gesundheitskarte','Health insurance card'],
- k_tax:['Налоговый номер (Steuer-ID)','Steuer-ID','Tax ID'],k_soc:['Номер социального страхования','Sozialversicherungsausweis','Social insurance card'],
+ k_tax:['Налоговый номер','Steuer-ID','Tax ID'],k_soc:['Номер социального страхования','Sozialversicherungsausweis','Social insurance card'],
  k_birth:['Свидетельство о рождении','Geburtsurkunde','Birth certificate'],k_reg:['Справка о прописке','Meldebescheinigung','Registration certificate'],
  k_rent:['Договор аренды','Mietvertrag','Rental contract'],k_job:['Трудовой договор','Arbeitsvertrag','Employment contract'],
  /* menu and bar */

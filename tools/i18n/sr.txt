@@ -330,7 +330,7 @@
 329	Poštovani,\n\nu prilogu je faktura %n na iznos od %s.\n\nS poštovanjem\n%f
 330	PDF je preuzet – priložite ga uz e-poštu.
 331	Proveri uplatu: %n · %c
-332	Poreska prijava %y (EÜR) do %d
+332	Poreska prijava %y do %d
 333	Račun / trošak
 334	Iznos € (bruto)
 335	Kategorija
@@ -371,7 +371,7 @@
 370	ukloni odavde (dokument ostaje)
 371	＋ Još
 372	Dospeće fakture %n
-373	Poreska prijava %y (EÜR)
+373	Poreska prijava %y
 374	bez poreskog savetnika
 375	sa poreskim savetnikom
 376	Čuvajte račune i fakture za %y
@@ -562,7 +562,7 @@
 561	3 meseca do kraja tromesečja
 562	drugo
 563	probni rad je prošao ✓
-564	Prijavite se kao tražilac posla (Agentur für Arbeit) – do %d
+564	Prijavite se kao tražilac posla – do %d
 565	Prijavite se kao tražilac posla – sada (u roku od 3 dana)
 566	Opšte pravilo: 3 meseca pre kraja; ako saznate kasnije – u roku od 3 dana. Proverite.
 567	Ugovor ističe %m? Unesite tačan datum – podsetiću vas na vreme.
@@ -1618,7 +1618,7 @@
 1617	Ovim redosledom dokumenti idu u PDF i u spisak priloga.
 1618	Kao u šablonu
 1619	U fascikli nema dokumenata sa stranama.
-1620	npr. Hausverwaltung Müller
+1620	npr. управник Müller
 1621	Broj predmeta / oglasa
 1622	Pošiljalac
 1623	Napravi PDF
@@ -1649,7 +1649,7 @@
 1648	Kindergeld / Elterngeld
 1649	Kredit / banka
 1650	Lična karta ili pasoš
-1651	Upitnik za zakupca (Mieterselbstauskunft)
+1651	Upitnik za zakupca
 1652	obrazac od stanodavca
 1653	Platni listići (poslednja 3)
 1654	od poslodavca, mesečno
@@ -1674,7 +1674,7 @@
 1673	s prevodom ako nije na nemačkom
 1674	Izvod iz matične knjige venčanih
 1675	ako ste u braku
-1676	Potvrda o prijavi boravka (Meldebescheinigung)
+1676	Potvrda o prijavi boravka
 1677	iz Bürgeramt-a
 1678	Izvod penzijskog osiguranja
 1679	Jezički sertifikat (B1)
@@ -1686,7 +1686,7 @@
 1685	poslednje
 1686	Izvod iz matične knjige rođenih za dete
 1687	za Elterngeld – iz matične službe
-1688	Poreski broj (Steuer-ID)
+1688	Poreski broj
 1689	vaš i detetov
 1690	Bankovni podaci
 1691	IBAN – izvod ili kartica

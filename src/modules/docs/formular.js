@@ -7,7 +7,7 @@
 const FF_S={btn:['Бланк','Formular','Form'],newT:['Заполнить бланк с Butler','Formular mit Butler ausfüllen','Fill in a form with Butler'],
  cam:['📷 Сфотографировать','📷 Fotografieren','📷 Take photo'],file:['📄 Фото или PDF','📄 Foto oder PDF','📄 Photo or PDF'],newS:['Каждую страницу отдельно, ровно и при хорошем свете.','Jede Seite einzeln, gerade und bei gutem Licht.','Each page separately, straight and in good light.'],
  lang:['Язык объяснений','Sprache der Erklärungen','Language of explanations'],
- noKi:['Для бланков нужен Butler-KI: Почта → адрес → Butler-KI.','Für Formulare braucht es Butler-KI: Post → Adresse → Butler-KI.','Forms need Butler AI: Post → address → Butler AI.'],
+ noKi:['Для бланков нужен Butler-ИИ: Почта → адрес → Butler-ИИ.','Für Formulare braucht es Butler-KI: Post → Adresse → Butler-KI.','Forms need Butler AI: Mail → address → Butler AI.'],
  read:['Butler читает бланк …','Butler liest das Formular …','Butler is reading the form …'],readS:['Обычно 10–30 секунд.','Meist 10–30 Sekunden.','Usually 10–30 seconds.'],
  fail:['Не получилось прочитать. Сфотографируйте ровнее и светлее.','Konnte das Formular nicht lesen. Bitte gerader und heller fotografieren.','Could not read the form. Please take a straighter, brighter photo.'],again:['Ещё раз','Nochmal','Again'],
  known:['Распознан','Erkannt','Recognised'],nF:['%n полей','%n Felder','%n fields'],

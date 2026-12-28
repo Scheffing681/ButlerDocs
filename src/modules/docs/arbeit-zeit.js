@@ -25,7 +25,7 @@ const awzS={
  clash:['%d: смена и «%e» пересекаются','%d: Schicht und „%e“ überschneiden sich','%d: shift and “%e” overlap'],
  soll:['Норма в неделю, ч','Soll pro Woche (Std.)','Target per week (h)'],sollS:['по договору','laut Vertrag','per contract'],
  mIst:['Отработано в %m','Gearbeitet im %m','Worked in %m'],mSoll:['План (рабочие дни × норма)','Soll (Arbeitstage × Soll/5)','Target (working days × target/5)'],
- days:['Рабочих дней в %y: %n','Arbeitstage %y: %n','Working days %y: %n'],tax:['Передать в налоговую папку (Pendlerpauschale)','Für die Pendlerpauschale übernehmen','Hand over for the commuter allowance'],taxOk:['Внесено в налоговую папку: %n дн.','In die Steuer-Mappe übernommen: %n Tage','Taken into the tax folder: %n days'],
+ days:['Рабочих дней в %y: %n','Arbeitstage %y: %n','Working days %y: %n'],tax:['Передать в налоговую папку','Für die Pendlerpauschale übernehmen','Hand over for the commuter allowance'],taxOk:['Внесено в налоговую папку: %n дн.','In die Steuer-Mappe übernommen: %n Tage','Taken into the tax folder: %n days'],
  taxS:['Считаются дни, где Вы внесли смену (без отпуска и больничного). Проверьте перед декларацией.','Gezählt werden Tage mit erfasster Schicht (ohne Urlaub und Krank). Vor der Erklärung bitte prüfen.','Days with an entered shift count (no holiday or sick days). Please check before filing.'],
  seq:['Ритм (нажмите на день, чтобы сменить)','Rhythmus (Tag antippen zum Wechseln)','Rhythm (tap a day to change)'],start:['Начало ритма','Beginnt am','Starts on'],len:['＋ день','＋ Tag','＋ day'],lenM:['− день','− Tag','− day'],
  times:['Время смен','Schichtzeiten','Shift times'],toCal:['В календарь на 4 недели','Für 4 Wochen in den Kalender','Into the calendar for 4 weeks'],calOk:['В календаре: %n смен','Im Kalender: %n Schichten','In the calendar: %n shifts'],
@@ -34,7 +34,7 @@ const awzS={
  /* Gehalt */
  m:['Месяц','Monat','Month'],br:['Брутто','Brutto','Gross'],ne:['Нетто (к выплате)','Netto (Auszahlung)','Net (paid out)'],doc:['Расчётный лист','Abrechnung','Payslip'],docPick:['Из документа (необязательно)','Aus Dokument (optional)','From a document (optional)'],
  found:['Найдено в документе — проверьте цифры','Im Dokument gefunden – bitte Zahlen prüfen','Found in the document – please check the figures'],notFound:['В документе суммы не найдены — впишите сами','Im Dokument keine Beträge gefunden – bitte selbst eintragen','No amounts found in the document – please enter them'],
- avg:['В среднем нетто: %a','Durchschnitt netto: %a','Average net: %a'],ySum:['Брутто за %y: %a','Brutto %y: %a','Gross %y: %a'],yHint:['сравните со справкой о налоге с зарплаты (Lohnsteuerbescheinigung)','mit der Lohnsteuerbescheinigung vergleichen','compare with the wage tax certificate'],
+ avg:['В среднем нетто: %a','Durchschnitt netto: %a','Average net: %a'],ySum:['Брутто за %y: %a','Brutto %y: %a','Gross %y: %a'],yHint:['сравните со справкой о налоге с зарплаты','mit der Lohnsteuerbescheinigung vergleichen','compare with the wage tax certificate'],
  payNone:['Месяцев пока нет. Внесите сумму сами или из расчётного листа.','Noch keine Monate. Selbst eintragen oder aus der Abrechnung übernehmen.','No months yet. Enter yourself or take from a payslip.'],addPay:['＋ Месяц','＋ Monat','＋ Month'],
  /* Urlaub */
  urT:['Отпуск %y','Urlaub %y','Holiday %y'],urTage:['Дней отпуска в году','Urlaubstage pro Jahr','Holiday days per year'],urRest:['Остаток с прошлого года','Rest aus dem Vorjahr','Left from last year'],

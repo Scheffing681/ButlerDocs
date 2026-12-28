@@ -34,9 +34,9 @@ const bsvS={
  chk:['Данные заполнены заранее — пожалуйста, проверьте: адреса и часы меняются.','Vorausgefüllt – bitte prüfen: Adressen und Zeiten ändern sich.','Prefilled – please check: addresses and hours change.'],
  chkOk:['Проверено','Geprüft','Checked'],
  edit:['Изменить','Bearbeiten','Edit'],del:['Удалить','Löschen','Delete'],delQ:['Точно удалить? Нажмите ещё раз','Wirklich löschen? Nochmals tippen','Really delete? Tap again'],deleted:['Удалено','Gelöscht','Deleted'],
- nm:['Название','Name','Name'],nmPh:['Напр. ведомство по делам иностранцев','z. B. Ausländerbehörde','e.g. Ausländerbehörde'],sym:['Значок','Symbol','Symbol'],grp:['Группа','Gruppe','Group'],newG:['Новая группа','Neue Gruppe','New group'],
+ nm:['Название','Name','Name'],nmPh:['Напр. ведомство по делам иностранцев','z. B. Ausländerbehörde','e.g. immigration office'],sym:['Значок','Symbol','Symbol'],grp:['Группа','Gruppe','Group'],newG:['Новая группа','Neue Gruppe','New group'],
  who:['Для кого','Für wen','For whom'],tel:['Телефон','Telefon','Phone'],em:['E-mail','E-Mail','Email'],
- hrsPh:['Пн–Пт 8–12, Чт 14–18','Mo–Fr 8–12, Do 14–18','Mon–Fri 8–12, Thu 14–18'],
+ addrPh:['Улица 1, 12345 Город','Straße 1, 12345 Ort','Street 1, 12345 City'],hrsPh:['Пн–Пт 8–12, Чт 14–18','Mo–Fr 8–12, Do 14–18','Mon–Fri 8–12, Thu 14–18'],
  termL:['Ссылка на запись на приём','Link zur Terminbuchung','Booking link'],termS:['Запись всегда на сайте ведомства — здесь только ссылка.','Gebucht wird immer auf der Seite des Amts – hier liegt nur der Link.','Booking always happens on the office’s site – this is only the link.'],
  paste:['Вставить','Einfügen','Paste'],pasteNo:['Не удалось вставить — удержите поле и нажмите «Вставить»','Einfügen nicht möglich – Feld gedrückt halten und „Einfügen“','Could not paste – hold the field and choose “Paste”'],
  btns:['Кнопки и ссылки','Knöpfe und Links','Buttons and links'],btnAdd:['＋ свою кнопку','＋ eigener Knopf','＋ own button'],btnT:['Надпись','Beschriftung','Label'],btnU:['Ссылка, телефон или e-mail','Link, Telefon oder E-Mail','Link, phone or email'],
@@ -61,7 +61,7 @@ const bsvS={
  pickL:['Какое письмо?','Welches Schreiben?','Which letter?'],scanNew:['Сканировать письмо','Schreiben scannen','Scan a letter'],scanBack:['После скана вернитесь сюда и выберите письмо.','Nach dem Scannen hierher zurück und das Schreiben wählen.','After scanning, come back here and pick the letter.'],
  noLet:['Сканов пока нет','Noch keine Scans','No scans yet'],
  ct:['Телефон, e-mail или ссылка','Telefon, E-Mail oder Link','Phone, email or link'],ctAdd:['＋ ещё контакт','＋ weiterer Kontakt','＋ another contact'],
- k_tel:['✓ понял: телефон','✓ erkannt: Telefon','✓ phone'],k_mail:['✓ понял: e-mail','✓ erkannt: E-Mail','✓ email'],k_url:['✓ понял: ссылка → кнопка «Запись»','✓ erkannt: Link → Knopf „Termin“','✓ link → “Termin” button'],k_url2:['✓ понял: ссылка','✓ erkannt: Link','✓ link'],k_no:['? не понял — проверьте','? nicht erkannt – bitte prüfen','? not recognised – please check'],
+ k_tel:['✓ понял: телефон','✓ erkannt: Telefon','✓ phone'],k_mail:['✓ понял: e-mail','✓ erkannt: E-Mail','✓ email'],k_url:['✓ понял: ссылка → кнопка «Запись»','✓ erkannt: Link → Knopf „Termin“','✓ link → “Appointment” button'],k_url2:['✓ понял: ссылка','✓ erkannt: Link','✓ link'],k_no:['? не понял — проверьте','? nicht erkannt – bitte prüfen','? not recognised – please check'],
  more:['Дополнительно (по желанию)','Weitere Angaben (optional)','More (optional)'],moreS:['адрес · часы · номера · значок · группа · кнопки · на главную','Adresse · Zeiten · Nummern · Symbol · Gruppe · Knöpfe · Startseite','address · hours · numbers · symbol · group · buttons · home'],
  lnk:['Ссылка','Link','Link'],lnkN:['Как назвать','Bezeichnung','Name'],
  noGrp:['Без группы','Ohne Gruppe','No group']};
@@ -204,7 +204,7 @@ function bsvForm(){const d=bsvEd,o=bsvD();if(!Array.isArray(d.ct))d.ct=[d.tel,d.
  <small class="verr" data-bsverr></small>
  <button type="button" class="dcadd gold" data-act="bsvsave">${i(bsvt('save'))}</button>
  <details class="vdet bsvmore" ${d.open?'open':''}><summary>${i(bsvt('more'))}<small>${i(bsvt('moreS'))}</small></summary>
- <label class="bsvl">${i(bsvt('addr'))}</label>${inp('addr','Straße 1, 12345 Ort')}
+ <label class="bsvl">${i(bsvt('addr'))}</label>${inp('addr',bsvt('addrPh'))}
  <label class="bsvl">${i(bsvt('hrs'))}</label>${inp('hrs',bsvt('hrsPh'))}
  <label class="bsvl">${i(bsvt('nums'))}</label><p class="vhint">${i(bsvt('numEx'))}</p>
  ${(d.nums||[]).map((n,j)=>`<div class="bsvlrow"><input class="field" data-bn="${j}" data-k="t" placeholder="${i(bsvt('numT'))}" value="${i(n.t||'')}"><div class="bsvrowin">${n.x?`<input class="field" disabled value="${i(bsvMask(n))}">`:`<input class="field" data-bn="${j}" data-k="v" placeholder="${i(bsvt('numV'))}" value="${i(n.v||'')}">`}<button type="button" class="bsvsm x" data-act="bsvnrm" data-j="${j}" aria-label="${i(bsvt('del'))}">×</button></div>

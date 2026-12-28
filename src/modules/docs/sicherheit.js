@@ -31,7 +31,7 @@ const BSX_S={
  brx:['Что можно Butler','Was Butler darf','What Butler may do'],brxS:['разделы вкл / выкл','Bereiche ein / aus','areas on / off'],
  del:['Удалить все данные','Alle Daten löschen','Delete all data'],delS:['с двойным подтверждением','mit doppelter Bestätigung','with double confirmation'],
  delQ:['Все документы, сроки и настройки на этом телефоне будут удалены. Это нельзя отменить.','Alle Dokumente, Fristen und Einstellungen auf diesem Telefon werden gelöscht. Das lässt sich nicht rückgängig machen.','All documents, deadlines and settings on this phone will be deleted. This cannot be undone.'],
- delBk:['Сначала сохранить копию','Erst eine Sicherung speichern','Save a backup first'],delType:['Для подтверждения введите LÖSCHEN','Zur Bestätigung LÖSCHEN eingeben','Type LÖSCHEN to confirm'],delGo:['Удалить навсегда','Endgültig löschen','Delete for good'],
+ delBk:['Сначала сохранить копию','Erst eine Sicherung speichern','Save a backup first'],delType:['Для подтверждения введите УДАЛИТЬ','Zur Bestätigung LÖSCHEN eingeben','Type DELETE to confirm'],delGo:['Удалить навсегда','Endgültig löschen','Delete for good'],
  ds:['Политика конфиденциальности','Datenschutzerklärung','Privacy policy'],dsS:['тестовая версия · %d','Testversion · Stand %d','test version · as of %d'],
  newCode:['Новый код (4–8 цифр)','Neuer Code (4–8 Ziffern)','New code (4–8 digits)'],again:['Ещё раз','Noch einmal','Again'],save:['Сохранить','Speichern','Save'],
  errLen:['4–8 цифр','4–8 Ziffern','4–8 digits'],errEq:['Коды не совпадают','Die Codes stimmen nicht überein','The codes do not match'],cur:['Текущий код','Aktueller Code','Current code'],
@@ -101,7 +101,7 @@ Hooks.act('bsxface',async()=>{const o=bsxD();if(o.wa){delete o.wa;$();v();return
   if(c){o.wa=bsxB64(c.rawId);try{tlxLog('face','Face ID')}catch{}$();v()}}catch(e){T(bsxt('faceNo'))}});
 Hooks.act('bsxdel',()=>{H(bsxt('del'),`<div class="bsvys"><p class="dnnote">⚠ ${i(bsxt('delQ'))}</p><button type="button" class="bsvplus" data-act="pvbk">${i(bsxt('delBk'))}</button>
  <label class="bsvl">${i(bsxt('delType'))}</label><input class="field" data-dq autocomplete="off"><button type="button" class="dcadd bsxred" data-dgo>${i(bsxt('delGo'))}</button></div>`,
- el=>{el.classList.add('bsvsh');el.querySelector('[data-dgo]').onclick=async()=>{if(el.querySelector('[data-dq]').value.trim().toUpperCase()!=='LÖSCHEN'){el.querySelector('[data-dq]').focus();return}
+ el=>{el.classList.add('bsvsh');el.querySelector('[data-dgo]').onclick=async()=>{if(!/^(LÖSCHEN|LOESCHEN|УДАЛИТЬ|ВИДАЛИТИ|DELETE|USUŃ|USUN|SİL|SIL|SUPPRIMER|ELIMINAR|ELIMINA|ȘTERGE|STERGE|ИЗТРИЙ|ОБРИШИ|OBRIŠI|OBRISI)$/.test(el.querySelector('[data-dq]').value.trim().toUpperCase())){el.querySelector('[data-dq]').focus();return}
   if(window.__bsxNoWipe){window.__bsxWiped=1;el.remove();return}
   try{localStorage.clear()}catch{}try{sessionStorage.clear()}catch{}for(const n of 'bdocs-assets bdocs-px bdocs-core'.split(' '))try{indexedDB.deleteDatabase(n)}catch{}setTimeout(()=>location.reload(),300)}})});
 
@@ -152,7 +152,7 @@ en:{h:'Privacy policy',kurz:'In short',kurzT:'Your data stays on this phone. No 
  ['7. Your rights','Access, rectification, erasure, restriction, portability and objection (Art. 15–21 GDPR). Most of them you exercise directly in the app (export in “Data & storage”, deletion in “Security”). You may complain to a supervisory authority, e.g. BayLDA, Promenade 18, 91522 Ansbach, Germany.'],
  ['8. Test version','This is a test version. The text may change; the app will tell you. As of %D.']],
  note:'Translation for understanding. The German text is binding.'}};
-function bsxDsScr(){const o=bsxD(),L=bsxLang||(he().startsWith('ru')?'ru':he().startsWith('en')?'en':'de'),T2=BSX_DS[L],vr=bsxVr();
+function bsxDsScr(){const o=bsxD(),L=bsxLang||(g.lang==='de'?'de':he().startsWith('ru')?'ru':'en'),T2=BSX_DS[L],vr=bsxVr();
  const vrTxt=[vr.name,vr.addr,vr.mail].filter(Boolean).join('\n')||'—';
  return`<div class="screen dhome bsxs dsx">${bsvHdr(T2.h,'bsvback')}<p class="sub bsxds">${i(bsxt('dsS',{d:bsxDate(BSX_DSV)}))}</p>
  <div class="zlchips">${[['de','Deutsch'],['ru','Русский'],['en','English']].map(([k,n])=>`<button type="button" class="${L===k?'on':''}" data-act="bsxlang" data-k="${k}">${n}</button>`).join('')}</div>

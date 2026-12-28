@@ -278,7 +278,7 @@
 277	Propriétaire (nom complet)
 278	Forme juridique
 279	N° de TVA (s’il existe)
-280	Je suis une petite entreprise (§ 19 UStG, sans TVA)
+280	Je suis une petite entreprise (§ 19, sans TVA)
 281	aucune
 282	mensuelle
 283	trimestrielle
@@ -310,7 +310,7 @@
 309	＋ Ligne
 310	HT
 311	Total
-312	Le texte est ajouté tout seul : «Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.» Les mentions obligatoires (nom, adresse, n° fiscal, date, n°) viennent de «Mon entreprise».
+312	La mention d’exonération de TVA (§ 19) s’ajoute toute seule. Les mentions obligatoires (nom, adresse, n° fiscal, date, n°) viennent de «Mon entreprise».
 313	Saisissez les prix HT ; la TVA est calculée. Les mentions obligatoires viennent de «Mon entreprise».
 314	Note sur la facture (facultatif)
 315	Payée le
@@ -330,7 +330,7 @@
 329	Bonjour,\n\nveuillez trouver ci-joint la facture %n d’un montant de %s.\n\nCordialement\n%f
 330	PDF téléchargé – joignez-le à l’e-mail.
 331	Vérifier le paiement : %n · %c
-332	Déclaration d’impôts %y (EÜR) avant le %d
+332	Déclaration d’impôts %y avant le %d
 333	Justificatif / dépense
 334	Montant € (TTC)
 335	Catégorie
@@ -371,7 +371,7 @@
 370	retirer d’ici (le document reste)
 371	＋ Plus
 372	Échéance de la facture %n
-373	Déclaration d’impôts %y (EÜR)
+373	Déclaration d’impôts %y
 374	sans conseiller fiscal
 375	avec conseiller fiscal
 376	Conserver justificatifs et factures %y
@@ -562,7 +562,7 @@
 561	3 mois à la fin du trimestre
 562	autre
 563	période d’essai terminée ✓
-564	S’inscrire comme demandeur d’emploi (Agentur für Arbeit) – avant le %d
+564	S’inscrire comme demandeur d’emploi – avant le %d
 565	S’inscrire comme demandeur d’emploi – maintenant (sous 3 jours)
 566	Règle générale : 3 mois avant la fin ; si on l’apprend plus tard – sous 3 jours. Veuillez vérifier.
 567	Le contrat se termine %m ? Saisissez la date exacte – je vous rappellerai à temps.
@@ -843,7 +843,7 @@
 842	Numéro fiscal, numéro client, référence …
 843	data-act="go" data-to="bsv"
 844	<div class="dhcard dhq">
-845	Petite entreprise § 19 UStG
+845	Petite entreprise § 19
 846	Déclaration de TVA
 847	Numéro fiscal
 848	E-mail
@@ -928,7 +928,7 @@
 927	Comme dans le modèle
 928	Le dossier ne contient aucun document avec des pages.
 929	À qui
-930	p. ex. Hausverwaltung Müller
+930	p. ex. le syndic Müller
 931	Référence / annonce
 932	Objet
 933	Expéditeur
@@ -959,15 +959,15 @@
 958	Louer un logement
 959	Candidature
 960	Naturalisation
-961	Allocations familiales (Kindergeld / Elterngeld)
+961	Allocations familiales
 962	Crédit / banque
 963	Carte d’identité ou passeport
-964	Fiche de renseignements du locataire (Mieterselbstauskunft)
+964	Fiche de renseignements du locataire
 965	formulaire du bailleur
 966	Fiches de paie (3 dernières)
 967	de l’employeur, mensuelles
 968	signé
-969	Rapport Schufa
+969	Rapport de solvabilité
 970	gratuit : meineschufa.de (copie des données)
 971	Attestation d’absence d’arriérés de loyer
 972	de l’ancien bailleur
@@ -987,8 +987,8 @@
 986	avec traduction s’il n’est pas en allemand
 987	Acte de mariage
 988	si marié(e)
-989	Attestation de domicile (Meldebescheinigung)
-990	du bureau des citoyens (Bürgeramt)
+989	Attestation de domicile
+990	du bureau des citoyens
 991	Relevé de l’assurance retraite
 992	Certificat de langue (B1)
 993	Test de naturalisation
@@ -998,8 +998,8 @@
 997	Avis d’imposition
 998	le dernier
 999	Acte de naissance de l’enfant
-1000	pour l’Elterngeld – de l’état civil
-1001	Numéro fiscal (Steuer-ID)
+1000	pour l’allocation parentale – de l’état civil
+1001	Numéro fiscal
 1002	le vôtre et celui de l’enfant
 1003	Coordonnées bancaires
 1004	IBAN – relevé ou carte
@@ -1502,8 +1502,8 @@
 1501	Dépenses depuis janvier
 1502	＋ Ajouter un document
 1503	Ne concerne pas
-1504	TÜV jusqu’au %d
-1505	Rien trouvé pour l’instant. Ajoutez un document (carte grise, assurance, TÜV) – Butler rassemble le reste.
+1504	Contrôle technique jusqu’au %d
+1505	Rien trouvé pour l’instant. Ajoutez un document (carte grise, assurance, contrôle technique) – Butler rassemble le reste.
 1506	Votre semaine
 1507	Vue d’ensemble
 1508	Paiements · %a
@@ -1524,7 +1524,7 @@
 1523	Abonnements par mois
 1524	Sur cette période
 1525	Tâches ouvertes
-1526	TÜV de la voiture
+1526	Contrôle technique de la voiture
 1527	Voiture depuis janvier
 1528	Logement depuis janvier
 1529	Anniversaire : %n
@@ -1697,7 +1697,7 @@
 1696	Contestation jusqu’au %d – vérifiez dans l’avis
 1697	Préparer une contestation
 1698	Année en CSV (Excel)
-1699	ELSTER : pas d’interface ouverte pour les apps. Butler prépare – vous saisissez dans Mein ELSTER.
+1699	ELSTER : pas d’interface ouverte pour les apps. Butler prépare – vous saisissez dans votre compte ELSTER.
 1700	Ouvrir le centre fiscal
 1701	Liste
 1702	p. ex. «RDV propriétaire 5.12. 15 h»
@@ -2073,18 +2073,18 @@
 2072	Finances et impôts
 2073	Service des impôts, caisse familiale, banque
 2074	Travail et social
-2075	Agence pour l’emploi (Jobcenter, Agentur für Arbeit), retraite
+2075	Agence pour l’emploi, retraite
 2076	Santé et soins
-2077	Krankenkasse, médecin traitant, dentiste
+2077	Caisse maladie, médecin traitant, dentiste
 2078	Droit et sécurité
 2079	Police, tribunal, avocat
 2080	Voiture et transport
-2081	Kfz-Zulassung, TÜV, permis
+2081	Immatriculation, contrôle technique, permis
 2082	Logement et énergie
 2083	bailleur, Stadtwerke, redevance
 2084	responsabilité civile, habitation, assurance auto
 2085	Éducation et famille
-2086	école, crèche, Jugendamt
+2086	école, crèche, service de la jeunesse
 2087	associations, église, autres
 2088	Catégories
 2089	Tout afficher
@@ -2103,13 +2103,13 @@
 2102	Pour quel organisme ?
 2103	Choisir une catégorie
 2104	attribuée automatiquement
-2105	Décisions (Bescheide)
+2105	Décisions
 2106	Demandes
 2107	Factures
 2108	Correspondance
 2109	Déclaration d’impôts
 2110	Impôt sur salaire et paie
-2111	Allocations familiales (Kindergeld)
+2111	Allocations familiales
 2112	Identité et séjour
 2113	Déclaration de domicile
 2114	Résultats et lettres médicales
@@ -2140,7 +2140,7 @@
 2139	Les personnes de confiance sont-elles les mêmes ?
 2140	Tout vérifié – prochaine dans un an
 2141	Vérifié le %d
-2142	Vérifier les dispositions (Vorsorge & Nachlass)
+2142	Vérifier les dispositions
 2143	pas encore vérifié
 2144	protégé par un code
 2145	Contacts importants
@@ -2200,7 +2200,7 @@
 2199	Interlocuteur
 2200	Sous-catégorie
 2201	Garantie jusqu’au
-2202	TÜV / contrôle technique
+2202	Contrôle technique
 2203	Vidange / entretien
 2204	Changement de pneus
 2205	Échéance d’assurance
@@ -2381,7 +2381,7 @@
 2380	avec double confirmation
 2381	Tous les documents, échéances et réglages de ce téléphone seront supprimés. Irréversible.
 2382	D’abord sauvegarder
-2383	Tapez LÖSCHEN pour confirmer
+2383	Tapez SUPPRIMER pour confirmer
 2384	Politique de confidentialité
 2385	version test · état au %d
 2386	Nouveau code (4–8 chiffres)
@@ -2422,7 +2422,7 @@
 2421	Dossier supprimé – les documents restent
 2422	Ensuite, par ex. : « ajoute le passeport », « retire … », « renomme en … », « fais un PDF ».
 2423	C’est fait : dossier « %n » avec %k documents.%m Je l’ouvre.
-2424	 Introuvable : %l.
+2424	Introuvable : %l.
 2425	Aucun document trouvé (%l). Le dossier « %n » est créé quand même – ajoutez-les par scan ou depuis la liste.
 2426	Ajouté à « %n » : %l.
 2427	Retiré de « %n » : %l.
@@ -2854,7 +2854,7 @@
 2853	C'est mon adresse
 2854	Ce n'est pas mon adresse
 2855	Bloquer l'expéditeur
-2856	Les lettres de %a n'arriveront plus dans Post ; celles déjà reçues sont supprimées. Touchez encore pour confirmer.
+2856	Les lettres de %a n'arriveront plus dans le courrier ; celles déjà reçues sont supprimées. Touchez encore pour confirmer.
 2857	Expéditeur bloqué
 2858	Expéditeurs bloqués
 2859	Débloquer
@@ -2927,11 +2927,11 @@
 2926	Limite quotidienne de l’IA atteinte – à nouveau demain
 2927	L’IA n’est pas encore configurée sur le serveur (Workers AI → liaison AI)
 2928	L’IA ne répond pas pour le moment
-2929	Configurez d’abord l’adresse Post – l’IA passe par le même serveur
+2929	Configurez d’abord l’adresse de courrier – l’IA passe par le même serveur
 2930	Tester l’IA maintenant
 2931	Test …
 2932	✓ L’IA répond : « %t »
-2933	Le serveur ne connaît pas l’adresse Post – vérifiez-la
+2933	Le serveur ne connaît pas l’adresse de courrier – vérifiez-la
 2934	Le serveur exécute encore l’ancien code – collez le nouveau et touchez «Deploy»
 2935	Pas de connexion à butlerx.de
 2936	Désactivé – toucher pour activer
@@ -2988,7 +2988,7 @@
 2987	Butler lit la lettre …
 2988	Butler a vérifié
 2989	Ce qu’ils veulent
-2990	Activez Butler-KI sous « Courrier → adresse »
+2990	Activez l’IA de Butler sous « Courrier → adresse »
 2991	Clore l’affaire …
 2992	Clore l’affaire ?
 2993	%n lettres seront supprimées. Butler conseille de garder celles cochées dans « Documents » :
@@ -3000,7 +3000,7 @@
 2999	Il manque : %x.
 3000	Ouvrir le dossier
 3001	Ce que Butler a retenu
-3002	Rien pour l’instant. Dites p. ex. : « Retiens : Zeugnis, c’est mon Arbeitszeugnis ».
+3002	Rien pour l’instant. Dites p. ex. : « Retiens : contrat, c’est mon contrat de location ».
 3003	🧠 Retenu : « %t » → %d
 3004	Document « %d » introuvable
 3005	Lequel ?
@@ -3022,7 +3022,7 @@
 3021	📄 Photo ou PDF
 3022	Chaque page séparément, droite et bien éclairée.
 3023	Langue des explications
-3024	Les formulaires nécessitent Butler-KI : Courrier → adresse → Butler-KI.
+3024	Les formulaires nécessitent l’IA de Butler : Courrier → adresse → l’IA de Butler.
 3025	Butler lit le formulaire …
 3026	En général 10 à 30 secondes.
 3027	Lecture impossible. Prenez une photo plus droite et plus claire.
@@ -3077,7 +3077,7 @@
 3076	Masqué à nouveau dans %n s
 3077	Pas de PIN, pas de TAN
 3078	Les PIN de carte et les TAN n’ont rien à faire ici.
-3079	🔒 Chiffré sur ce téléphone · Butler-KI ne voit jamais ces entrées
+3079	🔒 Chiffré sur ce téléphone · l’IA de Butler ne voit jamais ces entrées
 3080	Réglages des mots de passe
 3081	Afficher la tuile sous « Plus »
 3082	Face ID à chaque fois
@@ -3157,20 +3157,20 @@
 3155	Étape par étape
 3156	Scanner les papiers du véhicule
 3157	Partie I et partie II sont là
-3158	Partie I (Fahrzeugschein) et partie II (Fahrzeugbrief). Voiture neuve : partie II et document COC.
-3159	Obtenir le numéro eVB
+3158	Partie I et partie II. Voiture neuve : partie II et document COC.
+3159	Obtenir le numéro de confirmation d’assurance
 3160	Votre assurance auto vous le donne
 3161	Butler écrit à l’assurance
 3162	Saisir le numéro
 3163	En ligne ou rendez-vous ?
-3164	En ligne (i-Kfz), il faut la carte d’identité en ligne avec PIN et les codes de sécurité sur les papiers. Sinon, allez à la Zulassungsstelle.
+3164	En ligne, il faut la carte d’identité en ligne avec PIN et les codes de sécurité sur les papiers. Sinon, allez au service des immatriculations.
 3165	Conditions en ligne
 3166	Y aller : tout dans un PDF
 3167	Prendre les originaux et les anciennes plaques
 3168	Scanner le nouveau certificat
 3169	Butler le range dans « Documents »
 3170	Source : ministère fédéral des Transports et fiches des villes, vérifié %d. Selon le lieu, d’autres papiers sont nécessaires. Pas un avis juridique.
-3171	Numéro eVB
+3171	Numéro de confirmation d’assurance
 3172	En général 7 lettres et chiffres, par e-mail ou téléphone.
 3173	Vérifiez : 7 lettres et chiffres
 3174	Assurance auto
@@ -3184,7 +3184,7 @@
 3182	Immatriculer une voiture
 3183	Certificat, partie I
 3184	Certificat, partie II
-3185	Rapport de contrôle (HU/TÜV)
+3185	Rapport de contrôle
 3186	le dernier, encore valable
 3187	de votre assurance auto
 3188	Mandat SEPA taxe auto
@@ -3388,9 +3388,9 @@
 3386	La suite :
 3387	Noter un rendez-vous
 3388	Trouver le site de ma ville
-3389	Rendez-vous au bureau des citoyens (Bürgeramt)
-3390	Aller au service des permis (Führerscheinstelle)
-3391	Rendez-vous à l’office des étrangers (Ausländerbehörde)
+3389	Rendez-vous au bureau des citoyens
+3390	Aller au service des permis
+3391	Rendez-vous à l’office des étrangers
 3392	Demander à l’émetteur
 3393	La caisse en envoie en général une nouvelle
 3394	Photo biométrique
@@ -3409,7 +3409,7 @@
 3407	Pas compris. Veuillez choisir.
 3408	Copie sécurisée
 3409	Pour qui est la copie ?
-3410	p. ex. Hausverwaltung Meier
+3410	p. ex. le syndic Meier
 3411	Masquer le numéro
 3412	Butler le masque s’il le trouve. Vous vérifiez ensuite et masquez le reste au doigt.
 3413	Faire la copie
@@ -3478,5 +3478,7 @@
 3476	Tout est calme aujourd’hui
 3477	Nouvelle vue « Crème »
 3478	Mairie, office des étrangers, état civil
-3479	Caisse maladie (Krankenkasse)
+3479	Caisse maladie
 3480	Assureur
+3481	Assurance retraite allemande
+3482	Rue 1, 12345 Ville

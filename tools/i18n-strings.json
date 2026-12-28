@@ -390,7 +390,7 @@
   ]
  },
  "Tradesmen & service charges": {
-  "ru": "Счета мастеров, коммунальные расходы (Nebenkosten)",
+  "ru": "Счета мастеров, коммунальные расходы",
   "de": "Handwerker & Nebenkosten",
   "files": [
    "abschluss.js"
@@ -1316,7 +1316,7 @@
   ]
  },
  "TÜV until %d": {
-  "ru": "TÜV до %d",
+  "ru": "Техосмотр до %d",
   "de": "TÜV bis %d",
   "files": [
    "akte.js"
@@ -1769,7 +1769,7 @@
   ]
  },
  "Hand over for the commuter allowance": {
-  "ru": "Передать в налоговую папку (Pendlerpauschale)",
+  "ru": "Передать в налоговую папку",
   "de": "Für die Pendlerpauschale übernehmen",
   "files": [
    "arbeit-zeit.js"
@@ -1917,7 +1917,7 @@
   ]
  },
  "compare with the wage tax certificate": {
-  "ru": "сравните со справкой о налоге с зарплаты (Lohnsteuerbescheinigung)",
+  "ru": "сравните со справкой о налоге с зарплаты",
   "de": "mit der Lohnsteuerbescheinigung vergleichen",
   "files": [
    "arbeit-zeit.js"
@@ -2426,15 +2426,15 @@
    "auto-anmelden.js"
   ]
  },
- "Part I (Fahrzeugschein) and part II (Fahrzeugbrief). New car: part II and the COC paper.": {
-  "ru": "Нужны часть I (Fahrzeugschein) и часть II (Fahrzeugbrief). Новая машина: часть II и документ COC.",
+ "Part I and part II. New car: part II and the COC paper.": {
+  "ru": "Нужны часть I и часть II. Новая машина: часть II и документ COC.",
   "de": "Teil I (Fahrzeugschein) und Teil II (Fahrzeugbrief). Neuwagen: Teil II und COC-Papier.",
   "files": [
    "auto-anmelden.js"
   ]
  },
  "Get the eVB number": {
-  "ru": "Получить номер eVB",
+  "ru": "Получить номер от страховой",
   "de": "eVB-Nummer holen",
   "files": [
    "auto-anmelden.js"
@@ -2468,8 +2468,8 @@
    "auto-anmelden.js"
   ]
  },
- "Online (i-Kfz) you need the online ID with PIN and the security codes on the papers. Otherwise go to the registration office.": {
-  "ru": "Онлайн (i-Kfz) нужны удостоверение с онлайн-функцией и PIN и коды на документах. Иначе – в отделе регистрации авто (Zulassungsstelle).",
+ "Online you need the online ID with PIN and the security codes on the papers. Otherwise go to the registration office.": {
+  "ru": "Онлайн нужны удостоверение с онлайн-функцией и PIN и коды на документах. Иначе – в отделе регистрации авто.",
   "de": "Online (i-Kfz) brauchen Sie den Online-Ausweis mit PIN und die Sicherheitscodes auf den Papieren. Sonst zur Zulassungsstelle.",
   "files": [
    "auto-anmelden.js"
@@ -2559,7 +2559,7 @@
   ]
  },
  "eVB number": {
-  "ru": "Номер eVB",
+  "ru": "Номер подтверждения от страховой",
   "de": "eVB-Nummer",
   "files": [
    "auto-anmelden.js",
@@ -2712,6 +2712,7 @@
   "files": [
    "behoerden-briefe.js",
    "briefe.js",
+   "karriere2.js",
    "scan-ergebnis.js"
   ]
  },
@@ -2730,7 +2731,7 @@
   ]
  },
  "Registered": {
-  "ru": "Заказное письмо (Einschreiben)",
+  "ru": "Заказное письмо",
   "de": "Einschreiben",
   "files": [
    "behoerden-briefe.js"
@@ -2799,7 +2800,7 @@
   ]
  },
  "Tracking number": {
-  "ru": "Номер отправления (Einschreiben)",
+  "ru": "Номер отправления",
   "de": "Sendungsnummer (Einschreiben)",
   "files": [
    "behoerden-briefe.js"
@@ -3186,9 +3187,9 @@
    "behoerden-kat.js"
   ]
  },
- "Bürgeramt, Ausländerbehörde, Standesamt": {
+ "Residents’ office, immigration office, registry office": {
   "ru": "Прописка, дела иностранцев, ЗАГС",
-  "de": "Bürgeramt, Ausländerbehörde, Standesamt",
+  "de": "Residents’ office, immigration office, registry office",
   "files": [
    "behoerden-kat.js"
   ]
@@ -3200,7 +3201,7 @@
    "behoerden-kat.js"
   ]
  },
- "Finanzamt, Familienkasse, bank": {
+ "Tax office, family benefits office, bank": {
   "ru": "Налоговая, семейная касса, банк",
   "de": "Finanzamt, Familienkasse, Bank",
   "files": [
@@ -3214,7 +3215,7 @@
    "behoerden-kat.js"
   ]
  },
- "Jobcenter, Agentur für Arbeit, pension": {
+ "Job centre, employment agency, pension": {
   "ru": "Центр занятости, агентство по труду, пенсия",
   "de": "Jobcenter, Agentur für Arbeit, Rente",
   "files": [
@@ -3228,7 +3229,7 @@
    "behoerden-kat.js"
   ]
  },
- "Krankenkasse, GP, dentist": {
+ "Health insurer, GP, dentist": {
   "ru": "Больничная касса, врач, стоматолог",
   "de": "Krankenkasse, Hausarzt, Zahnarzt",
   "files": [
@@ -3256,7 +3257,7 @@
    "behoerden-kat.js"
   ]
  },
- "Kfz-Zulassung, TÜV, licence": {
+ "Vehicle registration, inspection, licence": {
   "ru": "Регистрация авто, техосмотр, права",
   "de": "Kfz-Zulassung, TÜV, Führerschein",
   "files": [
@@ -3460,8 +3461,8 @@
    "zentrale.js"
   ]
  },
- "Decisions (Bescheide)": {
-  "ru": "Решения (Bescheide)",
+ "Decisions": {
+  "ru": "Решения",
   "de": "Bescheide",
   "files": [
    "behoerden-kat.js"
@@ -3497,14 +3498,14 @@
   ]
  },
  "Wage tax & pay": {
-  "ru": "Налог с зарплаты (Lohnsteuer) и зарплата",
+  "ru": "Налог с зарплаты и зарплата",
   "de": "Lohnsteuer & Gehalt",
   "files": [
    "behoerden-kat.js"
   ]
  },
  "Child benefit": {
-  "ru": "Детское пособие (Kindergeld)",
+  "ru": "Детское пособие",
   "de": "Kindergeld",
   "files": [
    "behoerden-kat.js"
@@ -3518,7 +3519,7 @@
   ]
  },
  "Registration": {
-  "ru": "Регистрация (Meldebescheinigung)",
+  "ru": "Регистрация",
   "de": "Meldebescheinigung",
   "files": [
    "behoerden-kat.js"
@@ -4269,7 +4270,7 @@
    "wallet.js"
   ]
  },
- "e.g. Ausländerbehörde": {
+ "e.g. immigration office": {
   "ru": "Напр. ведомство по делам иностранцев",
   "de": "z. B. Ausländerbehörde",
   "files": [
@@ -4313,6 +4314,13 @@
    "behoerden.js",
    "business.js",
    "stimme-gespraech.js"
+  ]
+ },
+ "Street 1, 12345 City": {
+  "ru": "Улица 1, 12345 Город",
+  "de": "Straße 1, 12345 Ort",
+  "files": [
+   "behoerden.js"
   ]
  },
  "Mon–Fri 8–12, Thu 14–18": {
@@ -4714,7 +4722,7 @@
    "behoerden.js"
   ]
  },
- "✓ link → “Termin” button": {
+ "✓ link → “Appointment” button": {
   "ru": "✓ понял: ссылка → кнопка «Запись»",
   "de": "✓ erkannt: Link → Knopf „Termin“",
   "files": [
@@ -5602,7 +5610,7 @@
   ]
  },
  "E-mail · as PDF": {
-  "ru": "E-Mail · как PDF",
+  "ru": "Почта · как PDF",
   "de": "E-Mail · als PDF",
   "files": [
    "briefe.js"
@@ -5869,8 +5877,8 @@
    "briefe.js"
   ]
  },
- "Letters from %a will no longer reach Post; existing ones are deleted. Tap again to confirm.": {
-  "ru": "Письма от %a больше не попадут в Post, уже пришедшие удалятся. Нажмите ещё раз для подтверждения.",
+ "Letters from %a will no longer reach your mail; existing ones are deleted. Tap again to confirm.": {
+  "ru": "Письма от %a больше не попадут в почту, уже пришедшие удалятся. Нажмите ещё раз для подтверждения.",
   "de": "Briefe von %a kommen nicht mehr in die Post, vorhandene werden gelöscht. Zum Bestätigen noch einmal tippen.",
   "files": [
    "briefe.js"
@@ -6036,7 +6044,7 @@
   ]
  },
  "e.g. scheffing.aleksandr": {
-  "ru": "например scheffing.aleksandr",
+  "ru": "например ivan.petrov",
   "de": "z. B. scheffing.aleksandr",
   "files": [
    "briefe.js"
@@ -6484,6 +6492,7 @@
   "de": "Arbeit",
   "files": [
    "briefe.js",
+   "finanzen.js",
    "glas-start.js",
    "kontakte-post.js",
    "notizen.js",
@@ -6689,7 +6698,7 @@
   ]
  },
  "Reminder": {
-  "ru": "Напоминание об оплате (Mahnung)",
+  "ru": "Напоминание об оплате",
   "de": "Mahnung",
   "files": [
    "business-plus.js",
@@ -6812,14 +6821,14 @@
   ]
  },
  "1st reminder": {
-  "ru": "1-е напоминание об оплате (Mahnung)",
+  "ru": "1-е напоминание об оплате",
   "de": "1. Mahnung",
   "files": [
    "business-plus.js"
   ]
  },
  "2nd reminder": {
-  "ru": "2-е напоминание об оплате (Mahnung)",
+  "ru": "2-е напоминание об оплате",
   "de": "2. Mahnung",
   "files": [
    "business-plus.js"
@@ -7029,14 +7038,14 @@
   ]
  },
  "Small business § 19 UStG": {
-  "ru": "Малый предприниматель (Kleinunternehmer § 19 UStG)",
+  "ru": "Малый предприниматель (§ 19 UStG)",
   "de": "Kleinunternehmer § 19 UStG",
   "files": [
    "business.js"
   ]
  },
  "Standard VAT": {
-  "ru": "с НДС (Regelbesteuerung)",
+  "ru": "с НДС",
   "de": "Regelbesteuerung (mit USt)",
   "files": [
    "business.js"
@@ -7085,7 +7094,7 @@
   ]
  },
  "VAT pre-return": {
-  "ru": "Предв. декларация НДС (USt-Voranmeldung)",
+  "ru": "Предв. декларация НДС",
   "de": "USt-Voranmeldung",
   "files": [
    "business.js"
@@ -7218,7 +7227,7 @@
   ]
  },
  "From 2028 invoices to firms (B2B) need an e-invoice format – small businesses are exempt, private customers are not affected. Please check.": {
-  "ru": "С 2028 года счета фирмам (B2B) должны быть в электронном виде (E-Rechnung) – малые предприниматели (Kleinunternehmer) освобождены, частных клиентов это не касается. Проверьте, пожалуйста.",
+  "ru": "С 2028 года счета фирмам (B2B) должны быть в электронном виде – малые предприниматели освобождены, частных клиентов это не касается. Проверьте, пожалуйста.",
   "de": "Ab 2028 brauchen Rechnungen an Firmen (B2B) ein E-Rechnungsformat – Kleinunternehmer sind ausgenommen, Privatkunden betrifft es nicht. Bitte prüfen.",
   "files": [
    "business.js"
@@ -7246,21 +7255,21 @@
   ]
  },
  "Tax number": {
-  "ru": "Налоговый номер (Steuernummer)",
+  "ru": "Налоговый номер",
   "de": "Steuernummer",
   "files": [
    "business.js"
   ]
  },
  "VAT ID (if any)": {
-  "ru": "USt-IdNr (если есть)",
+  "ru": "Номер НДС для ЕС (если есть)",
   "de": "USt-IdNr (falls vorhanden)",
   "files": [
    "business.js"
   ]
  },
  "I am a small business (§ 19 UStG, no VAT)": {
-  "ru": "Я малый предприниматель (Kleinunternehmer, § 19 UStG, без НДС)",
+  "ru": "Я малый предприниматель (§ 19 UStG, без НДС)",
   "de": "Ich bin Kleinunternehmer (§ 19 UStG, ohne USt)",
   "files": [
    "business.js"
@@ -7282,7 +7291,7 @@
   ]
  },
  "I have a tax adviser": {
-  "ru": "У меня есть налоговый консультант (Steuerberater)",
+  "ru": "У меня есть налоговый консультант",
   "de": "Ich habe einen Steuerberater",
   "files": [
    "business.js"
@@ -7320,21 +7329,21 @@
   ]
  },
  "Sole trader": {
-  "ru": "ИП (Einzelunternehmen)",
+  "ru": "ИП",
   "de": "Einzelunternehmen",
   "files": [
    "business.js"
   ]
  },
  "Freelancer": {
-  "ru": "Свободная профессия (Freiberufler)",
+  "ru": "Свободная профессия",
   "de": "Freiberufler/in",
   "files": [
    "business.js"
   ]
  },
  "UG": {
-  "ru": "UG (ООО с ограниченной ответственностью)",
+  "ru": "Мини-ООО",
   "de": "UG (haftungsbeschränkt)",
   "files": [
    "business.js"
@@ -7490,7 +7499,7 @@
   ]
  },
  "The text is set by itself: «Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.» Mandatory data (name, address, tax no., date, no.) comes from «My business».": {
-  "ru": "Текст ставится сам: «Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.» Обязательные данные (имя, адрес, St.-Nr., дата, номер) берутся из «Мой бизнес».",
+  "ru": "Фраза об освобождении от НДС (§ 19) ставится в счёт сама. Обязательные данные (имя, адрес, налоговый номер, дата, номер) берутся из «Мой бизнес».",
   "de": "Text wird selbst gesetzt: «Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.» Pflichtangaben (Name, Anschrift, St.-Nr., Datum, Nr.) kommen aus «Mein Business».",
   "files": [
    "business.js"
@@ -7540,7 +7549,7 @@
   ]
  },
  "Cancel invoice": {
-  "ru": "Отменить счёт (Storno)",
+  "ru": "Отменить счёт",
   "de": "Rechnung stornieren",
   "files": [
    "business.js"
@@ -7589,7 +7598,7 @@
   ]
  },
  "Please fill in the firm name, owner, address and tax number first": {
-  "ru": "Сначала заполните название, владельца, адрес и налоговый номер (Steuernummer) фирмы",
+  "ru": "Сначала заполните название, владельца, адрес и налоговый номер фирмы",
   "de": "Bitte zuerst Name, Inhaber/in, Anschrift und Steuernummer der Firma eintragen",
   "files": [
    "business.js"
@@ -7672,8 +7681,8 @@
    "business.js"
   ]
  },
- "Tax return %y (EÜR) by %d": {
-  "ru": "Налоговая декларация %y (EÜR) до %d",
+ "Tax return %y by %d": {
+  "ru": "Налоговая декларация %y до %d",
   "de": "Steuererklärung %y (EÜR) bis %d",
   "files": [
    "business.js"
@@ -7818,21 +7827,21 @@
   ]
  },
  "Business registration": {
-  "ru": "Регистрация бизнеса (Gewerbeanmeldung)",
+  "ru": "Регистрация бизнеса",
   "de": "Gewerbeanmeldung",
   "files": [
    "business.js"
   ]
  },
  "Tax number (tax office)": {
-  "ru": "Налоговый номер фирмы (Steuernummer)",
+  "ru": "Налоговый номер фирмы",
   "de": "Steuernummer (Finanzamt)",
   "files": [
    "business.js"
   ]
  },
  "Business liability insurance": {
-  "ru": "Страхование ответственности (Betriebshaftpflicht)",
+  "ru": "Страхование ответственности",
   "de": "Betriebshaftpflicht",
   "files": [
    "business.js"
@@ -7853,14 +7862,14 @@
   ]
  },
  "Commercial register / IHK": {
-  "ru": "Торговый реестр / IHK (Handelsregister)",
+  "ru": "Торговый реестр / торговая палата",
   "de": "Handelsregister / IHK",
   "files": [
    "business.js"
   ]
  },
  "from the trade office": {
-  "ru": "из ведомства по предпринимательству (Gewerbeamt)",
+  "ru": "из ведомства по предпринимательству",
   "de": "vom Gewerbeamt",
   "files": [
    "business.js"
@@ -7980,13 +7989,6 @@
    "business.js"
   ]
  },
- "Tax return %y (EÜR)": {
-  "ru": "Налоговая декларация %y (EÜR)",
-  "de": "Steuererklärung %y (EÜR)",
-  "files": [
-   "business.js"
-  ]
- },
  "without tax adviser": {
   "ru": "без консультанта",
   "de": "ohne Steuerberater",
@@ -8073,7 +8075,7 @@
   ]
  },
  "Tax prepayments": {
-  "ru": "Авансовые платежи налога (Vorauszahlungen)",
+  "ru": "Авансовые платежи налога",
   "de": "Steuer-Vorauszahlungen vom Finanzamt",
   "files": [
    "business.js"
@@ -8087,14 +8089,14 @@
   ]
  },
  "Prepayment": {
-  "ru": "Авансовый платёж (Vorauszahlung)",
+  "ru": "Авансовый платёж",
   "de": "Vorauszahlung",
   "files": [
    "business.js"
   ]
  },
  "Tax prepayment %s": {
-  "ru": "Аванс в налоговую (Finanzamt) %s",
+  "ru": "Аванс в налоговую %s",
   "de": "Vorauszahlung Finanzamt %s",
   "files": [
    "business.js"
@@ -8129,7 +8131,7 @@
   ]
  },
  "For anyone self-employed or selling something on the side.": {
-  "ru": "Для тех, кто работает на себя или подрабатывает: своё дело, свободная профессия, малый бизнес (Kleinunternehmer).",
+  "ru": "Для тех, кто работает на себя или подрабатывает: своё дело, свободная профессия, малый бизнес.",
   "de": "Für alle, die selbstständig sind oder nebenbei etwas verkaufen (Gewerbe, Freiberufler, Kleinunternehmer).",
   "files": [
    "business.js"
@@ -10547,7 +10549,7 @@
   ]
  },
  "MOT soon": {
-  "ru": "TÜV скоро",
+  "ru": "Техосмотр скоро",
   "de": "TÜV / HU bald",
   "files": [
    "fahrzeuge.js"
@@ -10688,7 +10690,7 @@
   ]
  },
  "Next MOT set in 24 months": {
-  "ru": "Следующий TÜV через 24 месяца поставлен",
+  "ru": "Следующий техосмотр через 24 месяца поставлен",
   "de": "Nächster TÜV in 24 Monaten eingetragen",
   "files": [
    "fahrzeuge.js"
@@ -10744,7 +10746,7 @@
   ]
  },
  "Contracts and expenses from “Alles zum Auto”": {
-  "ru": "Договоры и расходы «Alles zum Auto»",
+  "ru": "Договоры и расходы «Всё для машины»",
   "de": "Verträge und Ausgaben aus „Alles zum Auto“",
   "files": [
    "fahrzeuge.js"
@@ -10801,14 +10803,14 @@
   ]
  },
  "Registration parts I and II, purchase contract": {
-  "ru": "Техпаспорт (Teil I), ПТС (Teil II), договор купли",
+  "ru": "Техпаспорт, ПТС, договор купли",
   "de": "Zulassungsbescheinigung Teil I und II, Kaufvertrag",
   "files": [
    "fahrzeuge.js"
   ]
  },
  "Butler reminds you of MOT, service and tyres and counts the costs – from your entries.": {
-  "ru": "Butler напоминает о TÜV, сервисе и шинах и считает расходы — по Вашим записям.",
+  "ru": "Butler напоминает о техосмотре, сервисе и шинах и считает расходы — по Вашим записям.",
   "de": "Butler erinnert an TÜV, Service und Reifen und zählt die Kosten – aus Ihren Einträgen.",
   "files": [
    "fahrzeuge.js"
@@ -11542,13 +11544,6 @@
    "finanzen.js"
   ]
  },
- "Work (Werbungskosten)": {
-  "ru": "Работа (Werbungskosten)",
-  "de": "Arbeit (Werbungskosten)",
-  "files": [
-   "finanzen.js"
-  ]
- },
  "Travel, work equipment, courses": {
   "ru": "Дорога, рабочие вещи, курсы",
   "de": "Fahrten, Arbeitsmittel, Fortbildung",
@@ -11585,7 +11580,7 @@
   ]
  },
  "Kita, childminder, after-school": {
-  "ru": "Детсад, няня, продлёнка (Kita, Tagesmutter, Hort)",
+  "ru": "Детсад, няня, продлёнка",
   "de": "Kita, Tagesmutter, Hort",
   "files": [
    "finanzen.js"
@@ -11613,7 +11608,7 @@
   ]
  },
  "The tax office counts 1,230 € a year automatically (employee allowance). Receipts help if your costs are higher.": {
-  "ru": "Финансамт сам учитывает 1 230 € в год (Arbeitnehmer-Pauschbetrag). Чеки помогают, если расходов на работу больше.",
+  "ru": "Финансамт сам учитывает 1 230 € в год. Чеки помогают, если расходов на работу больше.",
   "de": "Das Finanzamt rechnet automatisch 1.230 € im Jahr an (Arbeitnehmer-Pauschbetrag). Belege lohnen sich, wenn Ihre Kosten darüber liegen.",
   "files": [
    "finanzen.js"
@@ -11747,7 +11742,7 @@
   ]
  },
  "After a price rise an early cancellation is often possible – it says so in the provider’s letter.": {
-  "ru": "После повышения цены часто можно расторгнуть договор досрочно (Sonderkündigung) — это написано в письме фирмы.",
+  "ru": "После повышения цены часто можно расторгнуть договор досрочно — это написано в письме фирмы.",
   "de": "Nach einer Preiserhöhung ist oft eine Sonderkündigung möglich – das steht im Schreiben des Anbieters.",
   "files": [
    "finanzen2.js"
@@ -11775,7 +11770,7 @@
   ]
  },
  "Add your employers – contracts, references and projects stay at hand for years.": {
-  "ru": "Добавьте работодателей — договоры, рекомендации (Arbeitszeugnis) и проекты будут под рукой и через годы.",
+  "ru": "Добавьте работодателей — договоры, рекомендации и проекты будут под рукой и через годы.",
   "de": "Fügen Sie Ihre Arbeitgeber hinzu – Verträge, Zeugnisse und Projekte sind auch in Jahren noch griffbereit.",
   "files": [
    "finanzen2.js"
@@ -12000,8 +11995,8 @@
    "formular.js"
   ]
  },
- "Forms need Butler AI: Post → address → Butler AI.": {
-  "ru": "Для бланков нужен Butler-KI: Почта → адрес → Butler-KI.",
+ "Forms need Butler AI: Mail → address → Butler AI.": {
+  "ru": "Для бланков нужен Butler-ИИ: Почта → адрес → Butler-ИИ.",
   "de": "Für Formulare braucht es Butler-KI: Post → Adresse → Butler-KI.",
   "files": [
    "formular.js"
@@ -12904,13 +12899,6 @@
    "karriere2.js"
   ]
  },
- "Reference (Zeugnis)": {
-  "ru": "Характеристика с работы (Arbeitszeugnis)",
-  "de": "Arbeitszeugnis",
-  "files": [
-   "karriere2.js"
-  ]
- },
  "Termination": {
   "ru": "Увольнение / соглашение",
   "de": "Kündigung / Aufhebung",
@@ -12919,7 +12907,7 @@
   ]
  },
  "Wage tax certificate": {
-  "ru": "Справка о налоге с зарплаты (Lohnsteuerbescheinigung)",
+  "ru": "Справка о налоге с зарплаты",
   "de": "Lohnsteuerbescheinigung",
   "files": [
    "karriere2.js",
@@ -13050,7 +13038,7 @@
   ]
  },
  "School, training, degree, courses, certificates – all in one place for applications.": {
-  "ru": "Школьный аттестат, профобучение (Ausbildung), диплом, курсы, сертификаты — всё в одном месте и под рукой для заявлений.",
+  "ru": "Школьный аттестат, профобучение, диплом, курсы, сертификаты — всё в одном месте и под рукой для заявлений.",
   "de": "Schulabschluss, Ausbildung, Studium, Kurse, Zertifikate – alles an einem Ort und griffbereit für Bewerbungen.",
   "files": [
    "karriere2.js"
@@ -13064,7 +13052,7 @@
   ]
  },
  "Vocational training": {
-  "ru": "Профобучение (Ausbildung)",
+  "ru": "Профобучение",
   "de": "Ausbildung",
   "files": [
    "karriere2.js"
@@ -13265,29 +13253,29 @@
    "karriere2.js"
   ]
  },
- "What the Zeugnis phrases mean": {
-  "ru": "Что значат фразы в характеристике (Zeugnis)",
+ "What the reference phrases mean": {
+  "ru": "Что значат фразы в характеристике",
   "de": "Zeugnissprache verstehen",
   "files": [
    "karriere2.js"
   ]
  },
- "A German Zeugnis hides the grade in polite phrases. General rules – not legal advice, please check.": {
-  "ru": "В немецкой характеристике с работы (Zeugnis) оценка «зашифрована» вежливыми фразами. Общие правила — не юридическая оценка, пожалуйста, проверьте.",
+ "A German work reference hides the grade in polite phrases. General rules – not legal advice, please check.": {
+  "ru": "В немецкой характеристике с работы оценка «зашифрована» вежливыми фразами. Общие правила — не юридическая оценка, пожалуйста, проверьте.",
   "de": "Im deutschen Arbeitszeugnis steckt die Note in höflichen Formeln. Allgemeine Regeln – keine Rechtsberatung, bitte prüfen.",
   "files": [
    "karriere2.js"
   ]
  },
- "Found in your Zeugnis:": {
-  "ru": "Найдено в Вашей характеристике (Zeugnis):",
+ "Found in your reference:": {
+  "ru": "Найдено в Вашей характеристике:",
   "de": "Gefunden in Ihrem Zeugnis:",
   "files": [
    "karriere2.js"
   ]
  },
- "The Zeugnis text is not recognised. Scan it with text recognition – then the phrases are found by themselves.": {
-  "ru": "Текст характеристики (Zeugnis) не распознан. Отсканируйте её с распознаванием текста — тогда фразы найдутся сами.",
+ "The text of the reference is not recognised. Scan it with text recognition – then the phrases are found by themselves.": {
+  "ru": "Текст характеристики не распознан. Отсканируйте её с распознаванием текста — тогда фразы найдутся сами.",
   "de": "Der Text des Zeugnisses ist nicht erkannt. Mit Texterkennung scannen – dann werden die Formeln selbst gefunden.",
   "files": [
    "karriere2.js"
@@ -13392,14 +13380,14 @@
   ]
  },
  "Fixed term until": {
-  "ru": "Договор (befristet) до",
+  "ru": "Договор до",
   "de": "Befristet bis",
   "files": [
    "karriere2.js"
   ]
  },
  "Notice period": {
-  "ru": "Срок увольнения (Kündigungsfrist)",
+  "ru": "Срок увольнения",
   "de": "Kündigungsfrist",
   "files": [
    "karriere2.js"
@@ -13461,8 +13449,8 @@
    "karriere2.js"
   ]
  },
- "Register as job-seeking (Agentur für Arbeit) – by %d": {
-  "ru": "Встать на учёт как ищущий работу (Agentur für Arbeit) — до %d",
+ "Register as job-seeking – by %d": {
+  "ru": "Встать на учёт как ищущий работу — до %d",
   "de": "Arbeitsuchend melden (Agentur für Arbeit) – bis %d",
   "files": [
    "karriere2.js"
@@ -13497,7 +13485,7 @@
   ]
  },
  "Register as job-seeking – contract %c ends on %d": {
-  "ru": "Встать на учёт в агентстве по труду (Agentur für Arbeit) — договор %c до %d",
+  "ru": "Встать на учёт в агентстве по труду — договор %c до %d",
   "de": "Arbeitsuchend melden – Vertrag %c endet am %d",
   "files": [
    "karriere2.js"
@@ -13577,7 +13565,7 @@
   ]
  },
  "Statutory warranty until %d": {
-  "ru": "Гарантия по закону (Gewährleistung) до %d",
+  "ru": "Гарантия по закону до %d",
   "de": "Gewährleistung (gesetzlich) bis %d",
   "files": [
    "kauf-gesund.js"
@@ -13598,7 +13586,7 @@
   ]
  },
  "Warranty (voluntary, per document) and statutory warranty (by law, 2 years) are different. Please check the terms.": {
-  "ru": "Гарантия производителя (Garantie: добровольно, по документу) и гарантия по закону (Gewährleistung: 2 года) — разные вещи. Проверьте условия.",
+  "ru": "Гарантия производителя (добровольно, по документу) и гарантия по закону (2 года) — разные вещи. Проверьте условия.",
   "de": "Garantie (freiwillig, laut Dokument) und Gewährleistung (Gesetz, 2 Jahre) sind verschieden. Bedingungen bitte prüfen.",
   "files": [
    "kauf-gesund.js"
@@ -13654,7 +13642,7 @@
   ]
  },
  "Statutory warranty ends: %n": {
-  "ru": "Конец гарантии по закону (Gewährleistung): %n",
+  "ru": "Конец гарантии по закону: %n",
   "de": "Gewährleistung endet: %n",
   "files": [
    "kauf-gesund.js"
@@ -13929,15 +13917,15 @@
    "ki-test.js"
   ]
  },
- "Server doesn’t know the Post address – please check it": {
-  "ru": "Сервер не узнал адрес Post – проверьте адрес",
+ "Server doesn’t know the mail address – please check it": {
+  "ru": "Сервер не узнал адрес почты – проверьте адрес",
   "de": "Server kennt die Post-Adresse nicht – bitte Adresse prüfen",
   "files": [
    "ki-test.js"
   ]
  },
  "The server still runs the old code – paste the new code and tap «Deploy»": {
-  "ru": "На сервере ещё старый код – вставьте новый и нажмите «Bereitstellen»",
+  "ru": "На сервере ещё старый код – вставьте новый и опубликуйте его",
   "de": "Auf dem Server läuft noch der alte Code – neuen Code einfügen und «Bereitstellen» tippen",
   "files": [
    "ki-test.js"
@@ -13964,8 +13952,8 @@
    "ki-test.js"
   ]
  },
- "Set up the Post address first – the AI runs through the same server": {
-  "ru": "Нужен адрес Post – ИИ работает через тот же сервер",
+ "Set up the mail address first – the AI runs through the same server": {
+  "ru": "Нужен адрес почты – ИИ работает через тот же сервер",
   "de": "Erst die Post-Adresse einrichten – die KI läuft über denselben Server",
   "files": [
    "ki-test.js"
@@ -14128,14 +14116,14 @@
   ]
  },
  "Later, to Start": {
-  "ru": "Позже, на Start",
+  "ru": "Позже, на главной",
   "de": "Später, zum Start",
   "files": [
    "klar.js"
   ]
  },
  "To Start": {
-  "ru": "На Start",
+  "ru": "На главной",
   "de": "Zum Start",
   "files": [
    "klar.js"
@@ -14149,14 +14137,14 @@
   ]
  },
  "Put into the wallet": {
-  "ru": "Положить в Wallet",
+  "ru": "Положить в кошелёк",
   "de": "In die Wallet legen",
   "files": [
    "klar.js"
   ]
  },
  "It is in the wallet": {
-  "ru": "Лежит в Wallet",
+  "ru": "Лежит в кошельке",
   "de": "Liegt in der Wallet",
   "files": [
    "klar.js"
@@ -14511,7 +14499,7 @@
   ]
  },
  "File number": {
-  "ru": "Номер дела (Aktenzeichen)",
+  "ru": "Номер дела",
   "de": "Aktenzeichen",
   "files": [
    "kontakte-post.js"
@@ -14683,7 +14671,7 @@
   ]
  },
  "same file number": {
-  "ru": "тот же номер дела (Aktenzeichen)",
+  "ru": "тот же номер дела",
   "de": "gleiches Aktenzeichen",
   "files": [
    "kontakte-post.js"
@@ -14934,7 +14922,7 @@
   ]
  },
  "→ also in the tax folder %y": {
-  "ru": "→ также в налоговой папке (Steuer-Mappe) %y",
+  "ru": "→ также в налоговой папке %y",
   "de": "→ auch in der Steuer-Mappe %y",
   "files": [
    "linkup.js"
@@ -15367,14 +15355,14 @@
    "mappe-sache.js"
   ]
  },
- "＋ From Post": {
+ "＋ From mail": {
   "ru": "＋ Из почты",
   "de": "＋ Aus Post",
   "files": [
    "mappe-sache.js"
   ]
  },
- "Letters about this matter land here. Scan a paper letter or add one from Post.": {
+ "Letters about this matter land here. Scan a paper letter or add one from your mail.": {
   "ru": "Здесь будут письма по этому делу. Отсканируйте бумажное или добавьте из почты.",
   "de": "Hier landen die Briefe zu dieser Sache. Papierbrief scannen oder aus der Post holen.",
   "files": [
@@ -15417,7 +15405,7 @@
   ]
  },
  "Name, e.g. “Employment agency”": {
-  "ru": "Название, напр. «Arbeitsagentur – ALG I»",
+  "ru": "Название, напр. «Агентство по труду – пособие»",
   "de": "Name, z. B. „Arbeitsagentur – ALG I“",
   "files": [
    "mappe-sache.js"
@@ -15458,8 +15446,8 @@
    "mappe-sache.js"
   ]
  },
- "Turn on Butler AI under “Post → address”": {
-  "ru": "Включите Butler-KI в «Почта → адрес»",
+ "Turn on Butler AI under “Mail → address”": {
+  "ru": "Включите Butler-ИИ в «Почта → адрес»",
   "de": "Butler-KI unter „Post → Adresse“ einschalten",
   "files": [
    "mappe-sache.js"
@@ -15500,7 +15488,7 @@
    "mappe-sache.js"
   ]
  },
- "Letters from Post": {
+ "Letters from your mail": {
   "ru": "Письма из почты",
   "de": "Briefe aus der Post",
   "files": [
@@ -15542,7 +15530,7 @@
    "mappe-sache.js"
   ]
  },
- "Nothing yet. Say e.g. “Remember: Zeugnis is my Arbeitszeugnis”.": {
+ "Nothing yet. Say e.g. “Remember: contract is my rental agreement”.": {
   "ru": "Пока ничего. Скажите, напр.: «Запомни: договор — это мой договор аренды».",
   "de": "Noch nichts. Sagen Sie z. B.: „Merk dir: Zeugnis ist mein Arbeitszeugnis“.",
   "files": [
@@ -15909,7 +15897,7 @@
   ]
  },
  "e.g. Hausverwaltung Müller": {
-  "ru": "например, Hausverwaltung Müller",
+  "ru": "например, управляющая компания Мюллер",
   "de": "z. B. Hausverwaltung Müller",
   "files": [
    "mappen.js"
@@ -15972,7 +15960,7 @@
   ]
  },
  "MRZ checked": {
-  "ru": "MRZ проверена",
+  "ru": "Код документа проверен",
   "de": "MRZ geprüft",
   "files": [
    "mappen.js"
@@ -16021,7 +16009,7 @@
   ]
  },
  "«MRZ checked» means: the line was read without errors. It is not a check of authenticity. The chip check (NFC) comes with the app from the App Store.": {
-  "ru": "«MRZ проверена» значит: строка прочитана без ошибок. Это не проверка подлинности. Проверка чипа (NFC) появится в приложении из App Store.",
+  "ru": "«Код документа проверен» значит: строка прочитана без ошибок. Это не проверка подлинности. Проверка чипа (NFC) появится в приложении из App Store.",
   "de": "«MRZ geprüft» heißt: die Zeile ist fehlerfrei gelesen. Es ist keine Echtheitsprüfung. Die Chip-Prüfung (NFC) kommt mit der App aus dem App Store.",
   "files": [
    "mappen.js"
@@ -16079,8 +16067,8 @@
    "mappen.js"
   ]
  },
- "Inspection report (HU/TÜV)": {
-  "ru": "Отчёт о техосмотре (HU/TÜV)",
+ "Inspection report": {
+  "ru": "Отчёт о техосмотре",
   "de": "HU-Bericht (TÜV)",
   "files": [
    "mappen.js"
@@ -16143,7 +16131,7 @@
   ]
  },
  "Child benefit / parental allowance": {
-  "ru": "Детские пособия (Kindergeld / Elterngeld)",
+  "ru": "Детские пособия",
   "de": "Kindergeld / Elterngeld",
   "files": [
    "mappen.js"
@@ -16206,8 +16194,8 @@
    "mappen.js"
   ]
  },
- "Schufa report": {
-  "ru": "Выписка о кредитной истории (Schufa)",
+ "Credit report": {
+  "ru": "Выписка о кредитной истории",
   "de": "Schufa-Auskunft",
   "files": [
    "mappen.js"
@@ -16348,8 +16336,8 @@
    "start.js"
   ]
  },
- "from the Bürgeramt": {
-  "ru": "из ведомства по делам жителей (Bürgeramt)",
+ "from the residents’ office": {
+  "ru": "из ведомства по делам жителей",
   "de": "vom Bürgeramt",
   "files": [
    "mappen.js"
@@ -16358,6 +16346,13 @@
  "Pension insurance record": {
   "ru": "Выписка пенсионного страхования",
   "de": "Rentenversicherungsverlauf",
+  "files": [
+   "mappen.js"
+  ]
+ },
+ "German pension insurance": {
+  "ru": "Пенсионный фонд Германии",
+  "de": "Deutsche Rentenversicherung",
   "files": [
    "mappen.js"
   ]
@@ -16419,15 +16414,15 @@
    "mappen.js"
   ]
  },
- "for Elterngeld – from the registry": {
-  "ru": "для родительского пособия (Elterngeld) – из ЗАГСа",
+ "for parental allowance – from the registry": {
+  "ru": "для родительского пособия – из ЗАГСа",
   "de": "für Elterngeld – vom Standesamt",
   "files": [
    "mappen.js"
   ]
  },
  "Tax ID": {
-  "ru": "Налоговый номер (Steuer-ID)",
+  "ru": "Налоговый номер",
   "de": "Steuer-ID",
   "files": [
    "mappen.js",
@@ -16804,7 +16799,7 @@
    "nachlass-plus.js"
   ]
  },
- "Check directives (Vorsorge & Nachlass)": {
+ "Check directives": {
   "ru": "Проверить распоряжения («Забота и наследство»)",
   "de": "Verfügungen prüfen (Vorsorge & Nachlass)",
   "files": [
@@ -17219,7 +17214,7 @@
   ]
  },
  "Register number": {
-  "ru": "Регистрация (Handelsregister)",
+  "ru": "Регистрация",
   "de": "Handelsregister-Nr.",
   "files": [
    "nachlass-plus.js"
@@ -18334,7 +18329,7 @@
   ]
  },
  "🔒 Encrypted on this phone · Butler AI never sees these entries": {
-  "ru": "🔒 Зашифровано на этом телефоне · Butler-KI эти записи никогда не видит",
+  "ru": "🔒 Зашифровано на этом телефоне · Butler-ИИ эти записи никогда не видит",
   "de": "🔒 Verschlüsselt auf diesem Telefon · Butler-KI sieht diese Einträge nie",
   "files": [
    "passwoerter.js"
@@ -18348,7 +18343,7 @@
   ]
  },
  "Show tile under “More”": {
-  "ru": "Показывать плитку в «Mehr»",
+  "ru": "Показывать плитку в «Ещё»",
   "de": "Kachel unter „Mehr“ anzeigen",
   "files": [
    "passwoerter.js"
@@ -19759,7 +19754,7 @@
   ]
  },
  "If you think the notice is wrong, you can object until %d.": {
-  "ru": "Если решение кажется неверным, до %d можно подать возражение (Einspruch).",
+  "ru": "Если решение кажется неверным, до %d можно подать возражение.",
   "de": "Wenn Sie den Bescheid für falsch halten, können Sie bis %d Einspruch einlegen.",
   "files": [
    "scan-ergebnis.js"
@@ -20566,8 +20561,8 @@
    "sicherheit.js"
   ]
  },
- "Type LÖSCHEN to confirm": {
-  "ru": "Для подтверждения введите LÖSCHEN",
+ "Type DELETE to confirm": {
+  "ru": "Для подтверждения введите УДАЛИТЬ",
   "de": "Zur Bestätigung LÖSCHEN eingeben",
   "files": [
    "sicherheit.js"
@@ -21003,7 +20998,7 @@
   ]
  },
  "Customise Start": {
-  "ru": "Настроить Start",
+  "ru": "Настроить главную",
   "de": "Start anpassen",
   "files": [
    "start-einfach.js"
@@ -21094,7 +21089,7 @@
   ]
  },
  "The card then appears on Start. A notification comes if they are switched on.": {
-  "ru": "Карточка появится на Start в это время. Уведомление придёт, если они включены.",
+  "ru": "Карточка появится на главной в это время. Уведомление придёт, если они включены.",
   "de": "Die Karte erscheint dann auf dem Start. Eine Meldung kommt, wenn Meldungen an sind.",
   "files": [
    "start-einfach.js"
@@ -21173,21 +21168,21 @@
   ]
  },
  "Put on Start": {
-  "ru": "На Start",
+  "ru": "На главной",
   "de": "Auf den Start legen",
   "files": [
    "start-einfach.js"
   ]
  },
  "Take off Start": {
-  "ru": "Убрать со Start",
+  "ru": "Убрать с главной",
   "de": "Vom Start nehmen",
   "files": [
    "start-einfach.js"
   ]
  },
  "Three folders fit on Start": {
-  "ru": "На Start помещаются три папки",
+  "ru": "На главной помещаются три папки",
   "de": "Auf den Start passen drei Ordner",
   "files": [
    "start-einfach.js"
@@ -21691,21 +21686,21 @@
   ]
  },
  "Home office days": {
-  "ru": "Дней работы дома (Homeoffice)",
+  "ru": "Дней работы дома",
   "de": "Tage im Homeoffice",
   "files": [
    "steuer-plus.js"
   ]
  },
  "Commuter allowance": {
-  "ru": "Расходы на дорогу (Pendlerpauschale)",
+  "ru": "Расходы на дорогу",
   "de": "Pendlerpauschale",
   "files": [
    "steuer-plus.js"
   ]
  },
  "Home office allowance": {
-  "ru": "Домашний офис (Homeoffice-Pauschale)",
+  "ru": "Домашний офис",
   "de": "Homeoffice-Pauschale",
   "files": [
    "steuer-plus.js"
@@ -21733,7 +21728,7 @@
   ]
  },
  "Home office: 6 € a day, at most 1,260 € a year. Per day either travel or home office.": {
-  "ru": "Homeoffice: 6 € в день, максимум 1.260 € в год. В один день – или дорога, или Homeoffice.",
+  "ru": "Работа из дома: 6 € в день, максимум 1.260 € в год. В один день – или дорога, или работа из дома.",
   "de": "Homeoffice: 6 € pro Tag, höchstens 1.260 € im Jahr. Pro Tag entweder Fahrt oder Homeoffice.",
   "files": [
    "steuer-plus.js"
@@ -21747,7 +21742,7 @@
   ]
  },
  "Wage tax certificate %y": {
-  "ru": "Справка о налоге с зарплаты %y (Lohnsteuerbescheinigung)",
+  "ru": "Справка о налоге с зарплаты %y",
   "de": "Lohnsteuerbescheinigung %y",
   "files": [
    "steuer-plus.js"
@@ -21789,7 +21784,7 @@
   ]
  },
  "Tax assessment %y": {
-  "ru": "Налоговое решение %y (Steuerbescheid)",
+  "ru": "Налоговое решение %y",
   "de": "Steuerbescheid %y",
   "files": [
    "steuer-plus.js"
@@ -21803,14 +21798,14 @@
   ]
  },
  "Objection by %d": {
-  "ru": "Возражение (Einspruch) до %d",
+  "ru": "Возражение до %d",
   "de": "Einspruch bis %d",
   "files": [
    "steuer-plus.js"
   ]
  },
  "Objection period over (%d)": {
-  "ru": "Срок возражения (Einspruch) прошёл (%d)",
+  "ru": "Срок возражения прошёл (%d)",
   "de": "Einspruchsfrist vorbei (%d)",
   "files": [
    "steuer-plus.js"
@@ -21824,14 +21819,14 @@
   ]
  },
  "Deemed received: %a · objection by: %b": {
-  "ru": "Получен (по закону): %a · возражение (Einspruch) до: %b",
+  "ru": "Получен (по закону): %a · возражение до: %b",
   "de": "Bekanntgabe: %a · Einspruch bis: %b",
   "files": [
    "steuer-plus.js"
   ]
  },
  "The letter counts as received 4 days after its date (since 2025), then 1 month to object. An objection is free – via ELSTER or letter. Please check.": {
-  "ru": "Письмо считается полученным через 4 дня после даты (с 2025), затем 1 месяц на возражение (Einspruch). Оно бесплатное – через ELSTER или письмом. Проверьте, пожалуйста.",
+  "ru": "Письмо считается полученным через 4 дня после даты (с 2025), затем 1 месяц на возражение. Оно бесплатное – через ELSTER или письмом. Проверьте, пожалуйста.",
   "de": "Der Bescheid gilt 4 Tage nach dem Datum als bekanntgegeben (seit 2025), dann 1 Monat für den Einspruch. Einspruch ist kostenlos – per ELSTER oder Brief. Bitte prüfen.",
   "files": [
    "steuer-plus.js"
@@ -21845,21 +21840,21 @@
   ]
  },
  "Check tax assessment %y – objection by %d": {
-  "ru": "Проверить налоговое решение (Steuerbescheid) %y – возражение до %d",
+  "ru": "Проверить налоговое решение %y – возражение до %d",
   "de": "Steuerbescheid %y prüfen – Einspruch bis %d",
   "files": [
    "steuer-plus.js"
   ]
  },
  "Scan wage tax certificate %y": {
-  "ru": "Отсканировать справку о налоге с зарплаты (Lohnsteuerbescheinigung) %y",
+  "ru": "Отсканировать справку о налоге с зарплаты %y",
   "de": "Lohnsteuerbescheinigung %y scannen",
   "files": [
    "steuer-plus.js"
   ]
  },
  "Exemption orders": {
-  "ru": "Освобождение доходов от налога (Freistellungsaufträge)",
+  "ru": "Освобождение доходов от налога",
   "de": "Freistellungsaufträge",
   "files": [
    "steuer-plus.js"
@@ -21894,8 +21889,8 @@
   ]
  },
  "Saver’s allowance: 1,000 € a year per person. You change the order in online banking.": {
-  "ru": "Необлагаемый доход с вкладов (Sparerpauschbetrag): 1.000 € в год на человека. Изменить распоряжение (Freistellungsauftrag) можно в онлайн-банке.",
-  "de": "Необлагаемый доход с вкладов (Sparerpauschbetrag): 1.000 € im Jahr pro Person. Den Freistellungsauftrag ändern Sie im Online-Banking.",
+  "ru": "Необлагаемый доход с вкладов: 1.000 € в год на человека. Изменить распоряжение можно в онлайн-банке.",
+  "de": "Необлагаемый доход с вкладов: 1.000 € im Jahr pro Person. Den Freistellungsauftrag ändern Sie im Online-Banking.",
   "files": [
    "steuer-plus.js"
   ]
@@ -21929,7 +21924,7 @@
   ]
  },
  "The tax ID is on the wage tax certificate and every assessment. No second copy is kept here.": {
-  "ru": "Налоговый номер (Steuer-ID) есть в справке о налоге с зарплаты и в каждом налоговом решении. Здесь не хранится вторая копия.",
+  "ru": "Налоговый номер есть в справке о налоге с зарплаты и в каждом налоговом решении. Здесь не хранится вторая копия.",
   "de": "Die Steuer-ID steht auf der Lohnsteuerbescheinigung und jedem Steuerbescheid. Hier wird keine zweite Kopie gespeichert.",
   "files": [
    "steuer-plus.js"
@@ -21957,7 +21952,7 @@
   ]
  },
  "Service charges / craftsmen": {
-  "ru": "Расчёт коммунальных (Nebenkostenabrechnung) / мастера",
+  "ru": "Расчёт коммунальных / мастера",
   "de": "Nebenkostenabrechnung / Handwerker",
   "files": [
    "steuer-plus.js"
@@ -21978,7 +21973,7 @@
   ]
  },
  "Pension statement": {
-  "ru": "Пенсионная справка (Renteninformation)",
+  "ru": "Пенсионная справка",
   "de": "Renteninformation",
   "files": [
    "steuer-plus.js"
@@ -22090,7 +22085,7 @@
   ]
  },
  "Payroll tax statement": {
-  "ru": "Справка о зарплате (Lohnsteuerbescheinigung)",
+  "ru": "Справка о зарплате",
   "de": "Lohnsteuerbescheinigung",
   "files": [
    "steuerzentrum.js"
@@ -22104,14 +22099,14 @@
   ]
  },
  "Special expenses": {
-  "ru": "Особые расходы: пожертвования, уход за детьми (Sonderausgaben)",
+  "ru": "Особые расходы: пожертвования, уход за детьми",
   "de": "Sonderausgaben (Spenden, Kinderbetreuung)",
   "files": [
    "steuerzentrum.js"
   ]
  },
  "Extraordinary burdens (health)": {
-  "ru": "Медицина (außergewöhnliche Belastungen)",
+  "ru": "Медицина",
   "de": "Außergewöhnliche Belastungen (Gesundheit)",
   "files": [
    "steuerzentrum.js"
@@ -22125,7 +22120,7 @@
   ]
  },
  "Children & child benefit": {
-  "ru": "Дети, детское пособие (Kindergeld)",
+  "ru": "Дети, детское пособие",
   "de": "Kinder & Kindergeld",
   "files": [
    "steuerzentrum.js"
@@ -22139,7 +22134,7 @@
   ]
  },
  "%n children in “Family”, no child benefit document": {
-  "ru": "детей в «Семье»: %n, документа о детском пособии (Kindergeld) нет",
+  "ru": "детей в «Семье»: %n, документа о детском пособии нет",
   "de": "%n Kinder in „Familie“, kein Kindergeld-Dokument",
   "files": [
    "steuerzentrum.js"
@@ -22181,7 +22176,7 @@
   ]
  },
  "Objection until %d – please check in the assessment": {
-  "ru": "Возражение (Einspruch) до %d — проверьте по письму",
+  "ru": "Возражение до %d — проверьте по письму",
   "de": "Einspruch bis %d – bitte im Bescheid prüfen",
   "files": [
    "steuerzentrum.js"
@@ -22202,7 +22197,7 @@
   ]
  },
  "ELSTER: there is no open interface for apps. Butler prepares – you enter it in Mein ELSTER.": {
-  "ru": "ELSTER: открытого подключения для приложений нет. Батлер готовит данные — вводите их в Mein ELSTER сами.",
+  "ru": "ELSTER: открытого подключения для приложений нет. Батлер готовит данные — вводите их в личный кабинет ELSTER сами.",
   "de": "ELSTER: Für Apps gibt es keine offene Schnittstelle. Butler bereitet vor – eingetragen wird in Mein ELSTER.",
   "files": [
    "steuerzentrum.js"
@@ -22968,7 +22963,7 @@
   ]
  },
  "Car TÜV": {
-  "ru": "TÜV машины",
+  "ru": "Техосмотр машины",
   "de": "TÜV Auto",
   "files": [
    "ueberblick.js"
@@ -23577,7 +23572,7 @@
   ]
  },
  "Lasting power of attorney": {
-  "ru": "Генеральная доверенность (Vorsorgevollmacht)",
+  "ru": "Генеральная доверенность",
   "de": "Vorsorgevollmacht",
   "files": [
    "vorsorge.js"
@@ -23654,7 +23649,7 @@
   ]
  },
  "local court": {
-  "ru": "Участковый суд (Amtsgericht)",
+  "ru": "Участковый суд",
   "de": "Amtsgericht",
   "files": [
    "vorsorge.js"
@@ -23689,7 +23684,7 @@
   ]
  },
  "A will can be deposited at the local court; a power of attorney registered in the Central Register. General hints – not legal advice, please check.": {
-  "ru": "Завещание можно сдать на хранение в участковый суд (Amtsgericht); генеральную доверенность (Vorsorgevollmacht) — зарегистрировать в реестре (Zentrales Vorsorgeregister). Общие правила — не юридическая консультация, проверьте, пожалуйста.",
+  "ru": "Завещание можно сдать на хранение в участковый суд; генеральную доверенность — зарегистрировать в реестре. Общие правила — не юридическая консультация, проверьте, пожалуйста.",
   "de": "Ein Testament kann beim Amtsgericht verwahrt werden; eine Vorsorgevollmacht im Zentralen Vorsorgeregister eingetragen werden. Allgemeine Hinweise – keine Rechtsberatung, bitte prüfen.",
   "files": [
    "vorsorge.js"
@@ -24052,22 +24047,22 @@
    "wallet.js"
   ]
  },
- "Appointment at the Bürgeramt": {
-  "ru": "Записаться в ведомство по делам жителей (Bürgeramt)",
+ "Appointment at the residents’ office": {
+  "ru": "Записаться в ведомство по делам жителей",
   "de": "Termin im Bürgeramt",
   "files": [
    "wallet.js"
   ]
  },
- "Go to the Führerscheinstelle": {
-  "ru": "Обратиться в отдел водительских прав (Führerscheinstelle)",
+ "Go to the driving licence office": {
+  "ru": "Обратиться в отдел водительских прав",
   "de": "Zur Führerscheinstelle",
   "files": [
    "wallet.js"
   ]
  },
- "Appointment at the Ausländerbehörde": {
-  "ru": "Записаться в ведомство по делам иностранцев (Ausländerbehörde)",
+ "Appointment at the immigration office": {
+  "ru": "Записаться в ведомство по делам иностранцев",
   "de": "Termin bei der Ausländerbehörde",
   "files": [
    "wallet.js"
@@ -24200,7 +24195,7 @@
   ]
  },
  "e.g. property management Meier": {
-  "ru": "например, управляющая компания Meier",
+  "ru": "например, управляющая компания Мюллер",
   "de": "z. B. Hausverwaltung Meier",
   "files": [
    "wallet.js"
@@ -24298,7 +24293,7 @@
   ]
  },
  "Tax ID (11 digits)": {
-  "ru": "Налоговый номер (Steuer-ID, 11 цифр)",
+  "ru": "Налоговый номер (11 цифр)",
   "de": "Steuer-ID (11 Ziffern)",
   "files": [
    "werkzeuge.js"
@@ -24312,7 +24307,7 @@
   ]
  },
  "The tax ID has 11 digits": {
-  "ru": "Налоговый номер (Steuer-ID) должен содержать 11 цифр",
+  "ru": "Налоговый номер должен содержать 11 цифр",
   "de": "Die Steuer-ID hat 11 Ziffern",
   "files": [
    "werkzeuge.js"
@@ -24900,7 +24895,7 @@
   ]
  },
  "Statutory warranty: by law, 2 years from purchase, the shop is liable. Warranty: a voluntary promise by the maker, terms in the document.": {
-  "ru": "Гарантия по закону (Gewährleistung) — 2 года от покупки, отвечает продавец. Гарантия производителя (Garantie) — добровольное обещание производителя, условия в документе.",
+  "ru": "Гарантия по закону — 2 года от покупки, отвечает продавец. Гарантия производителя — добровольное обещание производителя, условия в документе.",
   "de": "Gewährleistung gilt per Gesetz 2 Jahre ab Kauf, der Händler haftet. Garantie ist ein freiwilliges Versprechen des Herstellers, Bedingungen im Dokument.",
   "files": [
    "werkzeuge.js"
@@ -24963,14 +24958,14 @@
   ]
  },
  "Health insurer": {
-  "ru": "Больничная касса (Krankenkasse)",
+  "ru": "Больничная касса",
   "de": "Krankenkasse",
   "files": [
    "werkzeuge.js"
   ]
  },
  "Insurer": {
-  "ru": "Страховая (Versicherung)",
+  "ru": "Страховая",
   "de": "Versicherung",
   "files": [
    "werkzeuge.js"

@@ -27,7 +27,7 @@ const ERG_S={sum:['Главное','Das Wichtigste','The key points'],from:['О�
  eRef:['Вы получите обратно %a €.','Sie bekommen %a € zurück.','You get %a € back.'],
  eNach:['Нужно доплатить %a €.','Sie müssen %a € nachzahlen.','You have to pay %a € more.'],
  eDl:['Важно: до %d.','Wichtig: bis %d.','Important: by %d.'],
- eObj:['Если решение кажется неверным, до %d можно подать возражение (Einspruch).','Wenn Sie den Bescheid für falsch halten, können Sie bis %d Einspruch einlegen.','If you think the notice is wrong, you can object until %d.'],
+ eObj:['Если решение кажется неверным, до %d можно подать возражение.','Wenn Sie den Bescheid für falsch halten, können Sie bis %d Einspruch einlegen.','If you think the notice is wrong, you can object until %d.'],
  eDun:['Это напоминание: прежний платёж не оплачен. Если не ответить, могут добавиться сборы.','Es ist eine Mahnung: eine frühere Zahlung ist offen. Wer nicht reagiert, muss mit Gebühren rechnen.','It is a reminder: an earlier payment is open. Without a reply, fees may follow.'],
  eLate:['Если не оплатить, обычно приходит напоминание со сборами.','Wer nicht zahlt, bekommt meist eine Mahnung mit Gebühren.','Not paying usually brings a reminder with fees.'],
  eNone:['Батлер не нашёл ни срока, ни суммы — обычно письмо достаточно сохранить.','Butler hat keine Frist und keinen Betrag gefunden – meist reicht es, den Brief abzulegen.','Butler found no deadline and no amount – usually it is enough to file the letter.'],

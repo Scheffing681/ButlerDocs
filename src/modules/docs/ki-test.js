@@ -10,11 +10,11 @@ const KI_S={t:['Butler-ИИ (тест)','Butler KI (Test)','Butler AI (test)'],
  nos:['ИИ на сервере ещё не подключён (Workers AI → привязка AI)','KI ist auf dem Server noch nicht eingerichtet (Workers AI → Bindung AI)','AI is not set up on the server yet (Workers AI → binding AI)'],
  err:['ИИ сейчас не отвечает','Die KI antwortet gerade nicht','The AI isn’t answering right now'],
  test:['Проверить ИИ','KI jetzt testen','Test the AI now'],testing:['Проверяю …','Teste …','Testing …'],okT:['✓ ИИ отвечает: «%t»','✓ KI antwortet: „%t“','✓ AI answers: “%t”'],
- eAuth:['Сервер не узнал адрес Post – проверьте адрес','Server kennt die Post-Adresse nicht – bitte Adresse prüfen','Server doesn’t know the Post address – please check it'],
- eOld:['На сервере ещё старый код – вставьте новый и нажмите «Bereitstellen»','Auf dem Server läuft noch der alte Code – neuen Code einfügen und «Bereitstellen» tippen','The server still runs the old code – paste the new code and tap «Deploy»'],
+ eAuth:['Сервер не узнал адрес почты – проверьте адрес','Server kennt die Post-Adresse nicht – bitte Adresse prüfen','Server doesn’t know the mail address – please check it'],
+ eOld:['На сервере ещё старый код – вставьте новый и опубликуйте его','Auf dem Server läuft noch der alte Code – neuen Code einfügen und «Bereitstellen» tippen','The server still runs the old code – paste the new code and tap «Deploy»'],
  eNet:['Нет связи с сервером butlerx.de','Keine Verbindung zu butlerx.de','No connection to butlerx.de'],
  tapOn:['Выключен – нажмите, чтобы включить','Aus – tippen zum Einschalten','Off – tap to switch on'],tapOff:['Включён – нажмите, чтобы выключить','An – tippen zum Ausschalten','On – tap to switch off'],
- need:['Нужен адрес Post – ИИ работает через тот же сервер','Erst die Post-Adresse einrichten – die KI läuft über denselben Server','Set up the Post address first – the AI runs through the same server']};
+ need:['Нужен адрес почты – ИИ работает через тот же сервер','Erst die Post-Adresse einrichten – die KI läuft über denselben Server','Set up the mail address first – the AI runs through the same server']};
 const kiT=(k,o)=>{let s=cv5n(KI_S[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
 const kiSt={used:0,max:0,err:'',test:''};
 const kiReady=()=>{try{const B=brfD();return!!(B.tok&&B.name)&&g.kiOff!==1&&!g.pvOff}catch{return!1}};

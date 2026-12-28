@@ -16,7 +16,7 @@ const ubS={
  inEing:['Во входящих','Im Eingang','In the inbox'],exp:['Скоро истекают','Laufen bald ab','Run out soon'],unpaid:['Счета без «оплачено»','Rechnungen ohne „bezahlt“','Bills not marked paid'],
  kb:['Скоро можно расторгнуть','Bald kündbar','Can be cancelled soon'],abos:['Подписки в месяц','Abos im Monat','Subscriptions a month'],
  thisP:['В этот период','In diesem Zeitraum','In this period'],open:['Открытые задачи','Offene Aufgaben','Open tasks'],
- tuv:['TÜV машины','TÜV Auto','Car TÜV'],carC:['Машина с января','Auto seit Januar','Car since January'],homeC:['Жильё с января','Wohnung seit Januar','Home since January'],
+ tuv:['Техосмотр машины','TÜV Auto','Car TÜV'],carC:['Машина с января','Auto seit Januar','Car since January'],homeC:['Жильё с января','Wohnung seit Januar','Home since January'],
  bday:['День рождения: %n','Geburtstag: %n','Birthday: %n'],famDoc:['Документы семьи истекают','Familien-Dokumente laufen ab','Family documents run out'],
  none:['нет данных — %t','keine Angaben – %t','no data – %t'],noAus:['внесите расходы','Ausgaben eintragen','enter spending'],noVer:['добавьте договоры','Verträge hinzufügen','add contracts'],noFam:['добавьте близких в «Контакты»','Angehörige in „Kontakte“ eintragen','add relatives in “Contacts”'],noBes:['добавьте свидетельство на автомобиль или договор аренды','Fahrzeugschein oder Mietvertrag hinzufügen','add a vehicle registration or rental contract'],
  ok:['всё спокойно ✓','alles ruhig ✓','all calm ✓'],

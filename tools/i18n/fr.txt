@@ -3423,3 +3423,39 @@
 3421	vérifié
 3422	Nouvelle vue en tuiles
 3423	Prévoyance
+3424	Lettre, carte ou ticket. Butler le reconnaît.
+3425	Page %n. Prenez simplement la photo.
+3426	Est-ce exact ?
+3427	Butler n’a pas pu lire le texte. Donnez un nom au document avec « Modifier ».
+3428	Échéance : %d
+3429	Contester avant le %d
+3430	Payer avant le %d
+3431	Butler vous le rappelle à temps
+3432	Aucune échéance trouvée
+3433	Vérifiez vous-même dans la lettre
+3434	À payer : %a €
+3435	Vous recevez : %a €
+3436	Dossier « %f »
+3437	vous le retrouverez là
+3438	Oui, classer
+3439	Modifier
+3440	Encore une page
+3441	Document classé
+3442	Échéance notée
+3443	Répondre maintenant
+3444	Plus tard, à l’accueil
+3445	À l’accueil
+3446	Voir le document
+3447	Ranger dans le portefeuille
+3448	Dans le portefeuille
+3449	Photo du téléphone
+3450	Afficher tous les dossiers
+3451	Vos documents apparaîtront ici. Commencez par le premier.
+3452	%n nouveaux documents
+3453	Butler vous demande d’y jeter un œil
+3454	Butler a trouvé ces cartes dans vos documents. Désactivez celles que vous ne voulez pas.
+3455	Détails
+3456	La suite
+3457	Nouvelle vue simple
+3458	Envoyer les documents manquants avant le %d.
+3459	Des documents sont demandés.

@@ -25,7 +25,7 @@ const ZL_S={
 const zlt=(k,o)=>{let s=cv5n(ZL_S[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
 const zlL=t=>t.split(' ').map(z=>z.split('|'));
 const ZL_A=zlL('pers|id|#4A84D6 ges|heart|#D65A69 arb|brief|#E3873A fin|euro|#4E9E5F steu|coins|#E0A92E vers|shield|#8B6FD0 vtr|pen|#E3873A immo|house|#3F9FA3 fz|car|#4A84D6 fam|ppl|#E0A92E beh|amt|#5B7BB5 vors|dove|#4E9E5F bild|cap|#8B6FD0 son|grid|#8A93A0');
-const ZL_RX=[['vors',/testament|vollmacht|patientenverf|betreuungsverf|bestattung|erbschein|nachlass/i],['steu',/steuer|lohnsteuerbesch|elster|finanzamt.*bescheid|einkommensteuer/i],
+const ZL_RX=[['vors',/testament|vollmacht|patientenverf|betreuungsverf|bestattung|erbschein|nachlass/i],['steu',/steuer|lohnsteuerbesch|elster|finanzamt|einkommensteuer/i],
  ['ges',/arzt|ärzt|befund|labor|rezept|klinik|krankenhaus|attest|impf|diagnose|krankmeld/i],['fz',/kfz|fahrzeug|zulassung|tüv|hauptuntersuchung|führerschein|werkstatt/i],
  ['immo',/grundbuch|kaufvertrag.*(wohnung|haus|grundst)|bauantrag|baugenehm|notar.*kauf|eigentum/i],['vers',/versicherung|police|versicherungsschein|schadensmeld|beitragsrechnung/i],
  ['arb',/arbeitsvertrag|gehalt|lohnabrechnung|entgelt|arbeitszeugnis|arbeitgeber|kündigung.*arbeits/i],['beh',/bürgeramt|jobcenter|familienkasse|agentur für arbeit|ausländerbeh|gericht|landratsamt|stadtverwaltung|bescheid/i],

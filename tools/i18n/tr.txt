@@ -3423,3 +3423,39 @@
 3421	kontrol edildi
 3422	Kutucuklu yeni görünüm
 3423	Önlem
+3424	Mektup, kart veya fiş. Butler kendisi tanır.
+3425	Sayfa %n. Sadece fotoğraf çekin.
+3426	Doğru mu?
+3427	Butler metni okuyamadı. Belgeye “Bir şeyi değiştir” ile bir ad verin.
+3428	Son tarih: %d
+3429	İtiraz: %d tarihine kadar
+3430	%d tarihine kadar ödeyin
+3431	Butler size önceden hatırlatır
+3432	Son tarih bulunamadı
+3433	Lütfen mektuba kendiniz de bakın
+3434	Ödenecek: %a €
+3435	Size iade: %a €
+3436	“%f” klasörü
+3437	orada tekrar bulursunuz
+3438	Evet, kaydet
+3439	Bir şeyi değiştir
+3440	Bir sayfa daha
+3441	Belge kaydedildi
+3442	Son tarih yazıldı
+3443	Şimdi cevapla
+3444	Sonra, ana sayfaya
+3445	Ana sayfaya
+3446	Belgeyi gör
+3447	Cüzdana koy
+3448	Cüzdanda
+3449	Telefondaki fotoğraf
+3450	Tüm klasörleri göster
+3451	Belgeleriniz burada görünecek. İlk belgeyle başlayın.
+3452	%n yeni belge
+3453	Butler bir göz atmanızı istiyor
+3454	Butler bu kartları belgelerinizde buldu. İstemediklerinizi kapatın.
+3455	Bilgiler
+3456	Şimdi ne yapmalı
+3457	Yeni, sade görünüm
+3458	Eksik belgeleri %d tarihine kadar gönderin.
+3459	Belge isteniyor.

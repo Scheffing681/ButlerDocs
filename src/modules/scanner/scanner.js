@@ -378,8 +378,10 @@ function scParseCard(text){const L=String(text||'').split(/\n/).map(s=>s.trim())
 function scVcf(c){const esc=s=>String(s||'').replace(/([,;\\])/g,'\\$1');return['BEGIN:VCARD','VERSION:3.0',`N:${esc(c.last)};${esc(c.first)};;;`,`FN:${esc([c.first,c.last].filter(Boolean).join(' ')||c.company)}`,c.company?`ORG:${esc(c.company)}`:'',c.role?`TITLE:${esc(c.role)}`:'',c.phone?`TEL;TYPE=WORK,VOICE:${c.phone}`:'',c.phone2?`TEL;TYPE=CELL:${c.phone2}`:'',c.email?`EMAIL;TYPE=WORK:${c.email}`:'',c.web?`URL:${c.web}`:'',c.addr?`ADR;TYPE=WORK:;;${esc(c.addr)};;;;`:'','END:VCARD'].filter(Boolean).join('\r\n')}
 
 /* ---------- the scanner window ---------- */
-function scOpen(opt){const multi=!!opt.multi;let kind=opt.kind||(['doc','book','id','bcard','board'].includes(g.scKind)&&!(opt.lock&&!['doc','book','id'].includes(g.scKind))?g.scKind:'doc'),idFront=null,card=null,items=null,ci=-1,retake=-1,stream=null,raf=0,timer=0,mode=g.scMode==='col'?'col':'doc',autoOn=g.scAuto!==!1,stable=0,lastQ=null,pages=[],cur=null,busy=!1,closed=!1,title='',ocr=null,ocrBusy=!1;
- const ov=document.createElement('div');ov.className='sc9';document.body.appendChild(ov);document.documentElement.classList.add('sc9on');
+function scOpen(opt){const multi=!!opt.multi;let kind=opt.kind||(['doc','book','id','bcard','board'].includes(g.scKind)&&!(opt.lock&&!['doc','book','id'].includes(g.scKind))?g.scKind:'doc'),idFront=null,card=null,items=null,ci=-1,retake=-1,stream=null,raf=0,timer=0,mode=g.scMode==='col'?'col':'doc',autoOn=g.scAuto!==!1,stable=0,lastQ=null,pages=[],cur=null,busy=!1,closed=!1,title='',ocr=null,ocrBusy=!1,full=!1;
+ /* v181 – the simple way (docs/klar.js): photo → read → «Stimmt das so?» → done. Nothing to choose; «Etwas ändern» shows the full card */
+ const easy=!!opt.card&&multi&&typeof klEasy==='function'&&klEasy();if(easy&&kind!=='id')kind='doc';const easyGo=()=>ensureOcr(cardView,docView);
+ const ov=document.createElement('div');ov.className='sc9'+(easy?' klsc':'');document.body.appendChild(ov);document.documentElement.classList.add('sc9on');
  const stop=()=>{cancelAnimationFrame(raf);clearTimeout(timer);if(stream){stream.getTracks().forEach(t=>t.stop());stream=null}};
  const close=()=>{if(closed)return;closed=!0;stop();ov.remove();document.documentElement.classList.remove('sc9on')};
  const stamp=()=>{const d=new Date();return`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}-${String(d.getHours()).padStart(2,'0')}${String(d.getMinutes()).padStart(2,'0')}`};
@@ -390,12 +392,12 @@ function scOpen(opt){const multi=!!opt.multi;let kind=opt.kind||(['doc','book','
  const pdfName=()=>Ii(title.trim()||sct('t')+' '+stamp())+'.pdf';
  /* --- 1. camera --- */
  const camView=()=>{ov.innerHTML=`<div class="sc9top"><button type="button" class="sc9b" data-a="x" aria-label="×">${scIco.x}</button><b>${i(sct('t'))}</b><button type="button" class="sc9b sc9tor" data-a="tor" hidden>${scIco.bolt}</button></div>
-  <div class="sc9cam"><video playsinline muted autoplay></video><svg class="sc9q"><polygon/></svg><p class="sc9hint">${idFront?`<b>${i(sct('idBack'))}</b>`:kind!=='doc'?`<b>${i(sct('k_'+kind))}</b> · ${i(sct('kh_'+kind))}`:`${pages.length?`<b>${i(sct('pgN',{n:pages.length+1}))}</b> · `:''}${i(sct('look'))}`}</p></div>
+  <div class="sc9cam"><video playsinline muted autoplay></video><svg class="sc9q"><polygon/></svg><p class="sc9hint">${idFront?`<b>${i(sct('idBack'))}</b>`:kind!=='doc'?`<b>${i(sct('k_'+kind))}</b> · ${i(sct('kh_'+kind))}`:`${pages.length&&!easy?`<b>${i(sct('pgN',{n:pages.length+1}))}</b> · `:''}${i((easy?pages.length?klt('more',{n:pages.length+1}):klt('hint'):sct('look')))}`}</p></div>
   <div class="sc9bar"><div class="sc9modes">${(opt.lock?['doc','book','id']:['doc','book','id','bcard','board']).map(k=>`<button type="button" data-kd="${k}" class="${kind===k?'on':''}">${i(sct('k_'+k))}</button>`).join('')}<button type="button" class="sc9au ${autoOn?'on':''}" data-a="auto">${i(sct('auto'))} ${autoOn?'✓':'–'}</button></div>
   <div class="sc9row"><button type="button" class="sc9th" data-a="pg">${pages.length?`<img alt=""><span>${pages.length}</span>`:''}</button><button type="button" class="sc9shut" data-a="shot" aria-label="●"><i></i></button>${pages.length?`<button type="button" class="sc9ok" data-a="pg">${i(sct('ready'))} ›</button>`:'<span class="sc9ok sc9okx"></span>'}</div>
   <div class="sc9alt"><button type="button" class="sc9gal" data-a="nat">📷 <span>${i(sct('nat'))}</span></button><button type="button" class="sc9gal" data-a="gal">${scIco.img}<span>${i(sct('gal'))}</span></button>${opt.card?`<button type="button" class="sc9gal" data-a="files">📂 <span>${i(sct('files'))}</span></button>`:''}</div><input type="file" accept="image/*" hidden class="sc9gi"><input type="file" accept="image/*" capture="environment" hidden class="sc9gi sc9ni"><input type="file" accept="application/pdf,image/*" multiple hidden class="sc9fi"></div>`;
   if(pages.length){const im=ov.querySelector('.sc9th img');im.src=pages[pages.length-1].out.toDataURL('image/jpeg',.5)}
-  const vid=ov.querySelector('video'),svg=ov.querySelector('.sc9q'),poly=svg.querySelector('polygon'),hint=ov.querySelector('.sc9hint');const pre=pages.length?`<b>${i(sct('pgN',{n:pages.length+1}))}</b> · `:'';
+  const vid=ov.querySelector('video'),svg=ov.querySelector('.sc9q'),poly=svg.querySelector('polygon'),hint=ov.querySelector('.sc9hint');const pre=pages.length&&!easy?`<b>${i(sct('pgN',{n:pages.length+1}))}</b> · `:'';
   const start=async()=>{try{if(!stream)stream=await navigator.mediaDevices.getUserMedia({audio:!1,video:{facingMode:{ideal:'environment'},width:{ideal:4032},height:{ideal:3024}}});if(closed){stop();return}vid.srcObject=stream;await vid.play().catch(()=>{});
     try{const tr=stream.getVideoTracks()[0],cp=tr.getCapabilities&&tr.getCapabilities();if(cp&&cp.torch)ov.querySelector('.sc9tor').hidden=!1}catch{}loop()}catch(e){noCam()}};
   const fit=()=>{const r=vid.getBoundingClientRect(),vw=vid.videoWidth,vh=vid.videoHeight;const s=Math.max(r.width/vw,r.height/vh);return{s,ox:(r.width-vw*s)/2,oy:(r.height-vh*s)/2,w:r.width,h:r.height}};
@@ -405,14 +407,14 @@ function scOpen(opt){const multi=!!opt.multi;let kind=opt.kind||(['doc','book','
      lastQ=lastQ?q.map((p,k)=>[lastQ[k][0]*.45+p[0]*.55,lastQ[k][1]*.45+p[1]*.55]):q;stable=mv<.012?stable+1:0;
      poly.setAttribute('points',lastQ.map(p=>`${p[0]*F.s+F.ox},${p[1]*F.s+F.oy}`).join(' '));svg.classList.add('on');svg.classList.toggle('ok',stable>2);hint.innerHTML=pre+`<b>${i(sct('found').split('·')[0].trim())}</b> · ${i((sct('found').split('·')[1]||'').trim())}`;
      if(autoOn&&stable>=6&&!busy){shot();return}}
-    else{stable=0;lastQ=null;svg.classList.remove('on','ok');hint.innerHTML=pre+i(sct('look'))}raf=requestAnimationFrame(loop)},170)};
+    else{stable=0;lastQ=null;svg.classList.remove('on','ok');hint.innerHTML=pre+i((easy?pages.length?klt('more',{n:pages.length+1}):klt('hint'):sct('look')))}raf=requestAnimationFrame(loop)},170)};
   const shot=()=>{if(busy||!vid.videoWidth)return;busy=!0;const c=document.createElement('canvas');c.width=vid.videoWidth;c.height=vid.videoHeight;c.getContext('2d').drawImage(vid,0,0);ov.classList.add('sc9flash');setTimeout(()=>ov.classList.remove('sc9flash'),180);
    cancelAnimationFrame(raf);clearTimeout(timer);setTimeout(()=>{busy=!1;fromImage(c,-1)},30)};
   ov.onclick=e=>{const b=e.target.closest('[data-a],[data-m],[data-kd]');if(!b)return;const a=b.dataset.a;
    if(b.dataset.kd){if(idFront)return;kind=b.dataset.kd;g.scKind=kind;$();ov.querySelectorAll('.sc9modes [data-kd]').forEach(x2=>x2.classList.toggle('on',x2===b));const h2=ov.querySelector('.sc9hint');h2&&(h2.innerHTML=`<b>${i(sct('k_'+kind))}</b> · ${i(sct('kh_'+kind))}`);return}
    if(b.dataset.m){mode=b.dataset.m;g.scMode=mode;$();ov.querySelectorAll('.sc9modes [data-m]').forEach(x2=>x2.classList.toggle('on',x2===b));return}
-   if(a==='x'){if(pages.length){stop();docView()}else close();return}if(a==='shot')shot();if(a==='auto'){autoOn=!autoOn;g.scAuto=autoOn;$();b.classList.toggle('on',autoOn);b.textContent=`${sct('auto')} ${autoOn?'✓':'–'}`}
-   if(a==='pg'&&pages.length){stop();docView()}
+   if(a==='x'){if(pages.length){stop();easy?easyGo():docView()}else close();return}if(a==='shot')shot();if(a==='auto'){autoOn=!autoOn;g.scAuto=autoOn;$();b.classList.toggle('on',autoOn);b.textContent=`${sct('auto')} ${autoOn?'✓':'–'}`}
+   if(a==='pg'&&pages.length){stop();easy?easyGo():docView()}
    if(a==='tor'){try{const tr=stream.getVideoTracks()[0];const on=!b.classList.contains('on');tr.applyConstraints({advanced:[{torch:on}]});b.classList.toggle('on',on)}catch{}}
    if(a==='gal')ov.querySelector('.sc9gi').click();if(a==='nat')ov.querySelector('.sc9ni').click();if(a==='files')ov.querySelector('.sc9fi').click()};
   {const fi=ov.querySelector('.sc9fi');fi&&fi.addEventListener('change',()=>{const L2=[...fi.files||[]];fi.value='';if(L2.length){cancelAnimationFrame(raf);clearTimeout(timer);stop();importFiles(L2)}})}
@@ -425,7 +427,8 @@ function scOpen(opt){const multi=!!opt.multi;let kind=opt.kind||(['doc','book','
  /* --- 2. corners --- */
  const fromImage=(c,rep)=>{stop();if(rep===-1&&retake>=0){rep=retake;retake=-1}let det=null;try{det=scDetect(c,c.width,c.height,520)}catch{}const W=c.width,H=c.height;let q,found=!0;
   if(det)q=det.q.map(p=>[p[0]*W,p[1]*H]);else{found=!1;q=[[W*.04,H*.04],[W*.96,H*.04],[W*.96,H*.96],[W*.04,H*.96]]}
-  cur={src:c,det,q:q.map(p=>p.slice()),q0:q.map(p=>p.slice()),rep};editView(found)};
+  cur={src:c,det,q:q.map(p=>p.slice()),q0:q.map(p=>p.slice()),rep};
+  if(easy&&rep<0&&kind==='doc'){if(det&&det.conf>=.5)process();else{cur=null;pages.push(pageFrom(c,!0));ocr=null;card=null;easyGo()}return}editView(found)};
  const editView=found=>{const c=cur.src;ov.innerHTML=`<div class="sc9top"><button type="button" class="sc9b" data-a="back">${scIco.back}</button><b>${i(sct('edges'))}</b><button type="button" class="sc9b" data-a="reset">${scIco.rot}</button></div>
   <div class="sc9ed"><canvas class="sc9ec"></canvas><svg class="sc9es"><polygon/>${[0,1,2,3].map(k=>`<circle data-k="${k}" r="15"/>`).join('')}</svg><canvas class="sc9lens" width="200" height="200" hidden></canvas></div>
   <p class="sc9cap">${i(found?sct('drag'):sct('none'))}</p><button type="button" class="sc9gold sc9go" data-a="flat">${i(sct('flat'))}</button>`;
@@ -448,7 +451,7 @@ function scOpen(opt){const multi=!!opt.multi;let kind=opt.kind||(['doc','book','
    if(rep<0&&kind==='id'){if(!idFront){idFront=flat;cur=null;T(sct('idBack'));camView();return}const comp=scIdSheet(idFront,flat);idFront=null;const pg=mk(comp);pg.mode='col';render(pg);pages.push(pg);cur=null;multi?(T(sct('pgOk',{n:pages.length})),camView()):docView();return}
    if(rep<0&&kind==='book'&&flat.width>flat.height*1.05){const hw=Math.floor(flat.width/2);const halves=[0,1].map(s2=>{const c2=document.createElement('canvas');c2.width=hw;c2.height=flat.height;c2.getContext('2d').drawImage(flat,s2*hw,0,hw,flat.height,0,0,hw,flat.height);return c2});halves.forEach(h2=>pages.push(mk(h2)));cur=null;multi?(T(sct('pgOk',{n:pages.length})),camView()):docView();return}
    const pg=mk(flat);if(rep>=0)pages[rep]=pg;else pages.push(pg);cur=null;
-   if(rep>=0)pageView(rep);else if(multi){T(sct('pgOk',{n:pages.length}));camView()}else docView()}catch(e){const bz=ov.querySelector('.sc9busy');bz&&bz.remove();T(String(e&&e.message||e))}},40)};
+   if(rep>=0)pageView(rep);else if(easy)easyGo();else if(multi){T(sct('pgOk',{n:pages.length}));camView()}else docView()}catch(e){const bz=ov.querySelector('.sc9busy');bz&&bz.remove();T(String(e&&e.message||e))}},40)};
  /* --- 4. one page --- */
  const pageView=k=>{const pg=pages[k];if(!pg)return docView();const noteT=()=>pg.mode==='orig'?sct('noteO'):pg.smooth?sct('noteS'):sct('note');const bef=document.createElement('canvas');{const c=pg.before,s=300/Math.max(c.width,c.height);bef.width=c.width*s;bef.height=c.height*s;const x=bef.getContext('2d');x.drawImage(c,0,0,bef.width,bef.height);x.strokeStyle='#E5C987';x.lineWidth=2;x.beginPath();pg.q.forEach((p,j)=>x[j?'lineTo':'moveTo'](p[0]*s,p[1]*s));x.closePath();x.stroke()}
   ov.innerHTML=`<div class="sc9top"><button type="button" class="sc9b" data-a="back">${scIco.back}</button><b>${i(sct('pgN',{n:k+1}))}</b><button type="button" class="sc9b" data-a="ok">✓</button></div>
@@ -522,7 +525,11 @@ function scOpen(opt){const multi=!!opt.multi;let kind=opt.kind||(['doc','book','
  /* --- 7. the card: what the butler understood --- */
  const types=fid=>{const gs=Eg[fid]||gd.map(q2=>q2[0]);return gd.filter(q2=>gs.includes(q2[0])).flatMap(q2=>q2[1].map(t2=>t2[0])).filter(k2=>k2!=='free')};
  const cardView=()=>{if(!card){card=scClassify(ocr.map(o=>o.text).join('\n\n'));if(opt.folder&&Vs(opt.folder)){card.folder=opt.folder;const T6=types(opt.folder);if(!T6.includes(card.type))card.type=T6.includes('cert')?'cert':T6[0]||'cert'}}if(!title.trim())title=card.title;const F=Ke().folders.filter(f2=>!f2.sp);
-  const paint=()=>{const T4=types(card.folder);if(!T4.includes(card.type))T4.unshift(card.type);const want=(Ct[card.type]||[])[1]||[];
+  const easyP=()=>{ov.innerHTML=klScCard({card,title,n:pages.length,img:pages[0]&&pages[0].out?pages[0].out.toDataURL('image/jpeg',.5):''});
+   ov.onclick=async e=>{const b=e.target.closest('[data-a]');if(!b||busy)return;const a=b.dataset.a;
+    if(a==='x'){if(confirmClose())close();return}if(a==='add'){card=null;title='';ocr=null;camView();return}if(a==='edit'){full=!0;paint();return}
+    if(a==='saveA'){b.disabled=!0;busy=!0;try{const d=await saveArchive({pages,title,ocr,card,quiet:1});busy=!1;d.ok=1;$();klScDone(ov,d,card,close)}catch(err){busy=!1;T(String(err&&err.message||err));b.disabled=!1}}}};
+  const paint=()=>{if(easy&&!items&&!full)return easyP();const T4=types(card.folder);if(!T4.includes(card.type))T4.unshift(card.type);const want=(Ct[card.type]||[])[1]||[];
    ov.innerHTML=`<div class="sc9top"><button type="button" class="sc9b" data-a="back">${scIco.back}</button><b>${i(sct('cardT'))}</b>${items?`<span class="sc9cnt">${ci+1}/${items.length}</span>`:'<span class="sc9b" style="visibility:hidden"></span>'}</div>
    <div class="sc9card">
     <div class="sc9und ${card.sure?'':'warn'}"><span>${(Ct[card.type]||['📄'])[0]}</span><div><b>${i(card.sure?sct('und'):sct('undQ'))}</b><small>${i([Ye('t_'+card.type),card.org].filter(Boolean).join(' · '))}</small></div></div>
@@ -539,12 +546,12 @@ function scOpen(opt){const multi=!!opt.multi;let kind=opt.kind||(['doc','book','
    <button type="button" class="sc9gold sc9go" data-a="saveA">${i(items?sct('saveOne'):card.due&&card.remind&&typeof ergt==='function'?ergt('saveDl'):sct('save'))}</button>`;
    ov.querySelectorAll('.sc9card input,.sc9card select').forEach(el=>el.addEventListener(el.tagName==='SELECT'?'change':'input',()=>{const k2=el.dataset.k,fk=el.dataset.f;
     if(fk){card.f[fk]=el.value;return}if(k2==='title'){title=el.value;return}if(k2==='due'){card.due=el.value;card.remind=!!el.value&&card.remind;try{const bx=ov.querySelector('.ergbox');if(bx&&typeof ergCard==='function')bx.outerHTML=ergCard(card)}catch{}return}
-    if(k2==='folder'){card.folder=el.value;const T5=types(card.folder);if(!T5.includes(card.type))card.type=T5.includes('cert')?'cert':T5[0]||'cert';refill();paint();return}
-    if(k2==='type'){card.type=el.value;refill();paint()}}));
+    if(k2==='folder'){card.folder=el.value;card.zlk='';const T5=types(card.folder);if(!T5.includes(card.type))card.type=T5.includes('cert')?'cert':T5[0]||'cert';refill();paint();return}
+    if(k2==='type'){card.type=el.value;card.zlk='';refill();paint()}}));
    ov.onclick=async e=>{const b=e.target.closest('[data-a]');if(!b||busy)return;const a=b.dataset.a;
-    if(a==='back'){items?(keepItem(),inboxView()):docView();return}
+    if(a==='back'){if(easy&&!items){full=!1;paint();return}items?(keepItem(),inboxView()):docView();return}
     if(a==='remind'){card.remind=!card.remind&&!!card.due;b.setAttribute('aria-checked',card.remind?'true':'false');b.querySelector('i').classList.toggle('on',card.remind);return}
-    if(a==='saveA'){b.disabled=!0;busy=!0;try{const d=await saveArchive({pages,title,ocr,card});busy=!1;if(items){items[ci].saved=d&&d.id;items[ci].pages=[];inboxView()}else{close();if(d){m.bdid=d.id;R('bdoc')}}}catch(err){busy=!1;T(String(err&&err.message||err));b.disabled=!1}}}};
+    if(a==='saveA'){b.disabled=!0;busy=!0;try{const d=await saveArchive({pages,title,ocr,card});busy=!1;if(items){items[ci].saved=d&&d.id;items[ci].pages=[];inboxView()}else if(easy){d.ok=1;$();klScDone(ov,d,card,close)}else{close();if(d){m.bdid=d.id;R('bdoc')}}}catch(err){busy=!1;T(String(err&&err.message||err));b.disabled=!1}}}};
   const refill=()=>{const want=(Ct[card.type]||[])[1]||[];Object.keys(card.f).forEach(q2=>{if(!want.includes(q2))delete card.f[q2]});const src={issuer:card.org,vendor:card.org,bank:card.org,inst:card.org,number:card.num,issued:card.letter,date:card.letter};want.forEach(q2=>{if(!card.f[q2]&&src[q2])card.f[q2]=src[q2]})};
   paint()};
  const saveArchive=async it=>{const files=[];const nm='scan-'+stamp();for(let k=0;k<it.pages.length;k++){const blob=await new Promise(r=>it.pages[k].out.toBlob(r,'image/jpeg',.88));if(blob)files.push(new File([blob],`${nm}-${k+1}.jpg`,{type:'image/jpeg'}))}
@@ -553,7 +560,7 @@ function scOpen(opt){const multi=!!opt.multi;let kind=opt.kind||(['doc','book','
   Ke().items.push(n);$();await xo(n,files,'orig','');const txt=(it.ocr||[]).map(o=>o.text).join('\n\n').trim();if(txt){Fa.text[n.id]=txt;await Km(n.id)}
   if(it.ocr&&it.ocr.length===n.pages.length)try{await ao('dwords',n.id,{p:it.ocr.map(o=>o.words)})}catch{}
   if(c.remind&&c.due)try{g.tasks=g.tasks||[];g.tasks.push({id:V(),t:(c.dueK==='objection'?sct('taskObj'):c.dueK==='pay'?sct('taskPay'):sct('taskDue'))+': '+n.title,due:c.due,time:'',prio:1,proj:'',done:!1})}catch{}
-  n.ts=Date.now();$();T(sct('savedTo',{f:Ri(Vs(n.folder)||{})}));return n};
+  n.ts=Date.now();$();it.quiet||T(sct('savedTo',{f:Ri(Vs(n.folder)||{})}));return n};
  /* --- 8. many files: the inbox --- */
  const keepItem=()=>{if(items&&ci>=0&&items[ci]&&!items[ci].saved)Object.assign(items[ci],{pages,title,ocr,card})};
  const openItem=k=>{ci=k;const it=items[k];pages=it.pages;title=it.title||'';ocr=it.ocr;card=it.card;cardView()};
@@ -563,7 +570,7 @@ function scOpen(opt){const multi=!!opt.multi;let kind=opt.kind||(['doc','book','
   else pg={flat:scDeskew(c),before:c,q:full,det:null,q0:full.map(p=>p.slice())};Object.assign(pg,{rot:0,mode:'doc',smooth:!1});render(pg);return pg};
  const pagesOf=async f=>{const out=[];if(/pdf/i.test(f.type)||/\.pdf$/i.test(f.name)){const bl=await b1(f);for(const b2 of bl){const c=await toCanvas(new File([b2],'p.jpg',{type:'image/jpeg'}));out.push(pageFrom(c,!1))}}else{const c=await toCanvas(f);out.push(pageFrom(c,!0))}return out};
  const importFiles=async L2=>{if(L2.length===1&&!/pdf/i.test(L2[0].type)&&!/\.pdf$/i.test(L2[0].name)){loadFile(L2[0],c=>fromImage(c,-1));return}
-  if(L2.length===1){ov.insertAdjacentHTML('beforeend',`<div class="sc9busy"><i></i><span>${i(sct('work'))}</span></div>`);try{const ps=await pagesOf(L2[0]);if(!ps.length)throw 0;pages=pages.concat(ps);if(!title)title=L2[0].name.replace(/\.[^.]+$/,'');docView()}catch(err){T(sct('impErr'));const bz=ov.querySelector('.sc9busy');bz&&bz.remove()}return}
+  if(L2.length===1){ov.insertAdjacentHTML('beforeend',`<div class="sc9busy"><i></i><span>${i(sct('work'))}</span></div>`);try{const ps=await pagesOf(L2[0]);if(!ps.length)throw 0;pages=pages.concat(ps);if(easy){easyGo();return}if(!title)title=L2[0].name.replace(/\.[^.]+$/,'');docView()}catch(err){T(sct('impErr'));const bz=ov.querySelector('.sc9busy');bz&&bz.remove()}return}
   items=L2.map(f=>({f,name:f.name.replace(/\.[^.]+$/,''),pages:[],title:'',ocr:null,card:null,st:'wait'}));pages=[];inboxView();
   for(const it of items){if(closed)return;it.st='work';inboxView(!0);try{it.pages=await pagesOf(it.f);if(!it.pages.length)throw 0;const res=await scOcr(it.pages.map(p=>p.flat));it.ocr=res;it.card=scClassify(res.map(o=>o.text).join('\n\n'));it.title=it.card.title||it.name;it.st='ok'}catch(err){it.st='err'}inboxView(!0)}};
  const inboxView=soft=>{if(!items)return;if(soft&&!ov.querySelector('.sc9inbox'))return;const done=items.filter(q2=>q2.st==='ok'||q2.st==='err').length,left=items.filter(q2=>q2.st==='ok'&&!q2.saved).length;

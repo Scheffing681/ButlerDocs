@@ -3423,3 +3423,39 @@
 3421	revisado
 3422	Nueva vista con mosaicos
 3423	Previsión
+3424	Carta, tarjeta o recibo. Butler lo reconoce.
+3425	Página %n. Solo haga la foto.
+3426	¿Es correcto?
+3427	Butler no pudo leer el texto. Ponga un nombre al documento con «Cambiar algo».
+3428	Plazo: %d
+3429	Recurrir hasta el %d
+3430	Pagar hasta el %d
+3431	Butler se lo recordará antes
+3432	No se encontró ningún plazo
+3433	Compruébelo usted en la carta
+3434	A pagar: %a €
+3435	Le devuelven: %a €
+3436	Carpeta «%f»
+3437	allí lo encontrará
+3438	Sí, guardar
+3439	Cambiar algo
+3440	Otra página
+3441	Documento guardado
+3442	Plazo anotado
+3443	Responder ahora
+3444	Más tarde, al inicio
+3445	Al inicio
+3446	Ver el documento
+3447	Guardar en la cartera
+3448	Está en la cartera
+3449	Foto del teléfono
+3450	Mostrar todas las carpetas
+3451	Aquí aparecerán sus documentos. Empiece por el primero.
+3452	%n documentos nuevos
+3453	Butler le pide que eche un vistazo
+3454	Butler encontró estas tarjetas en sus documentos. Desactive las que no quiera.
+3455	Datos
+3456	Qué hacer ahora
+3457	Vista nueva y sencilla
+3458	Enviar los documentos que faltan hasta el %d.
+3459	Se piden documentos.

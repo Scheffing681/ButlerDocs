@@ -901,6 +901,7 @@
    "dokumente-butler.js",
    "glas-kompakt.js",
    "glas-start.js",
+   "klar.js",
    "screens-glas.js",
    "start-2.js"
   ]
@@ -2778,6 +2779,7 @@
    "brief-aktion.js",
    "briefe.js",
    "kauf-gesund.js",
+   "klar.js",
    "kontakte-post.js",
    "passwoerter.js",
    "reliability.js",
@@ -3068,6 +3070,7 @@
    "behoerden.js",
    "familie-dok.js",
    "kalender-nz.js",
+   "klar.js",
    "mappe-sache.js",
    "nachlass-plus.js",
    "start-einfach.js"
@@ -3671,6 +3674,7 @@
    "eingang-smart.js",
    "formular.js",
    "kacheln.js",
+   "klar.js",
    "kontakte-post.js",
    "linkup.js",
    "mappen.js",
@@ -4164,6 +4168,7 @@
   "de": "Zeigen",
   "files": [
    "behoerden.js",
+   "klar.js",
    "start-einfach.js",
    "ueberblick.js",
    "wallet.js"
@@ -10680,6 +10685,7 @@
   "de": "Foto",
   "files": [
    "familie-dok.js",
+   "klar.js",
    "post.js"
   ]
  },
@@ -13765,6 +13771,261 @@
   "files": [
    "ki-test.js",
    "stimme-gespraech.js"
+  ]
+ },
+ "Letter, card or receipt. Butler recognises it.": {
+  "ru": "Письмо, карта или чек. Butler узнает сам.",
+  "de": "Brief, Karte oder Kassenbon. Butler erkennt es selbst.",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Page %n. Just take the photo.": {
+  "ru": "Страница %n. Просто сфотографируйте.",
+  "de": "Seite %n. Einfach fotografieren.",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Is this right?": {
+  "ru": "Всё верно?",
+  "de": "Stimmt das so?",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Please check": {
+  "ru": "Проверьте, пожалуйста",
+  "de": "Bitte kurz prüfen",
+  "files": [
+   "klar.js",
+   "wallet.js"
+  ]
+ },
+ "Butler could not read the text. Give the document a name with “Change something”.": {
+  "ru": "Butler не смог прочитать текст. Назовите документ сами через «Изменить».",
+  "de": "Butler konnte den Text nicht lesen. Geben Sie dem Dokument über „Etwas ändern“ einen Namen.",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Deadline: %d": {
+  "ru": "Срок: %d",
+  "de": "Frist: %d",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Object by %d": {
+  "ru": "Обжаловать до %d",
+  "de": "Einspruch bis %d",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Pay by %d": {
+  "ru": "Оплатить до %d",
+  "de": "Zahlen bis %d",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Butler reminds you beforehand": {
+  "ru": "Butler напомнит заранее",
+  "de": "Butler erinnert Sie vorher",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "No deadline found": {
+  "ru": "Срок не найден",
+  "de": "Keine Frist gefunden",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Please check the letter yourself": {
+  "ru": "Посмотрите сами на письмо",
+  "de": "Bitte selbst im Brief nachsehen",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "To pay: %a €": {
+  "ru": "К оплате: %a €",
+  "de": "Zu zahlen: %a €",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "You get back: %a €": {
+  "ru": "Вернут: %a €",
+  "de": "Sie bekommen: %a €",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Folder %f": {
+  "ru": "Папка «%f»",
+  "de": "Ordner %f",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "you will find it there": {
+  "ru": "там Вы его найдёте",
+  "de": "dort finden Sie es wieder",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Yes, file it": {
+  "ru": "Да, сохранить",
+  "de": "Ja, ablegen",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Change something": {
+  "ru": "Что-то изменить",
+  "de": "Etwas ändern",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Another page": {
+  "ru": "Ещё страница",
+  "de": "Noch eine Seite",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Document filed": {
+  "ru": "Документ сохранён",
+  "de": "Dokument abgelegt",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Deadline entered": {
+  "ru": "Срок записан",
+  "de": "Frist eingetragen",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Answer now": {
+  "ru": "Ответить сейчас",
+  "de": "Jetzt antworten",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Later, to Start": {
+  "ru": "Позже, на Start",
+  "de": "Später, zum Start",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "To Start": {
+  "ru": "На Start",
+  "de": "Zum Start",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "View the document": {
+  "ru": "Посмотреть документ",
+  "de": "Dokument ansehen",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Put into the wallet": {
+  "ru": "Положить в Wallet",
+  "de": "In die Wallet legen",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "It is in the wallet": {
+  "ru": "Лежит в Wallet",
+  "de": "Liegt in der Wallet",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Photo from the phone": {
+  "ru": "Фото из телефона",
+  "de": "Foto vom Telefon",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Show all folders": {
+  "ru": "Показать все папки",
+  "de": "Alle Ordner zeigen",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Your documents will appear here. Start with the first one.": {
+  "ru": "Здесь появятся Ваши документы. Начните с первого.",
+  "de": "Hier erscheinen Ihre Dokumente. Beginnen Sie mit dem ersten.",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "%n new documents": {
+  "ru": "Новые документы: %n",
+  "de": "%n neue Dokumente",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Butler asks you to have a look": {
+  "ru": "Butler просит проверить",
+  "de": "Butler bittet um einen Blick",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Butler found these cards in your documents. Switch off what you do not want.": {
+  "ru": "Butler нашёл карты в Ваших документах. Лишнее выключите.",
+  "de": "Butler hat diese Karten in Ihren Dokumenten gefunden. Was nicht hinein soll, schalten Sie aus.",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Details": {
+  "ru": "Данные",
+  "de": "Angaben",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "What to do next": {
+  "ru": "Что делать дальше",
+  "de": "So geht es weiter",
+  "files": [
+   "klar.js"
+  ]
+ },
+ "Previous view": {
+  "ru": "Предыдущий вид",
+  "de": "Vorherige Ansicht",
+  "files": [
+   "klar.js",
+   "start-einfach.js",
+   "zart.js"
+  ]
+ },
+ "New, simple view": {
+  "ru": "Новый, простой вид",
+  "de": "Neue, einfache Ansicht",
+  "files": [
+   "klar.js"
   ]
  },
  "＋ more fields: title, middle name, website, department …": {
@@ -19231,6 +19492,20 @@
    "scan-ergebnis.js"
   ]
  },
+ "Send the missing papers by %d.": {
+  "ru": "Отправить недостающие документы до %d.",
+  "de": "Fehlende Unterlagen bis %d schicken.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
+ "Papers are asked for.": {
+  "ru": "Просят прислать документы.",
+  "de": "Es werden Unterlagen verlangt.",
+  "files": [
+   "scan-ergebnis.js"
+  ]
+ },
  "Nothing to do – %a € come back. Just keep it.": {
   "ru": "Ничего делать не нужно — придёт возврат %a €. Просто сохранить.",
   "de": "Nichts zu tun – %a € kommen zurück. Nur aufbewahren.",
@@ -20777,14 +21052,6 @@
   "de": "Noch %n Ordner",
   "files": [
    "start-einfach.js"
-  ]
- },
- "Previous view": {
-  "ru": "Старый вид приложения",
-  "de": "Frühere Ansicht",
-  "files": [
-   "start-einfach.js",
-   "zart.js"
   ]
  },
  "New simple view": {
@@ -23543,13 +23810,6 @@
  "Recognised: %n. Is that right?": {
   "ru": "Узнал: %n. Всё верно?",
   "de": "%n erkannt. Stimmt das?",
-  "files": [
-   "wallet.js"
-  ]
- },
- "Please check": {
-  "ru": "Проверьте, пожалуйста",
-  "de": "Bitte prüfen Sie",
   "files": [
    "wallet.js"
   ]

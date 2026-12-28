@@ -14,6 +14,7 @@ const ERG_S={sum:['Главное','Das Wichtigste','The key points'],from:['О�
  aPay:['Оплатить %a € до %d.','Bis %d %a € überweisen.','Pay %a € by %d.'],
  aObj:['Проверьте решение. Обжаловать можно до %d.','Bescheid prüfen. Einspruch ist bis %d möglich.','Check the notice. An objection is possible until %d.'],
  aDue:['Сделать до %d.','Bis %d erledigen.','Get it done by %d.'],
+ aReq:['Отправить недостающие документы до %d.','Fehlende Unterlagen bis %d schicken.','Send the missing papers by %d.'],aReq0:['Просят прислать документы.','Es werden Unterlagen verlangt.','Papers are asked for.'],
  aRef:['Ничего делать не нужно — придёт возврат %a €. Просто сохранить.','Nichts zu tun – %a € kommen zurück. Nur aufbewahren.','Nothing to do – %a € come back. Just keep it.'],
  aNone:['Ничего делать не нужно — просто сохранить.','Nichts zu tun – nur ablegen.','Nothing to do – just file it.'],
  aDun:['Это напоминание об оплате! Оплатите быстро или свяжитесь с отправителем.','Das ist eine Mahnung! Bitte schnell zahlen oder beim Absender melden.','This is a payment reminder! Please pay soon or contact the sender.'],
@@ -37,9 +38,11 @@ const ergt=(k,o)=>{let s=cv5n(ERG_S[k]||[k]);if(o)for(const p in o)s=s.split('%'
 const ERG_TAX=[[/lohnsteuerbescheinigung|ausdruck der elektronischen lohnsteuer/i,'Lohnsteuerbescheinigung'],[/beitragsbescheinigung|bescheinigung (?:über|ueber) (?:die )?(?:beitr|zulage)|riester|r(?:ü|ue)rup/i,'Beitragsbescheinigung'],
  [/kindergeld|familienkasse/i,'Kindergeld']];
 /* called at the end of scClassify (scanner.js): adds year, Mahnung, tax and a better title */
-function ergEnrich(c,t){t=String(t||'');c.yr=(t.match(/(?:f(?:ü|ue)r|Jahr|Kalenderjahr|Veranlagungszeitraum|Bescheinigungszeitraum)\s*:?\s*(?:\d{2}\.\d{2}\.)?\s*(20\d\d)/i)||[])[1]||'';
+function ergEnrich(c,t){t=String(t||'');c.tx=t;c.yr=(t.match(/(?:f(?:ü|ue)r|Jahr|Kalenderjahr|Veranlagungszeitraum|Bescheinigungszeitraum)\s*:?\s*(?:\d{2}\.\d{2}\.)?\s*(20\d\d)/i)||[])[1]||'';
  c.dun=/\b(?:\d\.\s*)?mahnung\b|zahlungserinnerung|letzte erinnerung/i.test(t);
  if(c.dun&&!/mahnung|erinnerung/i.test(c.title||''))c.title=[c.org&&c.org.length<48?c.org:'','Mahnung'].filter(Boolean).join(' · ');
+ /* v181 – an office asks for papers: that is not a Steuerbescheid */
+ if(!c.dun&&/(?:anforderung|nachreichung|einreichung) (?:von|der|fehlender) (?:\w+ )?unterlagen|(?:fehlende[nr]?|folgende[nr]?|noch) (?:\w+ )?unterlagen|reichen sie .{0,60}(?:unterlagen|nachweise)/i.test(t)&&!/bescheid (?:für|fuer) 20\d\d/i.test(t)){c.req=1;c.title=[c.org&&c.org.length<48?c.org:'','Unterlagen einreichen'].filter(Boolean).join(' · ')}
  if(c.type==='taxnote'){c.tax=c.yr||'?';return c}
  for(const[re,nm]of ERG_TAX)if(re.test(t)){const y=c.yr||String(new Date().getFullYear()-1);c.tax=y;if(!new RegExp(nm,'i').test(c.title||''))c.title=[nm,y].join(' ')+(c.org&&c.org.length<40?' · '+c.org:'');break}
  return c}
@@ -49,6 +52,7 @@ function ergWhen(k){let n=0;try{n=stDays(k)}catch{n=Math.round((new Date(k+'T12:
  return n<0?{t:ergt('late'),c:'r'}:n===0?{t:ergt('today'),c:'r'}:n===1?{t:ergt('tmw'),c:'y'}:{t:ergt('inN',{n}),c:n<=7?'y':'g'}}
 function ergAction(c){const d=c.due?ergDate(c.due):'',a=ergEur(c.amt);
  if(c.dun)return ergt('aDun');
+ if(c.req)return c.due?ergt('aReq',{d}):ergt('aReq0');
  if(c.dueK==='objection'&&c.due)return ergt('aObj',{d});
  if(c.sign==='-'&&c.amt&&c.due)return ergt('aPay',{a,d});
  if(c.due)return ergt('aDue',{d});

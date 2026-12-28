@@ -52,15 +52,30 @@ try {
 // v147 – the extra languages live in i18n/<lang>.js. The chosen language is remembered outside the (maybe encrypted) data,
 // so index.html can load its file before the app starts; switching to another one loads it now and draws the screen again.
 const LANG_X = /^(tr|pl|fr|es|it|uk|ro|bg|sr|hr)$/;
-const langLoading = {};
+// v181 – a missing dictionary used to stay unnoticed: the app then showed English with a few old words of the chosen language.
+// Now it is tried again (after 1.5 s, 4 s, 10 s, 30 s, when the net comes back, when the app is opened again) and says so.
+// Only the languages without own texts in the old core need the big alias file.
+const LANG_AL = /^(it|uk|ro|bg|sr|hr)$/, langHas = l => !!(window.I18N && window.I18N[l]) && (!LANG_AL.test(l) || !!window.I18N_AL);
+const LANG_W = { tr: 'Türkçe metinler yükleniyor …', pl: 'Wczytywanie polskich tekstów …', fr: 'Chargement des textes français …', es: 'Cargando los textos en español …', uk: 'Завантажуються українські тексти …' };
+const langLoading = {}; let langTry = 0, langT = 0;
 function langLoad(l) {
-  if (!LANG_X.test(l || '')) return Promise.resolve(true);
-  if (window.I18N && window.I18N[l] && window.I18N_AL) return Promise.resolve(true);
+  if (!LANG_X.test(l || '') || langHas(l)) return Promise.resolve(true);
   if (langLoading[l]) return langLoading[l];
   const v = (String(NT).match(/^\d+/) || ['0'])[0];
-  const one = src => new Promise(res => { const s = document.createElement('script'); s.src = src + '?v=' + v; s.onload = () => res(true); s.onerror = () => res(false); document.head.appendChild(s); });
-  return (langLoading[l] = (window.I18N_AL ? Promise.resolve(true) : one('i18n/alias.js')).then(() => one('i18n/' + l + '.js')).then(ok => { if (!ok) delete langLoading[l]; return ok; }));
+  const one = src => new Promise(res => { const s = document.createElement('script'); s.src = src + '?v=' + v + (langTry ? '&t=' + langTry : ''); s.onload = () => res(true); s.onerror = () => { s.remove(); res(false); }; document.head.appendChild(s); });
+  return (langLoading[l] = Promise.all([LANG_AL.test(l) && !window.I18N_AL ? one('i18n/alias.js') : true, window.I18N && window.I18N[l] ? true : one('i18n/' + l + '.js')]).then(() => { delete langLoading[l]; return langHas(l); }));
 }
+function langCheck() {
+  const l = g && g.lang; if (!LANG_X.test(l || '') || langHas(l) || langLoading[l]) return;
+  langLoad(l).then(ok => {
+    clearTimeout(langT); if (g.lang !== l) return;
+    if (ok) { langTry = 0; v(); return; }
+    if (!langTry && LANG_W[l]) try { T(LANG_W[l], 4000); } catch { }
+    langT = setTimeout(langCheck, [1500, 4000, 10000, 30000][Math.min(langTry++, 3)]);
+  });
+}
+addEventListener('online', () => { langTry = langTry ? 1 : 0; langCheck(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) langCheck(); });
 window.__bdLang = langLoad;
 Hooks.on('save', () => { try { if (g && g.lang && localStorage.getItem('bd.lang') !== g.lang) localStorage.setItem('bd.lang', g.lang); } catch { } });
-Hooks.on('render', () => { try { const l = g && g.lang; if (LANG_X.test(l || '') && !(window.I18N && window.I18N[l])) langLoad(l).then(ok => { if (ok) v(); }); } catch (e) { Hooks.err('langload', e); } });
+Hooks.on('render', () => { try { if (!langTry) langCheck(); } catch (e) { Hooks.err('langload', e); } });

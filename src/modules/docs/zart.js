@@ -83,7 +83,7 @@ const ZT_M=[['b','id','pers','data-act="zlopen" data-k="pers"'],['s','amt','beh'
 function ztMore(h){const b=document.createElement('template');b.innerHTML=h;const sc=b.content.querySelector('.screen');if(!sc)return h;const off=`<button type="button" class="pclink ezmo" data-zt="off">${i(ztt('off'))}</button>`;if(m.ezMh)return h.replace(/<\/div>\s*$/,off+'</div>');
  const L=sc.querySelector('.ezml');if(!L)return h;sc.classList.add('ztmo');
  const bd=s=>{const e=s&&sc.querySelector('.dht'+s+' em');return e?e.textContent.trim():''},nz=ztNeu();
- const W=document.createElement('template');W.innerHTML=`<div class="ztg ezml">${ZT_M.map(z=>ztTile(z[0],z[1],typeof z[2]==='function'?z[2]():ztt(z[2]),'',z[3],{b:z[1]==='mail'?nz||'':z[1]==='ppl'?bd('.fdtile'):''})).join('')}</div>`;L.replaceWith(W.content);
+ const W=document.createElement('template');W.innerHTML=`<div class="ztg ezml">${ZT_M.filter(z=>!klOn()||m.klAll||KL_M.includes(z[1])).map(z=>ztTile(z[0],z[1],typeof z[2]==='function'?z[2]():ztt(z[2]),'',z[3],{b:z[1]==='mail'?nz||'':z[1]==='ppl'?bd('.fdtile'):''})).join('')}</div>`;L.replaceWith(W.content);
  return b.innerHTML}
 /* ---------- the glass drop ---------- */
 const ZT_D='.faseg,.bdseg,.fztabs.vatabs';

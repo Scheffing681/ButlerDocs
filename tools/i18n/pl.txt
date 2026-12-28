@@ -3423,3 +3423,39 @@
 3421	sprawdzone
 3422	Nowy widok z kafelkami
 3423	Zabezpieczenie
+3424	List, karta lub paragon. Butler sam rozpozna.
+3425	Strona %n. Wystarczy zrobić zdjęcie.
+3426	Czy to się zgadza?
+3427	Butler nie mógł odczytać tekstu. Proszę nazwać dokument przez „Zmień coś”.
+3428	Termin: %d
+3429	Odwołanie do %d
+3430	Zapłacić do %d
+3431	Butler przypomni wcześniej
+3432	Nie znaleziono terminu
+3433	Proszę samemu sprawdzić w liście
+3434	Do zapłaty: %a €
+3435	Otrzyma Pan/Pani: %a €
+3436	Folder „%f”
+3437	tam go Pan/Pani znajdzie
+3438	Tak, zapisz
+3439	Zmień coś
+3440	Jeszcze jedna strona
+3441	Dokument zapisany
+3442	Termin wpisany
+3443	Odpowiedz teraz
+3444	Później, na Start
+3445	Na Start
+3446	Zobacz dokument
+3447	Włóż do portfela
+3448	Jest w portfelu
+3449	Zdjęcie z telefonu
+3450	Pokaż wszystkie foldery
+3451	Tu pojawią się Pana/Pani dokumenty. Proszę zacząć od pierwszego.
+3452	Nowe dokumenty: %n
+3453	Butler prosi o rzut oka
+3454	Butler znalazł te karty w dokumentach. Niepotrzebne proszę wyłączyć.
+3455	Dane
+3456	Co dalej
+3457	Nowy, prosty widok
+3458	Wysłać brakujące dokumenty do %d.
+3459	Urząd prosi o dokumenty.

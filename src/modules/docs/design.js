@@ -23,7 +23,7 @@ function bdApply(){try{const r=document.documentElement;if(!bdOn()){if(r.dataset
  if(r.dataset.sm)delete r.dataset.sm;try{const lg=String(g.lang||'de').slice(0,2);if(r.lang!==lg)r.lang=lg}catch{}/* v68: right hyphenation for ru/uk/tr */
  const v2=bdDark()?'dunkel':'hell',a=BD_ACC[g.bdAcc]?g.bdAcc:'tuerkis';if(r.dataset.bd!==v2)r.dataset.bd=v2;if(r.dataset.bda!==a)r.dataset.bda=a;
  r.style.setProperty('--bd-acc',BD_ACC[a][v2==='dunkel'?1:0]);r.style.colorScheme=v2==='dunkel'?'dark':'light';
- const mt=document.querySelector('meta[name="theme-color"]');mt&&mt.setAttribute('content',v2==='dunkel'?'#081216':'#F6F4EE');try{document.body.style.setProperty('background-color',v2==='dunkel'?'#081216':'#F6F4EE','important')}catch{}}catch(e){Hooks.err('bdapply',e)}}
+ const mt=document.querySelector('meta[name="theme-color"]');const eg=(()=>{try{return crOn()}catch{return!1}})()?v2==='dunkel'?'#12180E':'#FCFBF3':v2==='dunkel'?'#081216':'#F6F4EE';/* one colour for the strip above the app: the iPhone keeps the first one it sees */mt&&mt.setAttribute('content',eg);try{document.body.style.setProperty('background-color',eg,'important')}catch{}}catch(e){Hooks.err('bdapply',e)}}
 Hooks.on('render',bdApply);
 try{bdMQ&&bdMQ.addEventListener('change',()=>{bdApply()})}catch{}
 try{new MutationObserver(()=>{if(bdOn()&&document.documentElement.dataset.sm)bdApply()}).observe(document.documentElement,{attributes:!0,attributeFilter:['data-sm','data-style']})}catch{}

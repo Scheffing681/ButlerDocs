@@ -1685,7 +1685,7 @@ check('v181: Start on one screen with the real week; Dokumente without empty fol
  G.bdTheme='dunkel';Tt.v();await W(300);const dark=document.documentElement.dataset.bd==='dunkel'&&/rgb\(2[0-9]{2}/.test(getComputedStyle(q('.crt')).color);G.bdTheme='hell';Tt.v();
  Tt.R('dall');Tt.m().klAll=1;Tt.v();await W(300);q('[data-cr=off]').click();await W(300);const off=!!q('.klh .ztq')&&!document.documentElement.dataset.cr;Tt.R('dall');Tt.m().klAll=1;Tt.v();await W(300);q('[data-cr=on]').click();await W(300);const on=!!q('.crg');
  G.stOld=1;G.events=E0;G.tasks=TK;G.mail=ML;G.brf.items=BI;G.pn=P0;G.fs=F0;G.nz=N0;G.wg=W0;Tt.save();Tt.R('home');Tt.v();return{start,badge,wide,hot,fold,open,done,later,back,cat,read,zero,dark,off,on}});
-check('v182: one design – six tiles, one line; the bell: important on top, letters folded, done/later/back, categories, all read without touching the letters, dark, previous view',Object.values(r).every(x=>x===true),JSON.stringify(r))}
+check('v184: one design – six tiles, one line; the bell: important on top, letters folded, done/later/back, categories, all read without touching the letters, dark, previous view',Object.values(r).every(x=>x===true),JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

@@ -3716,3 +3716,106 @@
 3715	Sayaçta şimdi yaklaşık %n km var
 3716	Düzenli yolculuklarınızdan
 3717	Kitabım
+3718	Benim
+3719	Başka kimin belgeleri?
+3720	Ad (kişi)
+3721	Kendiniz yazın
+3722	Bu kim (isteğe bağlı)
+3723	Örneğin: oğlum
+3724	Fotoğraf seç
+3725	“Aile” bölümünden al
+3726	Buradan kaldır
+3727	Belgeler ve kişi uygulamada kalır.
+3728	Değiştir veya kaldır
+3729	En önemliler
+3730	Geçerli
+3731	Süresi dolan
+3732	Son belgeler
+3733	Her şey yolunda
+3734	Süresi doldu
+3735	Geçerlilik tarihini girin
+3736	%t: süresi %n gün sonra doluyor. Yenisi birkaç hafta sürer.
+3737	%t: süresi doldu. Yenisini çıkarma zamanı.
+3738	eksik: %t. Fotoğrafını çekin ya da söyleyin.
+3739	tüm belgeler burada.
+3740	%t: süresi %n gün sonra doluyor.
+3741	Değiştir
+3742	Belge listem
+3743	Liste
+3744	var
+3745	yakında
+3746	Listeyi değiştir
+3747	İhtiyacınız olanları işaretleyin.
+3748	Kendi belgeniz
+3749	Örneğin: avcılık belgesi
+3750	Hepsini yanınıza alın
+3751	Belgeler tek dosyada, örneğin resmi daire için
+3752	Birleştir
+3753	Henüz taranmış belge yok.
+3754	Dosya hazırlanıyor …
+3755	Dosya hazır
+3756	Belgelerim
+3757	Göster
+3758	Cüzdanda
+3759	Kopyala
+3760	Henüz numara yok
+3761	Henüz tarama yok. Lütfen fotoğraf çekin.
+3762	Veriliş tarihi
+3763	Aslının yeri
+3764	Örneğin: mavi dosya
+3765	Yerini yaz
+3766	Bilgileri değiştir
+3767	Sayfalar, metin ve diğerleri
+3768	Kimin belgesi
+3769	Hangi belge
+3770	Üzerinde yazı olan kopya
+3771	“Yalnızca banka için” yazısı ve tarih. Daha güvenlidir.
+3772	Olduğu gibi
+3773	Yazısız normal dosya
+3774	Belge kayıp mı?
+3775	Butler adım adım yol gösterir
+3776	Yardım
+3777	Şimdi ne yapmalı
+3778	Belge bulundu
+3779	Kaybı bildirdiyseniz, belgenin bulunduğunu daireye haber verin.
+3780	Kayıp
+3781	Çevrimiçi işlevi kapattırın: 116 116
+3782	Gece gündüz, Almanya içinden ücretsiz. Yurt dışından: +49 116 116.
+3783	Kaybı nüfus dairesine bildirin
+3784	Bu zorunludur, mümkün olduğunca çabuk
+3785	Çalındıysa: polise bildirin
+3786	Yeni belge için şahsen başvurun
+3787	Fotoğraf ve başka bir belge götürün. Başka ne gerektiğini daire söyler.
+3788	Ehliyet dairesinden yenisini isteyin
+3789	Geçici belge isteyin. Ehliyetsiz araç kullanmayın.
+3790	Yabancılar dairesine bildirin
+3791	Sağlık sigortasına bildirin
+3792	Yeni kart gönderir
+3793	Belgeyi veren nüfus dairesinden yenisini isteyin
+3794	Numarayı Federal Merkezi Vergi Dairesinden isteyin
+3795	Mektupla gelir. Vergi kararında da yazar.
+3796	Numarayı sağlık veya emeklilik sigortasına sorun
+3797	Nüfus dairesinden yeni belge alın
+3798	Belgenin verildiği yere sorun
+3799	3 ay önce hatırlat
+3800	Takvim kaydı: %d
+3801	%t: yenisi için başvurun
+3802	Yüzle veya kodla aç
+3803	Bu belgelerin numaraları ve taramaları kilitlidir. Cüzdan kodsuz açılır.
+3804	Önce bir kod belirleyin, sonra yeniden açın
+3805	Siz misiniz?
+3806	Yüzle aç
+3807	Sesle söyle
+3808	Örneğin: pasaport, numara, geçerlilik tarihi
+3809	Sonraki belge buraya konur
+3810	Belge yerinde
+3811	Sesle ekle
+3812	Örneğin şöyle söyleyin: “Pasaport, numara C01X00T47, 12 Mart 2030 tarihine kadar geçerli”.
+3813	Nereye konsun
+3814	Doğru, kaydet
+3815	Tekrar söyle
+3816	Bu belge zaten var. Onu tamamlayacağım.
+3817	Başka bir belge
+3818	Pasaport
+3819	Vergi kimlik numarası
+3820	Emeklilik sigortası numarası

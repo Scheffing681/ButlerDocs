@@ -42,6 +42,7 @@
    "business.js",
    "karriere2.js",
    "mappen.js",
+   "persoenlich.js",
    "screens-glas.js",
    "startplan.js",
    "steuer-plus.js",
@@ -140,6 +141,7 @@
    "abo.js",
    "kauf-gesund.js",
    "passwoerter.js",
+   "persoenlich.js",
    "schutz.js",
    "sicherheit.js"
   ]
@@ -1075,6 +1077,7 @@
    "nachlass-plus.js",
    "nav-edit.js",
    "passwoerter.js",
+   "persoenlich.js",
    "sicherheit.js",
    "start-einfach.js",
    "steuer-plus.js",
@@ -1241,7 +1244,8 @@
   "files": [
    "akte.js",
    "fristen-ampel.js",
-   "kauf-gesund.js"
+   "kauf-gesund.js",
+   "persoenlich.js"
   ]
  },
  "Everything": {
@@ -2346,6 +2350,7 @@
   "de": "Impfpass",
   "files": [
    "areas-glas.js",
+   "persoenlich.js",
    "wallet.js"
   ]
  },
@@ -2662,7 +2667,8 @@
   "de": "Fotografieren",
   "files": [
    "auto.js",
-   "familie-dok.js"
+   "familie-dok.js",
+   "persoenlich.js"
   ]
  },
  "Best from the side": {
@@ -2944,6 +2950,7 @@
   "de": "Führerschein",
   "files": [
    "auto.js",
+   "persoenlich.js",
    "reisen.js",
    "wallet.js"
   ]
@@ -3002,14 +3009,16 @@
   "ru": "Выбрать файл",
   "de": "Datei auswählen",
   "files": [
-   "auto.js"
+   "auto.js",
+   "persoenlich.js"
   ]
  },
  "Link an existing one": {
   "ru": "Связать имеющийся",
   "de": "Vorhandenes verknüpfen",
   "files": [
-   "auto.js"
+   "auto.js",
+   "persoenlich.js"
   ]
  },
  "The paper is already in the app": {
@@ -3382,6 +3391,7 @@
    "kalender-nz.js",
    "kontakte-neu.js",
    "nachlass-plus.js",
+   "persoenlich.js",
    "seiten.js",
    "steuer-plus.js",
    "steuerzentrum.js",
@@ -3702,7 +3712,8 @@
   "ru": "Выбрать",
   "de": "Auswählen",
   "files": [
-   "auto.js"
+   "auto.js",
+   "persoenlich.js"
   ]
  },
  "Starting point": {
@@ -4728,6 +4739,7 @@
    "klar.js",
    "mappe-sache.js",
    "nachlass-plus.js",
+   "persoenlich.js",
    "start-einfach.js"
   ]
  },
@@ -5411,6 +5423,7 @@
    "mappe-butler.js",
    "nachlass-plus.js",
    "passwoerter.js",
+   "persoenlich.js",
    "reliability.js",
    "sicherheit.js",
    "start-glas.js",
@@ -5468,6 +5481,7 @@
   "files": [
    "behoerden-termine.js",
    "briefe.js",
+   "persoenlich.js",
    "werkzeuge.js"
   ]
  },
@@ -5803,6 +5817,7 @@
    "briefe.js",
    "business-plus.js",
    "passwoerter.js",
+   "persoenlich.js",
    "schutz.js",
    "wallet.js"
   ]
@@ -6043,6 +6058,7 @@
    "behoerden.js",
    "eingang-smart.js",
    "mappen.js",
+   "persoenlich.js",
    "wallet.js"
   ]
  },
@@ -7551,6 +7567,7 @@
   "files": [
    "briefe.js",
    "design.js",
+   "persoenlich.js",
    "post-gespraech.js",
    "wallet.js"
   ]
@@ -9082,7 +9099,8 @@
   "de": "Gesamt",
   "files": [
    "business.js",
-   "finanzen.js"
+   "finanzen.js",
+   "persoenlich.js"
   ]
  },
  "The text is set by itself: «Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.» Mandatory data (name, address, tax no., date, no.) comes from «My business».": {
@@ -9609,7 +9627,8 @@
   "de": "bis %d",
   "files": [
    "business.js",
-   "kalender-nz.js"
+   "kalender-nz.js",
+   "persoenlich.js"
   ]
  },
  "No open deadlines": {
@@ -9877,6 +9896,7 @@
   "files": [
    "butler-meldet.js",
    "mappen.js",
+   "persoenlich.js",
    "reisen.js",
    "wallet.js"
   ]
@@ -11106,6 +11126,7 @@
   "files": [
    "doc-kompakt.js",
    "mappen.js",
+   "persoenlich.js",
    "wallet.js"
   ]
  },
@@ -11127,7 +11148,8 @@
   "ru": "без срока",
   "de": "ohne Ablauf",
   "files": [
-   "doc-kompakt.js"
+   "doc-kompakt.js",
+   "persoenlich.js"
   ]
  },
  "Pages, text & more ›": {
@@ -13454,7 +13476,8 @@
    "finanzen2.js",
    "karriere2.js",
    "nachlass-plus.js",
-   "notizen.js"
+   "notizen.js",
+   "persoenlich.js"
   ]
  },
  "What I did": {
@@ -15577,7 +15600,8 @@
   "ru": "Всё верно?",
   "de": "Stimmt das so?",
   "files": [
-   "klar.js"
+   "klar.js",
+   "persoenlich.js"
   ]
  },
  "Please check": {
@@ -17785,6 +17809,7 @@
   "de": "Aufenthaltstitel",
   "files": [
    "mappen.js",
+   "persoenlich.js",
    "wallet.js"
   ]
  },
@@ -18039,6 +18064,7 @@
   "de": "Geburtsurkunde",
   "files": [
    "mappen.js",
+   "persoenlich.js",
    "start.js"
   ]
  },
@@ -18053,7 +18079,8 @@
   "ru": "Свидетельство о браке",
   "de": "Heiratsurkunde",
   "files": [
-   "mappen.js"
+   "mappen.js",
+   "persoenlich.js"
   ]
  },
  "if married": {
@@ -18068,6 +18095,7 @@
   "de": "Meldebescheinigung",
   "files": [
    "mappen.js",
+   "persoenlich.js",
    "start.js"
   ]
  },
@@ -19912,6 +19940,7 @@
   "de": "Code",
   "files": [
    "passwoerter.js",
+   "persoenlich.js",
    "sicherheit.js"
   ]
  },
@@ -20141,6 +20170,794 @@
    "passwoerter.js"
   ]
  },
+ "My own": {
+  "ru": "Мои",
+  "de": "Meine",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Whose documents as well?": {
+  "ru": "Чьи ещё документы?",
+  "de": "Wessen Dokumente noch?",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "First name": {
+  "ru": "Имя",
+  "de": "Name",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Write it yourself": {
+  "ru": "Напишите сами",
+  "de": "Selbst eintragen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Who is this (optional)": {
+  "ru": "Кто это (можно не писать)",
+  "de": "Wer ist das (freiwillig)",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "For example: son": {
+  "ru": "Например: сын",
+  "de": "Zum Beispiel: Sohn",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Choose a photo": {
+  "ru": "Поставить фото",
+  "de": "Foto wählen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Take from “Family”": {
+  "ru": "Взять из «Семьи»",
+  "de": "Aus «Familie» nehmen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Remove from here": {
+  "ru": "Убрать отсюда",
+  "de": "Hier entfernen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "The documents and the person stay in the app.": {
+  "ru": "Документы и сам человек останутся в приложении.",
+  "de": "Dokumente und Person bleiben in der App.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Change or remove": {
+  "ru": "Изменить или убрать",
+  "de": "Ändern oder entfernen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Most important": {
+  "ru": "Главные",
+  "de": "Die wichtigsten",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "swipe ›": {
+  "ru": "листайте ›",
+  "de": "wischen ›",
+  "files": [
+   "persoenlich.js",
+   "raum.js"
+  ]
+ },
+ "Still valid": {
+  "ru": "Действуют",
+  "de": "Gültig",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "No longer valid": {
+  "ru": "Истекли",
+  "de": "Abgelaufen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Latest documents": {
+  "ru": "Недавние",
+  "de": "Zuletzt",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "%n days left": {
+  "ru": "Осталось %n дн.",
+  "de": "Noch %n Tage",
+  "files": [
+   "persoenlich.js",
+   "start-einfach.js",
+   "vertraege-abos.js",
+   "wallet.js"
+  ]
+ },
+ "All good": {
+  "ru": "Всё хорошо",
+  "de": "Alles gut",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Has expired": {
+  "ru": "Срок истёк",
+  "de": "Abgelaufen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Enter the expiry date": {
+  "ru": "Впишите срок",
+  "de": "Ablaufdatum eintragen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Butler suggests:": {
+  "ru": "Butler советует:",
+  "de": "Butler rät:",
+  "files": [
+   "persoenlich.js",
+   "raum.js"
+  ]
+ },
+ "%t runs out in %n days. A new one takes several weeks.": {
+  "ru": "%t: срок кончается, осталось %n дн. Новый делают несколько недель.",
+  "de": "%t läuft in %n Tagen ab. Ein neues Dokument dauert einige Wochen.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "%t has expired. Time for a new one.": {
+  "ru": "%t: срок истёк. Пора сделать новый.",
+  "de": "%t ist abgelaufen. Zeit für ein neues Dokument.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "missing: %t. Take a photo or just say it.": {
+  "ru": "не хватает: %t. Сфотографируйте или скажите голосом.",
+  "de": "es fehlt: %t. Fotografieren oder einfach sagen.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "all documents are here.": {
+  "ru": "все документы на месте.",
+  "de": "alle Dokumente sind da.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "%t runs out in %n days.": {
+  "ru": "%t: срок кончается, осталось %n дн.",
+  "de": "%t läuft in %n Tagen ab.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Change": {
+  "ru": "Изменить",
+  "de": "Ändern",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "My set": {
+  "ru": "Мой набор",
+  "de": "Mein Satz",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Set": {
+  "ru": "Набор",
+  "de": "Satz",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "here": {
+  "ru": "есть",
+  "de": "da",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "soon": {
+  "ru": "скоро",
+  "de": "bald",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "expired": {
+  "ru": "истёк",
+  "de": "abgelaufen",
+  "files": [
+   "persoenlich.js",
+   "raum.js",
+   "wallet.js"
+  ]
+ },
+ "Change the set": {
+  "ru": "Изменить набор",
+  "de": "Satz ändern",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Tick what you need.": {
+  "ru": "Отметьте, что Вам нужно.",
+  "de": "Wählen Sie, was Sie brauchen.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Own document": {
+  "ru": "Свой документ",
+  "de": "Eigenes Dokument",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "For example: hunting licence": {
+  "ru": "Например: охотничий билет",
+  "de": "Zum Beispiel: Jagdschein",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Take everything along": {
+  "ru": "Взять всё с собой",
+  "de": "Alles mitnehmen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Documents in one file, for example for an office": {
+  "ru": "Документы одним файлом, например для ведомства",
+  "de": "Dokumente in einer Datei, zum Beispiel fürs Amt",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Put together": {
+  "ru": "Собрать",
+  "de": "Zusammenstellen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "No document with a scan yet.": {
+  "ru": "Пока нет ни одного документа со сканом.",
+  "de": "Noch kein Dokument mit Scan.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Making the file …": {
+  "ru": "Собираю файл …",
+  "de": "Datei wird erstellt …",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "The file is ready": {
+  "ru": "Файл готов",
+  "de": "Datei ist fertig",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "My documents": {
+  "ru": "Мои документы",
+  "de": "Meine Dokumente",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Show it": {
+  "ru": "Показать",
+  "de": "Zeigen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Into the wallet": {
+  "ru": "В кошелёк",
+  "de": "In die Wallet",
+  "files": [
+   "persoenlich.js",
+   "wallet.js"
+  ]
+ },
+ "In the wallet": {
+  "ru": "В кошельке",
+  "de": "In der Wallet",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Copy it": {
+  "ru": "Скопировать",
+  "de": "Kopieren",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "No number yet": {
+  "ru": "Номер ещё не вписан",
+  "de": "Noch keine Nummer",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "No scan yet. Please take a photo.": {
+  "ru": "Скана пока нет. Сфотографируйте документ.",
+  "de": "Noch kein Scan. Bitte fotografieren.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Issued on": {
+  "ru": "Выдан",
+  "de": "Ausgestellt am",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Where the original is": {
+  "ru": "Где лежит оригинал",
+  "de": "Wo liegt das Original",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "For example: blue folder": {
+  "ru": "Например: синяя папка",
+  "de": "Zum Beispiel: blaue Mappe",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Note the place": {
+  "ru": "Записать место",
+  "de": "Ort eintragen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Change details": {
+  "ru": "Изменить данные",
+  "de": "Daten ändern",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Pages, text and more": {
+  "ru": "Страницы, текст и остальное",
+  "de": "Seiten, Text und mehr",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Whose document": {
+  "ru": "Чей документ",
+  "de": "Wem gehört es",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Which document": {
+  "ru": "Какой документ",
+  "de": "Welches Dokument",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Copy with a stamp": {
+  "ru": "Копия с надписью",
+  "de": "Kopie mit Aufdruck",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "“Only for the bank” and the date across it. This is safer.": {
+  "ru": "«Только для банка» и дата поперёк. Так безопаснее.",
+  "de": "«Nur für die Bank» und Datum quer darüber. Das ist sicherer.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "As it is": {
+  "ru": "Как есть",
+  "de": "Unverändert",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Plain file without a stamp": {
+  "ru": "Обычный файл без надписи",
+  "de": "Normale Datei ohne Aufdruck",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Document lost?": {
+  "ru": "Документ потерян?",
+  "de": "Dokument verloren?",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Butler guides you step by step": {
+  "ru": "Butler подскажет по шагам",
+  "de": "Butler führt Schritt für Schritt",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Help me": {
+  "ru": "Помочь",
+  "de": "Hilfe",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "What to do now": {
+  "ru": "Что делать сейчас",
+  "de": "Was jetzt zu tun ist",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Document found": {
+  "ru": "Документ нашёлся",
+  "de": "Dokument ist wieder da",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "If you reported the loss, tell the office that the document was found.": {
+  "ru": "Если Вы уже заявили о потере, сообщите ведомству, что документ нашёлся.",
+  "de": "Wenn Sie den Verlust gemeldet haben, sagen Sie dem Amt, dass das Dokument wieder da ist.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Lost": {
+  "ru": "Потерян",
+  "de": "Verloren",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Block the online function: 116 116": {
+  "ru": "Заблокировать онлайн-функцию: 116 116",
+  "de": "Online-Funktion sperren: 116 116",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Day and night, free within Germany. From abroad: +49 116 116.": {
+  "ru": "Круглосуточно, из Германии бесплатно. Из-за границы: +49 116 116.",
+  "de": "Rund um die Uhr, in Deutschland kostenfrei. Aus dem Ausland: +49 116 116.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Report the loss at the residents’ office": {
+  "ru": "Заявить о потере в ведомстве по делам жителей",
+  "de": "Verlust beim Bürgeramt melden",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "This is required, as soon as possible": {
+  "ru": "Это обязательно и как можно скорее",
+  "de": "Das ist Pflicht, möglichst sofort",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "If stolen: report it to the police": {
+  "ru": "Если украли: заявить в полицию",
+  "de": "Bei Diebstahl: Anzeige bei der Polizei",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Apply for a new document in person": {
+  "ru": "Подать на новый документ лично",
+  "de": "Neues Dokument persönlich beantragen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Bring a photo and another document. The office will say what else is needed.": {
+  "ru": "Возьмите фото и другой документ. Что ещё нужно, скажет ведомство.",
+  "de": "Foto und ein anderes Dokument mitnehmen. Was noch nötig ist, sagt das Amt.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Apply for a replacement at the driving licence office": {
+  "ru": "Подать на новые права в отделе водительских прав",
+  "de": "Ersatz bei der Führerscheinstelle beantragen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Ask for a temporary proof. You must not drive without the licence.": {
+  "ru": "Спросите про временное подтверждение. Без прав с собой ездить нельзя.",
+  "de": "Fragen Sie nach einem vorläufigen Nachweis. Ohne Führerschein darf man nicht fahren.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Report it to the immigration office": {
+  "ru": "Заявить в ведомстве по делам иностранцев",
+  "de": "Bei der Ausländerbehörde melden",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Tell the health insurer": {
+  "ru": "Сообщить больничной кассе",
+  "de": "Der Krankenkasse melden",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "It will send a new card": {
+  "ru": "Она пришлёт новую карту",
+  "de": "Sie schickt eine neue Karte",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Order a new certificate from the registry office that issued it": {
+  "ru": "Заказать новое свидетельство в загсе, где его выдали",
+  "de": "Neue Urkunde beim Standesamt bestellen, das sie ausgestellt hat",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Request the number from the Federal Central Tax Office": {
+  "ru": "Запросить номер в Федеральном налоговом ведомстве",
+  "de": "Nummer beim Bundeszentralamt für Steuern anfordern",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "It comes by letter. It is also on the tax assessment.": {
+  "ru": "Он придёт письмом. Ещё он стоит в налоговом решении.",
+  "de": "Sie kommt per Brief. Sie steht auch im Steuerbescheid.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Ask the health insurer or the pension insurance for the number": {
+  "ru": "Спросить номер в больничной кассе или пенсионном страховании",
+  "de": "Nummer bei der Krankenkasse oder Rentenversicherung erfragen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Get a new certificate at the residents’ office": {
+  "ru": "Взять новую справку в ведомстве по делам жителей",
+  "de": "Neue Bescheinigung beim Bürgeramt holen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Ask where the document was issued": {
+  "ru": "Спросить там, где документ выдали",
+  "de": "Bei der ausstellenden Stelle nachfragen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Remind 3 months before": {
+  "ru": "Напомнить за 3 месяца",
+  "de": "3 Monate vorher erinnern",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Calendar entry: %d": {
+  "ru": "Запись в календаре: %d",
+  "de": "Eintrag im Kalender: %d",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "%t: apply for a new one": {
+  "ru": "%t: пора подать на новый",
+  "de": "%t: neues Dokument beantragen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Open with face or code": {
+  "ru": "Открывать по лицу или коду",
+  "de": "Mit Gesicht oder Code öffnen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Numbers and scans of these documents are locked. The wallet opens without a code.": {
+  "ru": "Номера и сканы этих документов закрыты. Кошелёк открывается без кода.",
+  "de": "Nummern und Scans dieser Dokumente sind geschützt. Die Wallet öffnet ohne Code.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Please set a code first, then switch it on again": {
+  "ru": "Сначала задайте код, потом включите ещё раз",
+  "de": "Bitte zuerst einen Code festlegen, dann nochmals einschalten",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Is it you?": {
+  "ru": "Это Вы?",
+  "de": "Sind Sie das?",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Open with face": {
+  "ru": "Открыть по лицу",
+  "de": "Mit Gesicht öffnen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Say it": {
+  "ru": "Сказать голосом",
+  "de": "Einfach sagen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "For example: passport, number, valid until": {
+  "ru": "Например: паспорт, номер, до какого числа",
+  "de": "Zum Beispiel: Reisepass, Nummer, gültig bis",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "The next document goes here": {
+  "ru": "Следующий документ положу сюда",
+  "de": "Das nächste Dokument lege ich hier ab",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Document is in place": {
+  "ru": "Документ на месте",
+  "de": "Dokument ist abgelegt",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Enter by voice": {
+  "ru": "Записать голосом",
+  "de": "Per Sprache eintragen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Say for example: “Passport, number C01X00T47, valid until 12 March 2030, it is in the blue folder”.": {
+  "ru": "Скажите, например: «Загранпаспорт, номер C01X00T47, действует до 12 марта 2030 года, лежит в синей папке».",
+  "de": "Sagen Sie zum Beispiel: «Reisepass, Nummer C01X00T47, gültig bis 12. März 2030, liegt in der blauen Mappe».",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "You said": {
+  "ru": "Вы сказали",
+  "de": "Sie sagten",
+  "files": [
+   "persoenlich.js",
+   "post-gespraech.js"
+  ]
+ },
+ "Where to put it": {
+  "ru": "Куда положить",
+  "de": "Wohin damit",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Right, save it": {
+  "ru": "Верно, сохранить",
+  "de": "Stimmt, speichern",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Say it again": {
+  "ru": "Сказать ещё раз",
+  "de": "Nochmal sagen",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "This document already exists. I will add to it.": {
+  "ru": "Такой документ уже есть. Я дополню его.",
+  "de": "Dieses Dokument gibt es schon. Ich ergänze es.",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Another document": {
+  "ru": "Другой документ",
+  "de": "Anderes Dokument",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Travel passport": {
+  "ru": "Загранпаспорт",
+  "de": "Reisepass",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Tax ID number": {
+  "ru": "Налоговый номер",
+  "de": "Steuer-ID",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Pension insurance number": {
+  "ru": "Номер пенсионного страхования",
+  "de": "Rentenversicherungsnummer",
+  "files": [
+   "persoenlich.js"
+  ]
+ },
+ "Health card": {
+  "ru": "Карта медстраховки",
+  "de": "Gesundheitskarte",
+  "files": [
+   "persoenlich.js",
+   "wallet.js"
+  ]
+ },
+ "Disability card": {
+  "ru": "Удостоверение инвалида",
+  "de": "Schwerbehindertenausweis",
+  "files": [
+   "persoenlich.js",
+   "wallet.js"
+  ]
+ },
  "Personal details are replaced": {
   "ru": "Личные данные заменяются метками",
   "de": "Persönliche Angaben werden ersetzt",
@@ -20307,13 +21124,6 @@
  "Speak your letter": {
   "ru": "Скажите текст письма",
   "de": "Sprechen Sie Ihren Brief",
-  "files": [
-   "post-gespraech.js"
-  ]
- },
- "You said": {
-  "ru": "Вы сказали",
-  "de": "Sie sagten",
   "files": [
    "post-gespraech.js"
   ]
@@ -20699,13 +21509,6 @@
    "profil-glas.js"
   ]
  },
- "Butler suggests:": {
-  "ru": "Butler советует:",
-  "de": "Butler rät:",
-  "files": [
-   "raum.js"
-  ]
- },
  "“%t” runs out on %d.": {
   "ru": "«%t» истекает %d.",
   "de": "„%t“ läuft am %d ab.",
@@ -20743,26 +21546,11 @@
    "zentrale.js"
   ]
  },
- "swipe ›": {
-  "ru": "листайте ›",
-  "de": "wischen ›",
-  "files": [
-   "raum.js"
-  ]
- },
  "No deadlines. A deadline appears as soon as a document has an end date.": {
   "ru": "Сроков нет. Срок появится, когда у документа есть дата окончания.",
   "de": "Keine Fristen. Eine Frist erscheint, sobald ein Dokument ein Ablaufdatum hat.",
   "files": [
    "raum.js"
-  ]
- },
- "expired": {
-  "ru": "истёк",
-  "de": "abgelaufen",
-  "files": [
-   "raum.js",
-   "wallet.js"
   ]
  },
  "Ask Butler": {
@@ -22834,15 +23622,6 @@
   "de": "Frist morgen",
   "files": [
    "start-einfach.js"
-  ]
- },
- "%n days left": {
-  "ru": "ещё %n дн.",
-  "de": "noch %n Tage",
-  "files": [
-   "start-einfach.js",
-   "vertraege-abos.js",
-   "wallet.js"
   ]
  },
  "%n new to check": {
@@ -25508,13 +26287,6 @@
    "wallet.js"
   ]
  },
- "Health card": {
-  "ru": "Карта медстраховки",
-  "de": "Gesundheitskarte",
-  "files": [
-   "wallet.js"
-  ]
- },
  "Vehicle papers": {
   "ru": "Техпаспорт авто",
   "de": "Fahrzeugschein",
@@ -25539,13 +26311,6 @@
  "Social security": {
   "ru": "Номер соцстрахования",
   "de": "Sozialversicherung",
-  "files": [
-   "wallet.js"
-  ]
- },
- "Disability card": {
-  "ru": "Удостоверение инвалида",
-  "de": "Schwerbehindertenausweis",
   "files": [
    "wallet.js"
   ]
@@ -25686,13 +26451,6 @@
  "Show as a barcode": {
   "ru": "Показывать как штрихкод",
   "de": "Als Strichcode zeigen",
-  "files": [
-   "wallet.js"
-  ]
- },
- "Into the wallet": {
-  "ru": "В кошелёк",
-  "de": "In die Wallet",
   "files": [
    "wallet.js"
   ]

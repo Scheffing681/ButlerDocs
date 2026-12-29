@@ -3717,3 +3717,106 @@
 3715	El cuentakilómetros marca ahora unos %n km
 3716	Según sus viajes habituales
 3717	Mi libro
+3718	Los míos
+3719	¿De quién más son los documentos?
+3720	Nombre de la persona
+3721	Escríbalo usted
+3722	Quién es (opcional)
+3723	Por ejemplo: hijo
+3724	Elegir una foto
+3725	Tomar de «Familia»
+3726	Quitar de aquí
+3727	Los documentos y la persona permanecen en la aplicación.
+3728	Cambiar o quitar
+3729	Los más importantes
+3730	Vigentes
+3731	Vencidos
+3732	Más recientes
+3733	Todo en orden
+3734	Ha vencido
+3735	Indique la fecha de vencimiento
+3736	%t: vence en %n días. Uno nuevo tarda varias semanas.
+3737	%t: ha vencido. Es hora de renovarlo.
+3738	falta: %t. Haga una foto o dígalo.
+3739	todos los documentos están aquí.
+3740	%t: vence en %n días.
+3741	Cambiar
+3742	Mi conjunto
+3743	Conjunto
+3744	está
+3745	pronto
+3746	Cambiar el conjunto
+3747	Marque lo que necesite.
+3748	Documento propio
+3749	Por ejemplo: licencia de caza
+3750	Llevar todo
+3751	Documentos en un solo archivo, por ejemplo para una oficina
+3752	Reunir
+3753	Todavía no hay documentos escaneados.
+3754	Creando el archivo …
+3755	El archivo está listo
+3756	Mis documentos
+3757	Mostrar
+3758	En la cartera
+3759	Copiar
+3760	Aún sin número
+3761	Aún no hay escaneo. Haga una foto.
+3762	Expedido el
+3763	Dónde está el original
+3764	Por ejemplo: carpeta azul
+3765	Anotar el lugar
+3766	Cambiar los datos
+3767	Páginas, texto y más
+3768	De quién es el documento
+3769	Qué documento
+3770	Copia con inscripción
+3771	«Solo para el banco» y la fecha encima. Es más seguro.
+3772	Tal como está
+3773	Archivo normal sin inscripción
+3774	¿Documento perdido?
+3775	Butler le guía paso a paso
+3776	Ayuda
+3777	Qué hacer ahora
+3778	Documento encontrado
+3779	Si comunicó la pérdida, avise a la oficina de que el documento ha aparecido.
+3780	Perdido
+3781	Bloquear la función en línea: 116 116
+3782	Día y noche, gratis dentro de Alemania. Desde el extranjero: +49 116 116.
+3783	Comunicar la pérdida en la oficina de empadronamiento
+3784	Es obligatorio, lo antes posible
+3785	Si fue robado: denunciarlo a la policía
+3786	Solicitar un documento nuevo en persona
+3787	Lleve una foto y otro documento. La oficina le dirá qué más hace falta.
+3788	Solicitar un duplicado en la oficina de permisos de conducir
+3789	Pida un justificante provisional. No se puede conducir sin el permiso.
+3790	Comunicarlo en la oficina de extranjería
+3791	Avisar al seguro médico
+3792	Le enviará una tarjeta nueva
+3793	Pedir un certificado nuevo en el registro civil que lo expidió
+3794	Pedir el número a la Oficina Central Federal de Impuestos
+3795	Llega por carta. También figura en la liquidación de impuestos.
+3796	Pedir el número al seguro médico o al de pensiones
+3797	Obtener un certificado nuevo en la oficina de empadronamiento
+3798	Preguntar donde se expidió el documento
+3799	Recordar 3 meses antes
+3800	Entrada en el calendario: %d
+3801	%t: solicitar uno nuevo
+3802	Abrir con la cara o un código
+3803	Los números y escaneos de estos documentos están bloqueados. La cartera se abre sin código.
+3804	Primero cree un código y luego actívelo de nuevo
+3805	¿Es usted?
+3806	Abrir con la cara
+3807	Decirlo con la voz
+3808	Por ejemplo: pasaporte, número, válido hasta
+3809	El próximo documento se guarda aquí
+3810	El documento está en su sitio
+3811	Añadir con la voz
+3812	Diga por ejemplo: «Pasaporte, número C01X00T47, válido hasta el 12 de marzo de 2030, está en la carpeta azul».
+3813	Dónde guardarlo
+3814	Correcto, guardar
+3815	Decirlo otra vez
+3816	Este documento ya existe. Lo completaré.
+3817	Otro documento
+3818	Pasaporte
+3819	Número de identificación fiscal
+3820	Número del seguro de pensiones

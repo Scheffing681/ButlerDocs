@@ -3717,3 +3717,106 @@
 3715	Na liczniku jest teraz około %n km
 3716	Z Twoich stałych tras
 3717	Moja książka
+3718	Moje
+3719	Czyje jeszcze dokumenty?
+3720	Imię
+3721	Wpisz samodzielnie
+3722	Kto to jest (opcjonalnie)
+3723	Na przykład: syn
+3724	Wybierz zdjęcie
+3725	Weź z „Rodziny”
+3726	Usuń stąd
+3727	Dokumenty i osoba zostają w aplikacji.
+3728	Zmień lub usuń
+3729	Najważniejsze
+3730	Ważne
+3731	Po terminie
+3732	Ostatnio dodane
+3733	Wszystko w porządku
+3734	Termin minął
+3735	Wpisz termin ważności
+3736	%t: termin mija za %n dni. Nowy dokument trwa kilka tygodni.
+3737	%t: termin minął. Pora na nowy dokument.
+3738	brakuje: %t. Zrób zdjęcie albo powiedz.
+3739	wszystkie dokumenty są na miejscu.
+3740	%t: termin mija za %n dni.
+3741	Zmień
+3742	Mój zestaw
+3743	Zestaw
+3744	jest
+3745	wkrótce
+3746	Zmień zestaw
+3747	Zaznacz, czego potrzebujesz.
+3748	Własny dokument
+3749	Na przykład: karta łowiecka
+3750	Zabierz wszystko ze sobą
+3751	Dokumenty w jednym pliku, na przykład dla urzędu
+3752	Połącz w plik
+3753	Nie ma jeszcze dokumentu ze skanem.
+3754	Tworzę plik …
+3755	Plik gotowy
+3756	Moje dokumenty
+3757	Pokaż
+3758	W portfelu
+3759	Skopiuj
+3760	Brak numeru
+3761	Nie ma jeszcze skanu. Zrób zdjęcie.
+3762	Wydano
+3763	Gdzie jest oryginał
+3764	Na przykład: niebieska teczka
+3765	Zapisz miejsce
+3766	Zmień dane
+3767	Strony, tekst i reszta
+3768	Czyj dokument
+3769	Jaki dokument
+3770	Kopia z napisem
+3771	„Tylko dla banku” i data w poprzek. Tak jest bezpieczniej.
+3772	Tak jak jest
+3773	Zwykły plik bez napisu
+3774	Dokument zgubiony?
+3775	Butler poprowadzi krok po kroku
+3776	Pomoc
+3777	Co zrobić teraz
+3778	Dokument się znalazł
+3779	Jeśli utrata była zgłoszona, powiadom urząd, że dokument się znalazł.
+3780	Zgubiony
+3781	Zablokuj funkcję online: 116 116
+3782	Dzień i noc, bezpłatnie w Niemczech. Z zagranicy: +49 116 116.
+3783	Zgłoś utratę w urzędzie meldunkowym
+3784	To obowiązek, jak najszybciej
+3785	Jeśli skradziono: zgłoś na policji
+3786	Złóż osobiście wniosek o nowy dokument
+3787	Weź zdjęcie i inny dokument. Urząd powie, co jeszcze jest potrzebne.
+3788	Złóż wniosek o wtórnik w urzędzie praw jazdy
+3789	Poproś o tymczasowe zaświadczenie. Bez prawa jazdy nie wolno jeździć.
+3790	Zgłoś w urzędzie do spraw cudzoziemców
+3791	Powiadom kasę chorych
+3792	Przyśle nową kartę
+3793	Zamów nowy odpis w urzędzie stanu cywilnego, który go wydał
+3794	Poproś o numer w Federalnym Centralnym Urzędzie Podatkowym
+3795	Przychodzi listem. Jest też na decyzji podatkowej.
+3796	Zapytaj o numer w kasie chorych lub ubezpieczeniu emerytalnym
+3797	Odbierz nowe zaświadczenie w urzędzie meldunkowym
+3798	Zapytaj tam, gdzie wydano dokument
+3799	Przypomnij 3 miesiące wcześniej
+3800	Wpis w kalendarzu: %d
+3801	%t: złóż wniosek o nowy
+3802	Otwieraj twarzą lub kodem
+3803	Numery i skany tych dokumentów są zamknięte. Portfel otwiera się bez kodu.
+3804	Najpierw ustaw kod, potem włącz ponownie
+3805	Czy to Ty?
+3806	Otwórz twarzą
+3807	Powiedz głosem
+3808	Na przykład: paszport, numer, ważny do
+3809	Następny dokument trafi tutaj
+3810	Dokument jest na miejscu
+3811	Dodaj głosem
+3812	Powiedz na przykład: „Paszport, numer C01X00T47, ważny do 12 marca 2030, leży w niebieskiej teczce”.
+3813	Gdzie to umieścić
+3814	Zgadza się, zapisz
+3815	Powiedz jeszcze raz
+3816	Ten dokument już jest. Uzupełnię go.
+3817	Inny dokument
+3818	Paszport
+3819	Numer podatkowy
+3820	Numer ubezpieczenia emerytalnego

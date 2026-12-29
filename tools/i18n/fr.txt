@@ -3717,3 +3717,106 @@
 3715	Le compteur affiche maintenant environ %n km
 3716	D’après vos trajets réguliers
 3717	Mon livre
+3718	Les miens
+3719	Les documents de qui d’autre ?
+3720	Prénom
+3721	Écrivez vous-même
+3722	Qui est-ce (facultatif)
+3723	Par exemple : fils
+3724	Choisir une photo
+3725	Prendre dans « Famille »
+3726	Retirer d’ici
+3727	Les documents et la personne restent dans l’application.
+3728	Modifier ou retirer
+3729	Les plus importants
+3730	Valables
+3731	Expirés
+3732	Récemment
+3733	Tout va bien
+3734	A expiré
+3735	Indiquez la date d’expiration
+3736	%t : expire dans %n jours. Un nouveau prend plusieurs semaines.
+3737	%t : a expiré. Il est temps d’en faire un nouveau.
+3738	il manque : %t. Prenez une photo ou dites-le.
+3739	tous les documents sont là.
+3740	%t : expire dans %n jours.
+3741	Modifier
+3742	Mon dossier
+3743	Dossier
+3744	présent
+3745	bientôt
+3746	Modifier le dossier
+3747	Cochez ce dont vous avez besoin.
+3748	Autre document à ajouter
+3749	Par exemple : permis de chasse
+3750	Tout emporter
+3751	Documents en un seul fichier, par exemple pour une administration
+3752	Assembler
+3753	Aucun document scanné pour l’instant.
+3754	Création du fichier …
+3755	Le fichier est prêt
+3756	Mes documents
+3757	Montrer
+3758	Dans le portefeuille ✓
+3759	Copier
+3760	Pas encore de numéro
+3761	Pas encore de scan. Prenez une photo.
+3762	Délivré le
+3763	Où se trouve l’original
+3764	Par exemple : classeur bleu
+3765	Noter l’endroit
+3766	Modifier les données
+3767	Pages, texte et autres
+3768	À qui est le document
+3769	Quel document
+3770	Copie avec mention
+3771	« Uniquement pour la banque » et la date en travers. C’est plus sûr.
+3772	Tel quel
+3773	Fichier simple sans mention
+3774	Document perdu ?
+3775	Butler vous guide pas à pas
+3776	M’aider
+3777	Que faire maintenant
+3778	Document retrouvé
+3779	Si vous avez déclaré la perte, informez l’administration que le document est retrouvé.
+3780	Perdu
+3781	Bloquer la fonction en ligne : 116 116
+3782	Jour et nuit, gratuit en Allemagne. De l’étranger : +49 116 116.
+3783	Déclarer la perte au bureau des habitants
+3784	C’est obligatoire, le plus tôt possible
+3785	En cas de vol : porter plainte à la police
+3786	Demander un nouveau document en personne
+3787	Apportez une photo et un autre document. L’administration vous dira le reste.
+3788	Demander un duplicata au service des permis de conduire
+3789	Demandez une attestation provisoire. Il est interdit de conduire sans permis.
+3790	Le signaler au service des étrangers
+3791	Prévenir l’assurance maladie
+3792	Elle enverra une nouvelle carte
+3793	Demander un nouvel acte à l’état civil qui l’a délivré
+3794	Demander le numéro à l’Office central fédéral des impôts
+3795	Il arrive par courrier. Il figure aussi sur l’avis d’imposition.
+3796	Demander le numéro à l’assurance maladie ou retraite
+3797	Obtenir une nouvelle attestation au bureau des habitants
+3798	Se renseigner là où le document a été délivré
+3799	Rappeler 3 mois avant
+3800	Entrée au calendrier : %d
+3801	%t : demander un nouveau
+3802	Ouvrir avec le visage ou un code
+3803	Les numéros et scans de ces documents sont verrouillés. Le portefeuille s’ouvre sans code.
+3804	Définissez d’abord un code, puis réactivez
+3805	Est-ce bien vous ?
+3806	Ouvrir avec le visage
+3807	Le dire à voix haute
+3808	Par exemple : passeport, numéro, valable jusqu’au
+3809	Le prochain document ira ici
+3810	Le document est à sa place
+3811	Saisir à la voix
+3812	Dites par exemple : « Passeport, numéro C01X00T47, valable jusqu’au 12 mars 2030, il se trouve dans le classeur bleu ».
+3813	Où le ranger
+3814	C’est exact, enregistrer
+3815	Redire
+3816	Ce document existe déjà. Je vais le compléter.
+3817	Un autre document
+3818	Passeport
+3819	Numéro fiscal
+3820	Numéro d’assurance retraite

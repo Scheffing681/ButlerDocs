@@ -180,4 +180,5 @@ docs/zart.js
 docs/klar.js
 docs/creme.js
 docs/namen.js
+docs/persoenlich.js
 docs/zurueck.js

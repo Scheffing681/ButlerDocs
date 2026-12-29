@@ -792,7 +792,7 @@ check('saving the Steuerbescheid makes a task a week before the end of the Einsp
  await p.fill('#ddq','ddtest');await p.waitForTimeout(900);check('search finds the document as you type, folders step aside',await T(()=>!!document.querySelector('#ddres [data-id=dd1]')&&document.querySelector('.ddbody').hidden));
  await p.fill('#ddq','');await p.waitForTimeout(600);check('…empty search brings the folders back',await T(()=>!document.querySelector('.ddbody').hidden));
  await T(()=>document.querySelector('.zlcats [data-act=zlopen][data-k=pers]').click());await p.waitForTimeout(400);check('an area opens its documents',await T(()=>window.__T.m().route)==='zla');
- check('v119/v125: an area is a room – 5 tabs, Überblick first with Butler tip and numbers',await T(()=>document.querySelectorAll('.rmtabs [data-act=rmtab]').length===5&&document.querySelector('.rmtabs .on').dataset.k==='ueb'&&!!document.querySelector('.rmtip')&&document.querySelectorAll('.rmst').length===4));
+ check('v119/v125: an area is a room – 5 tabs, Überblick first with Butler tip and numbers',await T(()=>document.querySelectorAll('.rmtabs [data-act=rmtab]').length===5&&document.querySelector('.rmtabs .on').dataset.k==='ueb'&&!!document.querySelector('.rmtip,.pstip')&&document.querySelectorAll('.rmst,.psst>div').length===4));
  await T(()=>document.querySelector('[data-act=rmtab][data-k=akt]').click());await p.waitForTimeout(250);
  check('v119: Aktionen shows 6 glass actions',await T(()=>document.querySelectorAll('.rmakt [data-act=rmdo]').length===6&&!!document.querySelector('.rmakt .ddf')));
  await T(()=>document.querySelector('[data-act=rmtab][data-k=dok]').click());await p.waitForTimeout(250);
@@ -1769,6 +1769,17 @@ check('v196: Start tile «Mein Buch» opens the book of life, no second letter t
   await from('home');const z=document.createElement('button');z.dataset.act='zlopen';z.dataset.k='fin';q('.screen').append(z);z.click();await W(300);const t=q('.screen [data-act=fvtab][data-k=stm]');if(t){t.click();await W(300);const inT=M.route==='fzm';await f();o['fin_'+n]=inT&&M.route==='zla'}else o['fin_'+n]='no tab'}
  L.splice(L.findIndex(x=>x.id==='c197'),1);G.lang=l0;G.stOld=s0;Tt.save();Tt.R('home');Tt.v();await W(300);return o});
 check('v197: back is one step – by swipe and by button: family, offices, finance tabs',Object.values(r).every(x=>x===true)&&Object.keys(r).length>=6,JSON.stringify(r))}
+/* v198: personal documents: speak → right document, saved with date and number; set, number half hidden, lost steps, back */
+{const r=await T(async()=>{const Tt=window.__T,G=Tt.g(),M=Tt.m(),W=ms=>new Promise(z=>setTimeout(z,ms)),q=s=>document.querySelector(s),o={},l0=G.lang,p0=G.ps,K=Tt.Ke(),n0=K.items.slice(),s0=G.stOld;
+ G.stOld=0;G.lang='ru';G.ps=null;K.items.length=0;Tt.save();Tt.R('dall');Tt.v();await W(200);const b=document.createElement('button');b.dataset.act='zlopen';b.dataset.k='pers';q('.screen').append(b);b.click();await W(300);
+ o.tabs=document.querySelectorAll('.rmtabs.psic button').length===5;o.none=/0 из 7/.test(q('.screen').textContent);
+ const m=q('[data-act=psmic]');o.mic=!!m;if(m){m.click();for(let j=0;j<30&&![...document.querySelectorAll('input,textarea')].some(x=>x.offsetWidth&&/Скажите/.test(x.placeholder));j++)await W(150);const I=[...document.querySelectorAll('input,textarea')].find(x=>x.offsetWidth&&/Скажите/.test(x.placeholder)),B=[...document.querySelectorAll('button')].find(x=>x.offsetWidth&&x.textContent.trim()==='Готово');if(I&&B){I.value='Загранпаспорт, номер C01X00T47, действует до 12 марта 2040 года, лежит в синей папке';I.dispatchEvent(new Event('input',{bubbles:true}));B.click();await W(500)}
+  const S=[...document.querySelectorAll('button')].find(x=>x.offsetWidth&&/Верно, сохранить|Да, сохранить|сохранить/i.test(x.textContent));o.ask=!!S;if(S){S.click();await W(400)}}
+ const d=K.items[0]||{};o.saved=K.items.length===1&&(d.f||{}).number==='C01X00T47'&&(d.f||{}).valid==='2040-03-12'&&/синей/.test(d.psLoc||'');o.route=M.route==='psd';
+ o.hidden=/••/.test((q('.psnu')||{}).textContent||'');const n=q('.psnu');n&&n.click();await W(200);o.shown=(q('.psnu')||{}).textContent==='C01X00T47';
+ o.cal=(G.events||[]).some(e=>e.psn===d.id&&/^2039-12/.test(e.date));const L=q('[data-act=pslost]');L&&L.click();await W(250);o.lost=document.querySelectorAll('[data-act=pslstep]').length===3;
+ Tt.R('home');G.events=(G.events||[]).filter(e=>e.psn!==d.id);K.items.length=0;K.items.push(...n0);G.ps=p0;G.lang=l0;G.stOld=s0;Tt.save();Tt.v();await W(300);return o});
+check('v198: personal documents – speak, check, save, number hidden, reminder, lost steps',Object.values(r).every(x=>x===true)&&Object.keys(r).length>=10,JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

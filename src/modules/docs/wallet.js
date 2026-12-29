@@ -41,7 +41,7 @@ const wlCl=n=>{const q=/^I[D1]\s?D[\s<«]*([A-Z0-9]{9})(?:\d(?:\D.*)?)?$/.exec(n
 const wlVal=d=>d.f&&d.f.valid||(d.type==='ins'?'':d.end)||'';
 const wlPer=w=>{if(w==='me'){let u={};try{u=n5()}catch{}return[u.first||(g.me||{}).first,u.last||(g.me||{}).last].filter(Boolean).join(' ')||g.user&&g.user.name||''}const p=ba(w);return p?pcPN(p):''};
 /* a card of a shop is called by its shop, an official one by its kind */
-const wlNm=d=>{const k=wlKind(d),t=String(d.title||d.co||'').trim();return/^(kd|club|vs|oth)$/.test(k)&&t?d.type==='ins'?mkDocName(d):t:wlt(k)};
+const wlNm=d=>{const k=wlKind(d);if(!k)return psName(d);const t=String(d.title||d.co||'').trim();return/^(kd|club|vs|oth)$/.test(k)&&t?d.type==='ins'?mkDocName(d):t:wlt(k)};
 const wlDays=d=>{const q=wlVal(d);return q?ezDayN(q):null};
 function wlTag(d){const n=wlDays(d);if(n==null||n>90)return'';return`<span class="wlt">${i(n<0?wlt('over'):n>20?wlt('soonW',{n:Math.round(n/7)}):wlt('soon',{n}))}</span>`}
 const wlSub=d=>{const v2=wlVal(d);return[wlNum(d),v2?wlt('valid')+' '+je(v2):''].filter(Boolean)[0]||wlPer(wlWho(d))};
@@ -94,7 +94,7 @@ function wlForm(){const F=m.wlF;if(!F)return`<div class="screen dhome wls">${wlH
 /* ---------- what for / safe copy ---------- */
 function wlWhat(){const s=m.wlSc,S=WL_SC[s];if(!S)return`<div class="screen dhome wls">${wlHd(wlt('what'))}<div class="wlws">${Object.keys(WL_SC).map(k=>{const Z=WL_SC[k];return`<button type="button" class="dhcard" data-wl="sc" data-k="${k}"><span style="${wlBg(Z.k)}">${wlV(Z.ic,28)}</span><b>${i(wlt(k))}</b><span class="ezch2">${ezV('chev',20)}</span></button>`}).join('')}</div><button type="button" class="dhcard ezp0" data-wl="mic"><span class="pcgi">${pcSv(PC_I.mic,23)}</span><span><b>${i(wlt('say'))}</b></span></button></div>`;
  const R2=wlForScene(s,'me');return`<div class="screen dhome wls">${wlHd(wlt(s),'','data-wl="sc" data-k=""')}<div class="wlls">${R2.C.map(d=>wlCd(d,null,92)).join('')}</div>${R2.D.length?`<div class="dhcard pclist">${R2.D.map(d=>ezRow('doc',mkDocName(d),'',`data-act="dzopen" data-id="${i(d.id)}"`)).join('')}</div>`:''}${R2.miss.length?`<p class="wlnt b">${i(wlt('miss',{l:R2.miss.map(k=>wlt(k)).join(', ')}))}</p><button type="button" class="pclink" data-wl="new">${i(wlt('snap'))} ›</button>`:''}</div>`}
-function wlSafe(){const d=qe(m.wlId);if(!d||!d.wl){m.route='wal';return wlScreen()}const S=m.wlS=m.wlS&&m.wlS.id===d.id?m.wlS:{id:d.id,w:'',h:1};
+function wlSafe(){const d=qe(m.wlId);if(!d){m.route='wal';return wlScreen()}const S=m.wlS=m.wlS&&m.wlS.id===d.id?m.wlS:{id:d.id,w:'',h:1};
  return`<div class="screen dhome wls">${wlHd(wlt('safe'))}<div class="wlsc"><img alt="" data-wlim="0"><i>${i(wlMark(S.w))}</i><i>${i(wlMark(S.w))}</i><i>${i(wlMark(S.w))}</i></div><div class="dhcard wlfm"><label class="wlin"><span>${i(wlt('forW'))}</span><input class="field" id="wlfor" value="${i(S.w)}" maxlength="60" placeholder="${i(wlt('forP'))}" autocomplete="off"></label><button type="button" class="dcsw${S.h?' on':''}" data-wl="hide" aria-pressed="${!!S.h}"><span><b>${i(wlt('hideN'))}</b><small>${i(wlt('hideS'))}</small></span><i></i></button></div><button type="button" class="pcgold big wlg" data-wl="mk">${i(wlt('mk'))}</button><p class="wlnt">${i(wlt('orig'))}</p></div>`}
 const wlMark=w=>'KOPIE'+(w?' nur für '+w:'')+', '+new Date().toLocaleDateString('de-DE');
 /* letters the reader mixes up (O/0, I/1, S/5, B/8) count as the same */

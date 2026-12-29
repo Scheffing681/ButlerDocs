@@ -3670,3 +3670,48 @@
 3669	Belgelerde henüz fotoğraf alınabilecek sayfa yok.
 3670	Belge açılıyor …
 3671	Bu fotoğraf açılamadı. Lütfen başka birini deneyin.
+3672	Yolculuklar
+3673	Yeni yolculuk
+3674	Bir kez
+3675	Düzenli
+3676	Düzenli yolculuklar
+3677	Tek seferlik yolculuklar
+3678	%y yol masrafı
+3679	Şimdiye kadar yaklaşık %n
+3680	Yolculuğun adı
+3681	Örneğin: anneme
+3682	İşe
+3683	Bu, iş yolu
+3684	Ayda kaç gün
+3685	Yılda kaç ay
+3686	İzinle birlikte genelde 11
+3687	Başlangıç tarihi
+3688	Yolculuk tarihi
+3689	Veya kendiniz yazın: tek yön kilometre
+3690	Lütfen tek yön kilometreyi girin.
+3691	ayda %n
+3692	yılda %y · günde %d
+3693	Yaklaşık maliyet
+3694	ayda gün: %n
+3695	yılda gün: %n
+3696	Yılda
+3697	tek yön
+3698	gidiş dönüş
+3699	Frenler
+3700	%n km yeter
+3701	Yağ, lastik ve fren fiyatları
+3702	Bunlar tahminî fiyatlar. Kendi fiyatlarınızla hesap daha doğru olur.
+3703	Yağ değişimi, €
+3704	Dört lastik, €
+3705	Frenler, €
+3706	Frenler kaç km dayanır
+3707	Vergi dairesi için
+3708	%d gün × %k km × 38 sent
+3709	Bu tutarı vergi beyannamesinde belirtebilirsiniz. Ne kadar geri alacağınız verginize bağlıdır.
+3710	Yolculuğu sil
+3711	Yolculuğu değiştir
+3712	Tekrar gittim
+3713	Yolculuklarınıza göre yağ değişimi yaklaşık %d
+3714	Yolculuklarınıza göre lastikler yaklaşık %d tarihine kadar yeter
+3715	Sayaçta şimdi yaklaşık %n km var
+3716	Düzenli yolculuklarınızdan

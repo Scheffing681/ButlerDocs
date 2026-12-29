@@ -3671,3 +3671,48 @@
 3669	Aún no hay páginas en los documentos para tomar una foto.
 3670	Abriendo el documento …
 3671	No se pudo abrir esta foto. Pruebe con otra.
+3672	Viajes
+3673	Nuevo viaje
+3674	Una vez
+3675	Con regularidad
+3676	Viajes habituales
+3677	Viajes sueltos
+3678	Gastos de viaje %y
+3679	Gastado hasta ahora: unos %n
+3680	Nombre del viaje
+3681	Por ejemplo: a casa de mamá
+3682	Al trabajo
+3683	Es el camino al trabajo
+3684	Días al mes
+3685	Meses al año
+3686	Con vacaciones, normalmente 11
+3687	Desde el
+3688	Fecha del viaje
+3689	O usted mismo: kilómetros de ida
+3690	Introduzca los kilómetros de ida.
+3691	%n al mes
+3692	%y al año · %d al día
+3693	Cuesta unos
+3694	días al mes: %n
+3695	días al año: %n
+3696	Al año
+3697	solo ida
+3698	ida y vuelta
+3699	Frenos
+3700	dura %n km
+3701	Precios de aceite, neumáticos y frenos
+3702	Son precios aproximados. Con los suyos, el cálculo será más exacto.
+3703	Cambio de aceite, €
+3704	Cuatro neumáticos, €
+3705	Frenos, €
+3706	Los frenos duran, km
+3707	Para Hacienda
+3708	%d días × %k km × 38 céntimos
+3709	Puede indicar este importe en la declaración. Lo que le devuelvan depende de su impuesto.
+3710	Eliminar el viaje
+3711	Cambiar el viaje
+3712	Hecho otra vez
+3713	Según sus viajes, el cambio de aceite toca hacia el %d
+3714	Según sus viajes, los neumáticos durarán hasta el %d aproximadamente
+3715	El cuentakilómetros marca ahora unos %n km
+3716	Según sus viajes habituales

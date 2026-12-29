@@ -3775,6 +3775,321 @@
    "auto.js"
   ]
  },
+ "Trips": {
+  "ru": "Поездки",
+  "de": "Fahrten",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "New trip": {
+  "ru": "Новая поездка",
+  "de": "Neue Fahrt",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Once": {
+  "ru": "Один раз",
+  "de": "Einmal",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Regularly": {
+  "ru": "Постоянно",
+  "de": "Regelmäßig",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Regular trips": {
+  "ru": "Постоянные",
+  "de": "Regelmäßige Fahrten",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Single trips": {
+  "ru": "Разовые",
+  "de": "Einzelne Fahrten",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Driving costs %y": {
+  "ru": "Дорога за %y год",
+  "de": "Fahrtkosten %y",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Spent so far about %n": {
+  "ru": "Уже потрачено примерно %n",
+  "de": "Bisher ausgegeben etwa %n",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Trip name": {
+  "ru": "Название",
+  "de": "Name der Fahrt",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "For example: to Mum": {
+  "ru": "Например: к маме",
+  "de": "Zum Beispiel: zu Mama",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "To work": {
+  "ru": "На работу",
+  "de": "Zur Arbeit",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "This is the way to work": {
+  "ru": "Это дорога на работу",
+  "de": "Das ist der Arbeitsweg",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Days a month": {
+  "ru": "Дней в месяц",
+  "de": "Tage im Monat",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Months a year": {
+  "ru": "Месяцев в году",
+  "de": "Monate im Jahr",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "With holidays usually 11": {
+  "ru": "С отпуском обычно 11",
+  "de": "Mit Urlaub meist 11",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Driving since": {
+  "ru": "Езжу с",
+  "de": "Ich fahre seit",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Date of the trip": {
+  "ru": "Когда ехали",
+  "de": "Datum der Fahrt",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Or yourself: kilometres one way": {
+  "ru": "Или сами: километров в одну сторону",
+  "de": "Oder selbst: Kilometer einfache Strecke",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Please enter the kilometres one way.": {
+  "ru": "Впишите, сколько километров в одну сторону.",
+  "de": "Bitte die Kilometer der einfachen Strecke eintragen.",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "%n a month": {
+  "ru": "%n в месяц",
+  "de": "%n im Monat",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "%y a year · %d per day": {
+  "ru": "%y в год · %d за один день",
+  "de": "%y im Jahr · %d pro Tag",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Costs about": {
+  "ru": "Обойдётся примерно в",
+  "de": "Kostet etwa",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "days a month: %n": {
+  "ru": "дней в месяц: %n",
+  "de": "Tage im Monat: %n",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "days a year: %n": {
+  "ru": "дней в году: %n",
+  "de": "Tage im Jahr: %n",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Per year": {
+  "ru": "В год",
+  "de": "Im Jahr",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "one way": {
+  "ru": "в одну сторону",
+  "de": "einfache Fahrt",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "there and back": {
+  "ru": "туда и обратно",
+  "de": "hin und zurück",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Brakes": {
+  "ru": "Тормоза",
+  "de": "Bremsen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "last %n km": {
+  "ru": "хватает на %n км",
+  "de": "für %n km",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Prices of oil, tyres and brakes": {
+  "ru": "Цены масла, шин и тормозов",
+  "de": "Preise für Öl, Reifen und Bremsen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "These are estimates. Your own prices make it more exact.": {
+  "ru": "Пока стоят примерные цены. Впишите свои, тогда счёт будет точнее.",
+  "de": "Noch stehen hier Schätzpreise. Mit Ihren eigenen Preisen wird es genauer.",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Oil change, €": {
+  "ru": "Замена масла, €",
+  "de": "Ölwechsel, €",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Four tyres, €": {
+  "ru": "Четыре шины, €",
+  "de": "Vier Reifen, €",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Brakes, €": {
+  "ru": "Тормоза, €",
+  "de": "Bremsen, €",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Brakes last, km": {
+  "ru": "Тормозов хватает на, км",
+  "de": "Bremsen halten, km",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "For the tax office": {
+  "ru": "Для налоговой",
+  "de": "Für das Finanzamt",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "%d days × %k km × 38 cents": {
+  "ru": "%d дн. × %k км × 38 центов",
+  "de": "%d Tage × %k km × 38 Cent",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "You can state this amount in the tax return. How much comes back depends on your tax.": {
+  "ru": "Эту сумму можно указать в декларации. Сколько вернут, зависит от Вашего налога.",
+  "de": "Diesen Betrag können Sie in der Steuererklärung angeben. Wie viel zurückkommt, hängt von Ihrer Steuer ab.",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Delete trip": {
+  "ru": "Удалить поездку",
+  "de": "Fahrt löschen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Change trip": {
+  "ru": "Изменить поездку",
+  "de": "Fahrt ändern",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Drove it again": {
+  "ru": "Съездил ещё раз",
+  "de": "Nochmal gefahren",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "By your trips the oil change is due about %d": {
+  "ru": "По Вашим поездкам масло пора менять примерно %d",
+  "de": "Nach Ihren Fahrten ist der Ölwechsel etwa am %d fällig",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "By your trips the tyres last until about %d": {
+  "ru": "По Вашим поездкам шин хватит примерно до %d",
+  "de": "Nach Ihren Fahrten halten die Reifen etwa bis %d",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "The odometer now shows about %n km": {
+  "ru": "Сейчас на спидометре примерно %n км",
+  "de": "Auf dem Tacho stehen jetzt etwa %n km",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "From your regular trips": {
+  "ru": "По Вашим постоянным поездкам",
+  "de": "Aus Ihren regelmäßigen Fahrten",
+  "files": [
+   "auto.js"
+  ]
+ },
  "Change distance, consumption and price": {
   "ru": "Поправить километры, расход и цену",
   "de": "Kilometer, Verbrauch und Preis ändern",

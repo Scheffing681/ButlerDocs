@@ -3671,3 +3671,48 @@
 3669	W dokumentach nie ma jeszcze stron, z których można wziąć zdjęcie.
 3670	Otwieram dokument …
 3671	Tego zdjęcia nie udało się otworzyć. Spróbuj innego.
+3672	Podróże
+3673	Nowa podróż
+3674	Jeden raz
+3675	Regularnie
+3676	Stałe trasy
+3677	Pojedyncze podróże
+3678	Koszty jazdy %y
+3679	Dotąd wydano około %n
+3680	Nazwa podróży
+3681	Na przykład: do mamy
+3682	Do pracy
+3683	To droga do pracy
+3684	Dni w miesiącu
+3685	Miesięcy w roku
+3686	Z urlopem zwykle 11
+3687	Jeżdżę od
+3688	Data podróży
+3689	Albo samodzielnie: kilometry w jedną stronę
+3690	Wpisz kilometry w jedną stronę.
+3691	%n miesięcznie
+3692	%y rocznie · %d dziennie
+3693	Kosztuje około
+3694	dni w miesiącu: %n
+3695	dni w roku: %n
+3696	Rocznie
+3697	w jedną stronę
+3698	tam i z powrotem
+3699	Hamulce
+3700	wystarcza na %n km
+3701	Ceny oleju, opon i hamulców
+3702	To ceny szacunkowe. Z Twoimi cenami wynik będzie dokładniejszy.
+3703	Wymiana oleju, €
+3704	Cztery opony, €
+3705	Hamulce, €
+3706	Hamulce wystarczają na, km
+3707	Dla urzędu skarbowego
+3708	%d dni × %k km × 38 centów
+3709	Tę kwotę możesz podać w zeznaniu podatkowym. Ile wróci, zależy od Twojego podatku.
+3710	Usuń podróż
+3711	Zmień podróż
+3712	Jeszcze raz przejechane
+3713	Według Twoich podróży olej trzeba wymienić około %d
+3714	Według Twoich podróży opony wystarczą do około %d
+3715	Na liczniku jest teraz około %n km
+3716	Z Twoich stałych tras

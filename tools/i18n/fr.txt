@@ -3671,3 +3671,48 @@
 3669	Les documents ne contiennent pas encore de page pour une photo.
 3670	Ouverture du document …
 3671	Cette photo n’a pas pu être ouverte. Essayez-en une autre.
+3672	Trajets
+3673	Nouveau trajet
+3674	Une fois
+3675	Régulièrement
+3676	Trajets réguliers
+3677	Trajets ponctuels
+3678	Frais de route %y
+3679	Déjà dépensé environ %n
+3680	Nom du trajet
+3681	Par exemple : chez maman
+3682	Au travail
+3683	C’est le trajet du travail
+3684	Jours par mois
+3685	Mois par an
+3686	Avec les congés, souvent 11
+3687	Depuis le
+3688	Date du trajet
+3689	Ou vous-même : kilomètres aller
+3690	Veuillez saisir les kilomètres de l’aller.
+3691	%n par mois
+3692	%y par an · %d par jour
+3693	Coûte environ
+3694	jours par mois : %n
+3695	jours par an : %n
+3696	Par an
+3697	aller simple
+3698	aller-retour
+3699	Freins
+3700	durée %n km
+3701	Prix de l’huile, des pneus et des freins
+3702	Ce sont des estimations. Avec vos prix, le calcul sera plus exact.
+3703	Vidange, €
+3704	Quatre pneus, €
+3705	Freins, €
+3706	Les freins durent, km
+3707	Pour les impôts
+3708	%d jours × %k km × 38 centimes
+3709	Vous pouvez indiquer ce montant dans votre déclaration. Le remboursement dépend de votre impôt.
+3710	Supprimer le trajet
+3711	Modifier le trajet
+3712	Refait ce trajet
+3713	D’après vos trajets, vidange à prévoir vers le %d
+3714	D’après vos trajets, les pneus tiendront jusque vers le %d
+3715	Le compteur affiche maintenant environ %n km
+3716	D’après vos trajets réguliers

@@ -1799,6 +1799,17 @@ check('v199: dragging cards sideways does not jump to the next tab',Object.value
  const x=G.aus.e[0]||{};o.spoken=x.a===6050&&x.c==='tank';Tt.R('post');Tt.v();await W(400);const l=q('.fnzlet');if(l){l.click();await W(400)}o.letter=!!q('.mlnew');A('.dtsheet').forEach(z=>z.remove());
  Tt.R('home');K.items.length=0;K.items.push(...n0);G.aus=a0;G.fnz=f0;G.lang=l0;G.stOld=s0;Tt.save();Tt.v();await W(300);return o});
 check('v200: Finanzen – four tabs, one number, paper to contract, tax list, spoken expense; letter button in Post',Object.values(r).every(x=>x===true)&&Object.keys(r).length===8,JSON.stringify(r))}
+/* v201: «Hinzufügen»: one sentence, several things → the right places; undo; ask when unclear */
+{const r=await T(async()=>{const Tt=window.__T,G=Tt.g(),W=ms=>new Promise(z=>setTimeout(z,ms)),q=s=>document.querySelector(s),A=s=>[...document.querySelectorAll(s)],o={},l0=G.lang,s0=G.stOld,a0=G.aus,e0=(G.events||[]).slice(),t0=(G.tasks||[]).slice();
+ G.stOld=0;G.lang='ru';G.aus={e:[]};Tt.save();Tt.R('home');Tt.v();await W(400);const t=q('.crt.k_add');o.tile=!!t;(t||document.body).click();if(!t)Tt.R('adn');await W(400);o.page=Tt.m().route==='adn'&&!!q('.adnm')&&A('.adn .ps4 button').length===4;
+ const say=async x=>{const f=q('.adnf');f.elements.q.value=x;f.requestSubmit();await W(350)};
+ await say('Заправился на 60 евро, купил хлеб за 4,50, и зубной 12 января в 10 часов. Завтра позвонить маме');
+ o.rows=A('.adnr').length===4;o.money=G.aus.e.length===2&&G.aus.e.some(x=>x.a===6000&&x.c==='tank')&&G.aus.e.some(x=>x.a===450&&x.c==='leb');
+ const ev=(G.events||[]).filter(x=>!e0.includes(x)&&/Зубной/.test(x.title));o.cal=ev.length===1&&/-01-12$/.test(ev[0].date)&&ev[0].time==='10:00';const tk=(G.tasks||[]).filter(x=>/Позвонить маме/.test(x.t));o.task=tk.length>=1&&!!tk[0].due;
+ A('.adnr').find(x=>/Заправка/.test(x.textContent)).querySelector('.adnu').click();await W(300);o.undo=G.aus.e.length===1&&A('.adnr').length===3;
+ await say('Отдал Мише 50 евро');o.ask=!!q('[data-act=adnq][data-k=mon]')&&G.aus.e.length===1;q('[data-act=adnq][data-k=mon]').click();await W(300);o.answer=G.aus.e.some(x=>x.a===5000);
+ Tt.R('home');G.aus=a0;G.events=e0;G.tasks=t0;G.lang=l0;G.stOld=s0;Tt.save();Tt.v();await W(300);return o});
+check('v201: «Hinzufügen» – one sentence goes to spending, calendar and tasks; undo; asks when unclear',Object.values(r).every(x=>x===true)&&Object.keys(r).length===9,JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

@@ -45,16 +45,16 @@ function bxvListen(retry){const w=bxvEl;if(!w)return;const SR=window.SpeechRecog
  if(bxvRec){const old=bxvRec;if(!retry){try{old.stop()}catch{}orb.classList.remove('on');return}bxvRec=null;bxvClr();try{old.abort()}catch{}}
  const again=()=>{if(retry||!bxvEl)return busy();clearTimeout(bxvT3);orb.classList.add('on');h.textContent=bxvt('listen');bxvT3=setTimeout(()=>{bxvT3=0;if(bxvEl===w&&!bxvRec)bxvListen(1)},450)};
  let r;try{r=new SR()}catch(e){return noSr()}
- bxvRec=r;r.lang=bxvLang();r.interimResults=!0;r.continuous=!1;let fin='',got=0,failed=0;orb.classList.add('on');h.textContent=bxvt('listen');
- r.onresult=e=>{if(bxvRec!==r)return;let s='';for(let k=0;k<e.results.length;k++){s+=e.results[k][0].transcript;if(e.results[k].isFinal)fin=s}got=1;window.bxcAuto=0;q.hidden=!1;q.textContent='„'+s+'“'};
+ bxvRec=r;r.lang=bxvLang();r.interimResults=!0;/* v201: «Hinzufügen» takes several things in one go: listen on, stop 2.6 s after the last word */const lg=!!window.__adnLong;let lt=0;window.__adnLong=0;r.continuous=lg;let fin='',got=0,failed=0;orb.classList.add('on');h.textContent=bxvt('listen');
+ r.onresult=e=>{if(bxvRec!==r)return;let s='';for(let k=0;k<e.results.length;k++){s+=e.results[k][0].transcript;if(e.results[k].isFinal)fin=s}got=1;window.bxcAuto=0;if(lg){clearTimeout(lt);lt=setTimeout(()=>{if(bxvRec===r)try{r.stop()}catch{}},2600)}q.hidden=!1;q.textContent='„'+s+'“'};
  r.onerror=e=>{if(bxvRec!==r)return;const c=(e&&e.error)||'';failed=1;bxvClr();orb.classList.remove('on');
   if(c==='no-speech'){bxvRec=null;bxvClr();try{if(typeof bxcSilent==='function'&&bxcSilent())return}catch{}}if(c==='not-allowed'&&!retry){bxvRec=null;try{r.abort()}catch{}return again()}
   if(c==='not-allowed'){bxvRec=null;return noSr()}
   if(/service-not-allowed|audio-capture|network/.test(c)){bxvRec=null;try{r.abort()}catch{}return again()}
   if(c!=='aborted')h.textContent=bxvt('heard')};
  r.onend=()=>{if(bxvRec!==r)return;bxvClr();orb.classList.remove('on');bxvRec=null;const t=(fin||(got?q.textContent.replace(/[„“]/g,''):'')).trim();if(t){window.bxcVia='v';return bxvGo(t)}try{if(typeof bxcSilent==='function'&&bxcSilent())return}catch{}if(!failed&&got===0&&!w.querySelector('.bxvin:not([hidden])'))h.textContent=bxvt('heard')};
- bxvT1=setTimeout(()=>{if(bxvRec===r)try{r.stop()}catch{}},10000);
- bxvT2=setTimeout(()=>{if(bxvRec===r){try{r.abort()}catch{}bxvRec=null;orb.classList.remove('on');const t=(fin||'').trim();if(t)bxvGo(t);else h.textContent=bxvt('heard')}},13000);
+ bxvT1=setTimeout(()=>{if(bxvRec===r)try{r.stop()}catch{}},lg?45000:10000);
+ bxvT2=setTimeout(()=>{if(bxvRec===r){try{r.abort()}catch{}bxvRec=null;orb.classList.remove('on');const t=(fin||'').trim();if(t)bxvGo(t);else h.textContent=bxvt('heard')}},lg?49000:13000);
  const go=()=>{try{r.start()}catch(e){if(bxvRec===r){bxvRec=null;bxvClr();again()}}};
  retry?setTimeout(()=>{if(bxvRec===r)go()},350):go()}
 function bxvGo(t){const w=bxvEl;if(!w)return;const q=w.querySelector('.bxvq'),st=w.querySelector('.bxvsteps'),h=w.querySelector('.bxvh');w.querySelector('.bxvin').hidden=!0;w.querySelector('.bxvorb').classList.remove('on');

@@ -3916,3 +3916,42 @@
 3914	Compruebe y guarde.
 3915	Recibos
 3916	En qué
+3917	Añadir
+3918	Pulse y dígalo
+3919	Butler lo pone todo en su sitio
+3920	o escriba aquí …
+3921	Guardar
+3922	Foto
+3923	Archivo
+3924	Puede decir
+3925	Gasolina, 60 euros
+3926	Dentista el 12 de enero a las 10
+3927	Compré neumáticos de invierno, 480 euros
+3928	Comprar leche mañana
+3929	Dígalo todo seguido, por ejemplo: «Gasolina 60 euros, y dentista el 12 de enero a las 10».
+3930	Anotado
+3931	Deshacer
+3932	Pulse una línea para corregirla.
+3933	Añadir más
+3934	Listo
+3935	¿Dónde lo anoto?
+3936	En las notas
+3937	En los gastos
+3938	En el calendario
+3939	En las tareas
+3940	No guardar nada
+3941	Mi coche y gastos
+3942	Gastos
+3943	Calendario, con aviso
+3944	Lista de tareas
+3945	Notas
+3946	Mi coche, contador de neumáticos a cero
+3947	Mi coche, contador de aceite a cero
+3948	Mi coche, próxima inspección %d
+3949	Neumáticos nuevos
+3950	Reparación del coche
+3951	Gasto
+3952	Corregir
+3953	Día
+3954	Hora
+3955	Carta

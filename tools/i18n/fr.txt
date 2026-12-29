@@ -3916,3 +3916,42 @@
 3914	Vérifiez, puis enregistrez.
 3915	Reçus
 3916	À quoi
+3917	Ajouter
+3918	Touchez et parlez
+3919	Butler range tout à sa place
+3920	ou écrivez ici …
+3921	Enregistrer
+3922	Photo
+3923	Fichier
+3924	Vous pouvez dire
+3925	Plein d’essence, 60 euros
+3926	Dentiste le 12 janvier à 10 h
+3927	Acheté des pneus hiver, 480 euros
+3928	Acheter du lait demain
+3929	Dites tout à la suite, par exemple : « Plein d’essence 60 euros, et dentiste le 12 janvier à 10 h ».
+3930	C’est noté
+3931	Annuler
+3932	Touchez une ligne pour la corriger.
+3933	Ajouter encore
+3934	Terminé
+3935	Où l’inscrire ?
+3936	Dans les notes
+3937	Dans les dépenses
+3938	Dans le calendrier
+3939	Dans les tâches
+3940	Ne rien enregistrer
+3941	Ma voiture et dépenses
+3942	Dépenses
+3943	Calendrier, avec rappel
+3944	Liste de tâches
+3945	Notes
+3946	Ma voiture, compteur des pneus remis à zéro
+3947	Ma voiture, compteur d’huile remis à zéro
+3948	Ma voiture, prochain contrôle %d
+3949	Pneus neufs
+3950	Réparation voiture
+3951	Dépense
+3952	Corriger
+3953	Jour
+3954	Heure
+3955	Courrier

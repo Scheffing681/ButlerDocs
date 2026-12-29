@@ -1071,6 +1071,7 @@
    "familie-dok.js",
    "finanzen.js",
    "finanzen2.js",
+   "hinzu.js",
    "kauf-gesund.js",
    "kontakte-neu.js",
    "kontakte-post.js",
@@ -3252,7 +3253,8 @@
   "ru": "Техосмотр пройден",
   "de": "Untersuchung bestanden",
   "files": [
-   "auto.js"
+   "auto.js",
+   "hinzu.js"
   ]
  },
  "Enter the next date": {
@@ -3338,7 +3340,8 @@
   "ru": "Замена масла",
   "de": "Ölwechsel",
   "files": [
-   "auto.js"
+   "auto.js",
+   "hinzu.js"
   ]
  },
  "Repair": {
@@ -3441,6 +3444,7 @@
   "de": "Kraftstoff",
   "files": [
    "auto.js",
+   "hinzu.js",
    "vertraege-abos.js"
   ]
  },
@@ -5245,7 +5249,8 @@
    "behoerden-termine.js",
    "behoerden.js",
    "brief-aktion.js",
-   "briefe.js"
+   "briefe.js",
+   "hinzu.js"
   ]
  },
  "Time": {
@@ -11988,7 +11993,8 @@
   "ru": "Отменено",
   "de": "Rückgängig gemacht",
   "files": [
-   "eingang-smart.js"
+   "eingang-smart.js",
+   "hinzu.js"
   ]
  },
  "The log stays 90 days on this phone.": {
@@ -13699,7 +13705,8 @@
   "ru": "Чек",
   "de": "Beleg",
   "files": [
-   "finanzen-neu.js"
+   "finanzen-neu.js",
+   "hinzu.js"
   ]
  },
  "Enter by hand": {
@@ -13870,7 +13877,8 @@
   "ru": "Что это",
   "de": "Was ist es",
   "files": [
-   "finanzen.js"
+   "finanzen.js",
+   "hinzu.js"
   ]
  },
  "e.g. glasses, optician": {
@@ -14785,6 +14793,279 @@
   "files": [
    "glas-start.js",
    "start.js"
+  ]
+ },
+ "Add something": {
+  "ru": "Добавить",
+  "de": "Hinzufügen",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Tap and say it": {
+  "ru": "Нажмите и скажите",
+  "de": "Tippen und sagen",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Butler puts everything in its place": {
+  "ru": "Butler сам разложит по местам",
+  "de": "Butler legt alles an seinen Platz",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "or write here …": {
+  "ru": "или напишите здесь …",
+  "de": "oder hier schreiben …",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Put it in": {
+  "ru": "Записать",
+  "de": "Eintragen",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Photo of a paper": {
+  "ru": "Фото",
+  "de": "Foto",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "A file": {
+  "ru": "Файл",
+  "de": "Datei",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Letter received": {
+  "ru": "Письмо",
+  "de": "Brief",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "You can say": {
+  "ru": "Можно сказать так",
+  "de": "Zum Beispiel",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Filled up for 60 euros": {
+  "ru": "Заправился на 60 евро",
+  "de": "Getankt für 60 Euro",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Dentist on 12 January at 10": {
+  "ru": "Зубной 12 января в 10",
+  "de": "Zahnarzt am 12. Januar um 10",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Bought winter tyres for 480 euros": {
+  "ru": "Купил зимнюю резину за 480 евро",
+  "de": "Winterreifen gekauft für 480 Euro",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Buy milk tomorrow": {
+  "ru": "Завтра купить молоко",
+  "de": "Morgen Milch kaufen",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Say everything in a row, for example: “Filled up for 60 euros, and dentist on 12 January at 10”.": {
+  "ru": "Скажите всё подряд, например: «Заправился на 60 евро, и зубной 12 января в 10».",
+  "de": "Sagen Sie alles hintereinander, zum Beispiel: „Getankt für 60 Euro, und Zahnarzt am 12. Januar um 10“.",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Written down": {
+  "ru": "Записано",
+  "de": "Eingetragen",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Undo it": {
+  "ru": "Отменить",
+  "de": "Rückgängig",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Tap a line to change it.": {
+  "ru": "Нажмите на строку, чтобы поправить.",
+  "de": "Zum Ändern auf die Zeile tippen.",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Add more": {
+  "ru": "Добавить ещё",
+  "de": "Noch etwas",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "All done": {
+  "ru": "Готово",
+  "de": "Fertig",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Where should this go?": {
+  "ru": "Куда записать?",
+  "de": "Wohin damit?",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Into the notes": {
+  "ru": "В заметки",
+  "de": "In die Notizen",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Into spending": {
+  "ru": "В расходы",
+  "de": "Zu den Ausgaben",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Into the calendar": {
+  "ru": "В календарь",
+  "de": "In den Kalender",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Into the tasks": {
+  "ru": "В список дел",
+  "de": "Zu den Aufgaben",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Do not save": {
+  "ru": "Ничего не записывать",
+  "de": "Nicht eintragen",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "My car and spending": {
+  "ru": "Моя машина и расходы",
+  "de": "Mein Auto und Ausgaben",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Spending list": {
+  "ru": "Расходы",
+  "de": "Ausgaben",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Calendar, with a reminder": {
+  "ru": "Календарь, напомню заранее",
+  "de": "Kalender, mit Erinnerung",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Task list": {
+  "ru": "Список дел",
+  "de": "Aufgaben",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Your notes": {
+  "ru": "Заметки",
+  "de": "Notizen",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "My car, tyres count from zero": {
+  "ru": "Моя машина, отсчёт шин с нуля",
+  "de": "Mein Auto, Reifen zählen neu",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "My car, oil counts from zero": {
+  "ru": "Моя машина, отсчёт масла с нуля",
+  "de": "Mein Auto, Öl zählt neu",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "My car, next inspection %d": {
+  "ru": "Моя машина, следующий техосмотр %d",
+  "de": "Mein Auto, nächste HU %d",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "New tyres": {
+  "ru": "Новые шины",
+  "de": "Neue Reifen",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Car repair": {
+  "ru": "Ремонт машины",
+  "de": "Autoreparatur",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Money spent": {
+  "ru": "Расход",
+  "de": "Ausgabe",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Correct it": {
+  "ru": "Поправить",
+  "de": "Ändern",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Day": {
+  "ru": "День",
+  "de": "Tag",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Time of day": {
+  "ru": "Время",
+  "de": "Uhrzeit",
+  "files": [
+   "hinzu.js"
   ]
  },
  "＋ Tiles": {

@@ -3916,3 +3916,42 @@
 3914	Sprawdź i zapisz.
 3915	Paragony
 3916	Na co
+3917	Dodaj
+3918	Dotknij i powiedz
+3919	Butler sam położy wszystko na miejsce
+3920	albo napisz tutaj …
+3921	Zapisz
+3922	Zdjęcie
+3923	Plik
+3924	Możesz powiedzieć
+3925	Zatankowałem za 60 euro
+3926	Dentysta 12 stycznia o 10
+3927	Kupiłem opony zimowe za 480 euro
+3928	Jutro kupić mleko
+3929	Powiedz wszystko po kolei, na przykład: „Zatankowałem za 60 euro i dentysta 12 stycznia o 10”.
+3930	Zapisane
+3931	Cofnij
+3932	Dotknij wiersza, aby poprawić.
+3933	Dodaj jeszcze
+3934	Gotowe
+3935	Gdzie to zapisać?
+3936	Do notatek
+3937	Do wydatków
+3938	Do kalendarza
+3939	Do listy zadań
+3940	Nic nie zapisuj
+3941	Moje auto i wydatki
+3942	Wydatki
+3943	Kalendarz, z przypomnieniem
+3944	Lista zadań
+3945	Notatki
+3946	Moje auto, licznik opon od zera
+3947	Moje auto, licznik oleju od zera
+3948	Moje auto, następny przegląd %d
+3949	Nowe opony
+3950	Naprawa auta
+3951	Wydatek
+3952	Popraw
+3953	Dzień
+3954	Godzina
+3955	List

@@ -3915,3 +3915,42 @@
 3914	Lütfen kontrol edip kaydedin.
 3915	Fişler
 3916	Nereye gidiyor
+3917	Ekle
+3918	Dokunun ve söyleyin
+3919	Butler her şeyi yerine koyar
+3920	veya buraya yazın …
+3921	Kaydet
+3922	Fotoğraf
+3923	Dosya
+3924	Örneğin
+3925	60 euroluk yakıt aldım
+3926	12 Ocak saat 10 dişçi
+3927	480 euroya kış lastiği aldım
+3928	Yarın süt almak
+3929	Hepsini art arda söyleyin, örneğin: “60 euroluk yakıt aldım, 12 Ocak saat 10 dişçi”.
+3930	Kaydedildi
+3931	Geri al
+3932	Düzeltmek için satıra dokunun.
+3933	Bir şey daha ekle
+3934	Tamam
+3935	Bu nereye yazılsın?
+3936	Notlara
+3937	Harcamalara
+3938	Takvime
+3939	Yapılacaklara
+3940	Hiçbir şey kaydetme
+3941	Arabam ve harcamalar
+3942	Harcamalar
+3943	Takvim, hatırlatmalı
+3944	Yapılacaklar listesi
+3945	Notlar
+3946	Arabam, lastik sayacı sıfırdan
+3947	Arabam, yağ sayacı sıfırdan
+3948	Arabam, sonraki muayene %d
+3949	Yeni lastikler
+3950	Araba tamiri
+3951	Harcama
+3952	Düzelt
+3953	Gün
+3954	Saat
+3955	Mektup

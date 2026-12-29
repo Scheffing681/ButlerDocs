@@ -182,4 +182,5 @@ docs/creme.js
 docs/namen.js
 docs/persoenlich.js
 docs/finanzen-neu.js
+docs/hinzu.js
 docs/zurueck.js

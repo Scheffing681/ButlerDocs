@@ -1780,6 +1780,13 @@ check('v197: back is one step – by swipe and by button: family, offices, finan
  o.cal=(G.events||[]).some(e=>e.psn===d.id&&/^2039-12/.test(e.date));const L=q('[data-act=pslost]');L&&L.click();await W(250);o.lost=document.querySelectorAll('[data-act=pslstep]').length===3;
  Tt.R('home');G.events=(G.events||[]).filter(e=>e.psn!==d.id);K.items.length=0;K.items.push(...n0);G.ps=p0;G.lang=l0;G.stOld=s0;Tt.save();Tt.v();await W(300);return o});
 check('v198: personal documents – speak, check, save, number hidden, reminder, lost steps',Object.values(r).every(x=>x===true)&&Object.keys(r).length>=10,JSON.stringify(r))}
+/* v199: dragging a row of cards sideways moves the cards, not the tab; elsewhere the swipe still changes the tab */
+{const r=await T(async()=>{const Tt=window.__T,G=Tt.g(),W=ms=>new Promise(z=>setTimeout(z,ms)),q=s=>document.querySelector(s),o={},K=Tt.Ke(),n0=K.items.slice(),p0=G.ps,s0=G.stOld;
+ G.stOld=0;G.ps=null;K.items.length=0;['passport','id','birth','license'].forEach((t,j)=>K.items.push({id:'v199'+j,title:'T'+j,dtype:t,named:1,f:{valid:'2040-01-0'+(j+1)},files:[],pages:[],ts:Date.now()-j}));Tt.save();Tt.R('dall');Tt.v();await W(200);const b=document.createElement('button');b.dataset.act='zlopen';b.dataset.k='pers';q('.screen').append(b);b.click();await W(300);
+ const tab=()=>q('.rmtabs .on').dataset.k,sw=async e=>{const t=x=>new Touch({identifier:1,target:e,clientX:x,clientY:300}),f=(n,x)=>e.dispatchEvent(new TouchEvent(n,{bubbles:true,touches:n==='touchend'?[]:[t(x)],changedTouches:[t(x)]}));f('touchstart',330);f('touchmove',200);f('touchend',120);await W(250)};
+ q('.rmtabs [data-k=ueb]').click();await W(200);await sw(q('.pscs .pscd b'));o.main=tab()==='ueb';await sw(q('.psre button'));o.recent=tab()==='ueb';await sw(q('.psst'));o.tab=tab()==='dok';
+ q('.rmtabs [data-k=ueb]').click();await W(200);Tt.R('home');K.items.length=0;K.items.push(...n0);G.ps=p0;G.stOld=s0;Tt.save();Tt.v();await W(300);return o});
+check('v199: dragging cards sideways does not jump to the next tab',Object.values(r).every(x=>x===true)&&Object.keys(r).length===3,JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

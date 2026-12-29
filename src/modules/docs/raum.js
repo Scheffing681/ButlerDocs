@@ -79,7 +79,10 @@ Hooks.act('rmdo', d => {
 });
 // swipe the panel left / right = next / previous tab
 let rmX = 0, rmY = 0;
-document.addEventListener('touchstart', e => { const t = e.target.closest && e.target.closest('.screen.rm'); if (!t || e.target.closest('.rmrow,.rmtabs,input')) { rmX = 0; return; } rmX = e.touches[0].clientX; rmY = e.touches[0].clientY; }, { passive: true });
+// inside a row that scrolls sideways itself the finger moves that row, never the tab
+const rmSide = t => { for (let e = t; e && !e.classList.contains('screen'); e = e.parentElement) if (e.scrollWidth > e.clientWidth + 2 && /auto|scroll/.test(getComputedStyle(e).overflowX)) return true; return false; };
+document.addEventListener('touchstart', e => { const t = e.target.closest && e.target.closest('.screen.rm'); if (!t || e.touches.length > 1 || e.target.closest('.rmrow,.rmtabs,.pscs,.psre,.pspp,input') || rmSide(e.target)) { rmX = 0; return; } rmX = e.touches[0].clientX; rmY = e.touches[0].clientY; }, { passive: true });
+document.addEventListener('touchcancel', () => { rmX = 0; }, { passive: true });
 document.addEventListener('touchend', e => {
   if (!rmX || m.route !== 'zla') return; const dx = e.changedTouches[0].clientX - rmX, dy = e.changedTouches[0].clientY - rmY; rmX = 0;
   if (Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 1.5) return;

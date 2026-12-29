@@ -1758,6 +1758,17 @@ check('v195: regular and single trips – sum per year with fuel, oil, tyres, br
 /* v196: Start has «Mein Buch» instead of a second way to letters; a new letter starts in Post */
 {const r=await T(async()=>{const Tt=window.__T,W=ms=>new Promise(z=>setTimeout(z,ms)),q=s=>document.querySelector(s),G=Tt.g(),l0=G.lang,o={};G.lang='de';document.querySelectorAll('.dtsheet').forEach(x=>x.remove());const s0=G.stOld;G.stOld=0;Tt.R('home');Tt.v();await W(700);const b=[...document.querySelectorAll('.screen [data-to=life]')].find(z=>/Mein Buch/.test(z.textContent));if(!b)o.dbg=q('.screen').className+'|'+q('.screen').innerText.slice(0,200);o.tile=!!b&&!q('.screen [data-ez=write]');b&&b.click();await W(700);o.book=Tt.m().route==='life'&&!!q('.screen [data-act=lbnew]');G.stOld=s0;G.lang=l0;Tt.save();Tt.R('home');Tt.v();await W(300);return o});
 check('v196: Start tile «Mein Buch» opens the book of life, no second letter tile',Object.values(r).every(x=>x===true),JSON.stringify(r))}
+/* v197: back = one step, by button and by swipe: person → family, office → offices, finance tab → overview, «show all» stays */
+{const r=await T(async()=>{const Tt=window.__T,M=Tt.m(),W=ms=>new Promise(z=>setTimeout(z,ms)),q=s=>document.querySelector(s),G=Tt.g(),l0=G.lang,s0=G.stOld,o={};G.lang='de';G.stOld=0;document.querySelectorAll('.dtsheet').forEach(x=>x.remove());M.sheet=null;
+ const L=G.contacts=G.contacts||[],c0=L.length;L.push({id:'c197',first:'Bruder',last:'Test197',cat:'family',fam:{rel:'brother'}});
+ const esc=async()=>{document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true,cancelable:true}));await W(350)},btn=async()=>{(q('.screen .bghd>.bgcb')||q('.screen .sub-hdr>button')).click();await W(350)};
+ const from=async rt=>{M.hist=[];Tt.R('home',void 0,1);Tt.v();await W(200);Tt.R('dall');await W(200);Tt.R(rt);Tt.v();await W(300)};
+ for(const[n,f]of[['swipe',esc],['button',btn]]){
+  await from('fdoc');const p=[...document.querySelectorAll('.screen [data-act=fmdopen]')].find(x=>/Bruder/.test(x.textContent));if(p){p.click();await W(300);const inP=!q('.screen [data-act=fmdopen][data-id=c197]');await f();o['fam_'+n]=inP&&M.route==='fdoc'&&!!q('.screen [data-act=fmdopen]');await f();o['out_'+n]=M.route==='dall'}else o['fam_'+n]=q('.screen').innerText.slice(0,120);
+  await from('bsv');const b=q('.screen [data-act=bsvopen]');if(b){b.click();await W(300);const inB=M.route==='bsvi';await f();o['bsv_'+n]=inB&&M.route==='bsv'}
+  await from('home');const z=document.createElement('button');z.dataset.act='zlopen';z.dataset.k='fin';q('.screen').append(z);z.click();await W(300);const t=q('.screen [data-act=fvtab][data-k=stm]');if(t){t.click();await W(300);const inT=M.route==='fzm';await f();o['fin_'+n]=inT&&M.route==='zla'}else o['fin_'+n]='no tab'}
+ L.splice(L.findIndex(x=>x.id==='c197'),1);G.lang=l0;G.stOld=s0;Tt.save();Tt.R('home');Tt.v();await W(300);return o});
+check('v197: back is one step – by swipe and by button: family, offices, finance tabs',Object.values(r).every(x=>x===true)&&Object.keys(r).length>=6,JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

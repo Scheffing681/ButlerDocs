@@ -250,7 +250,7 @@ function mcrScr() {
 Hooks.on('screen', () => { try { if (m.route === 'zla' && zlSel === 'fz') { const h = mcrScr(); if (h) return h; } } catch (e) { Hooks.err('mycar', e); } });
 /* ---------- actions ---------- */
 const mcrGo = k => { mcV = k; mcE = null; mcDr = null; v(); try { const s = document.querySelector('.screen'); s && (s.scrollTop = 0); window.scrollTo(0, 0); } catch { } };
-document.addEventListener('click', e => { try { const b = e.target.closest && e.target.closest('[data-act="zlopen"],[data-act="skxgo"]'); if (b) mcV = ''; if (mcV === 'all' && m.route === 'zla' && zlSel === 'fz' && e.target.closest('.bgcb[aria-label=back],[data-act="bsvback"]')) { e.preventDefault(); e.stopImmediatePropagation(); mcrGo('docs'); } } catch { } }, true);
+document.addEventListener('click', e => { try { const b = e.target.closest && e.target.closest('[data-act="zlopen"],[data-act="skxgo"]'); if (b) mcV = ''; if (mcV === 'all' && m.route === 'zla' && zlSel === 'fz' && e.target.closest('.bghd>.bgcb:first-child,[data-act="bsvback"]')) { e.preventDefault(); e.stopImmediatePropagation(); mcrGo('docs'); } } catch { } }, true);
 Hooks.act('mcgo', d => mcrGo(d.k));
 Hooks.act('mcback', () => { if (mcV === 'tnew' && mcT && mcT.id) return mcrGo('tone'); if (mcV === 'tnew' || mcV === 'tone') return mcrGo('trip'); if (mcV) return mcrGo(''); try { back(); } catch { R('home'); } });
 Hooks.act('mccar', d => { mcId = d.id; mcT = null; v(); });

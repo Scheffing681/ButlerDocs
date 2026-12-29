@@ -5,7 +5,9 @@
    Never touched: letters and conversations (DN_SKIP, DN_NO), everything typed into fields, names that are not in the table.
    Also here: the same for the lists «what to bring» and the tasks «Brief · … — beantworten oder bezahlen» (dnTask).
    Columns = cv5LG: ru de en pl tr fr es it uk ro bg sr hr; after || other spellings that mean the same. */
-const DN_T=`Водительские права|Führerschein|Driving licence|Prawo jazdy|Sürücü belgesi|Permis de conduire|Permiso de conducir|Patente di guida|Водійське посвідчення|Permis de conducere|Свидетелство за управление|Возачка дозвола|Vozačka dozvola||Kartenführerschein|EU-Führerschein|Driver’s license
+const DN_T=`Агентство по труду|Agentur für Arbeit|Employment agency|Agencja pracy|İş Ajansı|Agence pour l’emploi|Agencia de empleo|Agenzia per l’impiego|Агентство з праці|Agenția pentru ocupare|Агенция по заетостта|Агенција за рад|Agencija za rad||Arbeitsagentur|Bundesagentur für Arbeit
+Участковый суд|Amtsgericht|Local court|Sąd rejonowy|Sulh mahkemesi|Tribunal d’instance|Juzgado local|Tribunale locale|Дільничний суд|Judecătoria|Районен съд|Општински суд|Općinski sud
+Водительские права|Führerschein|Driving licence|Prawo jazdy|Sürücü belgesi|Permis de conduire|Permiso de conducir|Patente di guida|Водійське посвідчення|Permis de conducere|Свидетелство за управление|Возачка дозвола|Vozačka dozvola||Kartenführerschein|EU-Führerschein|Driver’s license
 Удостоверение личности|Personalausweis|ID card|Dowód osobisty|Kimlik kartı|Carte d’identité|Documento de identidad|Carta d’identità|Посвідчення особи|Carte de identitate|Лична карта|Лична карта|Osobna iskaznica||Ausweis|Удостоверение личности / ID
 Загранпаспорт|Reisepass|Passport|Paszport|Pasaport|Passeport|Pasaporte|Passaporto|Закордонний паспорт|Pașaport|Паспорт|Пасош|Putovnica||Reisepass (Ausland)|International passport|Pass
 Вид на жительство|Aufenthaltstitel|Residence permit|Zezwolenie na pobyt|Oturma izni|Titre de séjour|Permiso de residencia|Permesso di soggiorno|Посвідка на проживання|Permis de ședere|Разрешение за пребиваване|Боравишна дозвола|Boravišna dozvola||Aktueller Aufenthaltstitel|Aufenthaltserlaubnis|Niederlassungserlaubnis

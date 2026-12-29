@@ -14,7 +14,7 @@
    A new letter with the same Aktenzeichen or sender → Smart Inbox asks «Antwort zum Vorgang …?».
    Data: g.kon = {fav:{key:1}, h:{key:[{id,ts,k,t}]}}, g.vg = [{id,t,cat,who,az,st,ts,due,next,exp,docs[],anl[{t,doc}],log[]}] */
 const kpS={
- kon:['Контакты','Kontakte','Contacts'],all:['Все','Alle','All'],c_per:['Личные','Persönlich','Personal'],c_job:['Работа','Beruflich','Work'],c_gov:['Ведомства','Behörden','Offices'],
+ kon:['Контакты','Kontakte','Contacts'],all:['Все','Alle','All'],c_fam:['Семья','Familie','Family'],c_per:['Личные','Persönlich','Personal'],c_job:['Работа','Beruflich','Work'],c_gov:['Ведомства','Behörden','Offices'],
  c_fin:['Страховки и финансы','Versicherungen & Finanzen','Insurance & finance'],c_med:['Здоровье','Gesundheit','Health'],c_firm:['Фирмы','Firmen','Companies'],c_adv:['Консультанты','Beratung','Advisers'],
  find:['Имя, фирма, телефон …','Name, Firma, Telefon …','Name, company, phone …'],fav:['Избранные','Favoriten','Favourites'],imp:['Импорт VCF / CSV','Import VCF / CSV','Import VCF / CSV'],
  impOk:['Добавлено: %n, уже были: %k','%n übernommen, %k schon vorhanden','%n added, %k already there'],impNo:['В файле нет контактов','In der Datei sind keine Kontakte','No contacts in the file'],
@@ -49,7 +49,7 @@ const kpS={
  needT:['Впишите тему','Bitte einen Betreff eintragen','Please enter a subject'],postRow:['Дела и заявления','Vorgänge & Anträge','Cases & applications'],postRowS:['статус, сроки, ожидаемые ответы','Status, Fristen, erwartete Antworten','status, deadlines, expected answers'],
  konRow:['Все контакты','Alle Kontakte','All contacts'],konRowS:['люди, ведомства, фирмы — с историей','Menschen, Ämter, Firmen – mit Verlauf','people, offices, companies – with history']};
 const kpt=(k,o)=>{let s=cv5n(kpS[k]||[k]);if(o)for(const p in o)s=s.split('%'+p).join(o[p]);return s};
-const KP_CAT=['per','job','gov','fin','med','firm','adv'];
+const KP_CAT=['fam','per','job','gov','fin','med','firm','adv'];
 const kpD=()=>{const o=g.kon=g.kon&&typeof g.kon==='object'?g.kon:{};if(!o.fav||typeof o.fav!=='object')o.fav={};if(!o.h||typeof o.h!=='object')o.h={};return o};
 const kpLow=s=>String(s||'').toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss');
 const kpWords=n=>kpLow(n).split(/[^a-zа-я0-9]+/).filter(w=>w.length>=4&&!/^(gmbh|versicherung|vertrag|stadt|deutsche|dienst|amt|bank)$/.test(w));
@@ -57,10 +57,10 @@ const kpCatOfP=c=>{const t=kpLow([c.cat,c.role,c.org].join(' '));return/arzt|aer
 const kpCatOfB=b=>{const t=kpLow([b.n,b.grp].join(' '));return/arzt|praxis|klinik|apothek|labor|kranken/.test(t)?'med':/versicher|bank|sparkasse|rente|finanz/.test(t)&&!/finanzamt/.test(t)?'fin':/notar|anwalt|steuerber|berat/.test(t)?'adv':/amt|behoerde|jobcenter|agentur|familienkasse|rathaus|polizei|gericht|stadt|kfz-zul|auslaender/.test(t)?'gov':'firm'};
 /* one list over people, offices and contract companies */
 function kpAll(){const out=[],seen=new Set();
- try{(typeof Va==='function'?Va():g.contacts||[]).forEach(c=>{const n=c.name||[c.first,c.last].filter(Boolean).join(' ');if(!n)return;out.push({key:'c:'+c.id,n,sub:c.role||'',cat:kpCatOfP(c),tel:c.phone||'',mail:c.email||'',addr:c.addr||'',ic:'👤',open:`data-act="pgo" data-id="${c.id}"`});seen.add(kpLow(n))})}catch{}
+ try{(typeof Va==='function'?Va():g.contacts||[]).forEach((c,ix)=>{if(c.status==='deleted')return;const n=c.name||[c.first,c.last].filter(Boolean).join(' ');if(!n)return;out.push({key:'c:'+c.id,n,sub:c.role||'',p:c,ts:+c.ts||ix,cat:c.fam||c.cat==='family'?'fam':kpCatOfP(c),tel:c.phone||'',mail:c.email||'',addr:c.addr||'',ic:'👤',open:`data-act="pgo" data-id="${c.id}"`});seen.add(kpLow(n))})}catch{}
  try{(g.bsv&&g.bsv.items||[]).forEach(b=>{if(!b||!b.n)return;out.push({key:'b:'+b.id,n:b.n,sub:b.addr||'',cat:kpCatOfB(b),tel:b.tel||'',mail:b.mail||'',addr:b.addr||'',ic:b.e||'🏛️',open:`data-act="kpbsv" data-id="${b.id}"`});seen.add(kpLow(b.n))})}catch{}
  try{vaContracts().forEach(e=>{const n=String(e.co||'').trim();if(!n||seen.has(kpLow(n)))return;seen.add(kpLow(n));const ins=/^ins_/.test(e.cat||'')&&e.cat!=='ins_other';out.push({key:'v:'+kpLow(n),n,sub:'',cat:ins||/versicher|bank|kredit/i.test(n)?'fin':'firm',tel:'',mail:'',addr:'',ic:vaIcon(e),open:''})})}catch{}
- return out.sort((a,b)=>a.n.localeCompare(b.n))}
+ const D=kxnD();out.forEach(x=>{const c=D.cat[x.key];x.ts=x.ts||0;if(c&&x.cat!=='fam'&&(KP_CAT.includes(c)||D.grp.some(y=>y.id===c)))x.cat=c});return out.sort((a,b)=>a.n.localeCompare(b.n))}
 Hooks.act('kpbsv',d=>{try{bsvSel=d.id;R('bsvi')}catch{}});
 const kpMatchName=(n,txt)=>{const w=kpWords(n);if(!w.length)return!1;const t=kpLow(txt);return w.some(x=>t.includes(x))};
 function kpLinked(k){const n=k.n;let C=[],D=[],L=[],Vg=[],F=[];
@@ -70,15 +70,7 @@ function kpLinked(k){const n=k.n;let C=[],D=[],L=[],Vg=[],F=[];
  Vg=kpVg().filter(v=>v.who===k.key||kpMatchName(n,v.whoN||''));
  try{F=stDlAll().filter(t=>vaDays(t.k)>=0&&kpMatchName(n,t.t)).slice(0,5)}catch{}
  return{C,D,L,Vg,F}}
-function konScreen(){const D=kpD(),f=m.kpF||'all',q=kpLow(m.kpQ||'');let A=kpAll();
- const cnt={all:A.length};KP_CAT.forEach(c=>cnt[c]=A.filter(x=>x.cat===c).length);
- let L2=A.filter(x=>(f==='all'||(f==='fav'?D.fav[x.key]:x.cat===f))&&(!q||kpLow([x.n,x.sub,x.tel,x.mail].join(' ')).includes(q)));
- const favN=A.filter(x=>D.fav[x.key]).length;
- return`<div class="screen dhome fz va kpw"><div class="sub-hdr"><button class="iconbtn" data-act="back" aria-label="back">${_('back')}</button><div class="ttl"><h2>${i(kpt('kon'))}</h2></div><span></span></div>
- <input class="field kpq" type="search" placeholder="${i(kpt('find'))}" value="${i(m.kpQ||'')}" data-kpq>
- <div class="vachips">${[['all',kpt('all')],...(favN?[['fav','⭐ '+kpt('fav')]]:[]),...KP_CAT.filter(c=>cnt[c]).map(c=>[c,kpt('c_'+c)])].map(([k,l])=>`<button type="button" class="${f===k?'on':''}" data-act="kpf" data-k="${k}">${i(l)}${k==='fav'?'':' '+(cnt[k]||0)}</button>`).join('')}</div>
- ${L2.length?`<div class="vacard">${L2.map(x=>`<button type="button" class="varow" data-act="kpopen" data-k="${i(x.key)}"><span class="vaic">${x.ic}</span><span class="vatx"><b>${i(x.n)}${D.fav[x.key]?' ⭐':''}</b><small>${i([kpt('c_'+x.cat),x.sub,x.tel].filter(Boolean).join(' · '))}</small></span><span class="vaam">›</span></button>`).join('')}</div>`:`<div class="vacard"><p class="dhnone">${i(kpt('none'))}</p></div>`}
- <button type="button" class="valnk" data-act="kpimp">${i(kpt('imp'))}</button></div>`}
+function konScreen(){return kxnScreen()}/* v191: kontakte-neu.js */
 let kpSel=null;
 const kpByKey=k=>kpAll().find(x=>x.key===k);
 function konCard(k){const D=kpD(),H=(D.h[k.key]||[]).slice(),Ln=kpLinked(k);
@@ -86,11 +78,11 @@ function konCard(k){const D=kpD(),H=(D.h[k.key]||[]).slice(),Ln=kpLinked(k);
  const all=H.map(x=>Object.assign({own:1},x)).concat(auto).sort((a,b)=>(b.ts||0)-(a.ts||0)).slice(0,25);
  const IC={call:'📞',meet:'🤝',note:'📝',doc:'📄',let:'✉️',vg:'📂'};
  return`<div class="screen dhome fz va kpw"><div class="sub-hdr"><button class="iconbtn" data-act="back" aria-label="back">${_('back')}</button><div class="ttl"><h2>${i(k.n)}</h2></div><button type="button" class="iconbtn" data-act="kpfav" data-k="${i(k.key)}" aria-label="fav">${D.fav[k.key]?'★':'☆'}</button></div>
- <div class="vahero"><small>${k.ic} ${i(kpt('c_'+k.cat))}</small><b class="kpn">${i(k.n)}</b>${k.sub?`<small>${i(k.sub)}</small>`:''}<div class="vahs"><span>${i(kpt('ctrN',{n:Ln.C.length}))}</span><span>${i(kpt('docN',{n:Ln.D.length}))}</span></div></div>
+ ${kxnHead(k)}
  ${k.tel||k.mail||k.addr?`<div class="vabtns kpcta">${k.tel?`<a class="vabtn p" href="tel:${i(k.tel.replace(/\s/g,''))}">📞 ${i(kpt('call'))}</a>`:''}${k.mail?`<a class="vabtn" href="mailto:${i(k.mail)}">✉️ ${i(kpt('mail'))}</a>`:''}${k.addr?`<a class="vabtn" href="https://maps.apple.com/?q=${encodeURIComponent(k.addr)}" target="_blank" rel="noopener">📍 ${i(kpt('map'))}</a>`:''}</div>`:''}
- ${k.open?`<button type="button" class="valnk" ${k.open}>${i(kpt('open'))} ›</button>`:''}
+ ${k.open&&k.key[0]==='b'?`<button type="button" class="valnk" ${k.open}>${i(kpt('open'))} ›</button>`:''}
  ${Ln.F.length?`<h3 class="vash">${i(kpt('dls'))}</h3><div class="vacard">${Ln.F.map(t=>`<button type="button" class="varow" ${t.act||'data-act="go" data-to="dsrok"'}><span class="vaic">⏰</span><span class="vatx"><b>${i(t.t)}</b><small>${i(vaDate(t.k))}</small></span><span class="vaam">›</span></button>`).join('')}</div>`:''}
- ${Ln.C.length?`<h3 class="vash">${i(kpt('ctrs'))}</h3><div class="vacard">${Ln.C.map(e=>`<button type="button" class="varow" data-act="akopen" data-id="${e.id}"><span class="vaic">${vaIcon(e)}</span><span class="vatx"><b>${i(e.co||'—')}</b><small>${i(vaEur(vaMo(e)))} / Monat</small></span><span class="vaam">›</span></button>`).join('')}</div>`:''}
+ ${Ln.C.length?`<h3 class="vash">${i(kpt('ctrs'))}</h3><div class="vacard">${Ln.C.map(e=>`<button type="button" class="varow" data-act="akopen" data-id="${e.id}"><span class="vaic">${vaIcon(e)}</span><span class="vatx"><b>${i(e.co||'—')}</b><small>${i(vaEur(vaMo(e)))} ${i(cv5n(['в месяц','im Monat','per month']))}</small></span><span class="vaam">›</span></button>`).join('')}</div>`:''}
  <h3 class="vash">${i(kpt('hist'))}</h3><div class="vabtns kpadd"><button type="button" class="vabtn" data-act="kph" data-k="${i(k.key)}" data-t="call">${i(kpt('addCall'))}</button><button type="button" class="vabtn" data-act="kph" data-k="${i(k.key)}" data-t="meet">${i(kpt('addMeet'))}</button><button type="button" class="vabtn" data-act="kph" data-k="${i(k.key)}" data-t="note">${i(kpt('addNote'))}</button></div>
  <div class="vacard">${all.length?`<div class="aktl">${all.map(x=>`<button type="button" ${x.act||''}><b>${IC[x.k]||'•'} ${i(x.t)}</b><small>${i(kpt('k_'+x.k))} · ${i(x.ts?vaDate(bdYmd(new Date(x.ts))):'')}</small></button>`).join('')}</div>`:`<p class="dhnone">${i(kpt('noHist'))}</p>`}</div>
  <div class="vacard"><div class="kprem"><b>${i(kpt('rem'))}</b><div class="vachips">${[7,14,30,90].map(n=>`<button type="button" data-act="kprem" data-k="${i(k.key)}" data-n="${n}">${i(kpt('remIn',{n}))}</button>`).join('')}</div></div></div>
@@ -200,7 +192,7 @@ Hooks.on('screen',h=>{try{if(typeof h!=='string')return h;const row=(act,ic,t,s)
 try{SP_L.push(['kon','person',kpS.kon,['kontakt','контакт','contact','adress','адрес','telefonbuch']],['vg','mail',kpS.vgT,['vorgang','antrag','заявлен','дело','application','wiedervorlage','aktenzeichen']])}catch(e){Hooks.err('kpsp',e)}
 /* the Smart Search finds Vorgänge too */
 try{const _f=td9find;td9find=function(q){const G=_f.apply(this,arguments)||[];try{const T2=zqTerms(q).T;if(!T2.length)return G;const R2=kpVg().filter(x=>zqHit([x.t,x.az,x.whoN,kpt('k_'+x.cat)].join(' '),T2)).map(x=>({ic:'mail',t:x.t,s:[kpt('s_'+x.st),x.whoN,x.az].filter(Boolean).join(' · '),act:`data-act="vgopen" data-id="${x.id}"`}));if(R2.length)G.push({k:'sVg',rows:R2.slice(0,8)});
- const K2=kpAll().filter(x=>!x.key.startsWith('c:')&&zqHit([x.n,kpt('c_'+x.cat)].join(' '),T2)).map(x=>({ic:'person',t:x.n,s:kpt('c_'+x.cat),act:`data-act="kpopen" data-k="${x.key}"`}));if(K2.length)G.push({k:'sKon',rows:K2.slice(0,6)})}catch(e){Hooks.err('kpfind',e)}return G}}catch(e){Hooks.err('kpfind0',e)}
+ const K2=kpAll().filter(x=>!x.key.startsWith('c:')&&zqHit([x.n,kpCatN(x.cat)].join(' '),T2)).map(x=>({ic:'person',t:x.n,s:kpCatN(x.cat),act:`data-act="kpopen" data-k="${x.key}"`}));if(K2.length)G.push({k:'sKon',rows:K2.slice(0,6)})}catch(e){Hooks.err('kpfind',e)}return G}}catch(e){Hooks.err('kpfind0',e)}
 try{Object.entries({ru:['Дела','Контакты'],de:['Vorgänge','Kontakte'],en:['Cases','Contacts'],tr:['Dosyalar','Kişiler'],uk:['Справи','Контакти'],pl:['Sprawy','Kontakty'],fr:['Dossiers','Contacts'],es:['Expedientes','Contactos']}).forEach(([l,[a,b]])=>{if(TD9T[l]){TD9T[l].sVg=a;TD9T[l].sKon=b}})}catch{}
 Hooks.css('docs-kontakte-post',`
 .kpq{margin:0 0 10px}.kpn{font-size:24px!important;line-height:1.2}.kpcta a{text-decoration:none;display:block}.kpadd{margin:0 0 10px}.kpadd .vabtn{font-size:14px;padding:9px 4px}

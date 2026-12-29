@@ -18,17 +18,18 @@ const FD_S = {
   scanFor: ['Следующий скан будет записан на: %n', 'Der nächste Scan wird %n zugeordnet', 'The next scan will go to %n'], del: ['Убрать из семьи', 'Aus der Familie entfernen', 'Remove from family'], delQ: ['Убрать? Документы останутся у вас.', 'Entfernen? Die Dokumente bleiben bei Ihnen.', 'Remove? The documents stay with you.'],
   r_father: ['Отец', 'Vater', 'Father'], r_mother: ['Мать', 'Mutter', 'Mother'], r_brother: ['Брат', 'Bruder', 'Brother'], r_sister: ['Сестра', 'Schwester', 'Sister'], r_son: ['Сын', 'Sohn', 'Son'], r_daughter: ['Дочь', 'Tochter', 'Daughter'],
   r_grandfather: ['Дедушка', 'Großvater', 'Grandfather'], r_grandmother: ['Бабушка', 'Großmutter', 'Grandmother'], r_ggf: ['Прадедушка', 'Urgroßvater', 'Great-grandfather'], r_ggm: ['Прабабушка', 'Urgroßmutter', 'Great-grandmother'],
-  r_spouse: ['Супруг(а)', 'Ehepartner/in', 'Spouse'], r_grandson: ['Внук', 'Enkel', 'Grandson'], r_granddaughter: ['Внучка', 'Enkelin', 'Granddaughter'], r_other: ['Другой', 'Andere', 'Other'],
+  r_spouse: ['Супруг(а)', 'Ehepartner/in', 'Spouse'], r_grandson: ['Внук', 'Enkel', 'Grandson'], r_granddaughter: ['Внучка', 'Enkelin', 'Granddaughter'], r_uncle: ['Дядя', 'Onkel', 'Uncle'], r_aunt: ['Тётя', 'Tante', 'Aunt'], r_cousinm: ['Двоюродный брат', 'Cousin', 'Cousin (male)'], r_cousinf: ['Двоюродная сестра', 'Cousine', 'Cousin (female)'], r_nephew: ['Племянник', 'Neffe', 'Nephew'], r_niece: ['Племянница', 'Nichte', 'Niece'], r_mil: ['Тёща / свекровь', 'Schwiegermutter', 'Mother-in-law'], r_fil: ['Тесть / свёкор', 'Schwiegervater', 'Father-in-law'],
+  r_other: ['Другой', 'Andere', 'Other'],
 };
 const fdt = (k, o) => { let s = cv5n(FD_S[k] || ['', k, k]); if (o) for (const x in o) s = s.split('%' + x).join(o[x]); return s; };
-const FD_REL = ['father', 'mother', 'brother', 'sister', 'son', 'daughter', 'grandfather', 'grandmother', 'ggf', 'ggm', 'spouse', 'grandson', 'granddaughter', 'other'];
+const FD_REL = ['father', 'mother', 'brother', 'sister', 'son', 'daughter', 'grandfather', 'grandmother', 'ggf', 'ggm', 'spouse', 'grandson', 'granddaughter', 'uncle', 'aunt', 'cousinm', 'cousinf', 'nephew', 'niece', 'mil', 'fil', 'other'];
 const FD_KID = new Set(['son', 'daughter', 'grandson', 'granddaughter']);
 const FD_COL = { father: '#3C7BC4', mother: '#8B6FD0', brother: '#3F9FA3', sister: '#D65A69', son: '#4A84D6', daughter: '#D65A69', grandfather: '#9C8A55', grandmother: '#B07A5A', ggf: '#9C8A55', ggm: '#9C8A55', spouse: '#C2557A', grandson: '#4E9E5F', granddaughter: '#E0A92E', other: '#6B7A95' };
 const fdPpl = () => { try { return Va().filter(p => p && (p.fam || p.cat === 'family') && p.status !== 'deleted'); } catch { return []; } };
 const FD_RX = [['father', /\b(papa|vater|vati|father|dad|отец|папа)\b/i], ['mother', /\b(mama|mutter|mutti|mother|mum|mom|мать|мама)\b/i], ['brother', /\b(bruder|brother|брат)\b/i], ['sister', /\b(schwester|sister|сестра)\b/i], ['son', /\b(sohn|son|сын)\b/i], ['daughter', /\b(tochter|daughter|дочь|дочка)\b/i], ['grandfather', /\b(opa|großvater|grandfather|grandpa|дедушка|дед)\b/i], ['grandmother', /\b(oma|großmutter|grandmother|grandma|бабушка)\b/i], ['spouse', /\b(ehefrau|ehemann|frau|mann|wife|husband|жена|муж|супруг[а]?)\b/i]];
-const fdRel = p => { if (p.fam && p.fam.rel && p.fam.rel !== 'other') return p.fam.rel; const t = [p.role, p.fam && p.fam.relTxt].filter(Boolean).join(' '); const h = FD_RX.find(([, r]) => r.test(t)); return h ? h[0] : (p.fam && p.fam.rel) || 'other'; };
+const fdRel = p => { if (p.fam && p.fam.rel === 'other' && p.fam.relTxt) return 'other'; if (p.fam && p.fam.rel && p.fam.rel !== 'other') return p.fam.rel; const t = [p.role, p.fam && p.fam.relTxt].filter(Boolean).join(' '); const h = FD_RX.find(([, r]) => r.test(t)); return h ? h[0] : (p.fam && p.fam.rel) || 'other'; };
 const fdName = p => { try { return Ea(p); } catch { return [p.first, p.last].filter(Boolean).join(' ') || '—'; } };
-const fdRelL = p => { const r = fdRel(p); return FD_S['r_' + r] ? fdt('r_' + r) : (p.fam && p.fam.relTxt) || fdt('r_other'); };
+const fdRelL = p => { const r = fdRel(p); if (r === 'other' && p.fam && p.fam.relTxt) return p.fam.relTxt; return FD_S['r_' + r] ? fdt('r_' + r) : (p.fam && p.fam.relTxt) || fdt('r_other'); };
 const fdRemOn = p => p.fdRem === undefined ? (FD_KID.has(fdRel(p)) && !p.fdMem) : (!!p.fdRem && !p.fdMem);
 const fdDocs = id => { try { return Ke().items.filter(d => !d.del && !d.trash && d.who === id); } catch { return []; } };
 const fdIni = p => (fdName(p).split(/\s+/).map(w => w[0] || '').join('').slice(0, 2) || '?').toUpperCase();
@@ -65,7 +66,7 @@ function fdOverview() {
   try { rec = Ke().items.filter(d => !d.del && !d.trash && ids.has(d.who)).sort((a, b) => (b.ts || 0) - (a.ts || 0)).slice(0, 4); } catch { }
   const pn = d => { const p = P.find(x => x.id === d.who); return p ? (p.first || fdName(p)) : ''; };
   return `<p class="fdlead">${i(fdt('lead'))}</p><div class="dhcard fdgrid">${grid}</div>${P.length ? '' : `<p class="fdnone">${i(fdt('none'))}</p>`}`
-    + `<button type="button" class="fdpplk" data-act="go" data-to="people">${i(fdt('pplS'))}</button>`
+    + `<button type="button" class="fdpplk" data-act="go" data-to="kon">${i(fdt('pplS'))}</button>`
     + (soon.length ? `<h3 class="fdsec">${i(fdt('soon'))}</h3><div class="dhcard fdlst">${soon.slice(0, 5).map(([d, p]) => { const n = stDays(d.end); return `<button type="button" class="fdrow" data-act="dzopen" data-id="${i(d.id)}"><span class="fdring" style="--c:${n <= 30 ? '#E0533C' : n <= 90 ? '#E3963A' : '#2E9E5B'};--p:${Math.max(8, 100 - n / 2)}"><b>${n}</b></span><span class="fdtx"><b>${i((d.title || '—') + ' · ' + (p.first || fdName(p)))}</b><small>→ ${i(fdDate(d.end))}</small></span><em>›</em></button>`; }).join('')}</div>` : '')
     + (rec.length ? `<h3 class="fdsec">${i(fdt('recent'))}</h3><div class="dhcard fdlst">${rec.map(d => fdDocRow(d, pn(d))).join('')}</div>` : '');
 }
@@ -78,8 +79,8 @@ function fdPerson(p) {
     + `<h3 class="fdsec">${i(fdt('pdocs'))}</h3><div class="dhcard fdlst">${D.length ? D.map(d => fdDocRow(d)).join('') : `<p class="fdnone">${i(fdt('nodocs'))}</p>`}</div>`;
 }
 function fdForm(p) {
-  const rel = p ? fdRel(p) : (m.fdRelPick || 'son');
-  return `<div class="dhcard fdform"><h3 class="fdsec">${i(p ? fdName(p) : fdt('newp'))}</h3><label>${i(fdt('who'))}</label><div class="fdchips">${FD_REL.map(r => `<button type="button" class="${r === rel ? 'on' : ''}" data-act="fmdrel" data-k="${r}">${i(fdt('r_' + r))}</button>`).join('')}</div>
+  const rel = m.fdRelPick || '', rn = m.fdRelOwn || (rel && rel !== 'other' ? fdt('r_' + rel) : '');
+  return `<div class="dhcard fdform"><h3 class="fdsec">${i(p ? fdName(p) : fdt('newp'))}</h3><label>${i(fdt('who'))}</label><button type="button" class="field knsel fdrel" data-act="fmdrel"><b class="${rn ? '' : 'no'}">${i(rn || kxnL('pick'))}</b><em>▾</em></button>
 <label>${i(fdt('name'))}</label><input class="field fdin" data-fd="name" value="${i(p ? fdName(p) : '')}" autocomplete="off"><label>${i(fdt('years'))}</label><input class="field fdin" data-fd="years" value="${i(p ? p.fdYears || '' : '')}" placeholder="1931 – 2009" autocomplete="off">
 <div class="fdbtns">${p ? `<button type="button" class="fddel" data-act="fmddel" data-id="${i(p.id)}">${i(fdt('del'))}</button>` : `<button type="button" class="fdcan" data-act="fmdcancel">${i(fdt('cancel'))}</button>`}<button type="button" class="fdsave" data-act="fmdsave" data-id="${i(p ? p.id : '')}">${i(fdt('save'))}</button></div></div>`;
 }
@@ -93,10 +94,10 @@ function fdScreen() {
 const fdP = id => fdPpl().find(x => x.id === id);
 Hooks.act('fmdopen', d => { m.fdp = d.id; m.fdForm = null; if (m.route !== 'fdoc') R('fdoc'); else v(); });
 Hooks.act('fmdback', () => { if (m.fdForm) { m.fdForm = null; v(); return; } if (m.fdp) { m.fdp = null; v(); return; } try { back(); } catch { R('home'); } });
-Hooks.act('fmdnew', () => { m.fdForm = 'new'; m.fdRelPick = 'son'; if (m.route !== 'fdoc') R('fdoc'); else v(); });
-Hooks.act('fmdedit', d => { m.fdp = d.id; m.fdForm = 'edit'; const p = fdP(d.id); m.fdRelPick = p ? fdRel(p) : 'other'; v(); });
+Hooks.act('fmdnew', () => { m.fdForm = 'new'; m.fdRelPick = ''; m.fdRelOwn = ''; if (m.route !== 'fdoc') R('fdoc'); else v(); });
+Hooks.act('fmdedit', d => { m.fdp = d.id; m.fdForm = 'edit'; const p = fdP(d.id); m.fdRelPick = p ? fdRel(p) : ''; m.fdRelOwn = p && p.fam && m.fdRelPick === 'other' ? p.fam.relTxt || '' : ''; v(); });
 Hooks.act('fmdcancel', () => { m.fdForm = null; v(); });
-Hooks.act('fmdrel', d => { m.fdRelPick = d.k; document.querySelectorAll('[data-act=fmdrel]').forEach(b => b.classList.toggle('on', b.dataset.k === d.k)); });
+Hooks.act('fmdrel', () => kxnPickR(m.fdRelOwn ? '' : m.fdRelPick, m.fdRelOwn, (r, t) => { m.fdRelPick = t ? 'other' : r; m.fdRelOwn = t; const b = document.querySelector('.fdrel b'); if (b) { b.textContent = t || fdt('r_' + r); b.className = ''; } }));
 Hooks.act('fmdsave', d => {
   try {
     const val = k => (document.querySelector(`.fdin[data-fd="${k}"]`) || {}).value || '';
@@ -105,7 +106,7 @@ Hooks.act('fmdsave', d => {
     let p = d.id && fdP(d.id);
     if (!p) { p = { id: V(), first: parts.length > 1 ? parts.slice(0, -1).join(' ') : name, last: parts.length > 1 ? parts[parts.length - 1] : '', cat: 'family', imp: 'h', status: 'active', notes: [], hist: [], files: [], v2: 1 }; Va().push(p); }
     else { p.first = parts.length > 1 ? parts.slice(0, -1).join(' ') : name; p.last = parts.length > 1 ? parts[parts.length - 1] : ''; }
-    p.fam = Object.assign({}, p.fam || {}, { rel, circle: (p.fam && p.fam.circle) || 'kin' }); p.fdYears = val('years').trim();
+    p.fam = Object.assign({}, p.fam || {}, { rel, relTxt: rel === 'other' ? m.fdRelOwn || '' : '', circle: (p.fam && p.fam.circle) || 'kin' }); p.fdYears = val('years').trim();
     if (/[–-]\s*\d{4}/.test(p.fdYears) && p.fdMem === undefined) p.fdMem = true;
     m.fdp = p.id; m.fdForm = null; $(); v(); try { T(fdt('saved')); } catch { }
   } catch (e) { Hooks.err('fdsave', e); }

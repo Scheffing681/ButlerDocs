@@ -3482,3 +3482,30 @@
 3480	Ubezpieczyciel
 3481	Niemieckie ubezpieczenie emerytalne
 3482	Ulica 1, 12345 Miasto
+3483	Wujek
+3484	Ciocia
+3485	Kuzyn
+3486	Kuzynka
+3487	Siostrzeniec / bratanek
+3488	Siostrzenica / bratanica
+3489	Teściowa
+3490	Teść
+3491	Nowy kontakt
+3492	Edytuj kontakt
+3493	Według grup
+3494	Według imienia, A–Z
+3495	Według nazwiska, A–Z
+3496	Uporządkuj grupy
+3497	Kolejność zmieniasz strzałkami. Własne grupy można zmienić lub usunąć.
+3498	np. sąsiedzi, żłobek, sport
+3499	Wpisz samodzielnie …
+3500	Wybierz
+3501	Imię lub firma
+3502	Kto to? (opcjonalnie)
+3503	np. sąsiad, nauczycielka
+3504	np. kuzynka
+3505	Dodaj zdjęcie
+3506	Zmień zdjęcie
+3507	Usuń kontakt
+3508	Jeszcze pusto. Dodaj pierwszy kontakt.
+3509	miesięcznie

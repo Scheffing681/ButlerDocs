@@ -357,6 +357,7 @@
   "files": [
    "abschluss.js",
    "glas-start.js",
+   "kontakte-post.js",
    "nav-edit.js",
    "notizen.js",
    "start-einfach.js",
@@ -1065,6 +1066,7 @@
    "finanzen.js",
    "finanzen2.js",
    "kauf-gesund.js",
+   "kontakte-neu.js",
    "kontakte-post.js",
    "mappen.js",
    "nachlass-plus.js",
@@ -3688,6 +3690,7 @@
    "formular.js",
    "kacheln.js",
    "klar.js",
+   "kontakte-neu.js",
    "kontakte-post.js",
    "linkup.js",
    "mappen.js",
@@ -3885,6 +3888,7 @@
    "behoerden.js",
    "finanzen.js",
    "finanzen2.js",
+   "kontakte-neu.js",
    "nachlass-plus.js",
    "vertraege-abos.js"
   ]
@@ -4208,6 +4212,7 @@
   "files": [
    "behoerden.js",
    "business.js",
+   "kontakte-neu.js",
    "kontakte-post.js",
    "nachlass-plus.js",
    "sicherheit.js"
@@ -4242,6 +4247,7 @@
    "brief-aktion.js",
    "familie-dok.js",
    "finanzen2.js",
+   "kontakte-neu.js",
    "wallet.js"
   ]
  },
@@ -4290,6 +4296,7 @@
   "de": "Gruppe",
   "files": [
    "behoerden.js",
+   "kontakte-neu.js",
    "passwoerter.js"
   ]
  },
@@ -4297,7 +4304,8 @@
   "ru": "Новая группа",
   "de": "Neue Gruppe",
   "files": [
-   "behoerden.js"
+   "behoerden.js",
+   "kontakte-neu.js"
   ]
  },
  "For whom": {
@@ -4313,6 +4321,7 @@
   "files": [
    "behoerden.js",
    "business.js",
+   "kontakte-neu.js",
    "stimme-gespraech.js"
   ]
  },
@@ -4448,6 +4457,7 @@
    "business.js",
    "fahrzeuge.js",
    "kalender-nz.js",
+   "kontakte-neu.js",
    "nachlass-plus.js",
    "seiten.js",
    "steuer-plus.js",
@@ -4463,7 +4473,8 @@
    "behoerden.js",
    "briefe.js",
    "business-plus.js",
-   "business.js"
+   "business.js",
+   "kontakte-neu.js"
   ]
  },
  "This link is not valid": {
@@ -5995,6 +6006,7 @@
    "creme.js",
    "eingang-smart.js",
    "kalender-nz.js",
+   "kontakte-neu.js",
    "kontakte-post.js",
    "mappe-sache.js",
    "raum.js",
@@ -7302,6 +7314,7 @@
   "de": "E-Mail",
   "files": [
    "business.js",
+   "kontakte-neu.js",
    "kontakte-post.js",
    "sicherheit.js",
    "stimme-gespraech.js"
@@ -10943,7 +10956,8 @@
   "ru": "Убрать фото",
   "de": "Foto entfernen",
   "files": [
-   "familie-dok.js"
+   "familie-dok.js",
+   "kontakte-neu.js"
   ]
  },
  "New person": {
@@ -10957,7 +10971,8 @@
   "ru": "Кем приходится",
   "de": "Verwandtschaft",
   "files": [
-   "familie-dok.js"
+   "familie-dok.js",
+   "kontakte-neu.js"
   ]
  },
  "Years of life (optional)": {
@@ -11089,6 +11104,62 @@
  "Granddaughter": {
   "ru": "Внучка",
   "de": "Enkelin",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Uncle": {
+  "ru": "Дядя",
+  "de": "Onkel",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Aunt": {
+  "ru": "Тётя",
+  "de": "Tante",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Cousin (male)": {
+  "ru": "Двоюродный брат",
+  "de": "Cousin",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Cousin (female)": {
+  "ru": "Двоюродная сестра",
+  "de": "Cousine",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Nephew": {
+  "ru": "Племянник",
+  "de": "Neffe",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Niece": {
+  "ru": "Племянница",
+  "de": "Nichte",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Mother-in-law": {
+  "ru": "Тёща / свекровь",
+  "de": "Schwiegermutter",
+  "files": [
+   "familie-dok.js"
+  ]
+ },
+ "Father-in-law": {
+  "ru": "Тесть / свёкор",
+  "de": "Schwiegervater",
   "files": [
    "familie-dok.js"
   ]
@@ -14262,6 +14333,148 @@
    "kontakt-kompakt.js"
   ]
  },
+ "New contact": {
+  "ru": "Новый контакт",
+  "de": "Neuer Kontakt",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "Edit contact": {
+  "ru": "Изменить контакт",
+  "de": "Kontakt bearbeiten",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "Sort": {
+  "ru": "Сортировка",
+  "de": "Sortieren",
+  "files": [
+   "kontakte-neu.js",
+   "zentrale.js"
+  ]
+ },
+ "By group": {
+  "ru": "По группам",
+  "de": "Nach Gruppen",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "By first name, A–Z": {
+  "ru": "По имени, А–Я",
+  "de": "Nach Vornamen, A–Z",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "By last name, A–Z": {
+  "ru": "По фамилии, А–Я",
+  "de": "Nach Nachnamen, A–Z",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "Newest first": {
+  "ru": "Сначала новые",
+  "de": "Neue zuerst",
+  "files": [
+   "kontakte-neu.js",
+   "zentrale.js"
+  ]
+ },
+ "Arrange groups": {
+  "ru": "Настроить группы",
+  "de": "Gruppen ordnen",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "Change the order with the arrows. Your own groups can be renamed and deleted.": {
+  "ru": "Стрелками меняйте порядок. Свои группы можно переименовать и удалить.",
+  "de": "Mit den Pfeilen ändern Sie die Reihenfolge. Eigene Gruppen können Sie umbenennen und löschen.",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "e.g. neighbours, nursery, sports": {
+  "ru": "Напр. соседи, садик, спорт",
+  "de": "z. B. Nachbarn, Kita, Sport",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "Write your own …": {
+  "ru": "Записать самому …",
+  "de": "Selbst eintragen …",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "Please choose": {
+  "ru": "Выберите",
+  "de": "Bitte wählen",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "Name or company": {
+  "ru": "Имя или название",
+  "de": "Name oder Firma",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "Who is it? (optional)": {
+  "ru": "Кто это (по желанию)",
+  "de": "Wer ist das? (freiwillig)",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "e.g. neighbour, teacher": {
+  "ru": "Напр. сосед, учительница",
+  "de": "z. B. Nachbar, Lehrerin",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "e.g. cousin": {
+  "ru": "Напр. двоюродная сестра",
+  "de": "z. B. Cousine",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "Add photo": {
+  "ru": "Добавить фото",
+  "de": "Foto hinzufügen",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "Change photo": {
+  "ru": "Другое фото",
+  "de": "Anderes Foto",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "Delete contact": {
+  "ru": "Удалить контакт",
+  "de": "Kontakt löschen",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
+ "Still empty. Add the first contact.": {
+  "ru": "Пока пусто. Добавьте первый контакт.",
+  "de": "Noch leer. Fügen Sie den ersten Kontakt hinzu.",
+  "files": [
+   "kontakte-neu.js"
+  ]
+ },
  "Insurance & finance": {
   "ru": "Страховки и финансы",
   "de": "Versicherungen & Finanzen",
@@ -14722,6 +14935,13 @@
  "people, offices, companies – with history": {
   "ru": "люди, ведомства, фирмы — с историей",
   "de": "Menschen, Ämter, Firmen – mit Verlauf",
+  "files": [
+   "kontakte-post.js"
+  ]
+ },
+ "per month": {
+  "ru": "в месяц",
+  "de": "im Monat",
   "files": [
    "kontakte-post.js"
   ]
@@ -25128,20 +25348,6 @@
  "Sort & filter": {
   "ru": "Сортировка и фильтр",
   "de": "Sortieren & filtern",
-  "files": [
-   "zentrale.js"
-  ]
- },
- "Sort": {
-  "ru": "Сортировка",
-  "de": "Sortierung",
-  "files": [
-   "zentrale.js"
-  ]
- },
- "Newest first": {
-  "ru": "Сначала новые",
-  "de": "Neueste zuerst",
   "files": [
    "zentrale.js"
   ]

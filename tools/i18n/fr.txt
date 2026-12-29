@@ -3482,3 +3482,30 @@
 3480	Assureur
 3481	Assurance retraite allemande
 3482	Rue 1, 12345 Ville
+3483	Oncle
+3484	Tante
+3485	Cousin
+3486	Cousine
+3487	Neveu
+3488	Nièce
+3489	Belle-mère
+3490	Beau-père
+3491	Nouveau contact
+3492	Modifier le contact
+3493	Par groupe
+3494	Par prénom, A–Z
+3495	Par nom, A–Z
+3496	Organiser les groupes
+3497	Changez l’ordre avec les flèches. Vos propres groupes peuvent être renommés et supprimés.
+3498	p. ex. voisins, crèche, sport
+3499	Écrire vous-même …
+3500	Choisissez
+3501	Nom ou entreprise
+3502	Qui est-ce ? (facultatif)
+3503	p. ex. voisin, enseignante
+3504	p. ex. cousine
+3505	Ajouter une photo
+3506	Changer la photo
+3507	Supprimer le contact
+3508	Encore vide. Ajoutez le premier contact.
+3509	par mois

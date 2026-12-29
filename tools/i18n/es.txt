@@ -3482,3 +3482,30 @@
 3480	Aseguradora
 3481	Seguro de pensiones alemán
 3482	Calle 1, 12345 Ciudad
+3483	Tío
+3484	Tía
+3485	Primo
+3486	Prima
+3487	Sobrino
+3488	Sobrina
+3489	Suegra
+3490	Suegro
+3491	Nuevo contacto
+3492	Editar contacto
+3493	Por grupos
+3494	Por nombre, A–Z
+3495	Por apellido, A–Z
+3496	Ordenar grupos
+3497	Cambie el orden con las flechas. Sus propios grupos se pueden renombrar y borrar.
+3498	p. ej. vecinos, guardería, deporte
+3499	Escribirlo usted …
+3500	Elija
+3501	Nombre o empresa
+3502	¿Quién es? (opcional)
+3503	p. ej. vecino, profesora
+3504	p. ej. prima
+3505	Añadir foto
+3506	Cambiar foto
+3507	Borrar contacto
+3508	Aún vacío. Añada el primer contacto.
+3509	al mes

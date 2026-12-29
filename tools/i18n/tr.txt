@@ -3481,3 +3481,30 @@
 3480	Sigorta şirketi
 3481	Alman emeklilik sigortası
 3482	Cadde 1, 12345 Şehir
+3483	Amca / dayı
+3484	Hala / teyze
+3485	Kuzen (erkek)
+3486	Kuzen (kadın)
+3487	Yeğen (erkek)
+3488	Yeğen (kız)
+3489	Kayınvalide
+3490	Kayınpeder
+3491	Yeni kişi
+3492	Kişiyi düzenle
+3493	Gruplara göre
+3494	Ada göre, A–Z
+3495	Soyadına göre, A–Z
+3496	Grupları düzenle
+3497	Sırayı oklarla değiştirin. Kendi gruplarınızın adını değiştirebilir veya onları silebilirsiniz.
+3498	ör. komşular, kreş, spor
+3499	Kendiniz yazın …
+3500	Lütfen seçin
+3501	Ad veya kurum
+3502	Kim? (isteğe bağlı)
+3503	ör. komşu, öğretmen
+3504	ör. kuzen
+3505	Fotoğraf ekle
+3506	Fotoğrafı değiştir
+3507	Kişiyi sil
+3508	Henüz boş. İlk kişiyi ekleyin.
+3509	ayda

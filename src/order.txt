@@ -152,6 +152,7 @@ docs/text-fit.js
 docs/reisen.js
 docs/bereiche-mappe.js
 docs/familie-dok.js
+docs/kontakte-neu.js
 docs/kontakt-kompakt.js
 docs/finanz-mappe.js
 docs/stabil.js

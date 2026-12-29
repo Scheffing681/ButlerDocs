@@ -230,7 +230,7 @@ try{const _dl=stDlAll;stDlAll=function(){const L2=_dl.apply(this,arguments);try{
 
 /* ---------- linking documents and contracts ---------- */
 const vnxWords=s=>String(s||'').toLowerCase().split(/[^a-zа-яёäöüß0-9]+/i).filter(w=>w.length>=4);
-function vnxPickDocs(sel,hint,done){let D=[];try{D=Ke().items.filter(d=>d&&!d.type&&!d.del).sort((a,b)=>(b.ts||0)-(a.ts||0))}catch{}
+function vnxPickDocs(sel,hint,done,only){let D=[];try{D=Ke().items.filter(d=>d&&!d.type&&!d.del&&(!only||only(d))).sort((a,b)=>(b.ts||0)-(a.ts||0))}catch{}
  const W=vnxWords(hint),fit=d=>W.some(w=>String(d.title||'').toLowerCase().includes(w));D.sort((a,b)=>fit(b)-fit(a));
  H(vnxt('docAdd'),`<div class="bsvys">${D.length?`<input class="field krfind" type="search" placeholder="${i(krt2('find'))}" autocomplete="off"><div class="krdl">${D.slice(0,120).map(d=>`<label class="bsvtog" data-s="${i(String(d.title||'').toLowerCase())}"><input type="checkbox" data-vd="${i(d.id)}" ${sel.includes(d.id)?'checked':''}><span>${i(d.title||'—')}${fit(d)?` <em class="vnxfit">${i(vnxt('sugg'))}</em>`:''}</span></label>`).join('')}</div>`:`<p class="dhnone">${i(vsgt2nodocs())}</p>`}
  <button type="button" class="vaadd" data-vds>${i(vnxt('save'))}</button></div>`,

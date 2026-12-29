@@ -32,7 +32,7 @@ const ZL_RX=[['vors',/testament|vollmacht|patientenverf|betreuungsverf|bestattun
  ['vtr',/vertrag|mietvertrag|kündigung|vertragsbestät|tarif|mobilfunk|internet/i],['fin',/rechnung|quittung|kontoauszug|zahlung|überweisung|kredit|darlehen|mahnung|beleg/i],
  ['bild',/zeugnis|diplom|zertifikat|urkunde.*(abschluss|hochschul)|schule|studium|kurs/i],['fam',/geburtsurkunde|heiratsurkunde|kindergeld|kita|kinder|ehe|familie/i],['pers',/ausweis|reisepass|personalausweis|meldebesch|aufenthalt/i]];
 const ZL_HO={personal:'pers',family:'fam',prop:'immo',work:'arb',trans:'fz',edu:'bild',med:'ges',law:'vtr',other:'son'};
-const zlDocs=()=>{try{return Ke().items.filter(d=>d&&!d.type&&!d.insId&&!d.del)}catch{return[]}};
+const zlDocs=()=>{try{return Ke().items.filter(d=>d&&!d.type&&!d.del&&(!d.insId||Array.isArray(d.zlx)&&d.zlx.length||d.zl))}catch{return[]}};
 const zlTxt=d=>[d.title,d.party,d.sender,d.dtype,d.kind,d.snip].filter(Boolean).join(' ');
 function zlArea(d){if(d.zl&&ZL_A.some(a=>a[0]===d.zl))return d.zl;if(d.dtype==='will'||d.dtype==='poa')return'vors';
  const t=zlTxt(d);for(const[k,rx]of ZL_RX)if(rx.test(t))return k;let h='other';try{h=ho(d)}catch{}if(d.bsvL&&d.bsvL.it)return'beh';return ZL_HO[h]||'son'}
@@ -114,7 +114,8 @@ Hooks.act('zladd',()=>{const k=zlSel;H(zlt('add'),`<div class="dhcard odl"><butt
  <button type="button" class="odr zlr" data-za="link">${iknF('link',zlA(k)[2],'s')}<span><b>${i(zlt('linkEx'))}</b><small>${i(zlt('linkExS'))}</small></span>${dhi('chev','sm')}</button></div>`,
  el=>{el.classList.add('bsvsh');el.addEventListener('click',e=>{const b=e.target.closest('[data-za]');if(!b)return;el.remove();const a=b.dataset.za;
   if(a==='scan')return R('sc9');if(a==='file'){try{stPick('.sc9fi')}catch{R('sc9')}return}
-  const D=zlDocs().filter(d=>!zlIn(d,k));vnxPickDocs([],'',ids=>{ids.forEach(id=>{const d=zlDocs().find(z=>z.id===id);if(d){d.zlx=Array.isArray(d.zlx)?d.zlx:[];if(!d.zlx.includes(k))d.zlx.push(k)}});$();v()});void D})})});
+  /* v192: also papers that hang on a contract (insId) – they were offered, but dropped on saving; what is already here is not offered again */
+  const has=new Set(zlDocs().filter(d=>zlIn(d,k)).map(d=>d.id));vnxPickDocs([],'',ids=>{let n=0;ids.forEach(id=>{const d=Ke().items.find(z=>z.id===id);if(d){d.zlx=Array.isArray(d.zlx)?d.zlx:[];if(!d.zlx.includes(k)){d.zlx.push(k);n++}}});$();v();if(n)T(cv5n(['Связано: %n','Verknüpft: %n','Linked: %n']).replace('%n',n))},d=>!has.has(d.id))})})});
 
 /* --- on every document: area + «Verknüpft mit» --- */
 function zlCard(){try{if(m.route!=='bdoc')return;const sc=document.querySelector('.screen');if(!sc)return;const d=zlDocs().find(z=>z.id===m.bdid);if(!d)return;

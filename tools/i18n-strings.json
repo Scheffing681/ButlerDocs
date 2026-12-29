@@ -15201,7 +15201,8 @@
   "ru": "Связано: %n",
   "de": "Verknüpft: %n",
   "files": [
-   "linkup.js"
+   "linkup.js",
+   "zentrale.js"
   ]
  },
  "Links only – the originals stay where they are.": {

@@ -1716,6 +1716,13 @@ check('v190: Turkish says Butler (not Uşak/Kâhya) and «son tarih»; Spanish s
  const e=G.contacts.find(c=>c.first==='Eva191');o.own=!!e&&e.fam.relTxt==='Patentante191'&&/Patentante191/.test(q('.screen').innerText);
  G.contacts=JSON.parse(C0);G.kon=JSON.parse(K0);Tt.m().fdp=null;Tt.save();Tt.R('home');Tt.v();await W(300);return o});
 check('v191: contacts have photo, new contact, own group and sorting; a relation in the family can be written by hand',Object.values(r).every(x=>x===true),JSON.stringify(r))}
+/* v192: «Связать имеющийся документ» also works for a paper that hangs on a contract */
+{const r=await T(async()=>{const Tt=window.__T,W=ms=>new Promise(z=>setTimeout(z,ms)),q=s=>document.querySelector(s),it=Tt.Ke().items,l0=Tt.g().lang,o={};Tt.g().lang='ru';document.querySelectorAll('.dtsheet').forEach(x=>x.remove());
+ it.push({id:'l192',title:'Papier 192',insId:'x192',files:[],pages:[],ts:Date.now()});Tt.R('archive');Tt.v();await W(300);const b=document.createElement('button');b.dataset.act='zlopen';b.dataset.k='fz';q('.screen').append(b);b.click();await W(400);
+ q('.zlfab').click();await W(200);q('.dtsheet [data-za=link]').click();await W(200);const c=q('[data-vd=l192]');o.offered=!!c;if(c){c.checked=true;q('[data-vds]').click();await W(400)}o.shown=/Papier 192/.test(q('.screen').innerText);
+ q('.zlfab').click();await W(200);q('.dtsheet [data-za=link]').click();await W(200);o.once=!q('[data-vd=l192]');document.querySelectorAll('.dtsheet').forEach(x=>x.remove());
+ it.splice(it.findIndex(d=>d.id==='l192'),1);Tt.g().lang=l0;Tt.save();Tt.R('home');Tt.v();await W(300);return o});
+check('v192: a linked paper appears in the section at once, also one that belongs to a contract',Object.values(r).every(x=>x===true),JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

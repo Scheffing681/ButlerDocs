@@ -3658,3 +3658,15 @@
 3657	Masraf türü
 3658	Nereden
 3659	Nereye
+3660	Hazır çizim
+3661	Fotoğraf ekle
+3662	Belgelerden al
+3663	Belgeden veya PDF’den fotoğraf kes
+3664	Şekil ve renk seçin
+3665	Arabayı çerçeveye getirin
+3666	Fotoğrafı parmağınızla kaydırın, boyutu çubukla ayarlayın
+3667	Boyut
+3668	Hangi sayfa?
+3669	Belgelerde henüz fotoğraf alınabilecek sayfa yok.
+3670	Belge açılıyor …
+3671	Bu fotoğraf açılamadı. Lütfen başka birini deneyin.

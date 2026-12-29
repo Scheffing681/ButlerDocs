@@ -3659,3 +3659,15 @@
 3657	Tipo de gasto
 3658	Origen
 3659	Destino
+3660	Dibujo listo
+3661	Insertar foto
+3662	Tomar de los documentos
+3663	Recortar una foto de un papel o PDF
+3664	Elegir forma y color
+3665	Mueva el coche al marco
+3666	Mueva la foto con el dedo y cambie el tamaño con el control
+3667	Tamaño
+3668	¿Qué página?
+3669	Aún no hay páginas en los documentos para tomar una foto.
+3670	Abriendo el documento …
+3671	No se pudo abrir esta foto. Pruebe con otra.

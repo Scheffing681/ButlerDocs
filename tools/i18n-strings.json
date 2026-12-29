@@ -2686,9 +2686,94 @@
    "auto.js"
   ]
  },
- "Or a drawing": {
-  "ru": "Или готовый рисунок",
-  "de": "Oder eine Zeichnung",
+ "Ready-made drawing": {
+  "ru": "Готовый рисунок",
+  "de": "Fertige Zeichnung",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Insert photo": {
+  "ru": "Вставить фото",
+  "de": "Foto einfügen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Take from the documents": {
+  "ru": "Взять из документов",
+  "de": "Aus den Dokumenten nehmen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Cut a photo out of a paper or PDF": {
+  "ru": "Вырезать фото из бумаги или PDF",
+  "de": "Foto aus einem Papier oder PDF ausschneiden",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Choose shape and colour": {
+  "ru": "Выбрать вид и цвет машины",
+  "de": "Form und Farbe wählen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Move the car into the frame": {
+  "ru": "Подвиньте машину в рамку",
+  "de": "Auto in den Rahmen schieben",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Move the photo with a finger, change the size with the slider": {
+  "ru": "Двигайте фото пальцем, размер меняйте ползунком",
+  "de": "Foto mit dem Finger schieben, Größe mit dem Regler ändern",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Rotate": {
+  "ru": "Повернуть",
+  "de": "Drehen",
+  "files": [
+   "auto.js",
+   "seiten.js"
+  ]
+ },
+ "Size": {
+  "ru": "Размер",
+  "de": "Größe",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Which page?": {
+  "ru": "Какая страница?",
+  "de": "Welche Seite?",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "There are no pages in the documents to take a photo from yet.": {
+  "ru": "В документах пока нет страниц, из которых можно взять фото.",
+  "de": "In den Dokumenten gibt es noch keine Seiten für ein Foto.",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Opening the document …": {
+  "ru": "Открываю документ …",
+  "de": "Dokument wird geöffnet …",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "This photo could not be opened. Please try another.": {
+  "ru": "Это фото не открылось. Попробуйте другое.",
+  "de": "Dieses Foto ließ sich nicht öffnen. Bitte ein anderes versuchen.",
   "files": [
    "auto.js"
   ]
@@ -21477,13 +21562,6 @@
  "Tap pages to select them.": {
   "ru": "Нажмите на страницы, чтобы выбрать.",
   "de": "Tippen Sie Seiten an, um sie auszuwählen.",
-  "files": [
-   "seiten.js"
-  ]
- },
- "Rotate": {
-  "ru": "Повернуть",
-  "de": "Drehen",
   "files": [
    "seiten.js"
   ]

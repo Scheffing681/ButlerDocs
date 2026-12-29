@@ -3659,3 +3659,15 @@
 3657	Type de frais
 3658	Départ
 3659	Arrivée
+3660	Dessin tout prêt
+3661	Insérer une photo
+3662	Prendre dans les documents
+3663	Découper une photo dans un papier ou un PDF
+3664	Choisir la forme et la couleur
+3665	Placez la voiture dans le cadre
+3666	Déplacez la photo du doigt, réglez la taille avec le curseur
+3667	Taille
+3668	Quelle page ?
+3669	Les documents ne contiennent pas encore de page pour une photo.
+3670	Ouverture du document …
+3671	Cette photo n’a pas pu être ouverte. Essayez-en une autre.

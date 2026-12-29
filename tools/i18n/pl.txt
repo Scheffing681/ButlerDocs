@@ -3659,3 +3659,15 @@
 3657	Na co
 3658	Skąd
 3659	Dokąd
+3660	Gotowy rysunek
+3661	Wstaw zdjęcie
+3662	Weź z dokumentów
+3663	Wytnij zdjęcie z dokumentu lub PDF
+3664	Wybierz kształt i kolor
+3665	Przesuń auto w ramkę
+3666	Przesuwaj zdjęcie palcem, rozmiar zmień suwakiem
+3667	Rozmiar
+3668	Która strona?
+3669	W dokumentach nie ma jeszcze stron, z których można wziąć zdjęcie.
+3670	Otwieram dokument …
+3671	Tego zdjęcia nie udało się otworzyć. Spróbuj innego.

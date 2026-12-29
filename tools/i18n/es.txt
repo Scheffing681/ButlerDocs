@@ -3820,3 +3820,99 @@
 3818	Pasaporte
 3819	Número de identificación fiscal
 3820	Número del seguro de pensiones
+3821	Seguros
+3822	Coche
+3823	Luz, calefacción
+3824	Teléfono, internet
+3825	Vivienda
+3826	Suscripciones
+3827	Lo demás
+3828	%n contratos ›
+3829	1 contrato ›
+3830	%t ha subido: %a más al año.
+3831	Ver
+3832	%t se puede cancelar hasta el %d. Después el contrato continúa.
+3833	Abrir el contrato
+3834	faltan pólizas: %n. Haga una foto y lo tendrá todo a mano cuando haga falta.
+3835	Fotografiar una póliza
+3836	«%t» no tiene importe. Añádalo y el total será exacto.
+3837	añada el primer contrato: seguro, luz o teléfono. Así verá cuánto se va cada mes.
+3838	Añadir un contrato
+3839	para los impuestos de %y hay %a de %b. Falta: %t.
+3840	Ir a los impuestos
+3841	todo está bien, no hay nada que hacer.
+3842	Próximamente
+3843	se puede cancelar hasta el %d
+3844	pago el %d · %a
+3845	Impuestos %y
+3846	%a de %b reunidos
+3847	Papeles sin sitio
+3848	Butler pregunta dónde guardarlo
+3849	Ordenar
+3850	¿Dónde guardarlo?
+3851	A un contrato
+3852	A los impuestos de %y
+3853	Dejarlo simplemente en «Finanzas»
+3854	Ver primero el papel
+3855	Guardado en: %t
+3856	También aquí
+3857	Todos los documentos
+3858	Citas y plazos
+3859	Todos: %n
+3860	Seguros: %n
+3861	Otros: %n
+3862	Otros contratos
+3863	sin póliza
+3864	documento guardado
+3865	Fotografiar las pólizas: %n
+3866	¿Qué póliza tiene delante?
+3867	Declaración de la renta %y
+3868	presentar hasta el %d si la hace usted
+3869	listo
+3870	Añadir
+3871	Cuotas de seguros
+3872	Facturas de reparaciones
+3873	Intereses del banco
+3874	Gastos de salud
+3875	Recibos para el trabajo
+3876	carta de la oficina de impuestos
+3877	kilómetros y días
+3878	anote los seguros en «Contratos»
+3879	la entrega la empresa
+3880	si pagó por transferencia
+3881	si hubo intereses
+3882	si ha donado
+3883	gafas, dientes, medicinas
+3884	guardería, cuidadora
+3885	herramientas, cursos, ropa
+3886	de «Documentos personales»
+3887	de «Mi coche»: %a
+3888	de «Contratos»: %a al año
+3889	recibos: %n · %a
+3890	Butler toma por sí mismo
+3891	lo que ya está en otras secciones. No hay que escribirlo dos veces.
+3892	Cambiar la lista
+3893	Quite lo que no le corresponda.
+3894	Todo en un solo archivo
+3895	para usted o el asesor fiscal
+3896	Fotografiar un recibo
+3897	Todos los recibos y detalles
+3898	Impuestos %y
+3899	Lo que hay
+3900	Analizar una carta
+3901	Haga una foto o elija un archivo. Butler encuentra el remitente y el plazo.
+3902	Total del mes
+3903	%a menos que el mes anterior
+3904	%a más que el mes anterior
+3905	automáticamente, de «Contratos»
+3906	entradas: %n
+3907	Añadir un gasto:
+3908	haga una foto del recibo o diga, por ejemplo, «gasolina, 60 euros».
+3909	Recibo
+3910	Diga por ejemplo: «Gasolina, 60 euros» o «Compra ayer, 34 euros 50».
+3911	Butler está leyendo el recibo …
+3912	Butler ha leído el recibo. Compruebe el importe.
+3913	No se pudo leer el importe. Escríbalo usted.
+3914	Compruebe y guarde.
+3915	Recibos
+3916	En qué

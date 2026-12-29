@@ -112,7 +112,7 @@ Hooks.act('fvtab', d => {
   try {
     const k = d.k, inF = m.route === 'fzm' || d.f;
     if (inF && (k === 'ueb' || k === 'dok')) { zlSel = 'fin'; rmK = 'fin'; rmTab = k; try { zlT = 'doc'; } catch { } R('zla', void 0, !0); return; }
-    if ((zlSel === 'fin' || inF) && (k === 'vtr' || k === 'stm' || k === 'aus')) { fzD().tab = k === 'vtr' ? 'kost' : k; $(); if (m.route === 'fzm') v(); else R('fzm', void 0, !0); window.scrollTo && window.scrollTo(0, 0); return; }
+    if ((zlSel === 'fin' || inF) && (k === 'vtr' || k === 'stm' || k === 'aus')) { fzD().tab = k === 'vtr' ? 'kost' : k; $(); if (m.route === 'fzm') v(); else R('fzm', void 0, !0); window.scrollTo && window.scrollTo(0, 0); const s1 = document.querySelector('.screen'); s1 && (s1.scrollTop = 0); return; }
     rmTab = k; v(); const sc = document.querySelector('.screen'); sc && (sc.scrollTop = 0);
   } catch (e) { Hooks.err('fvtab', e); }
 });

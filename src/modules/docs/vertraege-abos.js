@@ -135,18 +135,18 @@ function vaAus(){const off=Math.min(0,m.vaM||0),k=vaMonKey(off),kp=vaMonKey(off-
  <button type="button" class="valnk" data-act="vacsv">${i(vat('csv'))}</button><p class="vanote">${i(vat('ausNote'))}</p>`}
 Hooks.act('vam',d=>{m.vaM=Math.min(0,(m.vaM||0)+(+d.d||0));v()});
 const vaParseAmt=s=>{s=String(s||'').replace(/[€\s]/g,'');if(!s)return NaN;if(/,\d{1,2}$/.test(s))s=s.replace(/\./g,'').replace(',','.');else s=s.replace(/,/g,'');return Math.round(parseFloat(s)*100)};
-function vaSheet(id){const x0=id&&vaAD().e.find(z=>z.id===id),x=x0?Object.assign({},x0):{d:vaIso(0),a:0,c:'leb',w:''};
- const sh=H(x0?vat('editA'):vat('newA'),`<div class="vash2"><input class="field vaamt" data-vf="a" inputmode="decimal" placeholder="0,00 €" value="${x.a?i((x.a/100).toLocaleString(he(),{minimumFractionDigits:2})):''}" aria-label="${i(vat('amt'))}">
-  <div class="vagrid">${VA_CAT.map(([c,ic])=>`<button type="button" class="${x.c===c?'on':''}" data-vc="${c}"><span>${ic}</span>${i(vat('c_'+c))}</button>`).join('')}</div>
+function vaSheet(id,dr){const x0=id&&vaAD().e.find(z=>z.id===id),x=x0?Object.assign({},x0):Object.assign({d:vaIso(0),a:0,c:'leb',w:''},dr||{});
+ const sh=H(x0?vat('editA'):vat('newA'),`<div class="vash2"><p class="fnznote" hidden></p>${x.ph?`<img class="fnzph" data-vaph alt="">`:''}<input class="field vaamt" data-vf="a" inputmode="decimal" placeholder="0,00 €" value="${x.a?i((x.a/100).toLocaleString(he(),{minimumFractionDigits:2})):''}" aria-label="${i(vat('amt'))}">
+  <div class="vagrid">${VA_CAT.map(([c,ic])=>`<button type="button" class="${x.c===c?'on':''}" data-vc="${c}"><span class="fnzvi">${iknSvg(FNZ_CI[c]||"coins")}</span>${i(vat('c_'+c))}</button>`).join('')}</div>
   <input class="field" data-vf="w" placeholder="${i(vat('wo'))}" value="${i(x.w||'')}" autocomplete="off">
   <label class="bsvl">${i(vat('date'))}</label><input class="field" type="date" data-vf="d" value="${i(x.d)}">
   <small class="verr" data-verr></small><button type="button" class="vaadd" data-vsave>${i(vat('save'))}</button>${x0?`<button type="button" class="bsvdel" data-vdel>${i(vat('del'))}</button>`:`<p class="vanote">${i(vat('quick'))}</p>`}</div>`,
- el=>{el.classList.add('bsvsh');let arm=0;setTimeout(()=>{try{x0||el.querySelector('.vaamt').focus()}catch{}},250);el.addEventListener('click',e=>{const c=e.target.closest('[data-vc]');
+ el=>{el.classList.add('bsvsh');let arm=0;if(x.ph)ni(x.ph).then(b=>{const im=el.querySelector('[data-vaph]');b&&im&&(im.src='data:'+(x.ph.type||'image/jpeg')+';base64,'+b)}).catch(()=>{});setTimeout(()=>{try{x0||dr||el.querySelector('.vaamt').focus()}catch{}},250);el.addEventListener('click',e=>{const c=e.target.closest('[data-vc]');
   if(c){x.c=c.dataset.vc;el.querySelectorAll('[data-vc]').forEach(b=>b.classList.toggle('on',b===c));return}
   if(e.target.closest('[data-vsave]')){const a=vaParseAmt(el.querySelector('[data-vf="a"]').value);if(!(a>0)){el.querySelector('[data-verr]').textContent=vat('needA');return}
    x.a=a;x.w=el.querySelector('[data-vf="w"]').value.trim();x.d=el.querySelector('[data-vf="d"]').value||vaIso(0);
    if(x0)Object.assign(x0,x);else{x.id=V();x.ts=Date.now();vaAD().e.push(x)}$();el.remove();v();return}
-  if(e.target.closest('[data-vdel]')){if(!arm){arm=1;const b=e.target.closest('[data-vdel]');b.textContent=vat('delQ');b.classList.add('on');return}vaAD().e=vaAD().e.filter(z=>z.id!==id);$();el.remove();v()}})});return sh}
+  if(e.target.closest('[data-vdel]')){if(!arm){arm=1;const b=e.target.closest('[data-vdel]');b.textContent=vat('delQ');b.classList.add('on');return}if(x0&&x0.ph)try{yl(x0.ph)}catch{}vaAD().e=vaAD().e.filter(z=>z.id!==id);$();el.remove();v()}})});return sh}
 Hooks.act('vanew',()=>vaSheet());Hooks.act('vaed',d=>vaSheet(d.id));
 /* CSV import: date; text; amount — only negative amounts are spending */
 const VA_GUESS=[[/rewe|aldi|lidl|edeka|netto|penny|kaufland|real\b|norma|tegut|globus|bäcker|baecker|metzger/i,'leb'],[/aral|shell|esso|jet\b|total|tankstelle|agip|avia|star\b/i,'tank'],

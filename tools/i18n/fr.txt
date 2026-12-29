@@ -3820,3 +3820,99 @@
 3818	Passeport
 3819	Numéro fiscal
 3820	Numéro d’assurance retraite
+3821	Assurances
+3822	Voiture
+3823	Électricité, chauffage
+3824	Téléphone, internet
+3825	Logement
+3826	Abonnements
+3827	Le reste
+3828	%n contrats ›
+3829	1 contrat ›
+3830	%t coûte plus cher : %a de plus par an.
+3831	Voir
+3832	%t peut être résilié jusqu’au %d. Ensuite, le contrat continue.
+3833	Ouvrir le contrat
+3834	polices manquantes : %n. Prenez-les en photo et tout sera sous la main en cas de besoin.
+3835	Photographier une police
+3836	« %t » n’a pas de montant. Ajoutez-le et le total sera juste.
+3837	ajoutez le premier contrat : assurance, électricité ou téléphone. Vous verrez alors ce qui part chaque mois.
+3838	Ajouter un contrat
+3839	pour les impôts %y, %a sur %b sont là. Il manque : %t.
+3840	Vers les impôts
+3841	tout va bien, rien à faire.
+3842	À venir
+3843	résiliable jusqu’au %d
+3844	paiement le %d · %a
+3845	Impôts %y
+3846	%a sur %b réunis
+3847	Papiers sans place
+3848	Butler demande où le ranger
+3849	Ranger
+3850	Où le ranger ?
+3851	À un contrat
+3852	Aux impôts %y
+3853	Laisser simplement dans « Finances »
+3854	Voir d’abord le papier
+3855	Rangé : %t
+3856	Aussi ici
+3857	Tous les documents
+3858	Rendez-vous et délais
+3859	Tous : %n
+3860	Assurances : %n
+3861	Autres : %n
+3862	Autres contrats
+3863	pas de police
+3864	document présent
+3865	Photographier les polices : %n
+3866	Quelle police avez-vous devant vous ?
+3867	Déclaration d’impôts %y
+3868	à déposer avant le %d si vous la faites vous-même
+3869	présent
+3870	Ajouter
+3871	Cotisations d’assurance
+3872	Factures d’artisans
+3873	Intérêts bancaires
+3874	Frais de santé
+3875	Reçus pour le travail
+3876	courrier du service des impôts
+3877	kilomètres et jours
+3878	inscrivez les assurances dans « Contrats »
+3879	fournie par l’employeur
+3880	si payé par virement
+3881	s’il y a eu des intérêts
+3882	si vous avez donné
+3883	lunettes, dents, médicaments
+3884	crèche, nounou
+3885	outils, cours, vêtements
+3886	depuis « Documents personnels »
+3887	depuis « Ma voiture » : %a
+3888	depuis « Contrats » : %a par an
+3889	reçus : %n · %a
+3890	Butler reprend lui-même
+3891	ce qui existe déjà dans les autres rubriques. Rien à saisir deux fois.
+3892	Modifier la liste
+3893	Retirez ce qui ne vous concerne pas.
+3894	Tout dans un seul fichier
+3895	pour vous ou le conseiller fiscal
+3896	Photographier un reçu
+3897	Tous les reçus et détails
+3898	Impôts %y
+3899	Ce qui est présent
+3900	Analyser un courrier
+3901	Prenez une photo ou choisissez un fichier. Butler trouve l’expéditeur et le délai.
+3902	Total du mois
+3903	%a de moins que le mois précédent
+3904	%a de plus que le mois précédent
+3905	automatiquement, depuis « Contrats »
+3906	entrées : %n
+3907	Ajouter une dépense :
+3908	photographiez le reçu ou dites par exemple « essence, 60 euros ».
+3909	Reçu
+3910	Dites par exemple : « Essence, 60 euros » ou « Courses hier, 34 euros 50 ».
+3911	Butler lit le reçu …
+3912	Butler a lu le reçu. Vérifiez le montant.
+3913	Le montant n’a pas pu être lu. Saisissez-le vous-même.
+3914	Vérifiez, puis enregistrez.
+3915	Reçus
+3916	À quoi

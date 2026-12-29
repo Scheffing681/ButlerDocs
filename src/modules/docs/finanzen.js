@@ -40,7 +40,7 @@ const FZ_CAT=[['arb','🚗',/fahrt|ticket|deutschlandticket|bahn|laptop|computer
 const fzD=()=>{const o=g.fzm=g.fzm&&typeof g.fzm==='object'?g.fzm:{};if(!o.y||typeof o.y!=='object')o.y={};return o};
 const fzYear=()=>String(fzD().cur||new Date().getFullYear());
 const fzList=y=>{const o=fzD();if(!Array.isArray(o.y[y]))o.y[y]=[];return o.y[y]};
-const fzEur=c=>(Math.round(c||0)/100).toLocaleString(he(),{style:'currency',currency:'EUR'});
+const fzEur=c=>(Math.round(c||0)/100).toLocaleString(he(),{style:'currency',currency:'EUR',currencyDisplay:'narrowSymbol'});
 const fzCents=v=>{const s=String(v||'').replace(/[€\s]/g,'').replace(/\.(?=\d{3}(\D|$))/g,'').replace(',','.');const n=parseFloat(s);return isFinite(n)&&n>0?Math.round(n*100):null};
 const fzGuess=t=>(FZ_CAT.find(([,,rx])=>rx.test(String(t||'')))||FZ_CAT[6])[0];
 let fzCat='',fzDel='';

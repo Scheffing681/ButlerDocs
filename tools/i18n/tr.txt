@@ -3819,3 +3819,99 @@
 3818	Pasaport
 3819	Vergi kimlik numarası
 3820	Emeklilik sigortası numarası
+3821	Sigortalar
+3822	Araba
+3823	Elektrik, ısınma
+3824	Telefon, internet
+3825	Konut
+3826	Abonelikler
+3827	Diğerleri
+3828	%n sözleşme ›
+3829	1 sözleşme ›
+3830	%t zamlandı: yılda %a daha fazla.
+3831	Bak
+3832	%t %d tarihine kadar feshedilebilir. Sonra sözleşme uzar.
+3833	Sözleşmeyi aç
+3834	eksik poliçe: %n. Fotoğrafını çekin, gerektiğinde hepsi elinizin altında olur.
+3835	Poliçenin fotoğrafını çek
+3836	“%t” için tutar yok. Ekleyin, toplam doğru olsun.
+3837	ilk sözleşmeyi ekleyin: sigorta, elektrik veya telefon. Böylece her ay ne kadar gittiğini görürsünüz.
+3838	Sözleşme ekle
+3839	%y vergisi için %b belgeden %a tanesi hazır. Eksik: %t.
+3840	Vergilere git
+3841	her şey yolunda, yapılacak bir şey yok.
+3842	Yaklaşanlar
+3843	%d tarihine kadar feshedilebilir
+3844	ödeme %d · %a
+3845	%y vergileri
+3846	%a / %b toplandı
+3847	Yeri belli olmayan belgeler
+3848	Butler nereye konacağını sorar
+3849	Yerleştir
+3850	Nereye konsun?
+3851	Bir sözleşmeye
+3852	%y vergilerine
+3853	Yalnızca “Finans” bölümünde kalsın
+3854	Önce belgeye bak
+3855	Yerleştirildi: %t
+3856	Bu bölümde ayrıca
+3857	Tüm belgeler
+3858	Randevular ve son tarihler
+3859	Tümü: %n
+3860	Sigortalar: %n
+3861	Diğer: %n
+3862	Diğer sözleşmeler
+3863	poliçe yok
+3864	belge var
+3865	Poliçelerin fotoğrafını çek: %n
+3866	Önünüzdeki hangi poliçe?
+3867	%y vergi beyannamesi
+3868	kendiniz yapıyorsanız son tarih %d
+3869	var
+3870	Ekle
+3871	Sigorta primleri
+3872	Usta faturaları
+3873	Banka faizleri
+3874	Sağlık giderleri
+3875	İş için fişler
+3876	vergi dairesinden mektup
+3877	kilometre ve gün
+3878	sigortaları “Sözleşmeler” bölümüne yazın
+3879	işverenden gelir
+3880	havale ile ödendiyse
+3881	faiz geliri olduysa
+3882	bağış yaptıysanız
+3883	gözlük, diş, ilaç
+3884	kreş, bakıcı
+3885	alet, kurs, kıyafet
+3886	“Kişisel belgeler” bölümünden
+3887	“Arabam” bölümünden: %a
+3888	“Sözleşmeler” bölümünden: yılda %a
+3889	fiş: %n · %a
+3890	Butler kendisi alır:
+3891	diğer bölümlerde zaten olanları. İki kez girmeniz gerekmez.
+3892	Listeyi değiştir
+3893	Sizde olmayanları çıkarın.
+3894	Hepsi tek dosyada
+3895	sizin veya vergi danışmanı için
+3896	Fişin fotoğrafını çek
+3897	Tüm fişler ve ayrıntılar
+3898	Vergi belgeleri %y
+3899	Mevcut olanlar
+3900	Mektubu incele
+3901	Fotoğraf çekin veya dosya seçin. Butler göndereni ve son tarihi bulur.
+3902	Bu ay toplam
+3903	geçen aya göre %a daha az
+3904	geçen aya göre %a daha fazla
+3905	kendiliğinden, “Sözleşmeler” bölümünden
+3906	kayıt: %n
+3907	Gider ekle:
+3908	fişin fotoğrafını çekin ya da söyleyin, örneğin “yakıt, 60 euro”.
+3909	Fiş
+3910	Örneğin şöyle söyleyin: “Yakıt, 60 euro” veya “Dün market, 34 euro 50”.
+3911	Butler fişi okuyor …
+3912	Butler fişi okudu. Lütfen tutarı kontrol edin.
+3913	Tutar okunamadı. Lütfen kendiniz yazın.
+3914	Lütfen kontrol edip kaydedin.
+3915	Fişler
+3916	Nereye gidiyor

@@ -938,6 +938,7 @@
   "de": "%a / Monat",
   "files": [
    "akte.js",
+   "finanzen-neu.js",
    "finanzen2.js",
    "suche-smart.js",
    "vertraege-abos.js"
@@ -5416,6 +5417,7 @@
   "files": [
    "behoerden-termine.js",
    "butler-rat.js",
+   "finanzen-neu.js",
    "karriere2.js",
    "kauf-gesund.js",
    "kontakt-kompakt.js",
@@ -10349,6 +10351,7 @@
   "files": [
    "butler-rechte.js",
    "familie-dok.js",
+   "finanzen-neu.js",
    "kontakte-post.js",
    "korrektur.js",
    "post-gespraech.js",
@@ -11029,6 +11032,7 @@
   "de": "Sprechen",
   "files": [
    "design.js",
+   "finanzen-neu.js",
    "suche-smart.js"
   ]
  },
@@ -12907,6 +12911,7 @@
   "de": "Feste Kosten",
   "files": [
    "finanz-mappe.js",
+   "finanzen-neu.js",
    "vertraege-abos.js"
   ]
  },
@@ -13002,10 +13007,749 @@
    "vertraege-abos.js"
   ]
  },
+ "Insurances": {
+  "ru": "Страховки",
+  "de": "Versicherungen",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "The car": {
+  "ru": "Машина",
+  "de": "Auto",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Power, heating": {
+  "ru": "Свет, тепло",
+  "de": "Strom, Wärme",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Phone, internet": {
+  "ru": "Связь",
+  "de": "Telefon, Internet",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Housing": {
+  "ru": "Жильё",
+  "de": "Wohnen",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Subscriptions": {
+  "ru": "Подписки",
+  "de": "Abos",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "The rest": {
+  "ru": "Остальное",
+  "de": "Übriges",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "%n contracts ›": {
+  "ru": "%n договоров ›",
+  "de": "%n Verträge ›",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "1 contract ›": {
+  "ru": "1 договор ›",
+  "de": "1 Vertrag ›",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "%t costs more now: %a extra a year.": {
+  "ru": "%t: цена выросла, на %a в год больше.",
+  "de": "%t ist teurer geworden: %a mehr im Jahr.",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Have a look": {
+  "ru": "Посмотреть",
+  "de": "Ansehen",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "%t can be cancelled until %d. After that the contract goes on.": {
+  "ru": "%t можно расторгнуть до %d. Потом договор продлится.",
+  "de": "%t ist bis %d kündbar. Danach verlängert sich der Vertrag.",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Open the contract": {
+  "ru": "Открыть договор",
+  "de": "Vertrag öffnen",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "policies missing: %n. Take a photo and everything is at hand when needed.": {
+  "ru": "у страховок нет полиса: %n. Сфотографируйте, и при случае всё будет под рукой.",
+  "de": "Bei %n Versicherungen fehlt die Police. Einmal fotografieren, dann ist im Notfall alles da.",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Photograph a policy": {
+  "ru": "Сфотографировать полис",
+  "de": "Police fotografieren",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "“%t” has no amount. Add it and the total is right.": {
+  "ru": "у договора «%t» нет суммы. Впишите её, и итог будет точным.",
+  "de": "Bei „%t“ fehlt der Betrag. Mit ihm stimmt die Summe.",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "add the first contract: insurance, power or phone. Then you see what goes out each month.": {
+  "ru": "добавьте первый договор: страховку, свет или телефон. Тогда видно, сколько уходит в месяц.",
+  "de": "Tragen Sie den ersten Vertrag ein: Versicherung, Strom oder Telefon. Dann sehen Sie, was im Monat weggeht.",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Add a contract": {
+  "ru": "Добавить договор",
+  "de": "Vertrag eintragen",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "for the %y taxes %a of %b are there. Missing: %t.": {
+  "ru": "для налогов за %y собрано %a из %b. Не хватает: %t.",
+  "de": "Für die Steuer %y sind %a von %b da. Es fehlt: %t.",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "To the taxes": {
+  "ru": "К налогам",
+  "de": "Zur Steuer",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "all is fine, nothing to do.": {
+  "ru": "всё в порядке, делать ничего не нужно.",
+  "de": "Alles in Ordnung, nichts zu tun.",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Coming up": {
+  "ru": "Скоро",
+  "de": "Bald",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "can be cancelled until %d": {
+  "ru": "можно расторгнуть до %d",
+  "de": "kündbar bis %d",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "payment on %d · %a": {
+  "ru": "платёж %d · %a",
+  "de": "Zahlung am %d · %a",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Taxes %y": {
+  "ru": "Налоги за %y",
+  "de": "Steuer %y",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "%a of %b collected": {
+  "ru": "собрано %a из %b",
+  "de": "%a von %b beisammen",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "valid until %d": {
+  "ru": "действует до %d",
+  "de": "gültig bis %d",
+  "files": [
+   "finanzen-neu.js",
+   "reisen.js"
+  ]
+ },
+ "Papers without a place": {
+  "ru": "Бумаги без места",
+  "de": "Papiere ohne Platz",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Butler asks where it belongs": {
+  "ru": "Butler спросит, куда положить",
+  "de": "Butler fragt, wohin damit",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Sort it": {
+  "ru": "Разобрать",
+  "de": "Zuordnen",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Where does it belong?": {
+  "ru": "Куда положить?",
+  "de": "Wohin damit?",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "To a contract": {
+  "ru": "К договору",
+  "de": "Zu einem Vertrag",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "To the %y taxes": {
+  "ru": "К налогам за %y",
+  "de": "Zur Steuer %y",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Just keep it in “Finances”": {
+  "ru": "Оставить просто в «Финансах»",
+  "de": "Einfach in „Finanzen“ lassen",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Look at the paper first": {
+  "ru": "Сначала посмотреть бумагу",
+  "de": "Papier erst ansehen",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Filed: %t": {
+  "ru": "Положено: %t",
+  "de": "Abgelegt: %t",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Also here": {
+  "ru": "Ещё в этом отделе",
+  "de": "Auch hier",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Every document": {
+  "ru": "Все документы",
+  "de": "Alle Dokumente",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Appointments and deadlines": {
+  "ru": "Встречи и сроки",
+  "de": "Termine und Fristen",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "All: %n": {
+  "ru": "Все %n",
+  "de": "Alle %n",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Insurances: %n": {
+  "ru": "Страховки %n",
+  "de": "Versicherungen %n",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Others: %n": {
+  "ru": "Другие %n",
+  "de": "Andere %n",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Subscriptions: %n": {
+  "ru": "Подписки %n",
+  "de": "Abos %n",
+  "files": [
+   "finanzen-neu.js",
+   "suche-smart.js"
+  ]
+ },
+ "Other contracts": {
+  "ru": "Другие",
+  "de": "Andere",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "no policy yet": {
+  "ru": "нет полиса",
+  "de": "Police fehlt",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "paper is there": {
+  "ru": "документ есть",
+  "de": "Papier ist da",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Photograph policies: %n": {
+  "ru": "Сфотографировать полисы: %n",
+  "de": "Policen fotografieren: %n",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Which policy is in front of you?": {
+  "ru": "Какой полис перед Вами?",
+  "de": "Welche Police liegt vor Ihnen?",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Tax return for %y": {
+  "ru": "Декларация за %y год",
+  "de": "Steuererklärung %y",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "%a of %b ready": {
+  "ru": "%a из %b готово",
+  "de": "%a von %b fertig",
+  "files": [
+   "finanzen-neu.js",
+   "reisen.js"
+  ]
+ },
+ "file by %d if you do it yourself": {
+  "ru": "подать до %d, если сами",
+  "de": "Abgabe bis %d, wenn Sie selbst abgeben",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "is there": {
+  "ru": "есть",
+  "de": "da",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Add it": {
+  "ru": "Добавить",
+  "de": "Ergänzen",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Tax ID number": {
+  "ru": "Налоговый номер",
+  "de": "Steuer-ID",
+  "files": [
+   "finanzen-neu.js",
+   "persoenlich.js"
+  ]
+ },
+ "Way to work": {
+  "ru": "Дорога на работу",
+  "de": "Weg zur Arbeit",
+  "files": [
+   "finanzen-neu.js",
+   "steuer-plus.js"
+  ]
+ },
+ "Insurance premiums": {
+  "ru": "Взносы за страховки",
+  "de": "Versicherungsbeiträge",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Wage tax certificate": {
+  "ru": "Справка о зарплате",
+  "de": "Lohnsteuerbescheinigung",
+  "files": [
+   "finanzen-neu.js",
+   "karriere2.js",
+   "steuer-plus.js"
+  ]
+ },
+ "Craftsmen’s bills": {
+  "ru": "Чеки мастеров",
+  "de": "Handwerker-Rechnungen",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Bank interest": {
+  "ru": "Проценты в банке",
+  "de": "Zinsen bei der Bank",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Donations": {
+  "ru": "Пожертвования",
+  "de": "Spenden",
+  "files": [
+   "finanzen-neu.js",
+   "finanzen.js"
+  ]
+ },
+ "Health costs": {
+  "ru": "Расходы на здоровье",
+  "de": "Gesundheitskosten",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Childcare": {
+  "ru": "Присмотр за детьми",
+  "de": "Kinderbetreuung",
+  "files": [
+   "finanzen-neu.js",
+   "finanzen.js"
+  ]
+ },
+ "Receipts for work": {
+  "ru": "Чеки для работы",
+  "de": "Belege für die Arbeit",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "letter from the tax office": {
+  "ru": "письмо из налогового ведомства",
+  "de": "Brief vom Bundeszentralamt",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "kilometres and days": {
+  "ru": "километры и дни",
+  "de": "Kilometer und Tage",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "enter insurances under “Contracts”": {
+  "ru": "впишите страховки в «Договоры»",
+  "de": "Versicherungen unter „Verträge“ eintragen",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "comes from the employer": {
+  "ru": "даёт работодатель",
+  "de": "kommt vom Arbeitgeber",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "if paid by bank transfer": {
+  "ru": "если платили со счёта",
+  "de": "wenn per Überweisung bezahlt",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "if there was interest": {
+  "ru": "если были проценты",
+  "de": "wenn es Zinsen gab",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "if you gave something": {
+  "ru": "если жертвовали",
+  "de": "wenn Sie gespendet haben",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "glasses, teeth, medicine": {
+  "ru": "очки, зубы, лекарства",
+  "de": "Brille, Zähne, Medikamente",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "daycare, childminder": {
+  "ru": "детсад, няня",
+  "de": "Kita, Tagesmutter",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "tools, courses, clothing": {
+  "ru": "инструменты, курсы, одежда",
+  "de": "Werkzeug, Kurse, Kleidung",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "from “Personal documents”": {
+  "ru": "из «Личных документов»",
+  "de": "aus „Persönliche Dokumente“",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "from “My car”: %a": {
+  "ru": "из «Моей машины»: %a",
+  "de": "aus „Mein Auto“: %a",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "from “Contracts”: %a a year": {
+  "ru": "из «Договоров»: %a в год",
+  "de": "aus „Verträge“: %a im Jahr",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "receipts: %n · %a": {
+  "ru": "чеков: %n · %a",
+  "de": "%n Belege · %a",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Butler takes": {
+  "ru": "Butler сам берёт",
+  "de": "Butler holt sich",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "what is already in other areas. Nothing to enter twice.": {
+  "ru": "то, что уже есть в других отделах. Вводить второй раз не нужно.",
+  "de": "was in anderen Bereichen schon da ist. Nichts doppelt eintragen.",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Change the list": {
+  "ru": "Изменить список",
+  "de": "Liste ändern",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Take out what does not apply to you.": {
+  "ru": "Уберите то, чего у Вас нет.",
+  "de": "Nehmen Sie heraus, was bei Ihnen nicht vorkommt.",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Everything in one file": {
+  "ru": "Собрать всё одним файлом",
+  "de": "Alles in einer Datei",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "for you or the tax adviser": {
+  "ru": "для себя или налогового консультанта",
+  "de": "für Sie oder den Steuerberater",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Take a photo of a receipt": {
+  "ru": "Сфотографировать чек",
+  "de": "Beleg fotografieren",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "All receipts and details": {
+  "ru": "Все чеки и подробности",
+  "de": "Alle Belege und Details",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Tax papers %y": {
+  "ru": "Налоги %y",
+  "de": "Steuer %y",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "What is there": {
+  "ru": "Что есть",
+  "de": "Was da ist",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Read a letter": {
+  "ru": "Разобрать письмо",
+  "de": "Brief verstehen",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Take a photo or choose a file. Butler finds the sender and the deadline.": {
+  "ru": "Сфотографируйте или выберите файл. Butler найдёт, кто пишет и какой срок.",
+  "de": "Fotografieren oder Datei wählen. Butler findet Absender und Frist.",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Where it goes": {
+  "ru": "На что",
+  "de": "Wofür",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Total this month": {
+  "ru": "Всего за месяц",
+  "de": "Gesamt im Monat",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "%a less than the month before": {
+  "ru": "на %a меньше, чем в прошлом месяце",
+  "de": "%a weniger als im Vormonat",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "%a more than the month before": {
+  "ru": "на %a больше, чем в прошлом месяце",
+  "de": "%a mehr als im Vormonat",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "by themselves, from “Contracts”": {
+  "ru": "сами, из «Договоров»",
+  "de": "von selbst, aus „Verträge“",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "entries: %n": {
+  "ru": "записей: %n",
+  "de": "Einträge: %n",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Add spending:": {
+  "ru": "Добавить расход:",
+  "de": "Ausgabe eintragen:",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "photograph the receipt or say, for example “fuel, 60 euros”.": {
+  "ru": "сфотографируйте чек или скажите, например «заправка, 60 евро».",
+  "de": "Beleg fotografieren oder sagen, zum Beispiel „Tanken, 60 Euro“.",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Receipt photo": {
+  "ru": "Чек",
+  "de": "Beleg",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Enter by hand": {
+  "ru": "Записать вручную",
+  "de": "Von Hand eintragen",
+  "files": [
+   "finanzen-neu.js",
+   "wallet.js"
+  ]
+ },
+ "Say for example: “Fuel, 60 euros” or “Groceries yesterday, 34 euros 50”.": {
+  "ru": "Скажите, например: «Заправка, 60 евро» или «Продукты вчера, 34 евро 50».",
+  "de": "Sagen Sie zum Beispiel: „Tanken, 60 Euro“ oder „Einkauf gestern, 34 Euro 50“.",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Butler is reading the receipt …": {
+  "ru": "Butler читает чек …",
+  "de": "Butler liest den Beleg …",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Butler has read the receipt. Please check the amount.": {
+  "ru": "Butler прочитал чек. Проверьте сумму.",
+  "de": "Butler hat den Beleg gelesen. Bitte den Betrag prüfen.",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "The amount could not be read. Please enter it.": {
+  "ru": "Сумму прочитать не удалось. Впишите её сами.",
+  "de": "Der Betrag war nicht lesbar. Bitte selbst eintragen.",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
+ "Please check and save.": {
+  "ru": "Проверьте, всё ли верно, и сохраните.",
+  "de": "Bitte kurz prüfen und speichern.",
+  "files": [
+   "finanzen-neu.js"
+  ]
+ },
  "Finances": {
   "ru": "Финансы",
   "de": "Finanzen",
   "files": [
+   "finanzen-neu.js",
    "finanzen.js",
    "layout-docs.js",
    "nav-edit.js",
@@ -13013,6 +13757,13 @@
    "search-places.js",
    "start.js",
    "zart.js"
+  ]
+ },
+ "Receipts": {
+  "ru": "Чеки",
+  "de": "Belege",
+  "files": [
+   "finanzen-neu.js"
   ]
  },
  "Tax folder, costs": {
@@ -13193,23 +13944,9 @@
    "finanzen.js"
   ]
  },
- "Childcare": {
-  "ru": "Присмотр за детьми",
-  "de": "Kinderbetreuung",
-  "files": [
-   "finanzen.js"
-  ]
- },
  "Kita, childminder, after-school": {
   "ru": "Детсад, няня, продлёнка",
   "de": "Kita, Tagesmutter, Hort",
-  "files": [
-   "finanzen.js"
-  ]
- },
- "Donations": {
-  "ru": "Пожертвования",
-  "de": "Spenden",
   "files": [
    "finanzen.js"
   ]
@@ -14519,14 +15256,6 @@
   "de": "Kündigung / Aufhebung",
   "files": [
    "karriere2.js"
-  ]
- },
- "Wage tax certificate": {
-  "ru": "Справка о налоге с зарплаты",
-  "de": "Lohnsteuerbescheinigung",
-  "files": [
-   "karriere2.js",
-   "steuer-plus.js"
   ]
  },
  "signed contract": {
@@ -20928,13 +21657,6 @@
    "persoenlich.js"
   ]
  },
- "Tax ID number": {
-  "ru": "Налоговый номер",
-  "de": "Steuer-ID",
-  "files": [
-   "persoenlich.js"
-  ]
- },
  "Pension insurance number": {
   "ru": "Номер пенсионного страхования",
   "de": "Rentenversicherungsnummer",
@@ -21574,13 +22296,6 @@
    "reisen.js"
   ]
  },
- "%a of %b ready": {
-  "ru": "%a из %b готово",
-  "de": "%a von %b bereit",
-  "files": [
-   "reisen.js"
-  ]
- },
  "Take along": {
   "ru": "Взять с собой",
   "de": "Mitnehmen",
@@ -21591,13 +22306,6 @@
  "in Butler": {
   "ru": "есть в Butler",
   "de": "liegt in Butler",
-  "files": [
-   "reisen.js"
-  ]
- },
- "valid until %d": {
-  "ru": "действует до %d",
-  "de": "gültig bis %d",
   "files": [
    "reisen.js"
   ]
@@ -24135,13 +24843,6 @@
    "steuer-plus.js"
   ]
  },
- "Way to work": {
-  "ru": "Дорога на работу",
-  "de": "Weg zur Arbeit",
-  "files": [
-   "steuer-plus.js"
-  ]
- },
  "Not entered – km, days, home office": {
   "ru": "Не указано – км, дни, работа из дома",
   "de": "Noch nicht eingetragen – km, Tage, Homeoffice",
@@ -25000,13 +25701,6 @@
  "What does my car cost a year?": {
   "ru": "Сколько стоит машина в год?",
   "de": "Was kostet mein Auto im Jahr?",
-  "files": [
-   "suche-smart.js"
-  ]
- },
- "Subscriptions: %n": {
-  "ru": "Подписки: %n",
-  "de": "Abos: %n",
   "files": [
    "suche-smart.js"
   ]
@@ -26395,13 +27089,6 @@
  "Butler reads it right on the phone": {
   "ru": "Butler прочитает её прямо на телефоне",
   "de": "Butler liest sie direkt auf dem Telefon",
-  "files": [
-   "wallet.js"
-  ]
- },
- "Enter by hand": {
-  "ru": "Ввести вручную",
-  "de": "Von Hand eingeben",
   "files": [
    "wallet.js"
   ]

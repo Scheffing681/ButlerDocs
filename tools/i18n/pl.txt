@@ -3820,3 +3820,99 @@
 3818	Paszport
 3819	Numer podatkowy
 3820	Numer ubezpieczenia emerytalnego
+3821	Ubezpieczenia
+3822	Samochód
+3823	Prąd, ogrzewanie
+3824	Telefon, internet
+3825	Mieszkanie
+3826	Subskrypcje
+3827	Pozostałe
+3828	Umowy: %n ›
+3829	1 umowa ›
+3830	%t podrożało: o %a więcej rocznie.
+3831	Zobacz
+3832	%t można wypowiedzieć do %d. Potem umowa się przedłuży.
+3833	Otwórz umowę
+3834	brakuje polis: %n. Zrób zdjęcie, a w razie potrzeby wszystko będzie pod ręką.
+3835	Zrób zdjęcie polisy
+3836	„%t” nie ma kwoty. Wpisz ją, a suma będzie dokładna.
+3837	dodaj pierwszą umowę: ubezpieczenie, prąd lub telefon. Wtedy widać, ile wydajesz co miesiąc.
+3838	Dodaj umowę
+3839	do podatków za %y jest %a z %b. Brakuje: %t.
+3840	Do podatków
+3841	wszystko w porządku, nie trzeba nic robić.
+3842	Niedługo
+3843	można wypowiedzieć do %d
+3844	płatność %d · %a
+3845	Podatki za %y
+3846	zebrano %a z %b
+3847	Papiery bez miejsca
+3848	Butler zapyta, gdzie to położyć
+3849	Przydziel
+3850	Gdzie to położyć?
+3851	Do umowy
+3852	Do podatków za %y
+3853	Zostaw po prostu w „Finansach”
+3854	Najpierw obejrzyj dokument
+3855	Położono: %t
+3856	Także tutaj
+3857	Wszystkie dokumenty
+3858	Spotkania i terminy
+3859	Wszystkie: %n
+3860	Ubezpieczenia: %n
+3861	Inne: %n
+3862	Inne umowy
+3863	brak polisy
+3864	dokument jest
+3865	Zrób zdjęcia polis: %n
+3866	Jaką polisę masz przed sobą?
+3867	Zeznanie podatkowe za %y
+3868	złożyć do %d, jeśli robisz to samodzielnie
+3869	jest
+3870	Dodaj
+3871	Składki ubezpieczeniowe
+3872	Rachunki rzemieślników
+3873	Odsetki w banku
+3874	Wydatki na zdrowie
+3875	Paragony do pracy
+3876	list z urzędu podatkowego
+3877	kilometry i dni
+3878	wpisz ubezpieczenia w „Umowach”
+3879	daje pracodawca
+3880	jeśli zapłacono przelewem
+3881	jeśli były odsetki
+3882	jeśli były darowizny
+3883	okulary, zęby, leki
+3884	przedszkole, opiekunka
+3885	narzędzia, kursy, odzież
+3886	z „Dokumentów osobistych”
+3887	z „Mojego auta”: %a
+3888	z „Umów”: %a rocznie
+3889	paragony: %n · %a
+3890	Butler sam bierze
+3891	to, co już jest w innych działach. Nie trzeba wpisywać drugi raz.
+3892	Zmień listę
+3893	Usuń to, co Cię nie dotyczy.
+3894	Wszystko w jednym pliku
+3895	dla Ciebie lub doradcy podatkowego
+3896	Zrób zdjęcie paragonu
+3897	Wszystkie paragony i szczegóły
+3898	Podatki %y
+3899	Co jest
+3900	Przeanalizuj list
+3901	Zrób zdjęcie lub wybierz plik. Butler znajdzie nadawcę i termin.
+3902	Razem w tym miesiącu
+3903	o %a mniej niż w poprzednim miesiącu
+3904	o %a więcej niż w poprzednim miesiącu
+3905	automatycznie, z „Umów”
+3906	wpisy: %n
+3907	Dodaj wydatek:
+3908	zrób zdjęcie paragonu albo powiedz, na przykład „paliwo, 60 euro”.
+3909	Paragon
+3910	Powiedz na przykład: „Paliwo, 60 euro” albo „Zakupy wczoraj, 34 euro 50”.
+3911	Butler czyta paragon …
+3912	Butler odczytał paragon. Sprawdź kwotę.
+3913	Nie udało się odczytać kwoty. Wpisz ją samodzielnie.
+3914	Sprawdź i zapisz.
+3915	Paragony
+3916	Na co

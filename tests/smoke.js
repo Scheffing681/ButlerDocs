@@ -405,13 +405,13 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  check('a bank becomes a card in «Behörden & Dienste» (IBAN, BIC, card, online banking, block number)',!!bk&&/IBAN=DE89 3704 0044 0532 0130 00/.test(bk.n)&&/BIC=COBADEFFXXX/.test(bk.n)&&/•• 1234/.test(bk.n)&&/sparkasse\.de/.test(bk.l)&&/tel:116116/.test(bk.l)&&!bk.cash,JSON.stringify(bk));
  await T(()=>window.__T.fz.banks());check('…only once',await T(()=>window.__T.bsv.D().items.filter(x=>x.n==='Sparkasse ТЕСТ').length===1));
  check('the bank data itself stays',await T(()=>window.__T.g().fin.accounts.some(a=>a.id==='fzacc1'&&a.iban)));
- await clk('.dhgrid .dht[data-to=fzm]',500);check('the tile opens the Steuer-Mappe',await rt()==='fzm'&&await T(()=>/Steuer-Mappe|Налоговая папка/.test(document.querySelector('.screen').innerText)));
+ await clk('.dhgrid .dht[data-to=fzm]',500);check('the tile opens the Steuer-Mappe',await rt()==='fzm'&&await T(()=>/Steuer-Mappe|Налоговая папка|Steuererklärung|Декларация/.test(document.querySelector('.screen').innerText)));
  check('amounts and categories are read',await T(()=>{const F=window.__T.fz;return F.cents('1.234,56')===123456&&F.cents('12,5')===1250&&F.cents('abc')===null&&F.guess('Brille Fielmann')==='ges'&&F.guess('Maler Rechnung')==='hand'&&F.guess('Kita Beitrag')==='kind'&&F.guess('Spende UNICEF')==='spend'}));
  await clk('[data-act=fzadd]',400);await T(()=>{const t=document.querySelector('[data-fzf=t]');t.value='Zahnarzt Rechnung';t.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('[data-fzf=amt]').value='abc';document.querySelector('[data-fzsave]').click()});await p.waitForTimeout(200);
  check('a receipt needs an amount',await T(()=>!!document.querySelector('[data-fzerr]').textContent));
  check('the category is suggested from the text',await T(()=>document.querySelector('[data-fzc=ges]').classList.contains('on')));
  await T(()=>{document.querySelector('[data-fzf=amt]').value='120,50';document.querySelector('[data-fzf=d]').value=new Date().getFullYear()+'-05-12';document.querySelector('[data-fzsave]').click()});await p.waitForTimeout(500);
- const y0=String(new Date().getFullYear());check('the receipt is in this year\'s folder with its sum',await T(y=>{const L=window.__T.fz.D().y[y]||[];return L.length===1&&L[0].amt===12050&&L[0].cat==='ges'},y0)&&await T(()=>/120,50/.test(document.querySelector('.fzsum').innerText)));
+ const y0=String(new Date().getFullYear());check('the receipt is in this year\'s folder with its sum',await T(y=>{const L=window.__T.fz.D().y[y]||[];return L.length===1&&L[0].amt===12050&&L[0].cat==='ges'},y0)&&await T(()=>/120,50/.test(document.querySelector('.fzsum').textContent)));
  await clk('[data-act=fzcat][data-k=ges]',400);check('a category shows its receipts and «Gut zu wissen»',await T(()=>/Zahnarzt Rechnung/.test(document.querySelector('.screen').innerText)&&!!document.querySelector('.fztip')));
  await clk('[data-act=fzed]',400);await T(()=>{document.querySelector('[data-fzf=d]').value=(new Date().getFullYear()-1)+'-12-30';document.querySelector('[data-fzsave]').click()});await p.waitForTimeout(500);
  check('changing the date moves it to that year',await T(y=>{const D=window.__T.fz.D().y;return!(D[y]||[]).length&&(D[String(+y-1)]||[]).length===1},y0));
@@ -437,8 +437,8 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
   K.push({id:'krc4',type:'ins',co:'StromТЕСТ',cat:'energy',start:'2024-01-01',per:'m',prices:[],files:[],pages:[],ts:1});
   K.push({id:'krd1',title:'Arbeitszeugnis ТЕСТ AG',party:'ТЕСТ AG',files:[],pages:[],ts:2});W.fz.D().tab='kost';delete W.g().kar;W.save();W.R('fzm')});await p.waitForTimeout(600);
  const kt=await T(()=>document.querySelector('.screen').innerText);
- check('«Verträge & Kosten»: per month and per year from the contracts',/Verträge|Договоры/.test(kt)&&/Feste Kosten|Постоянные/.test(kt)&&/\d+,\d\d\s*€/.test(kt),kt.slice(0,500));
- check('…notice soon, double contracts, missing amounts',/KfzТЕСТ/.test(await T(()=>document.querySelector('.vasoon')?.innerText||''))&&/2/.test(await T(()=>[...document.querySelectorAll('.vawarn')][0]?.innerText||''))&&/StromТЕСТ/.test(await T(()=>[...document.querySelectorAll('.vawarn')].map(x=>x.innerText).join('|'))));
+ check('«Verträge & Kosten»: per month and per year from the contracts',/Verträge|Договоры/.test(kt)&&/Versicherungen|Страховки/.test(kt)&&/Monat|мес/.test(kt)&&/\d+,\d\d\s*€/.test(kt),kt.slice(0,500));
+ check('…notice soon, double contracts, missing amounts',await T(()=>[...document.querySelectorAll('.valist .varow')].some(b=>/KfzТЕСТ/.test(b.textContent)&&/kündbar bis|расторгнуть до/.test(b.textContent)))&&/2/.test(await T(()=>[...document.querySelectorAll('.vawarn')][0]?.innerText||''))&&/StromТЕСТ/.test(await T(()=>[...document.querySelectorAll('.vawarn')].map(x=>x.innerText).join('|'))));
  await clk('.fzc[data-act=insopen][data-id=krc1]',500);check('a contract opens its own card',await rt()==='insedit'||await rt()==='ins'||await T(()=>window.__T.m().insid==='krc1'),await rt());
  await T(()=>{window.__T.fz.D().tab='stm';window.__T.R('fzm')});await p.waitForTimeout(400);check('the Steuer-Mappe tab is still there',await T(()=>!!document.querySelector('.fzsum')&&!!document.querySelector('[data-act=fzcat]')));
  /* Arbeit & Karriere */
@@ -1083,7 +1083,7 @@ check('saving the Steuerbescheid makes a task a week before the end of the Einsp
   check('price rise found: 65 → 79 € = +21,5 %',r&&r.pct===21.5&&r.dl,JSON.stringify(r));
   await T(()=>{window.__T.fz.D().tab='kost';window.__T.R('fzm')});await p.waitForTimeout(500);
   const k=await T(()=>({tabs:document.querySelectorAll('.fvbar button').length,hero:!!document.querySelector('.vahero'),rise:!!document.querySelector('.varise'),abo:[...document.querySelectorAll('.varow')].some(b=>/Netflix/.test(b.textContent)&&b.querySelector('.vatag'))}));
-  check('Finanzen: one tab bar (Überblick · Verträge · Dokumente · Steuer · Ausgaben), «Feste Kosten», the price rise card, Netflix as Abo',k.tabs===5&&k.hero&&k.rise&&k.abo,JSON.stringify(k));
+  check('Finanzen: one tab bar (Überblick · Verträge · Steuer · Ausgaben), «Feste Kosten», the price rise card, Netflix as Abo',k.tabs===4&&k.hero&&k.rise&&k.abo,JSON.stringify(k));
   where='v141 finanzen';check('v141: the Finanzen pages carry the folder tabs and «Verträge» is on',await T(()=>{const b=document.querySelector('.fvbar .on');return!!b&&b.dataset.k==='vtr'}));
   await T(()=>{const W=window.__T;W.Ke().items.push({id:'v141i',type:'ins',cat:'ins_legal',co:'ТЕСТ Rechtsschutz AG',start:'2020-01-01',noticeM:3,prices:[{from:'2020-01-01',amt:2000,per:'m'}],pays:[],ts:Date.now()});W.save();W.R('archive')});await p.waitForTimeout(500);
   await T(()=>document.querySelector('[data-act=zlopen][data-k=vers]').click());await p.waitForTimeout(500);
@@ -1787,6 +1787,18 @@ check('v198: personal documents – speak, check, save, number hidden, reminder,
  q('.rmtabs [data-k=ueb]').click();await W(200);await sw(q('.pscs .pscd b'));o.main=tab()==='ueb';await sw(q('.psre button'));o.recent=tab()==='ueb';await sw(q('.psst'));o.tab=tab()==='dok';
  q('.rmtabs [data-k=ueb]').click();await W(200);Tt.R('home');K.items.length=0;K.items.push(...n0);G.ps=p0;G.stOld=s0;Tt.save();Tt.v();await W(300);return o});
 check('v199: dragging cards sideways does not jump to the next tab',Object.values(r).every(x=>x===true)&&Object.keys(r).length===3,JSON.stringify(r))}
+/* v200: Finanzen new: one number with groups, advice, paper → contract, tax list, spoken expense, receipt reader; letter button in Post */
+{const r=await T(async()=>{const Tt=window.__T,G=Tt.g(),W=ms=>new Promise(z=>setTimeout(z,ms)),q=s=>document.querySelector(s),A=s=>[...document.querySelectorAll(s)],o={},K=Tt.Ke(),n0=K.items.slice(),l0=G.lang,s0=G.stOld,a0=G.aus,f0=G.fnz;
+ G.stOld=0;G.lang='ru';G.aus={e:[]};K.items.length=0;const I=(id,co,cat,amt)=>K.items.push({id,type:'ins',co,cat,start:'2022-03-01',noticeM:1,per:'m',prices:[{from:'2022-03-01',amt,per:'m'}],files:[],pages:[],ts:1});I('f1','HUK Haftpflicht','ins_liab',1000);I('f2','Stadtwerke Strom','other',7000);I('f3','Vodafone Internet','other',4000);
+ K.items.push({id:'f4',title:'Brief der Bank',named:1,zl:'fin',files:[],pages:[],f:{},ts:Date.now()});Tt.save();Tt.R('dall');Tt.v();await W(200);const b=document.createElement('button');b.dataset.act='zlopen';b.dataset.k='fin';q('.screen').append(b);b.click();await W(300);
+ o.tabs=A('.rmtabs.psic button').length===4&&!q('.rmdots');o.sum=/120,00/.test((q('.fnzhero')||{}).textContent||'')&&A('.fnzb u').length===3;o.tip=!!q('.fnz .pstip');
+ q('[data-act=fnzpap]').click();await W(250);const c=q('.dtsheet [data-fc=f2]');c&&c.click();await W(300);o.paper=K.items.find(z=>z.id==='f4').ctr==='f2'&&!q('[data-act=fnzpap]');
+ q('.fnzhero').click();await W(300);o.vtr=A('.valist').length===2&&/нет полиса/.test(q('.valist').textContent);
+ q('.rmtabs [data-k=stm]').click();await W(300);o.tax=A('.fnz .mcr-r .psok').length>=6&&A('.fnz .psok.ok').length>=1&&!!q('.fnzmore');
+ q('.rmtabs [data-k=aus]').click();await W(300);q('[data-act=fnzmic]').click();let i;for(let j=0;j<30&&!(i=A('input,textarea').find(x=>x.offsetWidth&&/Скажите/.test(x.placeholder)));j++)await W(150);if(i){i.value='Заправка вчера, 60 евро 50';i.dispatchEvent(new Event('input',{bubbles:true}));A('button').find(x=>x.offsetWidth&&x.textContent.trim()==='Готово').click();await W(400);const s=q('[data-vsave]');s&&s.click();await W(300)}
+ const x=G.aus.e[0]||{};o.spoken=x.a===6050&&x.c==='tank';Tt.R('post');Tt.v();await W(400);const l=q('.fnzlet');if(l){l.click();await W(400)}o.letter=!!q('.mlnew');A('.dtsheet').forEach(z=>z.remove());
+ Tt.R('home');K.items.length=0;K.items.push(...n0);G.aus=a0;G.fnz=f0;G.lang=l0;G.stOld=s0;Tt.save();Tt.v();await W(300);return o});
+check('v200: Finanzen – four tabs, one number, paper to contract, tax list, spoken expense; letter button in Post',Object.values(r).every(x=>x===true)&&Object.keys(r).length===8,JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

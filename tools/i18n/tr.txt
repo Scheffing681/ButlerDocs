@@ -3715,3 +3715,4 @@
 3714	Yolculuklarınıza göre lastikler yaklaşık %d tarihine kadar yeter
 3715	Sayaçta şimdi yaklaşık %n km var
 3716	Düzenli yolculuklarınızdan
+3717	Kitabım

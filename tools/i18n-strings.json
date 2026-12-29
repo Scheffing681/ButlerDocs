@@ -22596,6 +22596,13 @@
    "start-2.js"
   ]
  },
+ "My book": {
+  "ru": "Моя книга",
+  "de": "Mein Buch",
+  "files": [
+   "start-einfach.js"
+  ]
+ },
  "Other recipient": {
   "ru": "Другой получатель",
   "de": "Anderer Empfänger",

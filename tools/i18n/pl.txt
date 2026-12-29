@@ -3716,3 +3716,4 @@
 3714	Według Twoich podróży opony wystarczą do około %d
 3715	Na liczniku jest teraz około %n km
 3716	Z Twoich stałych tras
+3717	Moja książka

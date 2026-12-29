@@ -3509,3 +3509,153 @@
 3507	Usuń kontakt
 3508	Jeszcze pusto. Dodaj pierwszy kontakt.
 3509	miesięcznie
+3510	Mój samochód
+3511	Dodaj samochód
+3512	Kolejny samochód
+3513	Wpisz swój samochód, a Butler policzy koszty, olej, opony i podróże.
+3514	Zdjęcie samochodu
+3515	Najlepiej z boku
+3516	Wybierz z galerii
+3517	Zdjęcie, które już jest w telefonie
+3518	Albo gotowy rysunek
+3519	Sedan
+3520	Kombi
+3521	SUV
+3522	Małe auto
+3523	Furgon
+3524	Coupé
+3525	Kosztuje mnie miesięcznie
+3526	szczegóły
+3527	Policz koszty
+3528	Podróż
+3529	Dane samochodu
+3530	Wszystko w porządku. Tu pokażę najbliższy termin.
+3531	Najpierw wpisz przebieg, wtedy policzę olej i opony.
+3532	Dodaj dokument samochodu
+3533	Wszystkie dokumenty działu
+3534	Dowód rejestracyjny, część I
+3535	Dokument, który wozi się w aucie
+3536	Dowód rejestracyjny, część II
+3537	Dokument, który zostaje w domu
+3538	Rachunki z warsztatu
+3539	Umowa kupna
+3540	Wybierz plik
+3541	Połącz istniejący
+3542	Dokument jest już w aplikacji
+3543	Ubezpieczenie, kredyt lub leasing
+3544	Następny dokument trafi do «Mój samochód»
+3545	Dodano do samochodu
+3546	Olej
+3547	Do wymiany %n km
+3548	Pora wymienić olej
+3549	Kiedy była ostatnia wymiana?
+3550	Olej wymieniony
+3551	Wymiana oleju co
+3552	lub do %d
+3553	Ostatnia wymiana: %d
+3554	założone
+3555	w przechowaniu
+3556	Wystarczą na %n km
+3557	Pora na nowe opony
+3558	Opony mają ponad %n lat, sprawdź je
+3559	Wpisz opony
+3560	Zmień na: %k
+3561	Jakie opony
+3562	Kupione
+3563	Przebieg przy zakupie, km
+3564	Na ile km wystarczą
+3565	Zwykle 40 000 km. Możesz to zmienić.
+3566	Teraz założone
+3567	Usuń te opony
+3568	Przegląd zaliczony
+3569	Wpisz następny termin
+3570	Zużycie paliwa
+3571	Rzeczywiste zużycie z Twoich tankowań
+3572	Wpisz dwa tankowania do pełna, a Butler policzy rzeczywiste zużycie
+3573	według producenta %n
+3574	Tankowanie
+3575	Ładowanie
+3576	Litry
+3577	Kilowatogodziny
+3578	Tankuj do pełna, inaczej wynik będzie niedokładny.
+3579	Wymiana oleju
+3580	Naprawa
+3581	Wpisz naprawę
+3582	Zapłacono, €
+3583	Koszty samochodu
+3584	Średnio miesięcznie
+3585	%n rocznie
+3586	%n centów za kilometr
+3587	Z Twoich tankowań
+3588	Z Twoich wydatków
+3589	Z umowy
+3590	Olej, opony, naprawy
+3591	Ostatnie 12 miesięcy
+3592	Dodaj koszt
+3593	Podatek samochodowy
+3594	Parking lub garaż
+3595	Kredyt lub leasing
+3596	Myjnia
+3597	Klub samochodowy
+3598	Jak często
+3599	Co miesiąc
+3600	Co 3 miesiące
+3601	Co pół roku
+3602	Raz w roku
+3603	Co 2 lata
+3604	Jeszcze pusto. Dodaj pierwszy koszt lub tankowanie.
+3605	Do którego samochodu to należy?
+3606	Marka
+3607	Model
+3608	Zużycie według producenta na 100 km
+3609	Benzyna
+3610	Diesel
+3611	Elektryczny
+3612	Hybryda
+3613	Gaz
+3614	%n km lub 1 rok
+3615	%n km lub 2 lata
+3616	Wpisz markę lub model
+3617	Inna marka
+3618	Samochód sprzedany
+3619	Na pewno sprzedany? Dotknij ponownie
+3620	Więcej danych
+3621	Wybierz
+3622	W jedną stronę
+3623	Tam i z powrotem
+3624	Powrót po ilu dniach
+3625	Policz
+3626	Liczę …
+3627	Nie znaleziono: %n. Sprawdź pisownię.
+3628	Tego miejsca nie mam na liście. Do wyszukania potrzebny jest internet.
+3629	Nie mogę policzyć drogi w to miejsce.
+3630	Zmień kilometry, zużycie i cenę
+3631	Podróż będzie kosztować około
+3632	Trasa
+3633	Kilometry (można zmienić)
+3634	około %n godz. za kierownicą
+3635	Cena za litr, €
+3636	Cena za kWh, €
+3637	Zużycie na 100 km
+3638	Opłaty drogowe
+3639	Brak opłat drogowych
+3640	winieta na %n dni
+3641	winieta roczna
+3642	odcinki płatne
+3643	Tu też mogą być opłaty, sprawdź: %n
+3644	Kilometry i ceny są przybliżone, dla aut do 3,5 t. Stan na 29.12.2026. Dotknij kraju, aby otworzyć oficjalną stronę.
+3645	Otwórz trasę w mapach
+3646	Olej wystarczy jeszcze na %n km
+3647	Lepiej wymień olej przed podróżą
+3648	Opony wystarczą jeszcze na %n km
+3649	Lepiej sprawdź opony przed podróżą
+3650	l
+3651	km
+3652	Serwis
+3653	Opony letnie
+3654	Opony zimowe
+3655	Opony całoroczne
+3656	Przegląd techniczny
+3657	Na co
+3658	Skąd
+3659	Dokąd

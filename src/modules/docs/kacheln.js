@@ -24,7 +24,7 @@ const skxTile=([k,gl,c,a])=>`<button type="button" class="sta sga skxt" data-k="
 Hooks.on('screen',h=>{try{if(m.route!=='home'||typeof h!=='string'||!h.includes('class="star sgar"'))return h;const o=skxD();if(!o.on.length&&!o.off.length)return h;
  o.off.forEach(k=>{h=h.replace(new RegExp(`<button type="button" class="sta sga" data-k="${k}"[\\s\\S]*?</button>`),'')});
  const add=SKX_X.filter(x=>o.on.includes(x[0])).map(skxTile).join('');if(add){const p=h.indexOf('class="star sgar"'),e=h.indexOf('</div>',p);if(e>0)h=h.slice(0,e)+add+h.slice(e)}}catch(e){Hooks.err('skxscreen',e)}return h});
-Hooks.act('skxgo',d=>{const x=SKX_X.find(z=>z[0]===d.x);if(!x)return;if(d.x==='fz')return R('fzg');const a=x[3],act=(a.match(/data-act="([^"]+)"/)||[])[1],to=(a.match(/data-to="([^"]+)"/)||[])[1],k=(a.match(/data-k="([^"]+)"/)||[])[1];
+Hooks.act('skxgo',d=>{const x=SKX_X.find(z=>z[0]===d.x);if(!x)return;if(d.x==='fz'){mcV='';zlSel='fz';return R('zla')}const a=x[3],act=(a.match(/data-act="([^"]+)"/)||[])[1],to=(a.match(/data-to="([^"]+)"/)||[])[1],k=(a.match(/data-k="([^"]+)"/)||[])[1];
  if(act==='go')return R(to);const b=document.createElement('button');b.type='button';b.dataset.act=act;if(k)b.dataset.k=k;b.hidden=!0;(document.querySelector('.screen')||document.body).appendChild(b);b.click();b.remove()});
 Hooks.act('skxverm',()=>{g.dnach=Object.assign(g.dnach||{},{tab:'a'});R('dnach')});
 Hooks.act('skxber',()=>{m.zlV='ber';R('archive')});

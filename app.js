@@ -2540,7 +2540,7 @@ ${oe}
     ${r(we("name"),PT(a)?"":a.title)}${r(tn("k_kind"),a.dkind||"")}${r(tn("k_party"),c)}${r(tn("k_num"),n.number)}${r(tn("k_date"),n.issued?Mi(n.issued):"")}${r(we("cat"),we("c_"+ho(a)))}${a.who&&a.who!=="me"&&typeof $i=="function"?r(we("whose"),$i(a)):""}</div>
     ${l.length?`<button type="button" class="dc2same" data-act="dc2same" data-v="${i(c)}">📁 ${i(z(tn("more"),{s:c,n:l.length}))}</button>`:""}`;return t=t.slice(0,s)+d+t.slice(o),t.replace(/<p class="dcnote">/g,'<p class="dcnote" data-msok="1">')}catch{return t}})(up);const LL={};Fn=(e=>function(){const a=e.apply(this,arguments);try{const t=qe(m.bdid);t&&!t.type&&!t.named&&!LL[t.id]&&Date.now()-(t.ts||0)<18e4&&(LL[t.id]=1,setTimeout(()=>{m.route==="bdoc"&&m.bdid===t.id&&!document.querySelector(".dtsheet")&&t_(t,!0)},350))}catch{}return a})(Fn),Mu=(e=>function(a,t){return e.apply(this,arguments)?!0:!!(a&&a.dkind&&String(a.dkind).toLowerCase().includes(t))})(Mu),Object.assign(L,{dc2edit(){const e=qe(m.bdid);e&&t_(e,!1)},dc2same(e){m.dcTab="docs",m.dcq=e.v||"",m.dcOld=0,R("archive")}});const xT=new Map,n_=new Map;async function PU(e,a,t){if(t=t||180,/pdf/i.test(a||"")){const s=await Td(),o=await s.getDocument({data:new Uint8Array(await e.arrayBuffer())}).promise,r=await o.getPage(1),l=r.getViewport({scale:1}),c=r.getViewport({scale:t/l.width}),d=document.createElement("canvas");d.width=Math.round(c.width),d.height=Math.round(c.height);const u=d.getContext("2d");u.fillStyle="#fff",u.fillRect(0,0,d.width,d.height),await r.render({canvasContext:u,viewport:c}).promise;try{o.destroy()}catch{}return await new Promise(p=>d.toBlob(p,"image/jpeg",.8))}const n=URL.createObjectURL(e);try{const s=new Image;s.src=n,await s.decode();const o=t/s.naturalWidth,r=document.createElement("canvas");return r.width=t,r.height=Math.round(s.naturalHeight*o),r.getContext("2d").drawImage(s,0,0,r.width,r.height),await new Promise(l=>r.toBlob(l,"image/jpeg",.8))}finally{URL.revokeObjectURL(n)}}function FL(e,a,t){if(xT.has(e))return Promise.resolve(xT.get(e));if(n_.has(e))return n_.get(e);const n=(async()=>{let s=null;try{s=await vt.get("th:"+e)}catch{}if(!s){const r=await a();if(!r)return null;if(s=await PU(r.blob,r.type,t),s)try{await vt.put("th:"+e,s)}catch{}}if(!s)return null;const o=URL.createObjectURL(s);return xT.set(e,o),o})().catch(()=>null).finally(()=>n_.delete(e));return n_.set(e,n),n}const xU=(e,a)=>async()=>{const t=await ni(a);return t?{blob:new Blob([Ho(t)],{type:a.type||""}),type:a.type||(/\.pdf$/i.test(a.name||"")?"application/pdf":"")}:null},DU=e=>async()=>{const a=await vt.get(e.id);return a?{blob:a,type:e.t||a.type||""}:null};let qL=Promise.resolve();function DT(){document.querySelectorAll("[data-th]:not([data-thok])").forEach(e=>{e.dataset.thok=1;const a=e.dataset.th;qL=qL.then(async()=>{let t=null;if(a.startsWith("dz:")||a.startsWith("dzb:")){const n=a.startsWith("dzb:"),[,s,o]=a.split(":"),r=qe(s),l=r&&(r.files||[]).find(c=>c.id===o);l&&(t=await FL(n?"b"+o:o,xU(r,l),n?900:180))}else if(a.startsWith("tx:")){const n=qe(a.slice(3));if(n){const s=String(await vl(n)||n.note||"").trim().slice(0,160);s&&e.isConnected&&(e.classList.add("thtxt"),e.innerHTML=`<span class="thtx">${i(s)}</span>`)}return}else if(a.startsWith("as:")){const[,n,s]=a.split(":"),o=zn(n),r=o&&(o.docs||[]).find(l=>l.id===s);r&&(t=await FL(s,DU(r)))}t&&e.isConnected&&(e.classList.add("thimg"),e.innerHTML=`<img class="on" src="${t}" alt="">`)})})}new MutationObserver(()=>{clearTimeout(window.__thT),window.__thT=setTimeout(DT,60)}).observe(document.body,{childList:!0,subtree:!0}),wl=(e=>function(a){if((a.pages||[]).length)return e.apply(this,arguments);const t=(a.files||[]).find(n=>/^image\//.test(n.type||"")||/pdf/i.test(n.type||"")||/\.pdf$/i.test(n.name||""));return t?`<span class="dzth ic dvth" data-th="dz:${i(a.id)}:${i(t.id)}">${e.apply(this,arguments).replace(/^<span class="dzth ic">|<\/span>$/g,"")}</span>`:a.hasText?`<span class="dzth ic dvth" data-th="tx:${i(a.id)}">${e.apply(this,arguments).replace(/^<span class="dzth ic">|<\/span>$/g,"")}</span>`:e.apply(this,arguments)})(wl);function MU(e){return(e.docs||[]).map(a=>{const t=a.t||"",n=a.n||"—",s=/pdf/i.test(t)||/\.pdf$/i.test(n)?"pdf":/^image\//.test(t)?"img":/wordprocessingml/.test(t)||/\.docx$/i.test(n)?"docx":/^text\//.test(t)?"txt":"other";return{k:"file",kind:s,label:n,f:{id:a.id,name:n,type:t||(s==="pdf"?"application/pdf":"")},load:async()=>{const o=await vt.get(a.id);return o?new Uint8Array(await o.arrayBuffer()):null}}})}L.asdocopen=function(e){const a=e.id||m.asid,t=zn(a);if(!t)return;const n=MU(t),s=Math.max(0,(t.docs||[]).findIndex(o=>o.id===e.d));eu(null,null,{d:{title:t.name||"—"},src:n}).then(()=>{va&&va.src===n&&s&&(va.cur=s,a_())})};const EU=(e,a)=>`<span class="asth dvth" data-th="as:${i(e.id)}:${i(a.id)}">${/pdf/i.test(a.t||"")?"📄":/image/i.test(a.t||"")?"🖼":"📎"}</span>`,OL=e=>{try{const a=zn(m.asid);return a?e.replace(/(<button type="button" class="(?:asdocb|axdocb)" data-act="asdocopen"(?: data-id="[^"]*")? data-d="([^"]+)">)<span(?: class="axsvt")?>[^<]*<\/span>/g,(t,n,s)=>{const o=(a.docs||[]).find(r=>r.id===s);return o?n+EU(a,o):t}).replace(/data-act="asdocopen" data-d="/g,`data-act="asdocopen" data-id="${i(a.id)}" data-d="`):e}catch{return e}};try{Ju=(e=>function(){return OL(e.apply(this,arguments))})(Ju)}catch{}try{_2=(e=>function(){return OL(e.apply(this,arguments))})(_2)}catch{}Xv=(e=>async function(a,t){const n=zn(a),s=new Set((n&&n.docs||[]).map(r=>r.id)),o=await e.apply(this,arguments);try{const r=zn(a),l=(r&&r.docs||[]).filter(c=>!s.has(c.id));if(l.length===1){const c=l[0],d=String(c.n||"").replace(/\.[^.]+$/,"").replace(/[_\-.]+/g," ").trim(),u=tn("kinds");H(tn("askT"),`<form class="kbsheetf dc2f"><label class="kbl"><span>${i(tn("name"))}</span><input class="field" name="t" maxlength="100" value="${i(d)}" placeholder="${i(tn("namePh"))}"></label>
      <div class="wdchips sm dc2kinds">${u.map(p=>`<button type="button" data-k="${i(p)}">${i(p)}</button>`).join("")}</div><button class="dcadd gold" type="submit">${i(tn("ok"))}</button><button type="button" class="trlink" data-x="later">${i(tn("later"))}</button></form>`,p=>{const h=p.querySelector("form");let f="";p.querySelector(".dc2kinds").addEventListener("click",b=>{const k=b.target.closest("[data-k]");k&&(f=f===k.dataset.k?"":k.dataset.k,p.querySelectorAll(".dc2kinds button").forEach(y=>y.classList.toggle("on",y.dataset.k===f)))}),p.querySelector("[data-x=later]").onclick=()=>p.remove(),h.onsubmit=b=>{b.preventDefault();const k=h.t.value.trim();(k||f)&&(c.n=(k||f).slice(0,100),f&&(c.k=f),$()),p.remove(),v()}})}}catch{}return o})(Xv),up=(e=>function(a){let t=e.apply(this,arguments);try{const n=t.indexOf('<section class="dccard">');if(n<0)return t;const s=n+24;let o="",r=s;if(t.startsWith('<button type="button" class="dcprev',s)&&(r=t.indexOf("</button>",s)+9,o=t.slice(s,r)),!(a.pages||[]).length){const d=(a.files||[]).find(u=>/^image\//.test(u.type||"")||/pdf/i.test(u.type||"")||/\.pdf$/i.test(u.name||""));d?o=`<button type="button" class="dcprev dcpbig" data-act="dzfile" data-id="${i(d.id)}"><span class="dvth dcpth" data-th="dzb:${i(a.id)}:${i(d.id)}"><span class="dcpld">📄</span></span></button>`:a.hasText&&(o=`<button type="button" class="dcprev dcpbig" data-act="dvopen" data-id="${i(a.id)}"><span class="dvth dcpth dcptx" data-th="tx:${i(a.id)}"></span></button>`)}if(!o)return t;const l=!!g.dcPrevMin,c=`<div class="dcpw ${l?"min":""}">${o}<button type="button" class="dcpt" data-act="dcprevt" aria-label="${l?"▾":"▴"}">${l?"▾":"▴"}</button></div>`;return t.slice(0,s)+c+t.slice(r)}catch{return t}})(up),L.dcprevt=()=>{g.dcPrevMin=!g.dcPrevMin,$(),v()},Fn=(e=>function(){const a=e.apply(this,arguments);try{const t=qe(m.bdid);if(!t||a.includes('class="dccard"')||a.includes('class="dcpw'))return a;gt(t);const n='<span class="dzst" id="dzst"></span></div>',s=a.indexOf(n);if(s<0)return a;let o="";const r=(t.pages||[])[0];if(r)setTimeout(Sg,0),o=`<button type="button" class="dcprev" data-act="dzview" data-i="0"><img data-dzimg="${r.id}" data-doc="${t.id}" alt=""></button>`;else{const c=(t.files||[]).find(d=>/^image\//.test(d.type||"")||/pdf/i.test(d.type||"")||/\.pdf$/i.test(d.name||""));c?o=`<button type="button" class="dcprev dcpbig" data-act="dzfile" data-id="${i(c.id)}"><span class="dvth dcpth" data-th="dzb:${i(t.id)}:${i(c.id)}"><span class="dcpld">📄</span></span></button>`:t.hasText&&(o=`<button type="button" class="dcprev dcpbig" data-act="dvopen" data-id="${i(t.id)}"><span class="dvth dcpth dcptx" data-th="tx:${i(t.id)}"></span></button>`)}if(!o)return a;const l=!!g.dcPrevMin;return a.slice(0,s+n.length)+`<div class="dcpw dcpw2 ${l?"min":""}">${o}<button type="button" class="dcpt" data-act="dcprevt">${l?"▾":"▴"}</button></div>`+a.slice(s+n.length)}catch{return a}})(Fn);function MT(e,a,t){const n=(a||[]).map(s=>({k:"file",kind:DL(s),label:s.name||"—",f:s,load:async()=>{const o=await ni(s);return o?Ho(o):null}}));n.length&&eu(null,null,{d:{title:e||"—"},src:n}).then(()=>{const s=n.findIndex(o=>o.f.id===t);va&&va.src===n&&s>0&&(va.cur=s,a_())})}L.pfileOpen=function(e){const a=ba(m.pid);a&&MT(Ja(a),a.files||[],e.id)},L.bzfile=function(e){const a=oa().docs.find(t=>t.id===e.d);a&&MT(a.title,a.files||[],e.id)},document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("#kbphimg,img[data-kbph]");if(!a||!a.src||!/^(data|blob):/.test(a.src))return;e.preventDefault(),e.stopPropagation();const t=[{k:"file",kind:"img",label:"📷",f:{id:"kb",name:"photo.jpg",type:"image/jpeg"},load:async()=>new Uint8Array(await(await fetch(a.src)).arrayBuffer())}];eu(null,null,{d:{title:Z&&Z("photo")||"📷"},src:t})},!0);const IL={ru:{big:"Файл «%s» слишком большой (больше 25 МБ) — он не добавлен.",iw:"Документ Pages/Numbers/Keynote: показываю первую страницу. Для полного просмотра лучше сохранить его как PDF (в Pages: Поделиться → Экспорт → PDF).",fail:"Файл «%s» не удалось добавить."},de:{big:"Die Datei «%s» ist zu groß (über 25 MB) — sie wurde nicht hinzugefügt.",iw:"Pages/Numbers/Keynote-Dokument: Ich zeige die erste Seite. Für die volle Ansicht besser als PDF sichern (in Pages: Teilen → Exportieren → PDF).",fail:"Die Datei «%s» konnte nicht hinzugefügt werden."},en:{big:"The file «%s» is too large (over 25 MB) — it was not added.",iw:"Pages/Numbers/Keynote document: showing the first page. For the full view, better save it as PDF (in Pages: Share → Export → PDF).",fail:"The file «%s» couldn’t be added."},pl:{big:"Plik «%s» jest za duży (ponad 25 MB) — nie został dodany.",iw:"Dokument Pages/Numbers/Keynote: pokazuję pierwszą stronę. Do pełnego podglądu lepiej zapisać go jako PDF.",fail:"Nie udało się dodać pliku «%s»."},tr:{big:"«%s» dosyası çok büyük (25 MB üstü) — eklenmedi.",iw:"Pages/Numbers/Keynote belgesi: ilk sayfayı gösteriyorum. Tam görünüm için PDF olarak kaydedin.",fail:"«%s» dosyası eklenemedi."},fr:{big:"Le fichier «%s» est trop volumineux (plus de 25 Mo) — il n’a pas été ajouté.",iw:"Document Pages/Numbers/Keynote : j’affiche la première page. Pour tout voir, enregistrez-le plutôt en PDF.",fail:"Le fichier «%s» n’a pas pu être ajouté."},es:{big:"El archivo «%s» es demasiado grande (más de 25 MB): no se añadió.",iw:"Documento de Pages/Numbers/Keynote: muestro la primera página. Para verlo entero, guárdalo mejor como PDF.",fail:"No se pudo añadir el archivo «%s»."}},ET=e=>(IL[g.lang]||IL.en)[e];async function BU(e){try{const a=new Uint8Array(await e.arrayBuffer());for(const t of["preview.jpg","QuickLook/Preview.jpg","preview-web.jpg","QuickLook/Thumbnail.jpg"]){const n=await NU(a,t);if(n&&n.length>1e3)return new File([n],"page.jpg",{type:"image/jpeg"})}}catch{}return null}async function NU(e,a){const t=new DataView(e.buffer,e.byteOffset,e.byteLength);let n=-1;for(let l=e.length-22;l>=Math.max(0,e.length-66e3);l--)if(t.getUint32(l,!0)===101010256){n=l;break}if(n<0)return null;const s=t.getUint16(n+10,!0);let o=t.getUint32(n+16,!0);const r=new TextDecoder;for(let l=0;l<s;l++){if(t.getUint32(o,!0)!==33639248)return null;const c=t.getUint16(o+10,!0),d=t.getUint32(o+20,!0),u=t.getUint16(o+28,!0),p=t.getUint16(o+30,!0),h=t.getUint16(o+32,!0),f=t.getUint32(o+42,!0);if(r.decode(e.subarray(o+46,o+46+u))===a){const k=t.getUint16(f+26,!0),y=t.getUint16(f+28,!0),w=e.subarray(f+30+k+y,f+30+k+y+d);return c===0?w:c!==8||typeof DecompressionStream>"u"?null:new Uint8Array(await new Response(new Blob([w]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).arrayBuffer())}o+=46+u+p+h}return null}Cr=async function(e,a){if(a.size>25*1024*1024)return T(z(ET("big"),{s:a.name})),!1;const t=/\.(pages|numbers|key)(\.zip)?$/i.test(a.name||"");if(t){const s=await BU(a);if(s){try{await xo(e,[s],"orig","")}catch{}setTimeout(()=>T(ET("iw")),600)}}const n=await nr(a);return n?(e.files.push({id:n.id,n:n.n,name:a.name,type:a.type||(t?"application/zip":"application/octet-stream"),size:a.size,ts:Date.now()}),e.ts=Date.now(),$(),!0):(T(z(ET("fail"),{s:a.name})),!1)},sr=(e=>async function(a){try{const t=[...a.files||[]];if(t.length===1&&/\.(pages|numbers|key)\.zip$/i.test(t[0].name)){const n=await e.apply(this,arguments),s=qe(m.bdid);return s&&/\.(pages|numbers|key)$/i.test(s.title||"")&&(s.title=s.title.replace(/\.(pages|numbers|key)$/i,""),$(),v()),n}}catch{}return e.apply(this,arguments)})(sr);const s_=e=>/wordprocessingml/.test(e.type||"")||/\.docx$/i.test(e.name||""),BT=e=>/^text\//.test(e.type||"")||/\.(txt|md|csv)$/i.test(e.name||"");async function CU(e){const a=await ni(e);if(!a)return"";const t=Ho(a);return s_(e)?(await _T(t)||[]).map(s=>s.t).join(`
-`):new TextDecoder().decode(t)}const LU=e=>((String(e.name||"").match(/\.([a-z0-9]{2,5})(?:\.zip)?$/i)||[])[1]||"FILE").toUpperCase();DT=(e=>function(){return document.querySelectorAll('[data-th^="fx:"]:not([data-thok])').forEach(a=>{a.dataset.thok=1;const[,t,n]=a.dataset.th.split(":"),s=qe(t),o=s&&(s.files||[]).find(r=>r.id===n);o&&CU(o).then(r=>{r=String(r||"").trim(),r&&a.isConnected&&(a.classList.add("thtxt"),a.innerHTML=`<span class="thtx">${i(r.slice(0,a.classList.contains("dcpth")?900:160)).replace(/\n/g,"<br>")}</span>`)}).catch(()=>{})}),e.apply(this,arguments)})(DT);const _f=e=>`<span class="dvfcard"><b>${i(LU(e))}</b><small>${i(e.name||"")}</small></span>`;wl=(e=>function(a){const t=e.apply(this,arguments);if(/data-th=|<img/.test(t))return t;const n=(a.files||[])[0];return n?s_(n)||BT(n)?`<span class="dzth ic dvth" data-th="fx:${i(a.id)}:${i(n.id)}">${_f(n)}</span>`:`<span class="dzth ic dvth">${_f(n)}</span>`:t})(wl);const FU=(e,a)=>{try{const t=(a.files||[])[0];if(!t||(a.pages||[]).length)return e;if(/class="dcpw/.test(e)){const d=e.indexOf('<button type="button" class="dcprev ic"');if(d<0)return e;const u=e.indexOf("</button>",d)+9,p=s_(t)||BT(t)?`<span class="dvth dcpth dcptx" data-th="fx:${i(a.id)}:${i(t.id)}">${_f(t)}</span>`:`<span class="dcpth dcpfile">${_f(t)}</span>`;return e.slice(0,d)+`<button type="button" class="dcprev dcpbig" data-act="dzfile" data-id="${i(t.id)}">${p}</button>`+e.slice(u)}const n=s_(t)||BT(t)?`<span class="dvth dcpth dcptx" data-th="fx:${i(a.id)}:${i(t.id)}">${_f(t)}</span>`:`<span class="dcpth dcpfile">${_f(t)}</span>`,s=!!g.dcPrevMin,o=`<div class="dcpw ${e.includes('class="dccard"')?"":"dcpw2"} ${s?"min":""}"><button type="button" class="dcprev dcpbig" data-act="dzfile" data-id="${i(t.id)}">${n}</button><button type="button" class="dcpt" data-act="dcprevt">${s?"▾":"▴"}</button></div>`;let r=e.indexOf('<section class="dccard">');if(r>=0){if(r+=24,e.startsWith('<button type="button" class="dcprev',r)){const d=e.indexOf("</button>",r)+9;return e.slice(0,r)+o+e.slice(d)}return e.slice(0,r)+o+e.slice(r)}const l='<span class="dzst" id="dzst"></span></div>',c=e.indexOf(l);return c<0?e:e.slice(0,c+l.length)+o+e.slice(c+l.length)}catch{return e}};Fn=(e=>function(){const a=e.apply(this,arguments),t=qe(m.bdid);return t?FU(a,t):a})(Fn);const NT="192 · 29.12.2026";It=(e=>function(){const a=e.apply(this,arguments),t=a.lastIndexOf("</div>"),n=`<p class="appver">${i({ru:"Версия",de:"Version",en:"Version",pl:"Wersja",tr:"Sürüm",fr:"Version",es:"Versión"}[g.lang]||"Version")} ${NT}</p>`;return t>0?a.slice(0,t)+n+a.slice(t):a+n})(It);const RL={ru:{t:"Документ пока пустой",s:"Файл не попал в документ. Добавьте его ещё раз:",scan:"📷 Сфотографировать",file:"📎 Фото или файл",kept:"Фото сохранено как файл — превью может не показываться."},de:{t:"Das Dokument ist noch leer",s:"Die Datei ist nicht im Dokument angekommen. Bitte noch einmal hinzufügen:",scan:"📷 Fotografieren",file:"📎 Foto oder Datei",kept:"Foto als Datei gespeichert — die Vorschau fehlt eventuell."},en:{t:"This document is still empty",s:"The file didn’t make it into the document. Please add it again:",scan:"📷 Take a photo",file:"📎 Photo or file",kept:"Photo saved as a file — the preview may not show."},pl:{t:"Dokument jest jeszcze pusty",s:"Plik nie trafił do dokumentu. Dodaj go jeszcze raz:",scan:"📷 Zrób zdjęcie",file:"📎 Zdjęcie lub plik",kept:"Zdjęcie zapisano jako plik — podgląd może się nie pokazać."},tr:{t:"Belge henüz boş",s:"Dosya belgeye eklenmedi. Lütfen tekrar ekleyin:",scan:"📷 Fotoğraf çek",file:"📎 Fotoğraf veya dosya",kept:"Fotoğraf dosya olarak kaydedildi — önizleme görünmeyebilir."},fr:{t:"Le document est encore vide",s:"Le fichier n’a pas été ajouté. Ajoutez-le encore une fois :",scan:"📷 Photographier",file:"📎 Photo ou fichier",kept:"Photo enregistrée comme fichier — l’aperçu peut manquer."},es:{t:"El documento aún está vacío",s:"El archivo no llegó al documento. Añádelo otra vez:",scan:"📷 Hacer foto",file:"📎 Foto o archivo",kept:"Foto guardada como archivo: puede que no se vea la vista previa."}},xk=e=>(RL[g.lang]||RL.en)[e];async function qU(e){const a=await createImageBitmap(e),t=Math.min(1,1800/Math.max(a.width,a.height)),n=Math.round(a.width*t),s=Math.round(a.height*t),o=document.createElement("canvas");o.width=n,o.height=s;const r=o.getContext("2d");r.fillStyle="#fff",r.fillRect(0,0,n,s),r.drawImage(a,0,0,n,s);try{a.close()}catch{}const l=await new Promise(c=>o.toBlob(c,"image/jpeg",.85));return o.width=o.height=0,l?{blob:l,w:n,h:s}:null}xo=(e=>async function(a,t,n,s){let o=0;gt(a);for(const r of[...t]){const l=(a.pages||[]).length;let c=0;try{c=await e.call(this,a,[r],n,s)}catch{c=0}if(c||(a.pages||[]).length>l){o+=c||1;continue}try{const d=await qU(r);if(d){const u=await nr(d.blob);if(u){a.pages.push(Object.assign({id:u.id,n:u.n,type:"image/jpeg",w:d.w,h:d.h},s?{side:s}:{})),o++,$();continue}}}catch{}try{await Cr(a,r)&&T(xk("kept"))}catch{}}return a.ts=Date.now(),$(),o})(xo),Fn=(e=>function(){const a=e.apply(this,arguments);try{const t=qe(m.bdid);if(!t||(t.pages||[]).length||(t.files||[]).length||t.hasText||String(Fa.text[t.id]||"").trim())return a;const n=`<section class="dvempty"><b>${i(xk("t"))}</b><p>${i(xk("s"))}</p><div class="dvemb"><label class="btn">${i(xk("scan"))}<input type="file" accept="image/*" capture="environment" class="dzin" data-m="scan" data-d="${i(t.id)}" hidden></label><label class="btn">${i(xk("file"))}<input type="file" multiple class="dzin" data-m="file" data-d="${i(t.id)}" hidden></label></div></section>`;let s=a.indexOf('<section class="dccard">');if(s>=0)return a.slice(0,s)+n+a.slice(s);const o='<span class="dzst" id="dzst"></span></div>',r=a.indexOf(o);return r<0?a:a.slice(0,r+o.length)+n+a.slice(r+o.length)}catch{return a}})(Fn);const Ic={p:null,open(){return this.p||(this.p=new Promise((e,a)=>{try{const t=indexedDB.open("bdocs-px",1);t.onupgradeneeded=()=>t.result.createObjectStore("kv"),t.onsuccess=()=>e(t.result),t.onerror=()=>a(t.error),t.onblocked=()=>a(new Error("blocked"))}catch(t){a(t)}}))},async run(e,a){const t=await this.open();return new Promise((n,s)=>{const o=t.transaction("kv",e),r=o.objectStore("kv");let l;const c=a(r);c&&(c.onsuccess=()=>{l=c.result}),o.oncomplete=()=>n(l),o.onerror=o.onabort=()=>s(o.error||new Error("tx"))})},get(e){return this.run("readonly",a=>a.get(e))},put(e,a){return this.run("readwrite",t=>t.put(a,e))},del(e){return this.run("readwrite",a=>a.delete(e))},keys(){return this.run("readonly",e=>e.getAllKeys())}},WL={ru:"Не хватает памяти на телефоне — файл не сохранён. Освободите место (фото, видео, приложения) и попробуйте снова.",de:"Zu wenig Speicher auf dem Telefon — die Datei wurde nicht gespeichert. Bitte Speicher freigeben und erneut versuchen.",en:"Not enough storage on the phone — the file was not saved. Free up space and try again.",pl:"Za mało pamięci w telefonie — plik nie został zapisany. Zwolnij miejsce i spróbuj ponownie.",tr:"Telefonda yeterli alan yok — dosya kaydedilmedi. Yer açıp tekrar deneyin.",fr:"Pas assez d’espace sur le téléphone — le fichier n’a pas été enregistré. Libérez de l’espace et réessayez.",es:"No hay espacio suficiente en el teléfono: el archivo no se guardó. Libera espacio y vuelve a intentarlo."};ao=(e=>async function(a,t,n){if(ha&&ha.ready)return e.apply(this,arguments);const s="px:"+a+":"+t;try{await Ic.put(s,n);try{localStorage.removeItem(s)}catch{}return!0}catch{return T(WL[g.lang]||WL.en),!1}})(ao),fl=(e=>async function(a,t){if(ha&&ha.ready)return e.apply(this,arguments);const n="px:"+a+":"+t;try{const s=await Ic.get(n);if(s!=null)return s}catch{}try{const s=localStorage.getItem(n);if(s){const o=JSON.parse(s);return Ic.put(n,o).then(()=>{try{localStorage.removeItem(n)}catch{}}).catch(()=>{}),o}}catch{}return null})(fl),To=(e=>async function(a,t){const n="px:"+a+":"+t;try{await Ic.del(n)}catch{}return e.apply(this,arguments)})(To),setTimeout(async()=>{try{const e=[];for(let a=0;a<localStorage.length;a++){const t=localStorage.key(a);t&&t.startsWith("px:")&&e.push(t)}for(const a of e)try{const t=localStorage.getItem(a);if(!t)continue;await Ic.put(a,JSON.parse(t)),await Ic.get(a)!=null&&localStorage.removeItem(a)}catch{}if(e.length)try{$()}catch{}}catch{}},1500);async function KL(){const e={};try{for(const a of await Ic.keys()||[])try{e[a]=await Ic.get(a)}catch{}}catch{}return e}qz=(e=>async function(){const a=await e.apply(this,arguments);return Object.keys(a).forEach(t=>{String(t).startsWith("th:")&&delete a[t]}),a})(qz);const Wl={ru:{t:"Конверт",open:"✉ В конверте",folder:"Папка",label:"Надпись на обложке",labels:["Лично","Важно","Срочно","Поздравление"],own:"✎ своя",ownPh:"своя надпись",forT:"Для кого (под надписью)",forPh:"например: для господина Ханса Мюллера",pic:"Рисунок на обложке",picAdd:"📷 Фото → рисунок пером",picBusy:"Рисую…",picDel:"Убрать",seal:"Печать",sealTxt:"Надпись на печати",sealCol:"Цвет сургуча",sc:{red:"красный",green:"зелёный",gold:"золотой",black:"чёрный"},sal:"Обращение",salPh:"Глубокоуважаемый господин Мюллер",wish:"Первый лист — пожелание",wishes:["С глубоким уважением и благодарностью за Ваше доверие и многолетнюю дружбу.","Пусть это письмо принесёт Вам столько же радости, сколько мне принесло его написание.","С сердечным поздравлением и наилучшими пожеланиями здоровья, счастья и благополучия.","С искренней признательностью за всё, что Вы для меня сделали."],pw:"🔒 С паролем",pwS:"тот же пароль, что в «Отправить защищённо» — сообщить отдельно",prev:"👁 Предпросмотр",go:"✉ Запечатать и отправить",busy:"Запечатываю…",need:"Сначала напишите само письмо в «Официальном (PDF)».",coverNote:"Письмо во вложении",coverLock:"🔒 письмо открывается по паролю",tapOpen:"Откройте вложение, чтобы прочитать",sent:"Конверт передан в Почту",mailText:`Добрый день,
+`):new TextDecoder().decode(t)}const LU=e=>((String(e.name||"").match(/\.([a-z0-9]{2,5})(?:\.zip)?$/i)||[])[1]||"FILE").toUpperCase();DT=(e=>function(){return document.querySelectorAll('[data-th^="fx:"]:not([data-thok])').forEach(a=>{a.dataset.thok=1;const[,t,n]=a.dataset.th.split(":"),s=qe(t),o=s&&(s.files||[]).find(r=>r.id===n);o&&CU(o).then(r=>{r=String(r||"").trim(),r&&a.isConnected&&(a.classList.add("thtxt"),a.innerHTML=`<span class="thtx">${i(r.slice(0,a.classList.contains("dcpth")?900:160)).replace(/\n/g,"<br>")}</span>`)}).catch(()=>{})}),e.apply(this,arguments)})(DT);const _f=e=>`<span class="dvfcard"><b>${i(LU(e))}</b><small>${i(e.name||"")}</small></span>`;wl=(e=>function(a){const t=e.apply(this,arguments);if(/data-th=|<img/.test(t))return t;const n=(a.files||[])[0];return n?s_(n)||BT(n)?`<span class="dzth ic dvth" data-th="fx:${i(a.id)}:${i(n.id)}">${_f(n)}</span>`:`<span class="dzth ic dvth">${_f(n)}</span>`:t})(wl);const FU=(e,a)=>{try{const t=(a.files||[])[0];if(!t||(a.pages||[]).length)return e;if(/class="dcpw/.test(e)){const d=e.indexOf('<button type="button" class="dcprev ic"');if(d<0)return e;const u=e.indexOf("</button>",d)+9,p=s_(t)||BT(t)?`<span class="dvth dcpth dcptx" data-th="fx:${i(a.id)}:${i(t.id)}">${_f(t)}</span>`:`<span class="dcpth dcpfile">${_f(t)}</span>`;return e.slice(0,d)+`<button type="button" class="dcprev dcpbig" data-act="dzfile" data-id="${i(t.id)}">${p}</button>`+e.slice(u)}const n=s_(t)||BT(t)?`<span class="dvth dcpth dcptx" data-th="fx:${i(a.id)}:${i(t.id)}">${_f(t)}</span>`:`<span class="dcpth dcpfile">${_f(t)}</span>`,s=!!g.dcPrevMin,o=`<div class="dcpw ${e.includes('class="dccard"')?"":"dcpw2"} ${s?"min":""}"><button type="button" class="dcprev dcpbig" data-act="dzfile" data-id="${i(t.id)}">${n}</button><button type="button" class="dcpt" data-act="dcprevt">${s?"▾":"▴"}</button></div>`;let r=e.indexOf('<section class="dccard">');if(r>=0){if(r+=24,e.startsWith('<button type="button" class="dcprev',r)){const d=e.indexOf("</button>",r)+9;return e.slice(0,r)+o+e.slice(d)}return e.slice(0,r)+o+e.slice(r)}const l='<span class="dzst" id="dzst"></span></div>',c=e.indexOf(l);return c<0?e:e.slice(0,c+l.length)+o+e.slice(c+l.length)}catch{return e}};Fn=(e=>function(){const a=e.apply(this,arguments),t=qe(m.bdid);return t?FU(a,t):a})(Fn);const NT="193 · 29.12.2026";It=(e=>function(){const a=e.apply(this,arguments),t=a.lastIndexOf("</div>"),n=`<p class="appver">${i({ru:"Версия",de:"Version",en:"Version",pl:"Wersja",tr:"Sürüm",fr:"Version",es:"Versión"}[g.lang]||"Version")} ${NT}</p>`;return t>0?a.slice(0,t)+n+a.slice(t):a+n})(It);const RL={ru:{t:"Документ пока пустой",s:"Файл не попал в документ. Добавьте его ещё раз:",scan:"📷 Сфотографировать",file:"📎 Фото или файл",kept:"Фото сохранено как файл — превью может не показываться."},de:{t:"Das Dokument ist noch leer",s:"Die Datei ist nicht im Dokument angekommen. Bitte noch einmal hinzufügen:",scan:"📷 Fotografieren",file:"📎 Foto oder Datei",kept:"Foto als Datei gespeichert — die Vorschau fehlt eventuell."},en:{t:"This document is still empty",s:"The file didn’t make it into the document. Please add it again:",scan:"📷 Take a photo",file:"📎 Photo or file",kept:"Photo saved as a file — the preview may not show."},pl:{t:"Dokument jest jeszcze pusty",s:"Plik nie trafił do dokumentu. Dodaj go jeszcze raz:",scan:"📷 Zrób zdjęcie",file:"📎 Zdjęcie lub plik",kept:"Zdjęcie zapisano jako plik — podgląd może się nie pokazać."},tr:{t:"Belge henüz boş",s:"Dosya belgeye eklenmedi. Lütfen tekrar ekleyin:",scan:"📷 Fotoğraf çek",file:"📎 Fotoğraf veya dosya",kept:"Fotoğraf dosya olarak kaydedildi — önizleme görünmeyebilir."},fr:{t:"Le document est encore vide",s:"Le fichier n’a pas été ajouté. Ajoutez-le encore une fois :",scan:"📷 Photographier",file:"📎 Photo ou fichier",kept:"Photo enregistrée comme fichier — l’aperçu peut manquer."},es:{t:"El documento aún está vacío",s:"El archivo no llegó al documento. Añádelo otra vez:",scan:"📷 Hacer foto",file:"📎 Foto o archivo",kept:"Foto guardada como archivo: puede que no se vea la vista previa."}},xk=e=>(RL[g.lang]||RL.en)[e];async function qU(e){const a=await createImageBitmap(e),t=Math.min(1,1800/Math.max(a.width,a.height)),n=Math.round(a.width*t),s=Math.round(a.height*t),o=document.createElement("canvas");o.width=n,o.height=s;const r=o.getContext("2d");r.fillStyle="#fff",r.fillRect(0,0,n,s),r.drawImage(a,0,0,n,s);try{a.close()}catch{}const l=await new Promise(c=>o.toBlob(c,"image/jpeg",.85));return o.width=o.height=0,l?{blob:l,w:n,h:s}:null}xo=(e=>async function(a,t,n,s){let o=0;gt(a);for(const r of[...t]){const l=(a.pages||[]).length;let c=0;try{c=await e.call(this,a,[r],n,s)}catch{c=0}if(c||(a.pages||[]).length>l){o+=c||1;continue}try{const d=await qU(r);if(d){const u=await nr(d.blob);if(u){a.pages.push(Object.assign({id:u.id,n:u.n,type:"image/jpeg",w:d.w,h:d.h},s?{side:s}:{})),o++,$();continue}}}catch{}try{await Cr(a,r)&&T(xk("kept"))}catch{}}return a.ts=Date.now(),$(),o})(xo),Fn=(e=>function(){const a=e.apply(this,arguments);try{const t=qe(m.bdid);if(!t||(t.pages||[]).length||(t.files||[]).length||t.hasText||String(Fa.text[t.id]||"").trim())return a;const n=`<section class="dvempty"><b>${i(xk("t"))}</b><p>${i(xk("s"))}</p><div class="dvemb"><label class="btn">${i(xk("scan"))}<input type="file" accept="image/*" capture="environment" class="dzin" data-m="scan" data-d="${i(t.id)}" hidden></label><label class="btn">${i(xk("file"))}<input type="file" multiple class="dzin" data-m="file" data-d="${i(t.id)}" hidden></label></div></section>`;let s=a.indexOf('<section class="dccard">');if(s>=0)return a.slice(0,s)+n+a.slice(s);const o='<span class="dzst" id="dzst"></span></div>',r=a.indexOf(o);return r<0?a:a.slice(0,r+o.length)+n+a.slice(r+o.length)}catch{return a}})(Fn);const Ic={p:null,open(){return this.p||(this.p=new Promise((e,a)=>{try{const t=indexedDB.open("bdocs-px",1);t.onupgradeneeded=()=>t.result.createObjectStore("kv"),t.onsuccess=()=>e(t.result),t.onerror=()=>a(t.error),t.onblocked=()=>a(new Error("blocked"))}catch(t){a(t)}}))},async run(e,a){const t=await this.open();return new Promise((n,s)=>{const o=t.transaction("kv",e),r=o.objectStore("kv");let l;const c=a(r);c&&(c.onsuccess=()=>{l=c.result}),o.oncomplete=()=>n(l),o.onerror=o.onabort=()=>s(o.error||new Error("tx"))})},get(e){return this.run("readonly",a=>a.get(e))},put(e,a){return this.run("readwrite",t=>t.put(a,e))},del(e){return this.run("readwrite",a=>a.delete(e))},keys(){return this.run("readonly",e=>e.getAllKeys())}},WL={ru:"Не хватает памяти на телефоне — файл не сохранён. Освободите место (фото, видео, приложения) и попробуйте снова.",de:"Zu wenig Speicher auf dem Telefon — die Datei wurde nicht gespeichert. Bitte Speicher freigeben und erneut versuchen.",en:"Not enough storage on the phone — the file was not saved. Free up space and try again.",pl:"Za mało pamięci w telefonie — plik nie został zapisany. Zwolnij miejsce i spróbuj ponownie.",tr:"Telefonda yeterli alan yok — dosya kaydedilmedi. Yer açıp tekrar deneyin.",fr:"Pas assez d’espace sur le téléphone — le fichier n’a pas été enregistré. Libérez de l’espace et réessayez.",es:"No hay espacio suficiente en el teléfono: el archivo no se guardó. Libera espacio y vuelve a intentarlo."};ao=(e=>async function(a,t,n){if(ha&&ha.ready)return e.apply(this,arguments);const s="px:"+a+":"+t;try{await Ic.put(s,n);try{localStorage.removeItem(s)}catch{}return!0}catch{return T(WL[g.lang]||WL.en),!1}})(ao),fl=(e=>async function(a,t){if(ha&&ha.ready)return e.apply(this,arguments);const n="px:"+a+":"+t;try{const s=await Ic.get(n);if(s!=null)return s}catch{}try{const s=localStorage.getItem(n);if(s){const o=JSON.parse(s);return Ic.put(n,o).then(()=>{try{localStorage.removeItem(n)}catch{}}).catch(()=>{}),o}}catch{}return null})(fl),To=(e=>async function(a,t){const n="px:"+a+":"+t;try{await Ic.del(n)}catch{}return e.apply(this,arguments)})(To),setTimeout(async()=>{try{const e=[];for(let a=0;a<localStorage.length;a++){const t=localStorage.key(a);t&&t.startsWith("px:")&&e.push(t)}for(const a of e)try{const t=localStorage.getItem(a);if(!t)continue;await Ic.put(a,JSON.parse(t)),await Ic.get(a)!=null&&localStorage.removeItem(a)}catch{}if(e.length)try{$()}catch{}}catch{}},1500);async function KL(){const e={};try{for(const a of await Ic.keys()||[])try{e[a]=await Ic.get(a)}catch{}}catch{}return e}qz=(e=>async function(){const a=await e.apply(this,arguments);return Object.keys(a).forEach(t=>{String(t).startsWith("th:")&&delete a[t]}),a})(qz);const Wl={ru:{t:"Конверт",open:"✉ В конверте",folder:"Папка",label:"Надпись на обложке",labels:["Лично","Важно","Срочно","Поздравление"],own:"✎ своя",ownPh:"своя надпись",forT:"Для кого (под надписью)",forPh:"например: для господина Ханса Мюллера",pic:"Рисунок на обложке",picAdd:"📷 Фото → рисунок пером",picBusy:"Рисую…",picDel:"Убрать",seal:"Печать",sealTxt:"Надпись на печати",sealCol:"Цвет сургуча",sc:{red:"красный",green:"зелёный",gold:"золотой",black:"чёрный"},sal:"Обращение",salPh:"Глубокоуважаемый господин Мюллер",wish:"Первый лист — пожелание",wishes:["С глубоким уважением и благодарностью за Ваше доверие и многолетнюю дружбу.","Пусть это письмо принесёт Вам столько же радости, сколько мне принесло его написание.","С сердечным поздравлением и наилучшими пожеланиями здоровья, счастья и благополучия.","С искренней признательностью за всё, что Вы для меня сделали."],pw:"🔒 С паролем",pwS:"тот же пароль, что в «Отправить защищённо» — сообщить отдельно",prev:"👁 Предпросмотр",go:"✉ Запечатать и отправить",busy:"Запечатываю…",need:"Сначала напишите само письмо в «Официальном (PDF)».",coverNote:"Письмо во вложении",coverLock:"🔒 письмо открывается по паролю",tapOpen:"Откройте вложение, чтобы прочитать",sent:"Конверт передан в Почту",mailText:`Добрый день,
 
 во вложении письмо для Вас.`,dd:"Готово — конверт запечатан"},de:{t:"Umschlag",open:"✉ Im Umschlag",folder:"Mappe",label:"Aufschrift",labels:["Persönlich","Wichtig","Dringend","Glückwunsch"],own:"✎ eigene",ownPh:"eigene Aufschrift",forT:"Für wen (unter der Aufschrift)",forPh:"z. B. für Herrn Hans Müller",pic:"Bild auf der Mappe",picAdd:"📷 Foto → Federzeichnung",picBusy:"Zeichne …",picDel:"Entfernen",seal:"Siegel",sealTxt:"Siegelinschrift",sealCol:"Siegellack",sc:{red:"rot",green:"grün",gold:"gold",black:"schwarz"},sal:"Anrede",salPh:"Sehr geehrter Herr Müller",wish:"Erste Seite — ein Wunsch",wishes:["Mit größter Hochachtung und Dank für Ihr Vertrauen und unsere langjährige Freundschaft.","Möge Ihnen dieser Brief so viel Freude bereiten, wie mir das Schreiben bereitet hat.","Mit herzlichen Glückwünschen und den besten Wünschen für Gesundheit, Glück und Wohlergehen.","In aufrichtiger Dankbarkeit für alles, was Sie für mich getan haben."],pw:"🔒 Mit Passwort",pwS:"dasselbe Passwort wie bei «Geschützt senden» — getrennt mitteilen",prev:"👁 Vorschau",go:"✉ Versiegeln und senden",busy:"Wird versiegelt …",need:"Bitte zuerst den Brief selbst im «Offiziellen Brief (PDF)» schreiben.",coverNote:"Der Brief liegt im Anhang",coverLock:"🔒 der Brief öffnet sich mit Passwort",tapOpen:"Öffnen Sie den Anhang, um ihn zu lesen",sent:"Umschlag an Mail übergeben",mailText:`Guten Tag,
 
@@ -16739,7 +16739,7 @@ const skxTile=([k,gl,c,a])=>`<button type="button" class="sta sga skxt" data-k="
 Hooks.on('screen',h=>{try{if(m.route!=='home'||typeof h!=='string'||!h.includes('class="star sgar"'))return h;const o=skxD();if(!o.on.length&&!o.off.length)return h;
  o.off.forEach(k=>{h=h.replace(new RegExp(`<button type="button" class="sta sga" data-k="${k}"[\\s\\S]*?</button>`),'')});
  const add=SKX_X.filter(x=>o.on.includes(x[0])).map(skxTile).join('');if(add){const p=h.indexOf('class="star sgar"'),e=h.indexOf('</div>',p);if(e>0)h=h.slice(0,e)+add+h.slice(e)}}catch(e){Hooks.err('skxscreen',e)}return h});
-Hooks.act('skxgo',d=>{const x=SKX_X.find(z=>z[0]===d.x);if(!x)return;if(d.x==='fz')return R('fzg');const a=x[3],act=(a.match(/data-act="([^"]+)"/)||[])[1],to=(a.match(/data-to="([^"]+)"/)||[])[1],k=(a.match(/data-k="([^"]+)"/)||[])[1];
+Hooks.act('skxgo',d=>{const x=SKX_X.find(z=>z[0]===d.x);if(!x)return;if(d.x==='fz'){mcV='';zlSel='fz';return R('zla')}const a=x[3],act=(a.match(/data-act="([^"]+)"/)||[])[1],to=(a.match(/data-to="([^"]+)"/)||[])[1],k=(a.match(/data-k="([^"]+)"/)||[])[1];
  if(act==='go')return R(to);const b=document.createElement('button');b.type='button';b.dataset.act=act;if(k)b.dataset.k=k;b.hidden=!0;(document.querySelector('.screen')||document.body).appendChild(b);b.click();b.remove()});
 Hooks.act('skxverm',()=>{g.dnach=Object.assign(g.dnach||{},{tab:'a'});R('dnach')});
 Hooks.act('skxber',()=>{m.zlV='ber';R('archive')});
@@ -19449,7 +19449,7 @@ Hooks.css('docs-familie', `
 // Daten: g.kon = {sort, cat:{key:gruppe}, grp:[{id,n}], ord:[…], shut:{gruppe:1}, ph:{key:bild}} – Menschen behalten ihr Bild in p.photo.
 const KXN_S = {
   neu: ['Новый контакт', 'Neuer Kontakt', 'New contact'], edit: ['Изменить контакт', 'Kontakt bearbeiten', 'Edit contact'], ed: ['Изменить', 'Bearbeiten', 'Edit'],
-  sort: ['Сортировка', 'Sortieren', 'Sort'], s_grp: ['По группам', 'Nach Gruppen', 'By group'], s_az: ['По имени, А–Я', 'Nach Vornamen, A–Z', 'By first name, A–Z'], s_last: ['По фамилии, А–Я', 'Nach Nachnamen, A–Z', 'By last name, A–Z'], s_neu: ['Сначала новые', 'Neue zuerst', 'Newest first'],
+  sort: ['Сортировка', 'Sortieren', 'Sort'], all: ['Все', 'Alle', 'All'], s_grp: ['По группам', 'Nach Gruppen', 'By group'], s_az: ['По имени, А–Я', 'Nach Vornamen, A–Z', 'By first name, A–Z'], s_last: ['По фамилии, А–Я', 'Nach Nachnamen, A–Z', 'By last name, A–Z'], s_neu: ['Сначала новые', 'Neue zuerst', 'Newest first'],
   grps: ['Настроить группы', 'Gruppen ordnen', 'Arrange groups'], grpsS: ['Стрелками меняйте порядок. Свои группы можно переименовать и удалить.', 'Mit den Pfeilen ändern Sie die Reihenfolge. Eigene Gruppen können Sie umbenennen und löschen.', 'Change the order with the arrows. Your own groups can be renamed and deleted.'],
   grp: ['Группа', 'Gruppe', 'Group'], newG: ['Новая группа', 'Neue Gruppe', 'New group'], gPh: ['Напр. соседи, садик, спорт', 'z. B. Nachbarn, Kita, Sport', 'e.g. neighbours, nursery, sports'],
   own: ['Записать самому …', 'Selbst eintragen …', 'Write your own …'], ok: ['Готово', 'Fertig', 'Done'], pick: ['Выберите', 'Bitte wählen', 'Please choose'],
@@ -19493,20 +19493,22 @@ const kxnPickR = (cur, own, cb) => kxnPick({ t: kxnL('who'), opts: FD_REL.filter
 /* ---------- list ---------- */
 const kxnSub = x => [x.p && (x.p.fam || x.p.cat === 'family') ? (fdRel(x.p) === 'other' && !(x.p.fam && x.p.fam.relTxt) ? '' : fdRelL(x.p)) : x.p ? x.sub : '', x.tel || x.mail || (x.p ? '' : x.addr)].filter(Boolean).join(' · ');
 const kxnRow = (x, D, wc) => `<div class="knrow"><button type="button" class="kno" data-act="kpopen" data-k="${i(x.key)}">${kxnAv(x, 48)}<span class="kntx"><b>${i(x.n)}${D.fav[x.key] ? ' ⭐' : ''}</b><small>${i([wc ? kpCatN(x.cat) : '', kxnSub(x)].filter(Boolean).join(' · ') || kpCatN(x.cat))}</small></span></button>${x.tel ? `<a class="kntel" href="tel:${i(x.tel.replace(/\s/g, ''))}" aria-label="${i(kpt('call'))}">${iknSvg('phone')}</a>` : '<em>›</em>'}</div>`;
+const kxnKs = (A, D) => { const n = c => A.filter(x => x.cat === c).length; return [...(A.some(x => D.fav[x.key]) ? ['fav'] : []), ...kxnCats().filter(c => n(c) || D.grp.some(z => z.id === c))]; };
 function kxnScreen() {
-  const D = kxnD(), q = kpLow(m.kpQ || ''), s = D.sort || 'grp', A = kpAll().map(x => Object.assign(x, { sh: kxnShow(x.n) }));
-  const L2 = A.filter(x => !q || kpLow([x.n, x.sh, x.sub, x.tel, x.mail, kpCatN(x.cat)].join(' ')).includes(q)), S = [];
-  const by = (a, b) => a.sh.localeCompare(b.sh, he(), { sensitivity: 'base' });
-  if (s === 'grp') { const fv = L2.filter(x => D.fav[x.key]).sort(by); if (fv.length) S.push(['fav', '⭐ ' + kpt('fav'), fv, 1]); kxnCats().forEach(c => { const l = L2.filter(x => x.cat === c).sort(by); if (l.length) S.push([c, kpCatN(c), l]); }); }
-  else if (s === 'neu') { const l = L2.slice().sort((a, b) => b.ts - a.ts || by(a, b)); if (l.length) S.push(['neu', kxnL('s_neu'), l, 1]); }
-  else { const last = x => s === 'last' && x.p && x.p.last ? x.p.last + ' ' + (x.p.first || '') : x.sh; const l = L2.slice().sort((a, b) => last(a).localeCompare(last(b), he(), { sensitivity: 'base' })); l.forEach(x => { const c = (last(x).trim()[0] || '#').normalize('NFD')[0].toUpperCase(); const z = S[S.length - 1]; if (z && z[1] === c) z[2].push(x); else S.push(['L' + c, c, [x], 1]); }); }
+  const D = kxnD(), q = kpLow(m.kpQ || ''), s = D.sort || 'grp', A = kpAll().map(x => Object.assign(x, { sh: kxnShow(x.n) })), K = kxnKs(A, D), sel = K.includes(D.sel) ? D.sel : D.sel === 'all' || !K.length ? 'all' : K.includes('fam') ? 'fam' : K[0];
+  const inG = (x, c) => c === 'all' || (c === 'fav' ? D.fav[x.key] : x.cat === c), L2 = A.filter(x => q ? kpLow([x.n, x.sh, x.sub, x.tel, x.mail, kpCatN(x.cat)].join(' ')).includes(q) : inG(x, sel));
+  const by = (a, b) => a.sh.localeCompare(b.sh, he(), { sensitivity: 'base' }), last = x => s === 'last' && x.p && x.p.last ? x.p.last + ' ' + (x.p.first || '') : x.sh, gn = c => c === 'all' ? kxnL('all') : c === 'fav' ? kpt('fav') : kpCatN(c);
+  const S = (q || sel === 'all') && s === 'grp' ? K.filter(c => c !== 'fav').map(c => [gn(c), L2.filter(x => x.cat === c).sort(by)]).filter(z => z[1].length) : L2.length || !q ? [[q ? kxnL('all') : gn(sel), L2.slice().sort(s === 'neu' ? (a, b) => b.ts - a.ts || by(a, b) : (a, b) => last(a).localeCompare(last(b), he(), { sensitivity: 'base' }))]] : [];
+  const ico = c => { const [ic, col] = c === 'all' ? ['grid', '#5E7A4A'] : c === 'fav' ? ['star', '#C9962B'] : KXN_G[c] || ['tag', '#6E7C8C'], n = A.filter(x => inG(x, c)).length; return `<button type="button" class="${!q && c === sel ? 'sel' : ''}" data-act="knsel" data-k="${i(c)}" aria-pressed="${!q && c === sel}"><i style="--c:${col}">${iknSvg(ic)}<u>${n}</u></i><b>${i(gn(c))}</b></button>`; };
   return `<div class="screen dhome fz va kpw knw"><div class="sub-hdr"><button class="iconbtn" data-act="back" aria-label="back">${_('back')}</button><div class="ttl"><h2>${i(kpt('kon'))}</h2></div><span></span></div>
  <input class="field kpq" type="search" placeholder="${i(kpt('find'))}" value="${i(m.kpQ || '')}" data-kpq>
+ ${A.length ? `<div class="kngrow">${['all', ...K].map(ico).join('')}</div>` : ''}
  <div class="knbar"><button type="button" class="p" data-act="knnew">＋ ${i(kxnL('neu'))}</button><button type="button" data-act="knsort"><small>${i(kxnL('sort'))}</small><b>${i(kxnL('s_' + s))} ▾</b></button></div>
- ${S.length ? S.map(([k, t, l, plain]) => { const shut = !q && !plain && D.shut[k]; return `${plain && s !== 'grp' ? `<h3 class="knh">${i(t)}</h3>` : `<button type="button" class="knh" data-act="knshut" data-k="${i(k)}" aria-expanded="${!shut}"><b>${i(t)}</b><small>${l.length}</small><em>${shut ? '▸' : '▾'}</em></button>`}${shut ? '' : `<div class="vacard kncard">${l.map(x => kxnRow(x, D, s !== 'grp')).join('')}</div>`}`; }).join('') : `<div class="vacard"><p class="dhnone">${i(q ? kpt('none') : kxnL('empty'))}</p></div>`}
+ ${S.length && A.length ? S.map(([t, l]) => `<h3 class="knh"><b>${i(t)}</b><small>${l.length}</small></h3>${l.length ? `<div class="vacard kncard">${l.map(x => kxnRow(x, D, q || sel === 'fav' || sel === 'all' && s !== 'grp')).join('')}</div>` : `<div class="vacard"><p class="dhnone">${i(kxnL('empty'))}</p></div>`}`).join('') : `<div class="vacard"><p class="dhnone">${i(q ? kpt('none') : kxnL('empty'))}</p></div>`}
  <button type="button" class="valnk" data-act="kngrp">${i(kxnL('grps'))}</button><button type="button" class="valnk" data-act="kpimp">${i(kpt('imp'))}</button></div>`;
 }
-Hooks.act('knshut', d => { const D = kxnD(); if (d.k === 'fav') return; if (D.shut[d.k]) delete D.shut[d.k]; else D.shut[d.k] = 1; $(); v(); });
+Hooks.act('knsel', d => { const D = kxnD(), r = document.querySelector('.kngrow'), x = r ? r.scrollLeft : 0; D.sel = d.k; m.kpQ = ''; $(); v(); const n = document.querySelector('.kngrow'); if (n) n.scrollLeft = x; });
+Hooks.on('render', () => { try { if (m.route !== 'kon') return; const r = document.querySelector('.kngrow'), b = r && r.querySelector('.sel'); if (b && (b.offsetLeft + b.offsetWidth > r.scrollLeft + r.clientWidth || b.offsetLeft < r.scrollLeft)) r.scrollLeft = b.offsetLeft - 60; } catch { } });
 Hooks.act('knsort', () => { const D = kxnD(); kxnPick({ t: kxnL('sort'), opts: ['grp', 'az', 'last', 'neu'].map(k => [k, kxnL('s_' + k)]), cur: D.sort || 'grp', cb: k => { D.sort = k; $(); v(); } }); });
 /* groups: order, own names */
 Hooks.act('kngrp', () => {
@@ -19545,7 +19547,7 @@ ${f('tel', kxnL('tel'), x && x.tel, 'tel')}${f('mail', kxnL('mail'), x && x.mail
       if (k === 'ph') { file.value = ''; file.click(); } else if (k === 'phx') { st.pic = ''; draw(); }
       else if (k === 'g') kxnPickG(st.cat, c => { st.cat = c; draw(); }); else if (k === 'r') kxnPickR(st.own ? '' : st.rel, st.own, (r, t) => { st.rel = t ? 'other' : r; st.own = t; draw(); });
       else if (k === 'del') { if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = kxnL('delQ'); return; } kxnDel(x); el.remove(); R('kon', void 0, !0); }
-      else if (k === 'save') { const n = val('n'); if (!n) { T(kxnL('need')); Q('[data-kf=n]').focus(); return; } const key = kxnSave(x, st, { n, role: val('role'), tel: val('tel'), mail: val('mail'), addr: val('addr') }); el.remove(); $(); T(kxnL('saved')); kpSel = key; if (x) v(); else { m.kpQ = ''; m.route === 'kon' ? v() : R('kon'); } } });
+      else if (k === 'save') { const n = val('n'); if (!n) { T(kxnL('need')); Q('[data-kf=n]').focus(); return; } const key = kxnSave(x, st, { n, role: val('role'), tel: val('tel'), mail: val('mail'), addr: val('addr') }); el.remove(); if (st.cat && kxnD().sel !== 'all') kxnD().sel = st.cat; $(); T(kxnL('saved')); kpSel = key; if (x) v(); else { m.kpQ = ''; m.route === 'kon' ? v() : R('kon'); } } });
   });
 }
 function kxnSave(x, st, o) {
@@ -19566,9 +19568,10 @@ Hooks.act('kngset', d => { const x = kpByKey(d.k); x && kxnPickG(x.cat, c => { k
 const kxnHead = k => `<div class="vahero knhead">${kxnAv(k, 76)}<span><b class="kpn">${i(k.n)}</b>${kxnSub(Object.assign({}, k, { tel: '', mail: '', addr: '' })) ? `<small>${i(kxnSub(Object.assign({}, k, { tel: '', mail: '', addr: '' })))}</small>` : ''}</span></div>
  <div class="knbar"><button type="button" data-act="kngset" data-k="${i(k.key)}"><small>${i(kxnL('grp'))}</small><b>${i(kpCatN(k.cat))} ▾</b></button><button type="button" data-act="knedit" data-k="${i(k.key)}"><b>${i(kxnL('ed'))}</b></button></div>`;
 Hooks.css('docs-kontakte-neu', `
-.knbar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 6px}.knbar button{min-height:54px;padding:8px 10px;border:1px solid var(--line);border-radius:18px;background:var(--card,#fff);color:var(--ink);font:700 15.5px/1.2 var(--body);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.knbar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 6px}.knbar button{min-height:54px;padding:8px 10px;border:1px solid var(--line);border-radius:18px;background:var(--card,var(--surface,#fff));color:var(--ink);font:700 15.5px/1.2 var(--body);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
 .knbar small{font:500 12.5px var(--body)!important;opacity:.75}.knbar b{font:700 15px/1.2 var(--body)}.knbar button.p:not(#z1):not(#z2){background:var(--bd-acc,#1E4D0C)!important;color:#fff!important;border-color:transparent!important}
 .knh{display:flex;align-items:center;gap:8px;width:100%;margin:18px 4px 8px!important;padding:4px 0!important;border:0!important;background:none!important;box-shadow:none!important;text-align:left;color:var(--ink)}.knh,.knh b{font:700 17px/1.25 var(--body)!important}.knh small{font:600 14px var(--body)!important;opacity:.65}.knh em{margin-left:auto;margin-right:10px;font-style:normal;opacity:.6}
+.kngrow{display:flex;flex:none;gap:6px;overflow-x:auto;margin:0 -16px;padding:4px 16px;scrollbar-width:none;position:relative}.kngrow::-webkit-scrollbar{display:none}.kngrow button:not(#z1){flex:none;width:80px;padding:4px 0;border:0;background:none!important;box-shadow:none!important;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:7px}.kngrow i{position:relative;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:color-mix(in srgb,var(--c) 78%,#000);background:color-mix(in srgb,var(--c) 18%,#fff)}.kngrow svg{width:26px;height:26px;stroke:currentColor}.kngrow u{position:absolute;right:-3px;top:-3px;min-width:22px;height:22px;padding:0 5px;box-sizing:border-box;border-radius:11px;background:#fff;color:#1E4D0C;box-shadow:0 1px 4px rgba(0,0,0,.22);font:700 12.5px/22px var(--body);text-decoration:none;text-align:center}.kngrow b{font:600 13.5px/1.2 var(--body);text-align:center;overflow-wrap:anywhere}.kngrow .sel i{background:var(--bd-acc,#1E4D0C);color:#fff}.kngrow .sel b{font-weight:800}:root[data-bd="dunkel"] .kngrow .sel i{background:#2F6B1C}:root[data-bd="dunkel"] .knbar button.p:not(#z1):not(#z2){background:#2F6B1C!important}:root[data-bd="dunkel"] .kngrow button:not(.sel) i{color:color-mix(in srgb,var(--c) 45%,#fff);background:color-mix(in srgb,var(--c) 32%,#141a14)}
 .kncard{padding:2px 14px!important}.knrow{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line)}.knrow:last-child{border-bottom:0}.knrow>em{font-style:normal;padding:0 8px;opacity:.6}
 .kno:not(#z1){flex:1;min-width:0;display:flex;align-items:center;gap:14px;padding:11px 2px;border:0;background:none!important;box-shadow:none!important;text-align:left;color:var(--ink)}
 .kntx{min-width:0;flex:1}.kntx b{display:block;font:700 16.5px/1.25 var(--body)}.kntx small{display:block;font:500 14px/1.35 var(--body)!important;opacity:.75;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -19698,6 +19701,734 @@ Hooks.css('docs-kontakt-kompakt', `
 :root[data-bd="dunkel"] .screen.kk .xprow{border-color:rgba(255,255,255,.1)}:root[data-bd="dunkel"] .screen.kk .xprow .xpl>svg{color:#6FE0A0}:root[data-bd="dunkel"] .screen.kk .xprow .xpl>span{color:#9AA3B5!important}
 :root[data-bd="dunkel"] .screen.kk .kkmore{background:rgba(255,255,255,.05);color:#9FD6FF;border-color:rgba(150,210,255,.3)}
 :root[data-bd="dunkel"] .kksec{color:#C8D2E0}:root[data-bd="dunkel"] .kktx small{color:#9AA3B5!important}
+`);
+// v193 – Fahrt-Rechner für «Mein Auto»: Orte, Straßennetz (km gerundet) und Maut. Rechnet ohne Internet; nur ein Ort,
+// der hier fehlt, wird bei OpenStreetMap gesucht (Schalter «Adressen» in der Sicherheit gilt).
+// Preise: Stand 29.12.2026 (ASFINAG 2027, DARS, HAC, ADAC u. a.) – überall als «ungefähr» gezeigt. Länder ohne geprüften Preis stehen in MKW_ASK.
+// Ort: Name|русский|Breite,Länge|Land|weitere Namen
+const MKW_N = `Berlin|Берлин|52.52,13.4|DE
+Hamburg|Гамбург|53.55,10|DE
+Bremen|Бремен|53.08,8.8|DE
+Hannover|Ганновер|52.37,9.73|DE|Hanover
+Köln|Кёльн|50.94,6.96|DE|Cologne,Koeln,Кельн
+Düsseldorf|Дюссельдорф|51.23,6.78|DE|Duesseldorf
+Dortmund|Дортмунд|51.51,7.47|DE
+Frankfurt|Франкфурт|50.11,8.68|DE|Frankfurt am Main,Франкфурт-на-Майне
+Stuttgart|Штутгарт|48.78,9.18|DE
+Karlsruhe|Карлсруэ|49.01,8.4|DE
+München|Мюнхен|48.14,11.58|DE|Munich,Muenchen,Münih
+Nürnberg|Нюрнберг|49.45,11.08|DE|Nuremberg,Nuernberg
+Leipzig|Лейпциг|51.34,12.37|DE
+Dresden|Дрезден|51.05,13.74|DE
+Kassel|Кассель|51.31,9.49|DE
+Erfurt|Эрфурт|50.98,11.03|DE
+Würzburg|Вюрцбург|49.79,9.95|DE|Wuerzburg
+Aschaffenburg|Ашаффенбург|49.97,9.15|DE
+Ulm|Ульм|48.4,9.99|DE
+Freiburg|Фрайбург|47.99,7.85|DE
+Saarbrücken|Саарбрюккен|49.23,7|DE
+Mannheim|Мангейм|49.49,8.47|DE|Маннгейм
+Regensburg|Регенсбург|49.02,12.1|DE
+Passau|Пассау|48.57,13.45|DE
+Rostock|Росток|54.09,12.1|DE
+Kiel|Киль|54.32,10.13|DE
+Augsburg|Аугсбург|48.37,10.9|DE
+Magdeburg|Магдебург|52.12,11.63|DE
+Mainz|Майнц|50,8.27|DE
+Flensburg|Фленсбург|54.78,9.44|DE
+Aachen|Ахен|50.78,6.08|DE
+Bielefeld|Билефельд|52.02,8.53|DE
+Münster|Мюнстер|51.96,7.63|DE
+Salzburg|Зальцбург|47.8,13.04|AT
+Linz|Линц|48.3,14.29|AT
+Wien|Вена|48.21,16.37|AT|Vienna,Viyana,Wiedeń,Vienne,Viena,Відень,Beč
+Graz|Грац|47.07,15.44|AT
+Klagenfurt|Клагенфурт|46.62,14.31|AT
+Villach|Филлах|46.61,13.86|AT
+Innsbruck|Инсбрук|47.27,11.4|AT
+Bregenz|Брегенц|47.5,9.75|AT
+Basel|Базель|47.56,7.59|CH
+Zürich|Цюрих|47.38,8.54|CH|Zurich
+Bern|Берн|46.95,7.45|CH
+Genf|Женева|46.2,6.14|CH|Genève,Geneva
+Lugano|Лугано|46,8.95|CH
+Bolzano|Больцано|46.5,11.35|IT|Bozen
+Verona|Верона|45.44,10.99|IT
+Milano|Милан|45.46,9.19|IT|Mailand,Milan
+Torino|Турин|45.07,7.69|IT|Turin
+Genova|Генуя|44.41,8.93|IT|Genua,Genoa
+Venezia|Венеция|45.44,12.33|IT|Venedig,Venice,Mestre
+Udine|Удине|46.07,13.24|IT
+Trieste|Триест|45.65,13.77|IT|Triest,Trst
+Bologna|Болонья|44.49,11.34|IT
+Firenze|Флоренция|43.77,11.26|IT|Florenz,Florence
+Roma|Рим|41.9,12.5|IT|Rom,Rome,Rzym
+Napoli|Неаполь|40.85,14.27|IT|Neapel,Naples
+Bari|Бари|41.12,16.87|IT
+Ljubljana|Любляна|46.05,14.51|SI|Laibach
+Maribor|Марибор|46.55,15.65|SI
+Zagreb|Загреб|45.81,15.98|HR|Agram
+Rijeka|Риека|45.33,14.44|HR
+Pula|Пула|44.87,13.85|HR
+Zadar|Задар|44.12,15.24|HR
+Split|Сплит|43.51,16.44|HR
+Dubrovnik|Дубровник|42.65,18.09|HR
+Osijek|Осиек|45.55,18.69|HR
+Sarajevo|Сараево|43.86,18.41|BA
+Banja Luka|Баня-Лука|44.77,17.19|BA
+Beograd|Белград|44.79,20.45|RS|Belgrad,Belgrade,Београд
+Novi Sad|Нови-Сад|45.25,19.85|RS
+Niš|Ниш|43.32,21.9|RS|Nis,Nisch
+Podgorica|Подгорица|42.43,19.26|ME
+Skopje|Скопье|42,21.43|MK|Üsküp
+Prishtina|Приштина|42.66,21.17|XK|Pristina,Priština
+Tirana|Тирана|41.33,19.82|AL
+Thessaloniki|Салоники|40.64,22.94|GR|Selanik
+Athen|Афины|37.98,23.73|GR|Athens,Atina,Ateny
+Sofia|София|42.7,23.32|BG|Sofya
+Plovdiv|Пловдив|42.14,24.75|BG|Filibe
+Burgas|Бургас|42.5,27.47|BG
+Varna|Варна|43.21,27.91|BG
+Edirne|Эдирне|41.68,26.56|TR
+Istanbul|Стамбул|41.01,28.98|TR|İstanbul
+Arad|Арад|46.19,21.31|RO
+Timișoara|Тимишоара|45.76,21.23|RO|Timisoara,Temeswar
+Cluj-Napoca|Клуж-Напока|46.77,23.6|RO|Cluj,Klausenburg
+Sibiu|Сибиу|45.8,24.15|RO|Hermannstadt
+București|Бухарест|44.43,26.1|RO|Bukarest,Bucharest,Bucuresti,Bükreş
+Iași|Яссы|47.16,27.59|RO|Iasi
+Oradea|Орадя|47.05,21.92|RO
+Budapest|Будапешт|47.5,19.04|HU|Budapeszt,Budapeşte
+Győr|Дьёр|47.69,17.63|HU|Györ,Gyor
+Szeged|Сегед|46.25,20.15|HU
+Debrecen|Дебрецен|47.53,21.63|HU
+Bratislava|Братислава|48.15,17.11|SK|Pressburg
+Košice|Кошице|48.72,21.26|SK|Kosice,Kaschau
+Žilina|Жилина|49.22,18.74|SK|Zilina
+Praha|Прага|50.08,14.44|CZ|Prag,Prague,Prag
+Brno|Брно|49.2,16.61|CZ|Brünn
+Plzeň|Пльзень|49.75,13.38|CZ|Pilsen,Plzen
+Ostrava|Острава|49.83,18.28|CZ
+Warszawa|Варшава|52.23,21.01|PL|Warschau,Warsaw,Varşova
+Poznań|Познань|52.41,16.93|PL|Posen,Poznan
+Wrocław|Вроцлав|51.11,17.03|PL|Breslau,Wroclaw
+Kraków|Краков|50.06,19.94|PL|Krakau,Krakow
+Katowice|Катовице|50.26,19.02|PL|Kattowitz
+Gdańsk|Гданьск|54.35,18.65|PL|Danzig,Gdansk
+Szczecin|Щецин|53.43,14.55|PL|Stettin
+Łódź|Лодзь|51.76,19.46|PL|Lodz
+Lublin|Люблин|51.25,22.57|PL
+Rzeszów|Жешув|50.04,22|PL|Rzeszow
+Lwiw|Львов|49.84,24.03|UA|Львів,Lviv,Lwów,Lemberg
+Uschhorod|Ужгород|48.62,22.29|UA|Uzhhorod
+Kyjiw|Киев|50.45,30.52|UA|Київ,Kyiv,Kiew,Kiev
+Kaunas|Каунас|54.9,23.9|LT
+Vilnius|Вильнюс|54.69,25.28|LT|Wilna
+Riga|Рига|56.95,24.11|LV|Rīga
+Tallinn|Таллин|59.44,24.75|EE|Таллинн
+Amsterdam|Амстердам|52.37,4.9|NL
+Rotterdam|Роттердам|51.92,4.48|NL
+Bruxelles|Брюссель|50.85,4.35|BE|Brüssel,Brussels,Brussel
+Antwerpen|Антверпен|51.22,4.4|BE|Antwerp
+Liège|Льеж|50.63,5.57|BE|Lüttich
+Luxembourg|Люксембург|49.61,6.13|LU|Luxemburg
+Paris|Париж|48.86,2.35|FR|Paryż
+Strasbourg|Страсбург|48.57,7.75|FR|Straßburg
+Metz|Мец|49.12,6.18|FR
+Dijon|Дижон|47.32,5.04|FR
+Lyon|Лион|45.76,4.84|FR
+Marseille|Марсель|43.3,5.37|FR
+Nice|Ницца|43.7,7.27|FR|Nizza
+Montpellier|Монпелье|43.61,3.88|FR
+Toulouse|Тулуза|43.6,1.44|FR
+Bordeaux|Бордо|44.84,-0.58|FR
+Nantes|Нант|47.22,-1.55|FR
+Lille|Лилль|50.63,3.06|FR
+Barcelona|Барселона|41.39,2.17|ES
+Valencia|Валенсия|39.47,-0.38|ES
+Zaragoza|Сарагоса|41.65,-0.88|ES
+Madrid|Мадрид|40.42,-3.7|ES
+San Sebastián|Сан-Себастьян|43.32,-1.98|ES|Donostia
+Sevilla|Севилья|37.39,-5.98|ES
+Málaga|Малага|36.72,-4.42|ES|Malaga
+Lisboa|Лиссабон|38.72,-9.14|PT|Lissabon,Lisbon
+Porto|Порту|41.15,-8.61|PT
+Kolding|Кольдинг|55.49,9.47|DK
+Odense|Оденсе|55.4,10.39|DK
+København|Копенгаген|55.68,12.57|DK|Kopenhagen,Copenhagen
+Malmö|Мальмё|55.6,13|SE
+Göteborg|Гётеборг|57.71,11.97|SE|Gothenburg
+Stockholm|Стокгольм|59.33,18.07|SE
+Oslo|Осло|59.91,10.75|NO`;
+// Straße: A|B|km|Aufteilung nach Ländern (sonst Land von A)|Sondermaut Schlüssel:€
+const MKW_E = `Aachen|Köln|70
+Köln|Düsseldorf|40
+Düsseldorf|Dortmund|70
+Köln|Dortmund|95
+Dortmund|Münster|70
+Dortmund|Bielefeld|110
+Bielefeld|Hannover|110
+Münster|Bremen|170
+Bremen|Hamburg|125
+Hamburg|Kiel|97
+Hamburg|Flensburg|160
+Hamburg|Rostock|185
+Hannover|Hamburg|150
+Hannover|Bremen|125
+Hannover|Magdeburg|148
+Magdeburg|Berlin|155
+Magdeburg|Leipzig|125
+Hannover|Kassel|165
+Dortmund|Kassel|165
+Kassel|Erfurt|135
+Kassel|Frankfurt|193
+Kassel|Würzburg|210
+Köln|Frankfurt|190
+Köln|Mainz|185
+Frankfurt|Mainz|43
+Frankfurt|Mannheim|82
+Mainz|Mannheim|80
+Frankfurt|Aschaffenburg|45
+Aschaffenburg|Würzburg|78
+Würzburg|Nürnberg|110
+Würzburg|Stuttgart|155
+Würzburg|Ulm|165
+Würzburg|Erfurt|190
+Nürnberg|Regensburg|110
+Regensburg|Passau|120
+Regensburg|München|125
+Nürnberg|München|170
+Nürnberg|Leipzig|280
+Nürnberg|Stuttgart|210
+Frankfurt|Erfurt|255
+Erfurt|Leipzig|145
+Erfurt|Dresden|215
+Leipzig|Dresden|115
+Leipzig|Berlin|190
+Dresden|Berlin|195
+Berlin|Hamburg|290
+Berlin|Rostock|230
+Mannheim|Karlsruhe|66
+Mannheim|Stuttgart|130
+Mannheim|Saarbrücken|130
+Karlsruhe|Stuttgart|80
+Karlsruhe|Strasbourg|82|DE75,FR7|0
+Karlsruhe|Freiburg|137
+Strasbourg|Freiburg|85|FR5,DE80|0
+Freiburg|Basel|70|DE68,CH2
+Stuttgart|Ulm|92
+Ulm|Augsburg|80
+Augsburg|München|80
+Ulm|Bregenz|125|DE118,AT7
+Stuttgart|Zürich|225|DE165,CH60
+München|Salzburg|145|DE140,AT5
+München|Innsbruck|163|DE95,AT68
+München|Bregenz|190|DE183,AT7
+Passau|Linz|100|DE15,AT85
+Regensburg|Plzeň|160|DE85,CZ75
+Nürnberg|Plzeň|205|DE130,CZ75
+Dresden|Praha|150|DE45,CZ105
+Dresden|Wrocław|270|DE105,PL165
+Berlin|Szczecin|150|DE130,PL20
+Berlin|Poznań|275|DE95,PL180|a2:14
+Berlin|Wrocław|345|DE160,PL185
+Flensburg|Kolding|85|DE8,DK77
+Saarbrücken|Luxembourg|100|DE60,LU40
+Saarbrücken|Metz|70|DE5,FR65
+Luxembourg|Köln|205|LU35,DE170
+Luxembourg|Mainz|220|LU35,DE185
+Aachen|Liège|55|DE5,BE50
+Düsseldorf|Rotterdam|220|DE70,NL150
+Düsseldorf|Amsterdam|230|DE75,NL155
+Münster|Amsterdam|240|DE75,NL165
+Salzburg|Linz|130
+Linz|Wien|185
+Linz|Graz|220|AT220|a9:18
+Salzburg|Villach|185|AT185|a10:15
+Villach|Klagenfurt|40
+Klagenfurt|Graz|135
+Wien|Graz|195
+Villach|Ljubljana|100|AT20,SI80|a11:9
+Graz|Maribor|70|AT48,SI22
+Villach|Udine|125|AT25,IT100
+Innsbruck|Bolzano|120|AT38,IT82|a13:12.5
+Innsbruck|Bregenz|200|AT200|s16:13
+Salzburg|Innsbruck|185|DE110,AT75
+Bregenz|Zürich|125|AT10,CH115
+Wien|Bratislava|80|AT68,SK12
+Wien|Győr|125|AT70,HU55
+Wien|Brno|145|AT75,CZ70
+Basel|Zürich|87
+Basel|Bern|100
+Zürich|Bern|125
+Bern|Genf|160
+Zürich|Lugano|205
+Basel|Lugano|265
+Lugano|Milano|78|CH28,IT50
+Basel|Dijon|250|CH5,FR245
+Genf|Lyon|150|CH5,FR145
+Genf|Torino|255|CH5,FR100,IT150|mb:55.5
+Strasbourg|Metz|165
+Metz|Paris|330
+Metz|Luxembourg|65|FR35,LU30|0
+Metz|Dijon|265
+Strasbourg|Dijon|330
+Dijon|Lyon|195
+Dijon|Paris|315
+Paris|Lyon|465
+Lyon|Marseille|315
+Lyon|Montpellier|305
+Marseille|Nice|205
+Marseille|Montpellier|170
+Montpellier|Barcelona|345|FR190,ES155
+Paris|Lille|225
+Paris|Nantes|385
+Paris|Bordeaux|585
+Nantes|Bordeaux|345
+Bordeaux|San Sebastián|235|FR215,ES20
+Bordeaux|Toulouse|245
+Toulouse|Montpellier|245
+Toulouse|Barcelona|395|FR240,ES155
+Paris|Bruxelles|310|FR210,BE100
+Lille|Bruxelles|115|FR15,BE100|0
+Lyon|Torino|310|FR210,IT100|fr:55.5
+Nice|Genova|195|FR35,IT160
+Barcelona|Valencia|350
+Barcelona|Zaragoza|310
+Zaragoza|Madrid|315
+Zaragoza|San Sebastián|270
+San Sebastián|Madrid|450
+Madrid|Valencia|355
+Madrid|Sevilla|530
+Madrid|Málaga|530
+Valencia|Málaga|620
+Madrid|Lisboa|625|ES400,PT225
+San Sebastián|Porto|745|ES580,PT165
+Porto|Lisboa|315
+Liège|Bruxelles|98
+Liège|Luxembourg|165|BE140,LU25
+Bruxelles|Antwerpen|45
+Antwerpen|Rotterdam|100|BE35,NL65
+Rotterdam|Amsterdam|78
+Bolzano|Verona|155
+Verona|Milano|160
+Verona|Venezia|120
+Verona|Bologna|145
+Venezia|Bologna|155
+Venezia|Udine|125
+Venezia|Trieste|160
+Udine|Trieste|75
+Milano|Torino|142
+Milano|Genova|145
+Torino|Genova|170
+Milano|Bologna|215
+Bologna|Firenze|105
+Firenze|Roma|275
+Genova|Firenze|230
+Roma|Napoli|225
+Napoli|Bari|265
+Bologna|Bari|670
+Trieste|Ljubljana|95|IT15,SI80
+Trieste|Rijeka|75|IT15,SI30,HR30|0
+Trieste|Pula|120|IT15,SI30,HR75|hr:7.4
+Ljubljana|Zagreb|140|SI115,HR25|hr:1
+Ljubljana|Maribor|130
+Ljubljana|Rijeka|115|SI85,HR30
+Maribor|Zagreb|115|SI50,HR65|hr:7
+Zagreb|Rijeka|165|HR165|hr:10.1
+Rijeka|Pula|105|HR105|hr:8
+Zagreb|Zadar|285|HR285|hr:17.6
+Rijeka|Zadar|290|HR290|hr:18.7
+Zadar|Split|160|HR160|hr:8.8
+Split|Dubrovnik|230|HR230|hr:7.4
+Zagreb|Osijek|285|HR285|hr:18
+Zagreb|Beograd|395|HR275,RS120|hr:18,rs:4.5
+Zagreb|Banja Luka|190|HR130,BA60|hr:9
+Zagreb|Budapest|345|HR100,HU245|hr:6.5
+Banja Luka|Sarajevo|240
+Osijek|Sarajevo|240|HR60,BA180
+Split|Sarajevo|250|HR70,BA180
+Dubrovnik|Podgorica|150|HR40,ME110
+Sarajevo|Podgorica|230|BA110,ME120
+Podgorica|Tirana|165|ME25,AL140
+Beograd|Novi Sad|95|RS95|rs:3
+Novi Sad|Szeged|130|RS115,HU15|rs:4.5
+Beograd|Niš|240|RS240|rs:10
+Beograd|Sarajevo|300|RS170,BA130
+Beograd|Timișoara|155|RS95,RO60
+Niš|Sofia|165|RS105,BG60|rs:5.5
+Niš|Skopje|215|RS165,MK50|rs:8
+Niš|Prishtina|130|RS80,XK50
+Skopje|Prishtina|90|MK25,XK65
+Skopje|Tirana|290|MK170,AL120
+Skopje|Thessaloniki|235|MK165,GR70
+Thessaloniki|Athen|500
+Thessaloniki|Edirne|420|GR410,TR10
+Sofia|Thessaloniki|295|BG185,GR110
+Sofia|Plovdiv|145
+Plovdiv|Edirne|175|BG155,TR20
+Plovdiv|Burgas|255
+Burgas|Varna|130
+Edirne|Istanbul|240
+Sofia|București|385|BG315,RO70
+Varna|București|270|BG200,RO70
+Győr|Budapest|125
+Bratislava|Győr|75|SK20,HU55
+Budapest|Szeged|175
+Budapest|Debrecen|230
+Budapest|Košice|265|HU245,SK20
+Szeged|Arad|105|HU50,RO55
+Arad|Timișoara|55
+Arad|Sibiu|275
+Sibiu|București|280
+Debrecen|Oradea|70|HU55,RO15
+Oradea|Cluj-Napoca|155
+Cluj-Napoca|Sibiu|175
+Cluj-Napoca|Iași|390
+București|Iași|390
+Debrecen|Uschhorod|140|HU115,UA25
+Košice|Uschhorod|100|SK95,UA5
+Bratislava|Žilina|200
+Bratislava|Brno|130|SK70,CZ60
+Žilina|Košice|260
+Žilina|Ostrava|110|SK45,CZ65
+Žilina|Katowice|165|SK60,PL105
+Plzeň|Praha|92
+Praha|Brno|205
+Praha|Linz|240|CZ195,AT45
+Praha|Wrocław|280|CZ160,PL120
+Brno|Ostrava|170
+Ostrava|Katowice|90|CZ20,PL70
+Poznań|Łódź|215|PL215|a2:19
+Łódź|Warszawa|135
+Wrocław|Katowice|195
+Wrocław|Poznań|185
+Wrocław|Łódź|215
+Katowice|Kraków|80|PL80|a4:8.5
+Katowice|Łódź|205
+Kraków|Rzeszów|165
+Rzeszów|Lwiw|170|PL95,UA75
+Szczecin|Gdańsk|360
+Szczecin|Poznań|265
+Gdańsk|Łódź|340|PL340|a1:7
+Gdańsk|Warszawa|340
+Warszawa|Kraków|295
+Warszawa|Lublin|175
+Lublin|Rzeszów|170
+Lublin|Lwiw|215|PL130,UA85
+Lwiw|Kyjiw|540
+Uschhorod|Lwiw|270
+Warszawa|Kaunas|400|PL290,LT110
+Kaunas|Vilnius|103
+Kaunas|Riga|270|LT160,LV110
+Riga|Tallinn|310|LV115,EE195
+Kolding|Odense|70
+Odense|København|165|DK165|sb:31.5
+København|Malmö|42|DK17,SE25|oe:63
+Malmö|Göteborg|275
+Malmö|Stockholm|615
+Göteborg|Stockholm|470
+Göteborg|Oslo|295|SE180,NO115`;
+/* Vignetten: Land → [gültig Tage, €] …, Seite */
+const MKW_V = { AT: [[[10, 13], [61, 32.6], [365, 108.9]], 'asfinag.at'], CH: [[[365, 43]], 'via.admin.ch'], SI: [[[7, 16], [30, 32], [365, 117.5]], 'evinjeta.dars.si'], CZ: [[[10, 12.5], [30, 20], [365, 106]], 'edalnice.cz'], SK: [[[10, 10.8], [30, 17.1], [365, 90]], 'eznamka.sk'], HU: [[[10, 19], [30, 31]], 'ematrica.nemzetiutdij.hu'], RO: [[[10, 8]], 'roviniete.ro'], BG: [[[7, 10]], 'bgtoll.bg'] };
+const MKW_KM = { FR: [.09, 'autoroutes.fr'], IT: [.083, 'autostrade.it'] };
+/* Sondermaut: Land, Name, Seite */
+const MKW_X = { a9: 'AT|A9 Pyhrn|asfinag.at', a10: 'AT|A10 Tauern|asfinag.at', a11: 'AT|A11 Karawanken|asfinag.at', a13: 'AT|A13 Brenner|asfinag.at', s16: 'AT|S16 Arlberg|asfinag.at', mb: 'FR|Mont Blanc|tunnelmb.net', fr: 'FR|Fréjus|sftrf.fr', hr: 'HR||hac.hr', rs: 'RS||putevi-srbije.rs', a1: 'PL|A1|a1.com.pl', a2: 'PL|A2|autostrada-a2.pl', a4: 'PL|A4|autostrada-a4.com.pl', sb: 'DK|Storebælt|storebaelt.dk', oe: 'DK|Øresund|oresundsbron.com' };
+const MKW_ASK = ['ES', 'PT', 'GR', 'BA', 'MK', 'AL', 'ME', 'TR', 'XK', 'NO', 'SE', 'BE'];
+let mkwG = null;
+const mkwLow = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l').replace(/ß/g, 'ss').replace(/ø/g, 'o').replace(/ı/g, 'i').replace(/[^a-zа-яіїєґ0-9]+/g, ' ').trim();
+function mkwNet() {
+  if (mkwG) return mkwG; const N = {}, IX = {};
+  MKW_N.split('\n').forEach(l => { const [n, ru, c, cc, al] = l.split('|'), [la, lo] = c.split(',').map(Number); N[n] = { n, ru, la, lo, cc, e: [] }; [n, ru, ...(al || '').split(',')].forEach(x => { const k = mkwLow(x); if (k) IX[k] = n; }); });
+  MKW_E.split('\n').forEach(l => { const [a, b, km, sp, x] = l.split('|'); if (!N[a] || !N[b]) { Hooks.err('mkwnet', new Error(l)); return; }
+    const cc = sp ? sp.split(',').map(z => [z.slice(0, 2), +z.slice(2)]) : [[N[a].cc, +km]], t = x === '0' ? { free: 1 } : { x: x ? x.split(',').map(z => { const p = z.split(':'); return [p[0], +p[1]]; }) : [] };
+    N[a].e.push([b, +km, cc, t]); N[b].e.push([a, +km, cc, t]); });
+  return mkwG = { N, IX };
+}
+const mkwAir = (a, b) => { const r = Math.PI / 180, x = Math.sin((b.la - a.la) * r / 2) ** 2 + Math.cos(a.la * r) * Math.cos(b.la * r) * Math.sin((b.lo - a.lo) * r / 2) ** 2; return 12742 * Math.asin(Math.sqrt(x)); };
+const mkwNames = () => { const ru = g.lang === 'ru'; return Object.values(mkwNet().N).map(x => ru ? x.ru : x.n).sort((a, b) => a.localeCompare(b, he())); };
+/* a place: from the list, otherwise from OpenStreetMap */
+async function mkwPlace(q) {
+  const { N, IX } = mkwNet(), k = mkwLow(q); if (!k) return null; if (IX[k]) return N[IX[k]];
+  const r = await fetch(`https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&q=${encodeURIComponent(q)}`); if (!r.ok) throw new Error('geo ' + r.status);
+  const j = (await r.json())[0]; if (!j) return null; return { n: q, la: +j.lat, lo: +j.lon, cc: String((j.address || {}).country_code || '').toUpperCase(), x: 1 };
+}
+/* the way: list of [km, [[cc, km]…], {x, free}] */
+function mkwWay(A, B) {
+  const { N } = mkwNet(), E = { };
+  const near = p => { if (!p.x) return [[p.n, 0, []]]; const L = Object.values(N).map(z => [z.n, Math.round(mkwAir(p, z) * 1.28), z.cc]).sort((a, b) => a[1] - b[1]); const own = L.filter(z => z[2] === p.cc).slice(0, 4), any = L.slice(0, 2); return [...new Map([...own, ...any].map(z => [z[0], z])).values()].filter(z => z[1] < 900).map(z => [z[0], z[1], z[1] ? [[p.cc || z[2], z[1]]] : []]); };
+  const S = near(A), T2 = new Map(near(B).map(z => [z[0], z])), D = {}, P = {}, Q = new Set();
+  S.forEach(([n, km, cc]) => { D[n] = km; P[n] = [null, [km, cc, {}]]; Q.add(n); });
+  while (Q.size) { let u = null; Q.forEach(z => { if (u === null || D[z] < D[u]) u = z; }); Q.delete(u); if (E[u]) continue; E[u] = 1; for (const [w, km, cc, t] of N[u].e) if (!(w in D) || D[u] + km < D[w]) { D[w] = D[u] + km; P[w] = [u, [km, cc, t]]; Q.add(w); } }
+  let best = null; T2.forEach(([n, km, cc]) => { if (n in D && (!best || D[n] + km < best.km)) best = { km: D[n] + km, n, last: [km, cc, {}] }; });
+  const air = mkwAir(A, B); if ((A.x || B.x) && air < 260 && (!best || air * 1.28 < best.km)) { const km = Math.round(air * 1.28), cc = A.cc === B.cc ? [[A.cc, km]] : [[A.cc, km / 2], [B.cc, km / 2]]; return { km, L: [[km, cc, {}]], via: [] }; }
+  if (!best) return null; const L = [best.last], via = []; let u = best.n; while (u) { via.unshift(u); L.unshift(P[u][1]); u = P[u][0]; } return { km: Math.round(best.km), L: L.filter(z => z[0]), via };
+}
+const mkwCC = cc => { try { return new Intl.DisplayNames([he()], { type: 'region' }).of(cc) || cc; } catch { return cc; } };
+/* tolls for the way: rows {cc, k:'v'|'km'|'x', n, eur, url}; ask = countries where we only say «please check» */
+function mkwToll(W, rt, days) {
+  const C = {}, F = {}, X = {}, R2 = []; W.L.forEach(([, cc, t]) => { cc.forEach(([c, km]) => { C[c] = (C[c] || 0) + km; if (!t.free) F[c] = (F[c] || 0) + km; }); (t.x || []).forEach(([k, e]) => { X[k] = (X[k] || 0) + e; }); });
+  const d = rt ? Math.max(1, days || 1) : 1;
+  for (const c in C) { const V2 = MKW_V[c]; if (V2 && C[c] > 15) { const one = V2[0].filter(z => z[0] >= d).sort((a, b) => a[1] - b[1])[0], two = V2[0][0], o = one && (!rt || one[1] <= two[1] * 2) ? { eur: one[1], nd: one[0], n: 1 } : { eur: two[1] * 2, nd: two[0], n: 2 }; R2.push({ cc: c, k: 'v', nd: o.nd, n: o.n, eur: o.eur, url: V2[1] }); } }
+  for (const c in F) if (MKW_KM[c] && F[c] > 20) R2.push({ cc: c, k: 'km', eur: Math.round(F[c] * MKW_KM[c][0] * (rt ? 2 : 1)), url: MKW_KM[c][1] });
+  const G2 = {}; for (const k in X) { const [cc, nm, url] = MKW_X[k].split('|'); const q = cc + nm; G2[q] = G2[q] || { cc, k: 'x', nm, eur: 0, url }; G2[q].eur += X[k] * (rt ? 2 : 1); }
+  R2.push(...Object.values(G2)); return { rows: R2, sum: R2.reduce((s, r) => s + r.eur, 0), ask: MKW_ASK.filter(c => C[c] > 15), C };
+}
+// v193 – «Mein Auto»: oben Foto und Kosten im Monat, darunter nur drei Knöpfe: Dokumente · Service · Fahrt.
+// Ersetzt den ersten Bildschirm des Ordners «Fahrzeuge» (Weg zla, zlSel 'fz'); «Alle Papiere» zeigt den alten Ordner.
+// Daten am Fahrzeug (Vermögen, vk 'fz'): pic, draw{t,c}, x{marke,modell,l100}, oilKm, oilMo, log (oil:1 = Ölwechsel),
+// tank[{id,d,km,l,eur}], tyre[{id,k,d,km,eur,life,on,onKm,run}], ausg[{id,n,eur,per}], from. Fristen laufen über dl + vnxCal.
+const MCR_S = {
+  t: ['Моя машина', 'Mein Auto', 'My car'], add: ['Добавить машину', 'Auto hinzufügen', 'Add a car'], more: ['Ещё одна машина', 'Weiteres Auto', 'Another car'],
+  add0: ['Впишите свою машину, и Butler посчитает расходы, масло, шины и поездки.', 'Tragen Sie Ihr Auto ein. Butler rechnet dann Kosten, Öl, Reifen und Fahrten aus.', 'Enter your car and Butler works out costs, oil, tyres and trips.'],
+  foto: ['Фото', 'Foto', 'Photo'], fotoT: ['Фото машины', 'Foto vom Auto', 'Photo of the car'], cam: ['Сфотографировать', 'Fotografieren', 'Take a photo'], camS: ['Встаньте сбоку от машины', 'Am besten von der Seite', 'Best from the side'],
+  gal: ['Выбрать из галереи', 'Aus der Galerie wählen', 'Choose from gallery'], galS: ['Фото, которое уже есть в телефоне', 'Ein Foto, das schon auf dem Telefon ist', 'A photo already on the phone'], draw: ['Или готовый рисунок', 'Oder eine Zeichnung', 'Or a drawing'],
+  b_limo: ['Седан', 'Limousine', 'Saloon'], b_kombi: ['Универсал', 'Kombi', 'Estate'], b_suv: ['Внедорожник', 'Geländewagen', 'SUV'], b_klein: ['Малая', 'Kleinwagen', 'Small car'], b_van: ['Фургон', 'Transporter', 'Van'], b_coupe: ['Купе', 'Coupé', 'Coupé'],
+  month: ['Стоит мне в месяц', 'Kostet mich im Monat', 'Costs me per month'], det: ['подробно', 'im Einzelnen', 'details'], cost0: ['Посчитать расходы', 'Kosten ausrechnen', 'Work out the costs'],
+  docs: ['Документы', 'Papiere', 'Papers'], serv: ['Сервис', 'Service', 'Upkeep'], trip: ['Поездка', 'Fahrt', 'Trip'], edit: ['Данные машины', 'Angaben zum Auto', 'Car details'],
+  ok0: ['Всё в порядке. Ближайшие сроки покажу здесь.', 'Alles in Ordnung. Den nächsten Termin zeige ich hier.', 'All fine. The next date will show here.'], first: ['Сначала впишите пробег, тогда я посчитаю масло и шины.', 'Tragen Sie zuerst den Kilometerstand ein, dann rechne ich Öl und Reifen aus.', 'Enter the mileage first, then I work out oil and tyres.'],
+  in1: ['через %n дн.', 'in %n Tagen', 'in %n days'], over: ['просрочено', 'überfällig', 'overdue'], today: ['сегодня', 'heute', 'today'],
+  has: ['есть', 'vorhanden', 'there'], miss: ['добавить', 'hinzufügen', 'add'], dAdd: ['Добавить документ на машину', 'Papier zum Auto hinzufügen', 'Add a paper for the car'], other: ['Другие бумаги', 'Weitere Papiere', 'Other papers'], allP: ['Все бумаги раздела', 'Alle Papiere des Bereichs', 'All papers in this area'],
+  k_lic: ['Водительские права', 'Führerschein', 'Driving licence'], k_z1: ['Свидетельство, часть I', 'Fahrzeugschein', 'Registration, part I'], k_z1s: ['Бумага, которая лежит в машине', 'Das Papier, das im Auto mitfährt', 'The paper kept in the car'], k_z2: ['Свидетельство, часть II', 'Fahrzeugbrief', 'Registration, part II'], k_z2s: ['Бумага, которая лежит дома', 'Das Papier, das zu Hause bleibt', 'The paper kept at home'],
+  k_pol: ['Страховка', 'Versicherung', 'Insurance'], k_tuv: ['Отчёт о техосмотре', 'Bericht der Hauptuntersuchung', 'Inspection report'], k_wer: ['Счета из мастерской', 'Rechnungen der Werkstatt', 'Garage invoices'], k_kauf: ['Договор покупки', 'Kaufvertrag', 'Purchase contract'],
+  file: ['Выбрать файл', 'Datei auswählen', 'Choose a file'], link: ['Связать имеющийся', 'Vorhandenes verknüpfen', 'Link an existing one'], linkS: ['Документ уже есть в приложении', 'Das Papier ist schon in der App', 'The paper is already in the app'], ctr: ['Новый договор', 'Neuer Vertrag', 'New contract'], ctrS: ['Страховка, кредит или лизинг', 'Versicherung, Kredit oder Leasing', 'Insurance, loan or leasing'],
+  next: ['Следующий документ запишу в «Моя машина»', 'Das nächste Papier lege ich bei «Mein Auto» ab', 'The next paper goes to “My car”'], linked: ['Добавлено к машине', 'Beim Auto abgelegt', 'Added to the car'],
+  oil: ['Масло', 'Öl', 'Oil'], oilL: ['До замены %n км', 'Noch %n km bis zum Wechsel', '%n km until the change'], oilO: ['Пора менять масло', 'Ölwechsel ist fällig', 'Oil change is due'], oil0: ['Когда меняли последний раз?', 'Wann war der letzte Ölwechsel?', 'When was the last oil change?'], oilB: ['Масло поменяли', 'Öl wurde gewechselt', 'Oil changed'], oilI: ['Масло менять каждые', 'Öl wechseln alle', 'Change the oil every'], orBy: ['или до %d', 'oder bis %d', 'or by %d'], last: ['Последняя замена: %d', 'Letzter Wechsel: %d', 'Last change: %d'],
+  tyre: ['Шины', 'Reifen', 'Tyres'], sommer: ['Летние', 'Sommerreifen', 'Summer tyres'], winter: ['Зимние', 'Winterreifen', 'Winter tyres'], allj: ['Всесезонные', 'Ganzjahresreifen', 'All-season tyres'], tyOn: ['стоят на машине', 'montiert', 'fitted'], tyOff: ['лежат', 'eingelagert', 'stored'], tyL: ['Хватит ещё на %n км', 'Halten noch %n km', 'Good for %n km more'], tyO: ['Пора купить новые', 'Neue Reifen sind fällig', 'New tyres are due'], tyOld: ['Шинам больше %n лет, проверьте их', 'Reifen sind älter als %n Jahre, bitte prüfen', 'Tyres are older than %n years, please check'],
+  tyB: ['Записать шины', 'Reifen eintragen', 'Enter tyres'], tySw: ['Поменять на: %k', 'Wechseln auf: %k', 'Switch to: %k'], tyK: ['Какие шины', 'Welche Reifen', 'Which tyres'], tyD: ['Куплены', 'Gekauft am', 'Bought on'], tyKm: ['Пробег при покупке, км', 'Kilometerstand beim Kauf', 'Mileage when bought, km'], tyLf: ['На сколько км хватает', 'Halten etwa … km', 'Last about … km'], tyLfN: ['Обычно 40 000 км. Можно поправить.', 'Üblich sind 40.000 km. Sie können es ändern.', 'Usually 40,000 km. You can change it.'], tyIs: ['Стоят на машине сейчас', 'Jetzt montiert', 'Fitted now'], tyDel: ['Удалить эти шины', 'Diese Reifen löschen', 'Delete these tyres'],
+  hu: ['Техосмотр', 'Hauptuntersuchung', 'Vehicle inspection'], huB: ['Техосмотр пройден', 'Untersuchung bestanden', 'Inspection passed'], hu0: ['Впишите дату следующего', 'Nächsten Termin eintragen', 'Enter the next date'], huN: ['Следующий до', 'Nächster Termin', 'Next date'],
+  use: ['Расход топлива', 'Verbrauch', 'Consumption'], use1: ['Настоящий расход, по Вашим заправкам', 'Echter Verbrauch aus Ihren Tankfüllungen', 'Real consumption from your refuelling'], use0: ['Запишите две полные заправки, и Butler посчитает настоящий расход', 'Zwei volle Tankfüllungen eintragen, dann rechnet Butler den echten Verbrauch aus', 'Enter two full refuellings and Butler works out the real consumption'], fac: ['по паспорту %n', 'laut Hersteller %n', 'maker states %n'], tankB: ['Заправка', 'Tanken', 'Refuel'], lad: ['Зарядка', 'Laden', 'Charge'], lit: ['Литры', 'Liter', 'Litres'], kwh: ['Киловатт-часы', 'Kilowattstunden', 'Kilowatt hours'], full: ['Заправляйте до полного бака, иначе расход будет неточным.', 'Bitte volltanken, sonst wird der Verbrauch ungenau.', 'Fill the tank completely, otherwise the figure is inexact.'],
+  hist: ['История', 'Verlauf', 'History'], oilH: ['Замена масла', 'Ölwechsel', 'Oil change'], rep: ['Ремонт', 'Reparatur', 'Repair'], repB: ['Записать ремонт', 'Reparatur eintragen', 'Enter a repair'],
+  date: ['Дата', 'Datum', 'Date'], km: ['Пробег, км', 'Kilometerstand', 'Mileage, km'], eur: ['Сколько заплатили, €', 'Bezahlt, €', 'Paid, €'], note: ['Что сделали', 'Was wurde gemacht', 'What was done'], save: ['Сохранить', 'Speichern', 'Save'], saved: ['Сохранено', 'Gespeichert', 'Saved'], delQ: ['Удалить запись?', 'Eintrag löschen?', 'Delete entry?'], del: ['Удалить', 'Löschen', 'Delete'],
+  costT: ['Расходы на машину', 'Kosten für das Auto', 'Car costs'], avg: ['В среднем в месяц', 'Im Schnitt pro Monat', 'Average per month'], year: ['%n в год', '%n im Jahr', '%n per year'], perKm: ['%n центов за километр', '%n Cent je Kilometer', '%n cents per kilometre'], c_fuel: ['Топливо', 'Kraftstoff', 'Fuel'], c_fuelS: ['По Вашим заправкам', 'Aus Ihren Tankfüllungen', 'From your refuelling'], c_fuelF: ['Из раздела «Расходы»', 'Aus Ihren Ausgaben', 'From your expenses'], c_ctr: ['Из договора', 'Aus dem Vertrag', 'From the contract'], c_work: ['Масло, шины, ремонт', 'Öl, Reifen, Reparaturen', 'Oil, tyres, repairs'], c_workS: ['За последние 12 месяцев', 'Letzte 12 Monate', 'Last 12 months'],
+  cAdd: ['Добавить расход', 'Ausgabe hinzufügen', 'Add a cost'], cN: ['На что', 'Wofür', 'Kind of cost'], c_ins: ['Страховка', 'Versicherung', 'Insurance'], c_tax: ['Налог на машину', 'Kfz-Steuer', 'Car tax'], c_park: ['Парковка или гараж', 'Parken oder Garage', 'Parking or garage'], c_loan: ['Кредит или лизинг', 'Kredit oder Leasing', 'Loan or leasing'], c_wash: ['Мойка', 'Autowäsche', 'Car wash'], c_club: ['Автоклуб', 'Automobilclub', 'Motoring club'], per: ['Как часто', 'Wie oft', 'How often'], p1: ['Каждый месяц', 'Jeden Monat', 'Every month'], p3: ['Раз в 3 месяца', 'Alle 3 Monate', 'Every 3 months'], p6: ['Раз в полгода', 'Halbjährlich', 'Every half year'], p12: ['Раз в год', 'Einmal im Jahr', 'Once a year'], p24: ['Раз в 2 года', 'Alle 2 Jahre', 'Every 2 years'], cost00: ['Пока пусто. Добавьте первый расход или заправку.', 'Noch leer. Fügen Sie die erste Ausgabe oder Tankfüllung hinzu.', 'Still empty. Add the first cost or refuelling.'], which: ['К какой машине относится?', 'Zu welchem Auto gehört das?', 'Which car does this belong to?'],
+  marke: ['Марка', 'Marke', 'Make'], modell: ['Модель', 'Modell', 'Model'], jahr: ['Год выпуска', 'Baujahr', 'Year'], kraft: ['Топливо', 'Kraftstoff', 'Fuel'], kz: ['Номер машины', 'Kennzeichen', 'Number plate'], l100: ['Расход по паспорту, на 100 км', 'Verbrauch laut Hersteller, je 100 km', 'Stated consumption per 100 km'], f_b: ['Бензин', 'Benzin', 'Petrol'], f_d: ['Дизель', 'Diesel', 'Diesel'], f_e: ['Электро', 'Elektro', 'Electric'], f_h: ['Гибрид', 'Hybrid', 'Hybrid'], f_g: ['Газ', 'Gas', 'Gas'], oilE: ['%n км или 1 год', '%n km oder 1 Jahr', '%n km or 1 year'], oil2: ['%n км или 2 года', '%n km oder 2 Jahre', '%n km or 2 years'], need: ['Впишите марку или модель', 'Bitte Marke oder Modell eintragen', 'Please enter make or model'], ownM: ['Другая марка', 'Andere Marke', 'Other make'], sold: ['Машина продана', 'Auto ist verkauft', 'Car is sold'], soldQ: ['Точно продана? Нажмите ещё раз', 'Wirklich verkauft? Nochmals tippen', 'Really sold? Tap again'], dats: ['Ещё данные', 'Weitere Angaben', 'More details'], pick: ['Выбрать', 'Auswählen', 'Choose'],
+  from: ['Откуда', 'Von', 'Starting point'], to: ['Куда', 'Nach', 'Destination'], one: ['В одну сторону', 'Einfache Fahrt', 'One way'], ret: ['Туда и обратно', 'Hin und zurück', 'Return'], days: ['Вернусь через, дней', 'Zurück nach … Tagen', 'Back after … days'], calc: ['Посчитать', 'Ausrechnen', 'Work it out'], busy: ['Считаю …', 'Ich rechne …', 'Working it out …'], noC: ['Не нашёл: %n. Проверьте, как написан город.', 'Nicht gefunden: %n. Bitte die Schreibweise prüfen.', 'Not found: %n. Please check the spelling.'], noNet: ['Этого города нет в моём списке, а для поиска нужен интернет.', 'Dieser Ort fehlt in meiner Liste. Für die Suche braucht es Internet.', 'This place is not in my list. Searching needs the internet.'], noW: ['Туда я не могу посчитать дорогу.', 'Dorthin kann ich den Weg nicht berechnen.', 'I cannot work out the way there.'],
+  adj: ['Поправить километры, расход и цену', 'Kilometer, Verbrauch und Preis ändern', 'Change distance, consumption and price'],
+  tot: ['Поездка обойдётся примерно в', 'Die Fahrt kostet etwa', 'The trip costs about'], way: ['Дорога', 'Strecke', 'Distance'], kmA: ['Километры (можно поправить)', 'Kilometer (änderbar)', 'Kilometres (can be changed)'], tm: ['около %n ч за рулём', 'etwa %n Std. am Steuer', 'about %n h at the wheel'], fu: ['Топливо', 'Kraftstoff', 'Fuel'], pr: ['Цена за литр, €', 'Preis je Liter, €', 'Price per litre, €'], prE: ['Цена за кВт·ч, €', 'Preis je kWh, €', 'Price per kWh, €'], us: ['Расход на 100 км', 'Verbrauch je 100 km', 'Consumption per 100 km'], toll: ['Платные дороги', 'Maut', 'Tolls'], toll0: ['Платных дорог нет', 'Keine Maut', 'No tolls'], vi: ['виньетка на %n дн.', 'Vignette für %n Tage', '%n-day vignette'], vi1: ['виньетка на год', 'Jahresvignette', 'annual vignette'], perW: ['платные участки', 'Mautstrecken', 'toll sections'], ask: ['Здесь тоже бывает плата за дороги, проверьте: %n', 'Auch hier kann Maut anfallen, bitte prüfen: %n', 'Tolls are possible here too, please check: %n'],
+  apx: ['Километры и цены примерные, для машины до 3,5 т. Цены на 29.12.2026. Нажмите на страну, откроется официальный сайт.', 'Kilometer und Preise sind ungefähr, für Autos bis 3,5 t. Stand 29.12.2026. Tippen Sie auf ein Land, dann öffnet sich die offizielle Seite.', 'Distances and prices are approximate, for cars up to 3.5 t. As of 29 Dec 2026. Tap a country to open the official site.'], map: ['Открыть дорогу в картах', 'Route in der Karte öffnen', 'Open the route in maps'], aft: ['После поездки', 'Nach der Fahrt', 'After the trip'], aftO: ['Масла хватит ещё на %n км', 'Öl reicht noch %n km', 'Oil good for another %n km'], aftX: ['Масло лучше поменять до поездки', 'Besser vor der Fahrt Öl wechseln', 'Better change the oil before the trip'], aftT: ['Шин хватит ещё на %n км', 'Reifen reichen noch %n km', 'Tyres good for another %n km'], aftY: ['Шины лучше проверить до поездки', 'Reifen besser vor der Fahrt prüfen', 'Better check the tyres before the trip'],
+};
+const mcrL = (k, o) => { let s = cv5n(MCR_S[k] || [k, k, k]); if (o) for (const p in o) s = s.split('%' + p).join(o[p]); return s; };
+const MCR_B = 'Audi,BMW,Citroën,Cupra,Dacia,Fiat,Ford,Honda,Hyundai,Jaguar,Jeep,Kia,Land Rover,Lexus,Mazda,Mercedes-Benz,MG,Mini,Mitsubishi,Nissan,Opel,Peugeot,Porsche,Renault,Seat,Škoda,Smart,Subaru,Suzuki,Tesla,Toyota,Volkswagen,Volvo'.split(',');
+const MCR_F = [['Benzin', 'f_b'], ['Diesel', 'f_d'], ['Elektro', 'f_e'], ['Hybrid', 'f_h'], ['Gas', 'f_g']];
+const MCR_C = ['#1D1F22', '#F1F2EF', '#9AA1A8', '#33496B', '#A72F2F', '#2E6B2A', '#C9A24B'];
+/* Karosserien: Umriss, Fenster, Räder [x,x,r], Licht [x,y] */
+const MCR_V = {
+  limo: ['M70 150c-6-22 2-34 46-40 30-28 50-38 98-38 46 0 68 12 98 38 42 4 64 12 66 40z', 'M134 108c18-18 34-25 62-26v26zM206 82c40 0 58 9 78 26h-78z', [134, 314, 22], [352, 126]],
+  kombi: ['M70 150c-5-22-4-44 5-64 4-10 12-14 26-14h118c42 0 62 12 92 38 42 4 64 12 66 40z', 'M92 108c2-14 7-24 17-26h40v26zM159 82h50v26h-50zM219 82c36 0 52 9 74 26h-74z', [130, 314, 22], [351, 126]],
+  suv: ['M66 148c-4-26-4-50 4-74 4-13 12-18 28-18h128c36 0 56 14 80 42 46 4 68 14 70 50z', 'M86 98c2-16 7-28 17-32h45v32zM158 66h54v32h-54zM222 66c30 1 44 12 62 32h-62z', [128, 312, 26], [350, 116]],
+  klein: ['M112 150c-6-30 0-52 22-66 14-9 34-12 60-12 42 0 64 12 90 38 34 4 52 14 54 40z', 'M134 108c5-14 16-24 36-26h18v26zM198 82c34 1 48 9 68 26h-68z', [158, 292, 21], [314, 126]],
+  van: ['M58 150V56c0-10 4-14 14-14h188c28 0 46 22 62 58 40 6 60 14 60 50z', 'M232 58h28c18 0 30 14 44 42h-72z', [118, 316, 23], [357, 122]],
+  coupe: ['M62 150c-4-18 4-28 50-36 34-26 62-36 104-36 44 0 70 12 106 36 46 4 64 12 66 36z', 'M150 112c18-14 38-22 62-23v23zM222 89c36 1 56 9 80 23h-80z', [134, 316, 23], [360, 128]],
+};
+const mcrCar = d => { const [b, w, r, l] = MCR_V[(d || {}).t] || MCR_V.limo, c = (d || {}).c || MCR_C[3]; return `<ellipse cx="222" cy="172" rx="165" ry="8" fill="rgba(0,0,0,.3)"/><path d="${b}" fill="${c}" stroke="rgba(0,0,0,.25)"/><path d="${b}" fill="url(#mcrs)"/><path d="${w}" fill="#C5D8E4" stroke="rgba(0,0,0,.2)"/>${[0, 1].map(j => `<circle cx="${r[j]}" cy="${172 - r[2]}" r="${r[2]}" fill="#15191d"/><circle cx="${r[j]}" cy="${172 - r[2]}" r="${r[2] * .55}" fill="#AEB6BC"/>`).join('')}<path d="M${l[0]} ${l[1]}l20 5v7l-20-3z" fill="#FFF3C4"/>`; };
+const mcrPic = a => a && a.pic ? `<img src="${a.pic}" alt="">` : `<svg viewBox="0 0 440 196" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="mcrh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9CC3E0"/><stop offset="1" stop-color="#E9EFE6"/></linearGradient><linearGradient id="mcrs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-opacity=".34"/></linearGradient></defs><rect width="440" height="196" fill="url(#mcrh)"/><path d="M0 92c40-26 70-8 104-24s60-10 96 6 70-18 110-8 80 4 130 20v44H0z" fill="#6E9560"/><rect y="124" width="440" height="72" fill="#8C8F8E"/><path d="M0 132h440" stroke="#B9BBB8" stroke-width="3"/>${mcrCar((a || {}).draw)}</svg>`;
+/* ---------- state and numbers ---------- */
+let mcV = '', mcId = '', mcT = null, mcDr = null;
+const mcrN = s => { const x = parseFloat(String(s == null ? '' : s).replace(/[\s\u00a0]/g, '').replace(/^(\d{1,3})\.(\d{3})$/, '$1$2').replace(',', '.')); return isFinite(x) ? x : 0; };
+const mcrKm = s => +String(s == null ? '' : s).replace(/\D/g, '') || 0;
+const mcrF = (n, d) => { try { return (+n).toLocaleString(he(), { minimumFractionDigits: 0, maximumFractionDigits: d || 0 }); } catch { return String(n); } };
+const mcrE = c => c % 100 && c < 10000 ? fzgEur(c) : mcrF(Math.round(c / 100)) + ' €';
+const mcrCarNow = () => { const A = fzgAct(); return A.find(a => a.id === mcId) || A[0] || null; };
+const mcrName = a => [(a.x || {}).marke, (a.x || {}).modell].filter(Boolean).join(' ') || a.name || '—';
+const mcrEl = a => (a.x || {}).kraft === 'Elektro', mcrU = a => mcrEl(a) ? 'kWh' : cv5n(['л', 'l', 'l']);
+const mcrIc = n => ({ drop: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3s6.5 7 6.5 11.5a6.5 6.5 0 0 1-13 0C5.5 10 12 3 12 3z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg>', tyre: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v5.5M12 15.5V21M3 12h5.5M15.5 12H21"/></svg>', pump: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 21V5a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v16M3.5 21h12M7.5 7h4v3.5h-4zM14 13h1.5a1.5 1.5 0 0 1 1.5 1.5V17a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg>' })[n] || iknSvg(n);
+const mcrAdd = (k, mo) => { const d = new Date(k + 'T12:00:00'), t = d.getDate(); d.setMonth(d.getMonth() + mo); if (d.getDate() !== t) d.setDate(0); return bdYmd(d); };
+const mcrDue = k => { const n = fzgDays(k); return n < 0 ? mcrL('over') : n === 0 ? mcrL('today') : n > 60 ? '' : mcrL('in1', { n }); };
+function mcrOil(a) { if (mcrEl(a)) return null; const l = (a.log || []).filter(x => x.oil).sort((x, y) => String(y.d).localeCompare(String(x.d)))[0], by = (a.dl || {}).oel || ''; if (!l) return { by }; const iv = a.oilKm || 15000, km = mcrKm((a.x || {}).km), left = mcrKm(l.km) && km ? mcrKm(l.km) + iv - km : null; return { l, iv, left, by, p: left === null ? 0 : Math.max(0, Math.min(1, 1 - left / iv)), bad: left !== null && left <= 0 || by && fzgDays(by) < 0 }; }
+const mcrTyL = (a, t) => (t.life || 40000) - (t.run || 0) - (t.on ? Math.max(0, mcrKm((a.x || {}).km) - (t.onKm || 0)) : 0);
+function mcrUse(a) { const L = (a.tank || []).filter(t => t.km && t.l).sort((x, y) => x.km - y.km); if (L.length < 2) return null; const km = L[L.length - 1].km - L[0].km; if (km < 20) return null; const u = L.slice(1).reduce((s, t) => s + t.l, 0) / km * 100; return u > .5 && u < 60 ? u : null; }
+const mcrPer = { 1: 'p1', 3: 'p3', 6: 'p6', 12: 'p12', 24: 'p24' };
+const mcrCN = n => MCR_S[n] ? mcrL(n) : n;
+function mcrCost(a) {
+  const R2 = [], A = fzgAct(), y1 = vaIso(-365), one = A.length < 2; let ak = { C: [], E: [] }; try { ak = akAsset('car'); } catch { }
+  const T1 = (a.tank || []).filter(t => t.d >= y1 && t.eur); if (T1.length) { const first = T1.map(t => t.d).sort()[0], mo = Math.max(1, Math.min(12, -vaDays(first) / 30.4)); R2.push({ k: 'fuel', n: mcrL('c_fuel'), s: mcrL('c_fuelS'), mo: T1.reduce((s, t) => s + t.eur, 0) / mo, c: '#3F7A2B' }); }
+  else if (A[0] === a) { const E = (ak.E || []).filter(x => x.c === 'tank'); if (E.length) R2.push({ k: 'fuelF', n: mcrL('c_fuel'), s: mcrL('c_fuelF'), mo: E.reduce((s, x) => s + (+x.a || 0), 0) / Math.max(1, new Date().getMonth() + new Date().getDate() / 30), c: '#3F7A2B' }); }
+  (ak.C || []).filter(r => r.mo > 0 && ((r.e.fzCar && A.some(z => z.id === r.e.fzCar) ? r.e.fzCar : A[0].id) === a.id)).forEach(r => R2.push({ k: 'ctr', id: r.e.id, n: r.nm, s: mcrL('c_ctr'), mo: r.mo, c: '#8FB56B', many: !one }));
+  (a.ausg || []).forEach(x => R2.push({ k: 'own', id: x.id, n: mcrCN(x.n), s: mcrL(mcrPer[x.per] || 'p12'), mo: x.eur / x.per, c: { c_tax: '#D9A441', c_ins: '#8FB56B', c_loan: '#7D8FA8' }[x.n] || '#B98A5E' }));
+  const w = (a.log || []).filter(l => l.d >= y1).reduce((s, l) => s + (+l.eur || 0), 0) + (a.tyre || []).filter(t => t.d >= y1).reduce((s, t) => s + (+t.eur || 0), 0); if (w) R2.push({ k: 'work', n: mcrL('c_work'), s: mcrL('c_workS'), mo: w / 12, c: '#CC7430' });
+  const sum = R2.reduce((s, r) => s + r.mo, 0), P = [...(a.tank || []), ...(a.log || [])].filter(x => mcrKm(x.km) && x.d).sort((x, y) => x.d.localeCompare(y.d)); let ct = 0;
+  if (P.length > 1) { const z = P[P.length - 1], days = (new Date(z.d) - new Date(P[0].d)) / 864e5, km = mcrKm(z.km) - mcrKm(P[0].km); if (days >= 30 && km > 300) ct = Math.round(sum / (km / days * 30.4)); }
+  return { R: R2.sort((x, y) => y.mo - x.mo), sum, ct };
+}
+const mcrSeason = a => { const T1 = a.tyre || [], on = T1.find(t => t.on), y = new Date().getFullYear(), td = bdYmd(new Date()); a.dl = a.dl || {}; a.x = a.x || {}; if (on) a.x.reifen = on.k; if (!on || on.k === 'allj') { delete a.dl.reif; return; } const md = on.k === 'sommer' ? '-10-10' : '-04-10'; a.dl.reif = (y + md > td ? y : y + 1) + md; };
+const mcrStore = a => { mcrSeason(a); a.name = mcrName(a); try { vnxCal(a); } catch (e) { Hooks.err('mcrcal', e); } $(); };
+const mcrSetKm = (a, km) => { a.x = a.x || {}; if (km > mcrKm(a.x.km)) a.x.km = String(km); };
+/* the next thing: [text, bad, view] */
+function mcrNext(a) {
+  const L = [], o = mcrOil(a), dl = a.dl || {}; if (!mcrKm((a.x || {}).km)) return [mcrL('first'), 0, 'edit'];
+  if (o && o.l) { if (o.bad) return [mcrL('oilO'), 1, 'serv']; if (o.left !== null && o.left < 2000) L.push([o.left / 40, mcrL('oil') + ': ' + mcrLo(mcrL('oilL', { n: mcrF(o.left) })), 0]); }
+  const ty = (a.tyre || []).find(t => t.on); if (ty && mcrTyL(a, ty) <= 0) return [mcrL('tyO'), 1, 'serv'];
+  [['tuv', 'hu'], ['oel', 'oil'], ['reif', 'tyre']].forEach(([k, t]) => { if (dl[k]) L.push([fzgDays(dl[k]), mcrL(t) + ': ' + fzgD(dl[k]) + (mcrDue(dl[k]) ? ' · ' + mcrDue(dl[k]) : ''), fzgDays(dl[k]) < 0]); });
+  L.sort((x, y) => x[0] - y[0]); return L[0] ? [L[0][1], L[0][2], 'serv'] : [mcrL('ok0'), 0, 'serv'];
+}
+/* ---------- papers ---------- */
+const MCR_D = [['lic', 'id', d => d.dtype === 'license' || /führerschein|driving licen|водительск/i.test(d.title || '')], ['z1', 'doc', d => /fahrzeugschein|zulassungsbescheinigung(?!.*(teil\s*(ii|2)))|zulassung.*teil\s*(i|1)\b/i.test(d.title || '') || d.dtype === 'vehicle' && !/brief|teil\s*(ii|2)|steuer/i.test(d.title || '')], ['z2', 'doc', d => /fahrzeugbrief|teil\s*(ii|2)\b/i.test(d.title || '')], ['pol', 'shield', d => /versicher|police|allianz|huk|страхов/i.test(d.title || '')], ['tuv', 'cal', d => /hauptuntersuchung|tüv|tuev|dekra|техосмотр/i.test(d.title || '')], ['wer', 'wrench', d => /werkstatt|inspektion|reparatur|autohaus|ölwechsel|мастерск/i.test([d.title, d.party].join(' '))], ['kauf', 'pen', d => /kaufvertrag|договор купли/i.test(d.title || '')]];
+function mcrDocs(a) {
+  const A = fzgAct(), mine = new Set((a || {}).docs || []), els = new Set(); A.forEach(z => { if (z !== a) (z.docs || []).forEach(x => els.add(x)); }); let D = []; try { const ak = new Set((akAsset('car').D || []).map(d => d.id)); D = Ke().items.filter(d => d && !d.type && !d.del && !((d.astNo || {}).car) && (mine.has(d.id) || !els.has(d.id) && (Array.isArray(d.zlx) && d.zlx.includes('fz') || ak.has(d.id) || d.dtype === 'license' || zlDocs().some(z => z.id === d.id && zlArea(z) === 'fz')))); } catch (e) { Hooks.err('mcrdocs', e); }
+  const by = {}, used = new Set(); MCR_D.forEach(([k]) => { by[k] = D.filter(d => d.fzK === k); by[k].forEach(d => used.add(d.id)); }); MCR_D.forEach(([k, , f]) => D.forEach(d => { if (!used.has(d.id) && !d.fzK && f(d)) { by[k].push(d); used.add(d.id); } }));
+  return { by, rest: D.filter(d => !used.has(d.id)).sort((x, y) => (y.ts || 0) - (x.ts || 0)) };
+}
+const mcrPut = (d, a, k) => { d.zlx = Array.isArray(d.zlx) ? d.zlx : []; if (!d.zlx.includes('fz')) d.zlx.push('fz'); if (k && k !== 'x') d.fzK = k; if (a) { a.docs = a.docs || []; if (!a.docs.includes(d.id)) a.docs.push(d.id); } };
+function mcrAddDoc(k) {
+  const row = (z, ic, b, s) => `<button type="button" class="odr zlr" data-mz="${z}">${iknF(ic, '#4E9E5F', 's')}<span><b>${i(b)}</b>${s ? `<small>${i(s)}</small>` : ''}</span>${dhi('chev', 'sm')}</button>`;
+  H(k && k !== 'x' ? mcrL('k_' + k) : mcrL('dAdd'), `<div class="dhcard odl mcr-add">${row('scan', 'camera', mcrL('cam'))}${row('file', 'doc', mcrL('file'))}${row('link', 'link', mcrL('link'), mcrL('linkS'))}${row('ctr', 'pen', mcrL('ctr'), mcrL('ctrS'))}</div>`, el => {
+    el.classList.add('bsvsh'); el.addEventListener('click', e => {
+      const b = e.target.closest('[data-mz]'); if (!b) return; el.remove(); const z = b.dataset.mz, a = mcrCarNow();
+      if (z === 'ctr') return fvNew({ k: k === 'pol' ? 'vers' : 'fz' });
+      if (z === 'link') { const P = mcrDocs(a), has = new Set([].concat(...Object.values(P.by), P.rest).map(d => d.id)); return vnxPickDocs([], '', ids => { ids.forEach(id => { const d = Ke().items.find(q => q.id === id); if (d) mcrPut(d, a, k); }); $(); v(); if (ids.length) T(mcrL('linked')); }, k && k !== 'x' ? d => !(P.by[k] || []).some(q => q.id === d.id) : d => !has.has(d.id)); }
+      g.fzNext = { at: Date.now(), car: a ? a.id : '', k: k || '' }; $(); T(mcrL('next')); if (z === 'scan') return R('sc9'); try { stPick('.sc9fi'); } catch { R('sc9'); }
+    });
+  });
+}
+Hooks.on('render', () => { try { const n = g.fzNext; if (!n) return; if (Date.now() - n.at > 20 * 60e3) { delete g.fzNext; return; } const d = Ke().items.filter(x => (x.ts || 0) > n.at - 500 && !x.type).sort((x, y) => (y.ts || 0) - (x.ts || 0))[0]; if (d) { delete g.fzNext; mcrPut(d, fzgAll().find(a => a.id === n.car), n.k); $(); } } catch (e) { Hooks.err('mcrnext', e); } });
+/* ---------- views ---------- */
+const mcrRow = (ic, b, s, r, at, c) => `<button type="button" class="mcr-r${c ? ' ' + c : ''}" ${at}><i>${iknSvg(ic)}</i><span><b>${i(b)}</b>${s ? `<small>${i(s)}</small>` : ''}</span><em>${r}</em></button>`;
+const mcrLo = t => g.lang === 'de' ? t : t.toLowerCase();
+const mcrBtn = (t, at, w) => `<button type="button" class="mcr-b${w ? ' w' : ''}" ${at}>${i(t)}</button>`;
+const mcrBar = (p, bad) => `<div class="mcr-p${bad ? ' bad' : ''}"><u style="width:${Math.round(Math.max(.02, Math.min(1, p)) * 100)}%"></u></div>`;
+const MCR_W = {
+  '': () => {
+    const A = fzgAct(), a = mcrCarNow();
+    if (!a) { const P = mcrDocs(null), n = [].concat(...Object.values(P.by), P.rest).length; return `<div class="mcr-ph">${mcrPic(null)}</div><p class="mcr-n">${i(mcrL('add0'))}</p>${mcrBtn('＋ ' + mcrL('add'), 'data-act="mcgo" data-k="new"')}<div class="mcr-c">${mcrRow('fld', mcrL('docs'), '', n + ' ›', 'data-act="mcgo" data-k="docs"')}</div>`; }
+    const x = a.x || {}, C = mcrCost(a), N = mcrNext(a);
+    return `${A.length > 1 ? `<div class="mcr-ch">${A.map(z => `<button type="button" class="${z === a ? 'on' : ''}" data-act="mccar" data-id="${i(z.id)}">${i(mcrName(z))}</button>`).join('')}</div>` : ''}
+ <div class="mcr-ph">${mcrPic(a)}<button type="button" class="mcr-f" data-act="mcgo" data-k="foto">${iknSvg('camera')}<b>${i(mcrL('foto'))}</b></button><button type="button" class="mcr-t" data-act="mcgo" data-k="edit"><b>${i(mcrName(a))}</b><small>${i([x.kz, x.bj, mcrKm(x.km) ? mcrF(mcrKm(x.km)) + ' ' + cv5n(['км', 'km', 'km']) : ''].filter(Boolean).join(' · ') || mcrL('edit'))}</small></button></div>
+ <button type="button" class="mcr-m" data-act="mcgo" data-k="cost">${C.sum ? `<span><small>${i(mcrL('month'))}</small><b>${i(mcrE(Math.round(C.sum / 100) * 100))}</b></span><em>${i(mcrL('det'))} ›</em>` : `<span><b class="s">${i(mcrL('cost0'))}</b></span><em>›</em>`}</button>
+ <div class="mcr-3">${[['docs', 'fld'], ['serv', 'wrench'], ['trip', 'map']].map(([k, ic]) => `<button type="button" data-act="mcgo" data-k="${k}"><i>${iknSvg(ic)}</i><b>${i(mcrL(k))}</b></button>`).join('')}</div>
+ <button type="button" class="mcr-l${N[1] ? ' bad' : ''}" data-act="mcgo" data-k="${N[2]}">${iknSvg(N[1] ? 'warn' : 'bell')}<b>${i(N[0])}</b></button>
+ <button type="button" class="valnk" data-act="mcgo" data-k="new">＋ ${i(mcrL('more'))}</button>`;
+  },
+  docs: () => { const a = mcrCarNow(), P = mcrDocs(a); return `<div class="mcr-c">${MCR_D.map(([k, ic]) => { const D = P.by[k], d = D[0], s = D.length > 1 ? String(D.length) : k === 'z1' || k === 'z2' ? mcrL('k_' + k + 's') : d ? d.title || '' : ''; return mcrRow(ic, mcrL('k_' + k), s, d ? i(mcrL('has')) + ' ✓' : i(mcrL('miss')), d ? D.length > 1 ? `data-act="mclist" data-k="${k}"` : `data-act="dzopen" data-id="${i(d.id)}"` : `data-act="mcadd" data-k="${k}"`, d ? 'ok' : 'no'); }).join('')}</div>${mcrBtn('＋ ' + mcrL('dAdd'), 'data-act="mcadd" data-k="x"')}${P.rest.length ? `<h3 class="mcr-h">${i(mcrL('other'))}</h3><div class="dhcard odl">${P.rest.slice(0, 20).map(d => zlRowDoc(d, '')).join('')}</div>` : ''}<button type="button" class="valnk" data-act="mcgo" data-k="all">${i(mcrL('allP'))}</button>`; },
+  serv: a => {
+    const o = mcrOil(a), hu = (a.dl || {}).tuv, T1 = (a.tyre || []).slice().sort((x, y) => (y.on ? 1 : 0) - (x.on ? 1 : 0)), on = T1.find(t => t.on), off = T1.find(t => !t.on && t.k !== 'allj' && (!on || t.k !== on.k)), u = mcrUse(a), l1 = mcrN((a.x || {}).l100), km = cv5n(['км', 'km', 'km']), un = mcrU(a);
+    const head = (ic, t, b, s) => `<div class="mcr-hd"><i>${mcrIc(ic)}</i><span><small>${i(t)}</small><b>${i(b)}</b>${s ? `<small>${i(s)}</small>` : ''}</span></div>`;
+    const H1 = [...(a.log || []).map(l => ({ id: l.id, w: 'log', d: l.d, n: l.oil ? mcrL('oilH') : l.note || (l.t === 'rep' ? mcrL('rep') : l.t === 'tuv' ? mcrL('hu') : fzgt('s_' + l.t)), km: mcrKm(l.km), eur: +l.eur || 0 })), ...(a.tank || []).map(t => ({ id: t.id, w: 'tank', d: t.d, n: mcrL(mcrEl(a) ? 'lad' : 'tankB') + ' · ' + mcrF(t.l, 1) + ' ' + un, km: t.km, eur: t.eur || 0 }))].sort((x, y) => String(y.d).localeCompare(String(x.d))).slice(0, 40);
+    return `${o ? `<div class="mcr-c">${head('drop', mcrL('oil'), !o.l ? mcrL('oil0') : o.bad ? mcrL('oilO') : o.left !== null ? mcrL('oilL', { n: mcrF(o.left) }) : o.by ? fzgD(o.by) : '—', o.l ? [mcrL('last', { d: fzgD(o.l.d) }), o.left !== null && o.by ? mcrL('orBy', { d: fzgD(o.by) }) : ''].filter(Boolean).join(' · ') : '')}${o.l && o.left !== null ? mcrBar(o.p, o.bad) : ''}${mcrBtn(mcrL('oilB'), 'data-act="mcform" data-k="oil"')}</div>` : ''}
+ <div class="mcr-c">${T1.length ? T1.map(t => { const L = mcrTyL(a, t), y = t.d ? Math.floor(-vaDays(t.d) / 365.25) : 0; return `<button type="button" class="mcr-ty" data-act="mcform" data-k="tyre" data-id="${i(t.id)}">${head('tyre', mcrL(t.k) + ' · ' + mcrL(t.on ? 'tyOn' : 'tyOff'), L <= 0 ? mcrL('tyO') : mcrL('tyL', { n: mcrF(L) }), y >= 6 ? mcrL('tyOld', { n: y }) : t.d ? mcrL('tyD') + ' ' + fzgD(t.d) : '')}${mcrBar(1 - L / (t.life || 40000), L < 3000)}</button>`; }).join('') : head('tyre', mcrL('tyre'), mcrL('tyB'), '')}<div class="mcr-2">${off ? mcrBtn(mcrL('tySw', { k: mcrLo(mcrL(off.k)) }), `data-act="mcform" data-k="swap" data-id="${i(off.id)}"`) : ''}${mcrBtn((T1.length ? '＋ ' : '') + mcrL('tyB'), 'data-act="mcform" data-k="tyre"', off)}</div></div>
+ <div class="mcr-c">${head('cal', mcrL('hu'), hu ? fzgD(hu) : mcrL('hu0'), hu ? mcrDue(hu) : '')}${mcrBtn(mcrL('huB'), 'data-act="mcform" data-k="hu"', 1)}</div>
+ <div class="mcr-c">${head('pump', mcrL('use'), u ? mcrF(u, 1) + ' ' + un + ' / 100 ' + km : l1 ? mcrL('fac', { n: mcrF(l1, 1) + ' ' + un }) : '—', u ? [mcrL('use1'), l1 ? mcrL('fac', { n: mcrF(l1, 1) }) : ''].filter(Boolean).join(' · ') : mcrL('use0'))}${mcrBtn('＋ ' + mcrL(mcrEl(a) ? 'lad' : 'tankB'), 'data-act="mcform" data-k="tank"', 1)}</div>
+ <button type="button" class="valnk" data-act="mcform" data-k="rep">＋ ${i(mcrL('repB'))}</button>
+ ${H1.length ? `<details class="mcr-his"><summary>${i(mcrL('hist'))} · ${H1.length}</summary><div class="mcr-c">${H1.map(h => `<div class="mcr-r"><span><b>${i(h.n)}</b><small>${i([fzgD(h.d), h.km ? mcrF(h.km) + ' ' + km : ''].filter(Boolean).join(' · '))}</small></span><em>${h.eur ? i(mcrE(h.eur)) : ''}</em><button type="button" class="mcr-x" data-act="mcdel" data-k="${h.w}" data-id="${i(h.id)}" aria-label="${i(mcrL('del'))}">${iknSvg('trash')}</button></div>`).join('')}</div></details>` : ''}`;
+  },
+  cost: a => { const C = mcrCost(a); return `<div class="mcr-c mcr-sum"><small>${i(mcrL('avg'))}</small><b>${i(mcrE(Math.round(C.sum / 100) * 100))}</b><small>${i([mcrL('year', { n: mcrE(Math.round(C.sum * 12 / 100) * 100) }), C.ct ? mcrL('perKm', { n: C.ct }) : ''].filter(Boolean).join(' · '))}</small>${C.sum ? `<div class="mcr-st">${C.R.map(r => `<u style="flex:${Math.max(.02, r.mo / C.sum)};background:${r.c}"></u>`).join('')}</div>` : ''}</div>
+ ${C.R.length ? `<div class="mcr-c">${C.R.map(r => `<${r.k === 'work' || r.k === 'fuelF' ? 'div' : 'button type="button"'} class="mcr-r" ${r.k === 'own' ? `data-act="mcform" data-k="cost" data-id="${i(r.id)}"` : r.k === 'ctr' ? r.many ? `data-act="mcwhich" data-id="${i(r.id)}"` : `data-act="insopen" data-id="${i(r.id)}"` : r.k === 'fuel' ? 'data-act="mcgo" data-k="serv"' : ''}><i class="dot" style="background:${r.c}"></i><span><b>${i(r.n)}</b><small>${i(r.s)}</small></span><em class="n">${i(mcrE(Math.round(r.mo / 100) * 100))}</em></${r.k === 'work' || r.k === 'fuelF' ? 'div' : 'button'}>`).join('')}</div>` : `<p class="mcr-n">${i(mcrL('cost00'))}</p>`}${mcrBtn('＋ ' + mcrL('cAdd'), 'data-act="mcform" data-k="cost"')}${mcrBtn('＋ ' + mcrL(mcrEl(a) ? 'lad' : 'tankB'), 'data-act="mcform" data-k="tank"', 1)}`; },
+  foto: a => { const d = mcDr || a.draw || { t: 'limo', c: MCR_C[3] }; return `<div class="mcr-ph">${mcrPic(mcDr ? { draw: mcDr } : a)}</div><div class="mcr-c">${mcrRow('camera', mcrL('cam'), mcrL('camS'), '›', 'data-act="mcpic" data-k="cam"')}${mcrRow('fld', mcrL('gal'), mcrL('galS'), '›', 'data-act="mcpic" data-k="gal"')}</div><h3 class="mcr-h">${i(mcrL('draw'))}</h3>
+ <div class="mcr-gd">${Object.keys(MCR_V).map(k => `<button type="button" class="${(mcDr || !a.pic) && d.t === k ? 'sel' : ''}" data-act="mcdraw" data-t="${k}"><svg viewBox="50 34 350 145" aria-hidden="true">${mcrCar({ t: k, c: d.c })}</svg><b>${i(mcrL('b_' + k))}</b></button>`).join('')}</div><div class="mcr-cl">${MCR_C.map(c => `<button type="button" class="${d.c === c ? 'sel' : ''}" data-act="mcdraw" data-c="${c}" style="background:${c}" aria-label="${c}"></button>`).join('')}</div>${mcrBtn(mcrL('save'), 'data-act="mcdraw" data-k="save"')}<input type="file" accept="image/*" hidden data-mcf="gal"><input type="file" accept="image/*" capture="environment" hidden data-mcf="cam">`; },
+  edit: a => mcrForm(a), new: () => mcrForm(null),
+  trip: a => mcrTrip(a),
+};
+const mcrInp = (k, l, val, o) => `<label class="mcr-i"><small>${i(l)}</small><input class="field" data-mi="${k}" value="${i(val == null ? '' : String(val))}" ${o || ''} autocomplete="off"></label>`;
+const mcrSel = (k, l, txt) => `<label class="mcr-i"><small>${i(l)}</small><button type="button" class="field knsel" data-act="mcsel" data-k="${k}"><b class="${txt ? '' : 'no'}">${i(txt || mcrL('pick'))}</b><em>▾</em></button></label>`;
+/* car details */
+let mcE = null;
+function mcrForm(a) {
+  if (!mcE || mcE.id !== (a ? a.id : '')) { const x = (a || {}).x || {}; let mk = x.marke || '', md = x.modell || ''; if (a && !mk && !md) { mk = MCR_B.find(b => String(a.name || '').toLowerCase().startsWith(b.toLowerCase())) || ''; md = String(a.name || '').slice(mk.length).trim(); } mcE = { id: a ? a.id : '', marke: mk, modell: md, bj: x.bj || '', kraft: x.kraft || '', kz: x.kz || '', km: x.km || '', l100: x.l100 || '', oil: (a && a.oilKm || 15000) + '|' + (a && a.oilMo || 12) }; if (!a) try { const V2 = akAsset('car').veh; if (V2 && (V2.f || {}).number && !fzgAct().length) mcE.kz = V2.f.number; } catch { } }
+  const e = mcE, F = MCR_F.find(f => f[0] === e.kraft), [ok, om] = e.oil.split('|');
+  return `<div class="mcr-c mcr-fm">${mcrSel('marke', mcrL('marke'), e.marke)}${mcrInp('modell', mcrL('modell'), e.modell)}<div class="mcr-2">${mcrSel('bj', mcrL('jahr'), e.bj)}${mcrSel('kraft', mcrL('kraft'), F ? mcrL(F[1]) : e.kraft)}</div>${mcrInp('kz', mcrL('kz'), e.kz, 'autocapitalize="characters"')}${mcrInp('km', mcrL('km'), e.km ? mcrF(mcrKm(e.km)) : '', 'inputmode="numeric"')}${mcrInp('l100', mcrL('l100'), e.l100, 'inputmode="decimal"')}${e.kraft === 'Elektro' ? '' : mcrSel('oil', mcrL('oilI'), mcrL(om === '24' ? 'oil2' : 'oilE', { n: mcrF(ok) }))}</div>${mcrBtn(mcrL('save'), 'data-act="mcsave"')}${a ? `<button type="button" class="valnk" data-act="vnxedit" data-id="${i(a.id)}">${i(mcrL('dats'))}</button><button type="button" class="valnk" data-act="mcsold">${i(mcrL('sold'))}</button>` : ''}`;
+}
+const mcrRead = o => { document.querySelectorAll('.mycar [data-mi]').forEach(n => { o[n.dataset.mi] = n.value.trim(); }); return o; };
+/* trip */
+function mcrTrip(a) {
+  const t = mcT || (mcT = { from: a.from || '', to: '', rt: 0, days: 7 }), un = mcrU(a), km = cv5n(['км', 'km', 'km']);
+  let res = ''; if (t.err) res = `<p class="mcr-n bad">${i(t.err)}</p>`;
+  if (t.W) {
+    const K = t.km, L = K / 100 * t.use, fu = L * t.price * 100, TL = t.TL, all = fu + TL.sum * 100, o = mcrOil(a), ty = (a.tyre || []).find(z => z.on), h = K / 93, B = [];
+    if (o && o.l && o.left !== null) B.push(o.left - K < 0 ? [mcrL('aftX'), 1] : [mcrL('aftO', { n: mcrF(o.left - K) })]); if (ty) { const z = mcrTyL(a, ty) - K; B.push(z < 0 ? [mcrL('aftY'), 1] : [mcrL('aftT', { n: mcrF(z) })]); }
+    res = `<div class="mcr-m"><span><small>${i(mcrL('tot'))}</small><b>${i(mcrE(Math.round(all / 100) * 100))}</b><small>${i(mcrF(K) + ' ' + km + ' · ' + mcrL('tm', { n: mcrF(h, h < 10 ? 1 : 0) }))}</small></span></div>
+ <div class="mcr-c"><div class="mcr-r"><i>${mcrIc('pump')}</i><span><b>${i(mcrL('fu'))}</b><small>${i(mcrF(L) + ' ' + un)}</small></span><em class="n">${i(mcrE(Math.round(fu / 100) * 100))}</em></div>${TL.rows.length ? TL.rows.map(r => `<a class="mcr-r" href="https://www.${i(r.url)}" target="_blank" rel="noopener"><i>${iknSvg('map')}</i><span><b>${i(mkwCC(r.cc))}</b><small>${i((r.k === 'v' ? (r.n > 1 ? r.n + ' × ' : '') + (r.nd === 365 ? mcrL('vi1') : mcrL('vi', { n: r.nd })) : r.nm || mcrL('perW')))}</small></span><em class="n">${i(mcrF(r.eur, r.eur % 1 ? 2 : 0))} € ›</em></a>`).join('') : `<div class="mcr-r"><i>${iknSvg('map')}</i><span><b>${i(TL.ask.length ? mcrL('toll') : mcrL('toll0'))}</b></span></div>`}${TL.ask.length ? `<p class="mcr-n l">${i(mcrL('ask', { n: TL.ask.map(mkwCC).join(', ') }))}</p>` : ''}</div>
+ ${B.length ? `<div class="mcr-c"><small class="mcr-k">${i(mcrL('aft'))}</small>${B.map(z => `<p class="mcr-a${z[1] ? ' bad' : ''}">${i(z[0])}</p>`).join('')}</div>` : ''}
+ <a class="mcr-b" href="https://maps.apple.com/?saddr=${encodeURIComponent(t.from)}&daddr=${encodeURIComponent(t.to)}&dirflg=d" target="_blank" rel="noopener">${i(mcrL('map'))}</a>
+ <details class="mcr-his"><summary>${i(mcrL('adj'))}</summary><div class="mcr-c mcr-fm">${mcrInp('km', mcrL('kmA'), mcrF(K), 'inputmode="numeric" data-mcr')}<div class="mcr-2">${mcrInp('use', mcrL('us'), mcrF(t.use, 1), 'inputmode="decimal" data-mcr')}${mcrInp('price', mcrL(mcrEl(a) ? 'prE' : 'pr'), mcrF(t.price, 2), 'inputmode="decimal" data-mcr')}</div></div></details><p class="mcr-n">${i(mcrL('apx'))}</p>`;
+  }
+  return `<div class="mcr-c mcr-fm">${mcrInp('from', mcrL('from'), t.from, 'list="mcrpl"')}${mcrInp('to', mcrL('to'), t.to, 'list="mcrpl"')}<datalist id="mcrpl">${mkwNames().map(n => `<option value="${i(n)}">`).join('')}</datalist><div class="mcr-ch two">${[0, 1].map(z => `<button type="button" class="${t.rt === z ? 'on' : ''}" data-act="mcrt" data-k="${z}">${i(mcrL(z ? 'ret' : 'one'))}</button>`).join('')}</div>${t.rt ? mcrInp('days', mcrL('days'), t.days, 'inputmode="numeric"') : ''}</div>${mcrBtn(t.busy ? mcrL('busy') : mcrL('calc'), 'data-act="mccalc"', t.W)}${res}`;
+}
+async function mcrCalc() {
+  const a = mcrCarNow(), t = mcT; if (!a || !t || t.busy) return; const o = mcrRead({}); t.from = o.from || ''; t.to = o.to || ''; if (o.days) t.days = Math.max(1, mcrKm(o.days) || 1); t.err = ''; t.W = null; if (!t.from || !t.to) { const n = document.querySelector(`.mycar [data-mi=${t.from ? 'to' : 'from'}]`); n && n.focus(); return; }
+  document.activeElement && document.activeElement.blur(); t.busy = 1; v(); let P = []; try { for (const q of [t.from, t.to]) { const p = await mkwPlace(q); if (!p) { t.err = mcrL('noC', { n: q }); break; } P.push(p); } } catch { t.err = mcrL('noNet'); }
+  if (!t.err) { const W = mkwWay(P[0], P[1]); if (!W || W.km < 1) t.err = mcrL('noW'); else { t.W = W; t.km = W.km * (t.rt ? 2 : 1); t.TL = mkwToll(W, t.rt, t.days); const u = mcrUse(a), k = (a.x || {}).kraft; t.use = u || mcrN((a.x || {}).l100) || (k === 'Elektro' ? 19 : 7); const lt = (a.tank || []).filter(z => z.l && z.eur).sort((x, y) => String(y.d).localeCompare(String(x.d)))[0]; t.price = lt ? lt.eur / 100 / lt.l : k === 'Diesel' ? 2.06 : k === 'Elektro' ? .5 : k === 'Gas' ? 1.1 : 1.84; a.from = t.from; $(); } }
+  t.busy = 0; if (mcV === 'trip') { v(); if (t.W) setTimeout(() => { const r = document.querySelector('.mycar .mcr-m'); r && r.scrollIntoView({ block: 'center', behavior: 'smooth' }); }, 60); }
+}
+function mcrScr() {
+  if (mcV === 'all') return ''; let a = mcrCarNow(), k = MCR_W[mcV] ? mcV : ''; if (!a && !['', 'new', 'docs'].includes(k)) k = mcV = '';
+  const t = { '': 't', docs: 'docs', serv: 'serv', trip: 'trip', cost: 'costT', foto: 'fotoT', edit: 'edit', new: 'add' }[k];
+  return `<div class="screen dhome fz va mycar"><div class="sub-hdr"><button class="iconbtn" data-act="mcback" aria-label="back">${_('back')}</button><div class="ttl"><h2>${i(mcrL(t))}</h2></div><span></span></div>${MCR_W[k](a)}</div>`;
+}
+Hooks.on('screen', () => { try { if (m.route === 'zla' && zlSel === 'fz') { const h = mcrScr(); if (h) return h; } } catch (e) { Hooks.err('mycar', e); } });
+/* ---------- actions ---------- */
+const mcrGo = k => { mcV = k; mcE = null; mcDr = null; v(); try { const s = document.querySelector('.screen'); s && (s.scrollTop = 0); window.scrollTo(0, 0); } catch { } };
+document.addEventListener('click', e => { try { const b = e.target.closest && e.target.closest('[data-act="zlopen"],[data-act="skxgo"]'); if (b) mcV = ''; if (mcV === 'all' && m.route === 'zla' && zlSel === 'fz' && e.target.closest('.bgcb[aria-label=back],[data-act="bsvback"]')) { e.preventDefault(); e.stopImmediatePropagation(); mcrGo('docs'); } } catch { } }, true);
+Hooks.act('mcgo', d => mcrGo(d.k));
+Hooks.act('mcback', () => { if (mcV) return mcrGo(''); try { back(); } catch { R('home'); } });
+Hooks.act('mccar', d => { mcId = d.id; mcT = null; v(); });
+Hooks.act('mcadd', d => mcrAddDoc(d.k));
+Hooks.act('mclist', d => { const D = mcrDocs(mcrCarNow()).by[d.k] || []; H(mcrL('k_' + d.k), `<div class="dhcard odl">${D.map(x => zlRowDoc(x, '')).join('')}</div>${mcrBtn('＋ ' + mcrL('dAdd'), 'data-mla')}`, el => { el.classList.add('bsvsh'); el.addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (e.target.closest('[data-mla]')) { el.remove(); mcrAddDoc(d.k); } else if (b) { e.stopPropagation(); el.remove(); const z = document.createElement('button'); z.dataset.act = 'dzopen'; z.dataset.id = b.dataset.id; z.hidden = true; document.querySelector('.screen').append(z); z.click(); } }); }); });
+Hooks.act('mcwhich', d => { const e = vaContracts().find(x => x.id === d.id); if (!e) return; kxnPick({ t: mcrL('which'), opts: fzgAct().map(a => [a.id, mcrName(a)]), cur: e.fzCar || fzgAct()[0].id, cb: k => { e.fzCar = k; $(); v(); } }); });
+Hooks.act('mcrt', d => { mcrRead(mcT); mcT.rt = +d.k; mcT.days = Math.max(1, mcrKm(mcT.days) || 7); mcT.W = null; mcT.err = ''; v(); });
+Hooks.act('mccalc', () => { mcrCalc(); });
+document.addEventListener('change', e => { const n = e.target; try { if (n.matches && n.matches('.mycar [data-mcr]') && mcT && mcT.W) { const k = n.dataset.mi, x = k === 'km' ? mcrKm(n.value) : mcrN(n.value); if (x > 0) mcT[k] = x; v(); const D = document.querySelector('.mycar details.mcr-his'); D && (D.open = true); } if (n.matches && n.matches('.mycar [data-mcf]') && n.files[0]) mcrImg(n.files[0], p => { const a = mcrCarNow(); if (!a) return; a.pic = p; $(); mcrGo(''); T(mcrL('saved')); }); } catch (er) { Hooks.err('mcrch', er); } });
+function mcrImg(f, cb) { const img = new Image(), url = URL.createObjectURL(f); img.onload = () => { try { const W = 960, h = 540, c = document.createElement('canvas'); c.width = W; c.height = h; const k = Math.max(W / img.width, h / img.height), w1 = img.width * k, h1 = img.height * k; c.getContext('2d').drawImage(img, (W - w1) / 2, (h - h1) / 2, w1, h1); URL.revokeObjectURL(url); cb(c.toDataURL('image/jpeg', .78)); } catch (e) { Hooks.err('mcrimg', e); } }; img.src = url; }
+Hooks.act('mcpic', d => { const n = document.querySelector(`.mycar [data-mcf=${d.k}]`); n && n.click(); });
+Hooks.act('mcdraw', d => { const a = mcrCarNow(); if (!a) return; const c = mcDr || Object.assign({ t: 'limo', c: MCR_C[3] }, a.draw); if (d.k === 'save') { if (mcDr) { a.draw = mcDr; delete a.pic; $(); } mcrGo(''); T(mcrL('saved')); return; } mcDr = { t: d.t || c.t, c: d.c || c.c }; const s = document.querySelector('.screen'), y = s ? s.scrollTop : 0, w = window.scrollY; v(); const s2 = document.querySelector('.screen'); s2 && (s2.scrollTop = y); window.scrollTo(0, w); });
+Hooks.act('mcsel', d => {
+  mcrRead(mcE); const y = new Date().getFullYear(), k = d.k, cb = (x, t) => { mcE[k] = x || t; v(); };
+  if (k === 'marke') kxnPick({ t: mcrL('marke'), opts: MCR_B.map(b => [b, b]), cur: mcE.marke, own: 1, ownV: MCR_B.includes(mcE.marke) ? '' : mcE.marke, ownP: mcrL('ownM'), cb });
+  else if (k === 'bj') kxnPick({ t: mcrL('jahr'), opts: Array.from({ length: 45 }, (z, j) => [String(y + 1 - j), String(y + 1 - j)]), cur: String(mcE.bj), cb });
+  else if (k === 'kraft') kxnPick({ t: mcrL('kraft'), opts: MCR_F.map(([a, l]) => [a, mcrL(l)]), cur: mcE.kraft, cb });
+  else kxnPick({ t: mcrL('oilI'), opts: [['10000|12', 'oilE'], ['15000|12', 'oilE'], ['20000|12', 'oilE'], ['30000|24', 'oil2']].map(([a, l]) => [a, mcrL(l, { n: mcrF(a.split('|')[0]) })]), cur: mcE.oil, cb });
+});
+Hooks.act('mcsave', () => {
+  mcrRead(mcE); const e = mcE; if (!e.marke && !e.modell) { T(mcrL('need')); return; } const A = U().assets; let a = e.id && A.find(z => z.id === e.id); if (!a) { a = { id: V(), cur: U().cur, source: '', type: 'other', vk: 'fz', value: 0, approx: true, docs: [], vtr: [], dl: {}, x: { typ: 'PKW' } }; A.push(a); }
+  a.x = a.x || {}; Object.assign(a.x, { marke: e.marke, modell: e.modell, bj: e.bj, kraft: e.kraft, kz: e.kz, km: mcrKm(e.km) ? String(mcrKm(e.km)) : '', l100: mcrN(e.l100) || '' }); [a.oilKm, a.oilMo] = e.oil.split('|').map(Number); const o = mcrOil(a); if (o && o.l) { a.dl = a.dl || {}; a.dl.oel = mcrAdd(o.l.d, a.oilMo); } mcId = a.id; mcrStore(a); mcrGo(''); T(mcrL('saved'));
+});
+let mcSo = 0; Hooks.act('mcsold', (d, el) => { const b = document.querySelector('.mycar [data-act=mcsold]'), a = mcrCarNow(); if (!a) return; if (Date.now() - mcSo > 5000) { mcSo = Date.now(); if (b) b.textContent = mcrL('soldQ'); return; } mcSo = 0; a.sold = bdYmd(new Date()); const dl = a.dl; a.dl = {}; vnxCal(a); a.dl = dl; $(); mcrGo(''); });
+let mcDx = ''; Hooks.act('mcdel', d => { const a = mcrCarNow(), b = document.querySelector(`.mycar .mcr-x[data-id="${d.id}"]`); if (!a) return; if (mcDx !== d.id) { mcDx = d.id; b && b.classList.add('sure'); T(mcrL('delQ')); return; } mcDx = ''; if (d.k === 'tank') a.tank = (a.tank || []).filter(x => x.id !== d.id); else a.log = (a.log || []).filter(x => x.id !== d.id); $(); v(); const D = document.querySelector('.mycar details.mcr-his'); D && (D.open = true); });
+/* small forms */
+Hooks.act('mcform', d => {
+  const a = mcrCarNow(); if (!a) return; const k = d.k, td = bdYmd(new Date()), kmN = mcrKm((a.x || {}).km), T1 = a.tyre = Array.isArray(a.tyre) ? a.tyre : [], C1 = a.ausg = Array.isArray(a.ausg) ? a.ausg : [], ty = k === 'tyre' && T1.find(t => t.id === d.id), cs = k === 'cost' && C1.find(c => c.id === d.id); a.dl = a.dl || {}; a.log = Array.isArray(a.log) ? a.log : [];
+  const f = (n, l, val, o) => `<label class="bsvl">${i(l)}</label><input class="field" data-mf="${n}" value="${i(val == null ? '' : String(val))}" ${o || ''}>`, dt = (l, val) => f('d', l || mcrL('date'), val === undefined ? td : val, 'type="date"'), num = 'inputmode="numeric"', dec = 'inputmode="decimal"', kmF = l => f('km', l || mcrL('km'), kmN ? mcrF(kmN) : '', num), S = { k: ty ? ty.k : 'winter', n: cs ? cs.n : 'c_tax', per: cs ? cs.per : 12 };
+  const B = { oil: dt() + kmF() + f('eur', mcrL('eur'), '', dec), rep: dt() + f('note', mcrL('note'), '') + kmF() + f('eur', mcrL('eur'), '', dec), hu: dt() + f('nx', mcrL('huN'), mcrAdd(td, 24), 'type="date"') + f('eur', mcrL('eur'), '', dec), tank: f('l', mcrL(mcrEl(a) ? 'kwh' : 'lit'), '', dec) + kmF() + f('eur', mcrL('eur'), '', dec) + dt() + (mcrEl(a) ? '' : `<p class="vanote">${i(mcrL('full'))}</p>`), swap: kmF() + dt(),
+    tyre: `<label class="bsvl">${i(mcrL('tyK'))}</label><button type="button" class="field knsel" data-ms="k"></button>` + dt(mcrL('tyD'), ty ? ty.d : td) + f('km', mcrL('tyKm'), ty ? mcrF(ty.km || 0) : kmN ? mcrF(kmN) : '', num) + f('life', mcrL('tyLf'), mcrF(ty ? ty.life : 40000), num) + `<p class="vanote">${i(mcrL('tyLfN'))}</p>` + f('eur', mcrL('eur'), ty && ty.eur ? mcrF(ty.eur / 100, 2) : '', dec) + `<label class="bsvtog"><input type="checkbox" data-mf="on" ${!ty || ty.on ? 'checked' : ''}><span>${i(mcrL('tyIs'))}</span></label>`,
+    cost: `<label class="bsvl">${i(mcrL('cN'))}</label><button type="button" class="field knsel" data-ms="n"></button>` + f('eur', mcrL('eur'), cs ? mcrF(cs.eur / 100, 2) : '', dec) + `<label class="bsvl">${i(mcrL('per'))}</label><button type="button" class="field knsel" data-ms="per"></button>` }[k];
+  const Tt = { oil: 'oilB', rep: 'repB', hu: 'huB', tank: mcrEl(a) ? 'lad' : 'tankB', tyre: 'tyB', cost: 'cAdd' }[k], TT = k === 'swap' ? mcrL('tySw', { k: mcrLo(mcrL((T1.find(t => t.id === d.id) || {}).k || 'winter')) }) : mcrL(Tt);
+  kxnSheet(TT, `<div class="bsvys">${B}<button type="button" class="vaadd" data-msv>${i(mcrL('save'))}</button>${ty || cs ? `<button type="button" class="valnk kndel" data-mdl>${i(ty ? mcrL('tyDel') : mcrL('del'))}</button>` : ''}</div>`, el => {
+    const q = n => el.querySelector(`[data-mf=${n}]`), val = n => (q(n) || {}).value || '', lab = () => el.querySelectorAll('[data-ms]').forEach(b => { const n = b.dataset.ms; b.innerHTML = `<b>${i(n === 'k' ? mcrL(S.k) : n === 'n' ? mcrCN(S.n) : mcrL(mcrPer[S.per]))}</b><em>▾</em>`; }); lab();
+    if (k === 'hu') q('d').addEventListener('change', () => { if (val('d')) q('nx').value = mcrAdd(val('d'), 24); });
+    el.addEventListener('click', e => {
+      const s = e.target.closest('[data-ms]'); if (s) { const n = s.dataset.ms; if (n === 'k') kxnPick({ t: mcrL('tyK'), opts: ['sommer', 'winter', 'allj'].map(x => [x, mcrL(x)]), cur: S.k, cb: x => { S.k = x; lab(); } }); else if (n === 'n') kxnPick({ t: mcrL('cN'), opts: ['c_tax', 'c_ins', 'c_loan', 'c_park', 'c_wash', 'c_club'].map(x => [x, mcrL(x)]), cur: S.n, own: 1, ownV: MCR_S[S.n] ? '' : S.n, ownP: '', cb: (x, t) => { S.n = x || t; lab(); } }); else kxnPick({ t: mcrL('per'), opts: [1, 3, 6, 12, 24].map(x => [String(x), mcrL(mcrPer[x])]), cur: String(S.per), cb: x => { S.per = +x; lab(); } }); return; }
+      if (e.target.closest('[data-mdl]')) { if (ty) a.tyre = T1.filter(t => t !== ty); else a.ausg = C1.filter(c => c !== cs); el.remove(); mcrStore(a); v(); return; }
+      if (!e.target.closest('[data-msv]')) return; const D = val('d') || td, km = mcrKm(val('km')), eur = val('eur') ? aa(val('eur')) || 0 : 0;
+      if (k === 'tank') { const l = mcrN(val('l')); if (!l) return q('l').focus(); if (!km) return q('km').focus(); a.tank = Array.isArray(a.tank) ? a.tank : []; a.tank.push({ id: V(), d: D, km, l, eur }); mcrSetKm(a, km); }
+      else if (k === 'oil') { a.log.push({ id: V(), t: 'serv', oil: 1, d: D, km: km || '', eur, note: '' }); mcrSetKm(a, km); a.dl.oel = mcrAdd(mcrOil(a).l.d, a.oilMo || 12); }
+      else if (k === 'rep') { a.log.push({ id: V(), t: 'rep', d: D, km: km || '', eur, note: val('note').trim() }); mcrSetKm(a, km); }
+      else if (k === 'hu') { a.log.push({ id: V(), t: 'tuv', d: D, km: '', eur, note: '' }); if (val('nx')) a.dl.tuv = val('nx'); }
+      else if (k === 'cost') { if (!eur) return q('eur').focus(); if (cs) Object.assign(cs, { n: S.n, eur, per: S.per }); else C1.push({ id: V(), n: S.n, eur, per: S.per }); }
+      else if (k === 'swap') { mcrSetKm(a, km); const now = km || kmN; T1.forEach(t => { if (t.on) { t.run = (t.run || 0) + Math.max(0, now - (t.onKm || 0)); t.on = 0; } }); const n = T1.find(t => t.id === d.id); n.on = 1; n.onKm = now; }
+      else if (k === 'tyre') { const on = q('on').checked, t = ty || { id: V(), run: 0 }; if (!ty) T1.push(t); const was = t.on, now = Math.max(km, kmN); if (on) T1.forEach(z => { if (z !== t && z.on) { z.run = (z.run || 0) + Math.max(0, kmN - (z.onKm || 0)); z.on = 0; } }); if (!was && on) t.onKm = ty ? now : km; if (was && !on) t.run = (t.run || 0) + Math.max(0, kmN - (t.onKm || 0)); if (ty && was && on && km && km !== t.km && t.onKm === t.km) t.onKm = km; Object.assign(t, { k: S.k, d: val('d'), km, eur, life: mcrKm(val('life')) || 40000, on: on ? 1 : 0 }); mcrSetKm(a, km); }
+      el.remove(); mcrStore(a); v(); T(mcrL('saved'));
+    });
+  });
+});
+Hooks.css('docs-auto', `
+.mycar{--g:var(--bd-acc,#1E4D0C)}.mycar>*{flex:none}.mycar>.mcr-ph,.mycar>.mcr-c,.mycar>.mcr-b:not(#z1):not(#z2),.mycar>.mcr-m:not(#z1):not(#z2),.mycar>.mcr-3,.mycar>.mcr-n,.mycar>.mcr-his{margin-bottom:0}.mcr-ph{position:relative;height:210px;border-radius:26px;overflow:hidden;background:#cfd8c4;margin:2px 0 12px;box-shadow:0 8px 22px rgba(30,50,20,.12)}.mcr-ph svg,.mcr-ph>img{width:100%;height:100%;display:block;object-fit:cover}
+.mcr-f:not(#z1){position:absolute;top:12px;right:12px;display:flex;align-items:center;gap:7px;min-height:40px;padding:0 15px;border:0;border-radius:20px;background:rgba(255,255,255,.92)!important;color:#1E4D0C!important}.mcr-f b{font:700 15px var(--body);color:#1E4D0C}.mcr-f svg{width:19px;height:19px;stroke:#1E4D0C}
+.mcr-t:not(#z1):not(#z2){position:absolute;left:0;right:0;bottom:0;padding:46px 18px 14px;border:0;border-radius:0;text-align:left;background:linear-gradient(transparent,rgba(0,0,0,.72))!important;box-shadow:none!important;display:block;color:#fff!important}.mcr-t b{display:block;font:800 23px/1.15 var(--body);color:#fff}.mcr-t small{font:500 15px var(--body)!important;color:#fff!important;opacity:.95}
+.mcr-m:not(#z1):not(#z2){display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin:0 0 12px;padding:15px 20px;border:0;border-radius:24px;background:var(--g)!important;color:#fff!important;text-align:left;box-sizing:border-box}.mcr-m small{display:block;font:500 15px var(--body)!important;color:#fff!important;opacity:.9}.mcr-m b{display:block;font:800 34px/1.15 var(--body);color:#fff}.mcr-m b.s{font-size:19px}.mcr-m em{font:600 15px var(--body);color:#fff;white-space:nowrap}
+.mcr-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 12px}.mcr-3 button:not(#z1){display:flex;flex-direction:column;align-items:center;gap:8px;padding:15px 4px 13px;border:1px solid var(--line);border-radius:24px;background:var(--card,var(--surface,#fff));color:var(--ink)}.mcr-3 i{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#E3EDD3;color:#1E4D0C}.mcr-3 svg{width:25px;height:25px;stroke:currentColor}.mcr-3 b{font:700 15px/1.2 var(--body);max-width:100%;overflow-wrap:anywhere}
+.mcr-l:not(#z1){display:flex;align-items:center;gap:12px;width:100%;padding:13px 16px;border:1px solid var(--line);border-radius:20px;background:var(--card,var(--surface,#fff));color:var(--ink);text-align:left}.mcr-l b{font:600 15.5px/1.35 var(--body)}.mcr-l svg{flex:none;width:21px;height:21px;stroke:currentColor}.mcr-l.bad{color:#A6420F!important}
+.mcr-ch{display:flex;gap:8px;overflow-x:auto;margin:0 0 10px;scrollbar-width:none}.mcr-ch button:not(#z1){flex:none;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:var(--card,var(--surface,#fff));color:var(--ink);font:600 15px var(--body)}.mcr-ch button.on:not(#z1):not(#z2){background:var(--g)!important;color:#fff!important}.mcr-ch.two{margin:4px 0 12px}.mcr-ch.two button{flex:1!important;text-align:center!important;justify-content:center;padding:6px 8px!important}
+.mcr-c{background:var(--card,var(--surface,#fff));border-radius:24px;padding:14px 16px;margin:0 0 12px;box-shadow:0 4px 14px rgba(30,50,20,.06);color:var(--ink)}
+.mcr-r:not(#z1){display:flex;align-items:center;gap:13px;width:100%;min-height:58px;padding:9px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none!important;box-shadow:none!important;color:var(--ink);text-align:left;text-decoration:none;box-sizing:border-box}.mcr-c>.mcr-r:last-child:not(#z1){border-bottom:0}.mcr-r i{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#E8F0DA;color:#1E4D0C}.mcr-r i.dot{width:15px;height:15px}.mcr-r i svg{width:20px;height:20px;stroke:currentColor}.mcr-r span{flex:1;min-width:0}.mcr-r span b{display:block;font:700 16px/1.25 var(--body)}.mcr-r small{display:block;font:500 14px/1.35 var(--body)!important;opacity:.78}.mcr-r em{font:700 14px var(--body);white-space:nowrap}.mcr-r em.n{font-size:16px}.mcr-r.ok em{color:#2E7D46}.mcr-r.no em{color:#A6420F}.mcr-r.no span b{opacity:.75}
+.mcr-b:not(#z1):not(#z2){display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;margin:0 0 12px;padding:8px 14px;border:0;border-radius:20px;background:var(--g)!important;color:#fff!important;font:700 16.5px/1.25 var(--body);text-align:center;text-decoration:none;box-sizing:border-box}.mcr-b.w:not(#z1):not(#z2){background:var(--card,var(--surface,#fff))!important;color:var(--ink)!important;border:1px solid var(--line)}.mcr-c .mcr-b{margin:12px 0 0!important;min-height:48px!important}
+.mcr-hd{display:flex;align-items:center;gap:13px;text-align:left}.mcr-hd i{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#E8F0DA;color:#1E4D0C}.mcr-hd svg{width:22px;height:22px;stroke:currentColor}.mcr-hd span{flex:1;min-width:0}.mcr-hd b{display:block;font:750 18px/1.25 var(--body)}.mcr-hd small{display:block;font:500 14px/1.35 var(--body)!important;opacity:.78}
+.mcr-ty:not(#z1){display:block;width:100%;padding:0 0 12px;margin:0;border:0;background:none!important;box-shadow:none!important;color:var(--ink)}.mcr-ty+.mcr-ty{border-top:1px solid var(--line)!important;border-radius:0;padding-top:12px!important}
+.mcr-p{height:9px;border-radius:5px;background:rgba(110,130,90,.18);margin:11px 0 0;overflow:hidden}.mcr-p u{display:block;height:100%;border-radius:5px;background:#4E9E5F}.mcr-p.bad u{background:#CC5A2A}
+.mcr-2{display:flex;gap:10px}.mcr-2>*{flex:1;min-width:0}.mcr-sum b{display:block;font:800 40px/1.2 var(--body)}.mcr-sum small{font:500 15px/1.4 var(--body)!important;opacity:.8}.mcr-st{display:flex;gap:2px;height:16px;border-radius:8px;overflow:hidden;margin-top:12px}.mcr-st u{display:block;min-width:4px}
+.mcr-n{font:500 15px/1.45 var(--body);color:var(--ink);opacity:.85;margin:2px 6px 14px;text-align:center}.mcr-n.l{text-align:left;margin:10px 0 0}.mcr-n.bad,.mcr-a.bad{color:#A6420F;font-weight:700;opacity:1}.mcr-a{margin:4px 0 0;font:600 16px/1.4 var(--body)}.mcr-k{font:500 14px var(--body)!important;opacity:.78}.mcr-h:not(#z1){margin:14px 6px 8px;font:700 17px var(--body)}
+.mcr-gd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 14px}.mcr-gd button:not(#z1){padding:8px 6px 10px;border:2px solid transparent;border-radius:20px;background:var(--card,var(--surface,#fff));color:var(--ink)}.mcr-gd button.sel:not(#z1){border-color:var(--g)}.mcr-gd svg{width:100%;display:block}.mcr-gd b{display:block;text-align:center;font:600 13.5px var(--body)}.mcr-cl{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:0 0 16px}.mcr-cl button:not(#z1){width:42px;height:42px;min-height:0;padding:0;border-radius:50%;border:2px solid #cfd6c6}.mcr-cl button.sel:not(#z1){outline:3px solid var(--g);outline-offset:2px}
+.mcr-i{display:block;margin:0 0 12px;min-width:0}.mcr-i>small{display:block;margin:0 4px 5px;font:600 14px var(--body)!important;opacity:.8}.mcr-i .field{width:100%;margin:0;box-sizing:border-box;min-height:50px;font-size:17px}
+.mcr-his{margin:0 0 12px}.mcr-his summary{padding:12px 6px;font:700 16px var(--body);color:var(--ink);cursor:pointer}.mcr-x:not(#z1){flex:none;width:40px;height:40px;border:0;border-radius:14px;background:rgba(120,140,100,.14);color:var(--ink);display:grid;place-items:center;padding:0}.mcr-x svg{width:17px;height:17px;stroke:currentColor}.mcr-x.sure:not(#z1){background:#C0303F;color:#fff}
+:root[data-bd="dunkel"] .mycar{--g:#2F6B1C}:root[data-bd="dunkel"] .mcr-c,:root[data-bd="dunkel"] .mcr-3 button:not(#z1),:root[data-bd="dunkel"] .mcr-l:not(#z1),:root[data-bd="dunkel"] .mcr-gd button:not(#z1){background:var(--surface,#1b231a)}:root[data-bd="dunkel"] .mcr-3 i,:root[data-bd="dunkel"] .mcr-r i:not(.dot),:root[data-bd="dunkel"] .mcr-hd i{background:rgba(255,255,255,.1);color:#DDEBC8}:root[data-bd="dunkel"] .mcr-r.ok em{color:#8FD3A0}:root[data-bd="dunkel"] .mcr-r.no em,:root[data-bd="dunkel"] .mcr-l.bad,:root[data-bd="dunkel"] .mcr-n.bad,:root[data-bd="dunkel"] .mcr-a.bad{color:#F2A77E!important}
 `);
 // v141 – Eine «Finanzen», Versicherungen mit ihren Verträgen.
 // • Die Mappe «Finanzen» (Dokumente) ist jetzt die einzige Finanzen: Reiter Überblick · Verträge · Dokumente · Steuer ·

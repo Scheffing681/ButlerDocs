@@ -417,6 +417,7 @@
   "de": "Versicherungen",
   "files": [
    "abschluss.js",
+   "auto.js",
    "behoerden-kat.js",
    "briefe.js",
    "business.js",
@@ -966,6 +967,7 @@
   "de": "Verlauf",
   "files": [
    "akte.js",
+   "auto.js",
    "kontakte-post.js"
   ]
  },
@@ -1055,6 +1057,7 @@
    "akte.js",
    "arbeit-zeit.js",
    "auto-anmelden.js",
+   "auto.js",
    "behoerden-briefe.js",
    "behoerden-termine.js",
    "behoerden.js",
@@ -1471,6 +1474,7 @@
   "de": "Unterlagen",
   "files": [
    "arbeit-zeit.js",
+   "auto.js",
    "business.js",
    "karriere2.js"
   ]
@@ -1658,6 +1662,7 @@
   "de": "Datum",
   "files": [
    "arbeit-zeit.js",
+   "auto.js",
    "behoerden-briefe.js",
    "behoerden-termine.js",
    "briefe.js",
@@ -1710,6 +1715,7 @@
   "de": "Löschen",
   "files": [
    "arbeit-zeit.js",
+   "auto.js",
    "behoerden-briefe.js",
    "behoerden-termine.js",
    "behoerden.js",
@@ -2150,6 +2156,7 @@
   "de": "heute",
   "files": [
    "arbeit-zeit.js",
+   "auto.js",
    "behoerden-termine.js",
    "behoerden.js",
    "brief-aktion.js",
@@ -2188,6 +2195,7 @@
    "fristen-ampel.js",
    "kalender-nz.js",
    "kauf-gesund.js",
+   "kontakte-neu.js",
    "kontakte-post.js",
    "mappe-sache.js",
    "post.js",
@@ -2215,7 +2223,8 @@
   "ru": "добавить",
   "de": "hinzufügen",
   "files": [
-   "areas-glas.js"
+   "areas-glas.js",
+   "auto.js"
   ]
  },
  "scan": {
@@ -2601,6 +2610,1246 @@
   "de": "Schritt %n abhaken",
   "files": [
    "auto-anmelden.js"
+  ]
+ },
+ "My car": {
+  "ru": "Моя машина",
+  "de": "Mein Auto",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Add a car": {
+  "ru": "Добавить машину",
+  "de": "Auto hinzufügen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Another car": {
+  "ru": "Ещё одна машина",
+  "de": "Weiteres Auto",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Enter your car and Butler works out costs, oil, tyres and trips.": {
+  "ru": "Впишите свою машину, и Butler посчитает расходы, масло, шины и поездки.",
+  "de": "Tragen Sie Ihr Auto ein. Butler rechnet dann Kosten, Öl, Reifen und Fahrten aus.",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Photo": {
+  "ru": "Фото",
+  "de": "Foto",
+  "files": [
+   "auto.js",
+   "familie-dok.js",
+   "klar.js",
+   "post.js"
+  ]
+ },
+ "Photo of the car": {
+  "ru": "Фото машины",
+  "de": "Foto vom Auto",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Take a photo": {
+  "ru": "Сфотографировать",
+  "de": "Fotografieren",
+  "files": [
+   "auto.js",
+   "familie-dok.js"
+  ]
+ },
+ "Best from the side": {
+  "ru": "Встаньте сбоку от машины",
+  "de": "Am besten von der Seite",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Choose from gallery": {
+  "ru": "Выбрать из галереи",
+  "de": "Aus der Galerie wählen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "A photo already on the phone": {
+  "ru": "Фото, которое уже есть в телефоне",
+  "de": "Ein Foto, das schon auf dem Telefon ist",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Or a drawing": {
+  "ru": "Или готовый рисунок",
+  "de": "Oder eine Zeichnung",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Saloon": {
+  "ru": "Седан",
+  "de": "Limousine",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Estate": {
+  "ru": "Универсал",
+  "de": "Kombi",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "SUV": {
+  "ru": "Внедорожник",
+  "de": "Geländewagen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Small car": {
+  "ru": "Малая",
+  "de": "Kleinwagen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Van": {
+  "ru": "Фургон",
+  "de": "Transporter",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Coupé": {
+  "ru": "Купе",
+  "de": "Coupé",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Costs me per month": {
+  "ru": "Стоит мне в месяц",
+  "de": "Kostet mich im Monat",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "details": {
+  "ru": "подробно",
+  "de": "im Einzelnen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Work out the costs": {
+  "ru": "Посчитать расходы",
+  "de": "Kosten ausrechnen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Upkeep": {
+  "ru": "Сервис",
+  "de": "Service",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Trip": {
+  "ru": "Поездка",
+  "de": "Fahrt",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Car details": {
+  "ru": "Данные машины",
+  "de": "Angaben zum Auto",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "All fine. The next date will show here.": {
+  "ru": "Всё в порядке. Ближайшие сроки покажу здесь.",
+  "de": "Alles in Ordnung. Den nächsten Termin zeige ich hier.",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Enter the mileage first, then I work out oil and tyres.": {
+  "ru": "Сначала впишите пробег, тогда я посчитаю масло и шины.",
+  "de": "Tragen Sie zuerst den Kilometerstand ein, dann rechne ich Öl und Reifen aus.",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "in %n days": {
+  "ru": "через %n дн.",
+  "de": "in %n Tagen",
+  "files": [
+   "auto.js",
+   "behoerden-termine.js",
+   "fahrzeuge.js",
+   "kalender-nz.js",
+   "kontakte-post.js",
+   "raum.js",
+   "scan-ergebnis.js",
+   "start-glas.js",
+   "start.js",
+   "suche-smart.js"
+  ]
+ },
+ "overdue": {
+  "ru": "просрочено",
+  "de": "überfällig",
+  "files": [
+   "auto.js",
+   "business.js",
+   "fahrzeuge.js",
+   "fristen-ampel.js",
+   "kalender-nz.js",
+   "scan-ergebnis.js",
+   "start-einfach.js",
+   "start-glas.js",
+   "start.js"
+  ]
+ },
+ "there": {
+  "ru": "есть",
+  "de": "vorhanden",
+  "files": [
+   "auto.js",
+   "briefe.js",
+   "nachlass-plus.js",
+   "vorsorge.js"
+  ]
+ },
+ "Add a paper for the car": {
+  "ru": "Добавить документ на машину",
+  "de": "Papier zum Auto hinzufügen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Other papers": {
+  "ru": "Другие бумаги",
+  "de": "Weitere Papiere",
+  "files": [
+   "auto.js",
+   "karriere2.js"
+  ]
+ },
+ "All papers in this area": {
+  "ru": "Все бумаги раздела",
+  "de": "Alle Papiere des Bereichs",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Driving licence": {
+  "ru": "Водительские права",
+  "de": "Führerschein",
+  "files": [
+   "auto.js",
+   "reisen.js",
+   "wallet.js"
+  ]
+ },
+ "Registration, part I": {
+  "ru": "Свидетельство, часть I",
+  "de": "Fahrzeugschein",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "The paper kept in the car": {
+  "ru": "Бумага, которая лежит в машине",
+  "de": "Das Papier, das im Auto mitfährt",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Registration, part II": {
+  "ru": "Свидетельство, часть II",
+  "de": "Fahrzeugbrief",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "The paper kept at home": {
+  "ru": "Бумага, которая лежит дома",
+  "de": "Das Papier, das zu Hause bleibt",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Inspection report": {
+  "ru": "Отчёт о техосмотре",
+  "de": "Bericht der Hauptuntersuchung",
+  "files": [
+   "auto.js",
+   "mappen.js"
+  ]
+ },
+ "Garage invoices": {
+  "ru": "Счета из мастерской",
+  "de": "Rechnungen der Werkstatt",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Purchase contract": {
+  "ru": "Договор покупки",
+  "de": "Kaufvertrag",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Choose a file": {
+  "ru": "Выбрать файл",
+  "de": "Datei auswählen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Link an existing one": {
+  "ru": "Связать имеющийся",
+  "de": "Vorhandenes verknüpfen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "The paper is already in the app": {
+  "ru": "Документ уже есть в приложении",
+  "de": "Das Papier ist schon in der App",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "New contract": {
+  "ru": "Новый договор",
+  "de": "Neuer Vertrag",
+  "files": [
+   "auto.js",
+   "finanz-mappe.js"
+  ]
+ },
+ "Insurance, loan or leasing": {
+  "ru": "Страховка, кредит или лизинг",
+  "de": "Versicherung, Kredit oder Leasing",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "The next paper goes to “My car”": {
+  "ru": "Следующий документ запишу в «Моя машина»",
+  "de": "Das nächste Papier lege ich bei «Mein Auto» ab",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Added to the car": {
+  "ru": "Добавлено к машине",
+  "de": "Beim Auto abgelegt",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Oil": {
+  "ru": "Масло",
+  "de": "Öl",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "%n km until the change": {
+  "ru": "До замены %n км",
+  "de": "Noch %n km bis zum Wechsel",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Oil change is due": {
+  "ru": "Пора менять масло",
+  "de": "Ölwechsel ist fällig",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "When was the last oil change?": {
+  "ru": "Когда меняли последний раз?",
+  "de": "Wann war der letzte Ölwechsel?",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Oil changed": {
+  "ru": "Масло поменяли",
+  "de": "Öl wurde gewechselt",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Change the oil every": {
+  "ru": "Масло менять каждые",
+  "de": "Öl wechseln alle",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "or by %d": {
+  "ru": "или до %d",
+  "de": "oder bis %d",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Last change: %d": {
+  "ru": "Последняя замена: %d",
+  "de": "Letzter Wechsel: %d",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Tyres": {
+  "ru": "Шины",
+  "de": "Reifen",
+  "files": [
+   "auto.js",
+   "fahrzeuge.js"
+  ]
+ },
+ "Summer tyres": {
+  "ru": "Летние",
+  "de": "Sommerreifen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Winter tyres": {
+  "ru": "Зимние",
+  "de": "Winterreifen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "All-season tyres": {
+  "ru": "Всесезонные",
+  "de": "Ganzjahresreifen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "fitted": {
+  "ru": "стоят на машине",
+  "de": "montiert",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "stored": {
+  "ru": "лежат",
+  "de": "eingelagert",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Good for %n km more": {
+  "ru": "Хватит ещё на %n км",
+  "de": "Halten noch %n km",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "New tyres are due": {
+  "ru": "Пора купить новые",
+  "de": "Neue Reifen sind fällig",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Tyres are older than %n years, please check": {
+  "ru": "Шинам больше %n лет, проверьте их",
+  "de": "Reifen sind älter als %n Jahre, bitte prüfen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Enter tyres": {
+  "ru": "Записать шины",
+  "de": "Reifen eintragen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Switch to: %k": {
+  "ru": "Поменять на: %k",
+  "de": "Wechseln auf: %k",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Which tyres": {
+  "ru": "Какие шины",
+  "de": "Welche Reifen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Bought on": {
+  "ru": "Куплены",
+  "de": "Gekauft am",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Mileage when bought, km": {
+  "ru": "Пробег при покупке, км",
+  "de": "Kilometerstand beim Kauf",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Last about … km": {
+  "ru": "На сколько км хватает",
+  "de": "Halten etwa … km",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Usually 40,000 km. You can change it.": {
+  "ru": "Обычно 40 000 км. Можно поправить.",
+  "de": "Üblich sind 40.000 km. Sie können es ändern.",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Fitted now": {
+  "ru": "Стоят на машине сейчас",
+  "de": "Jetzt montiert",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Delete these tyres": {
+  "ru": "Удалить эти шины",
+  "de": "Diese Reifen löschen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Vehicle inspection": {
+  "ru": "Техосмотр",
+  "de": "Hauptuntersuchung",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Inspection passed": {
+  "ru": "Техосмотр пройден",
+  "de": "Untersuchung bestanden",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Enter the next date": {
+  "ru": "Впишите дату следующего",
+  "de": "Nächsten Termin eintragen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Next date": {
+  "ru": "Следующий до",
+  "de": "Nächster Termin",
+  "files": [
+   "auto.js",
+   "behoerden-termine.js",
+   "fahrzeuge.js"
+  ]
+ },
+ "Consumption": {
+  "ru": "Расход топлива",
+  "de": "Verbrauch",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Real consumption from your refuelling": {
+  "ru": "Настоящий расход, по Вашим заправкам",
+  "de": "Echter Verbrauch aus Ihren Tankfüllungen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Enter two full refuellings and Butler works out the real consumption": {
+  "ru": "Запишите две полные заправки, и Butler посчитает настоящий расход",
+  "de": "Zwei volle Tankfüllungen eintragen, dann rechnet Butler den echten Verbrauch aus",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "maker states %n": {
+  "ru": "по паспорту %n",
+  "de": "laut Hersteller %n",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Refuel": {
+  "ru": "Заправка",
+  "de": "Tanken",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Charge": {
+  "ru": "Зарядка",
+  "de": "Laden",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Litres": {
+  "ru": "Литры",
+  "de": "Liter",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Kilowatt hours": {
+  "ru": "Киловатт-часы",
+  "de": "Kilowattstunden",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Fill the tank completely, otherwise the figure is inexact.": {
+  "ru": "Заправляйте до полного бака, иначе расход будет неточным.",
+  "de": "Bitte volltanken, sonst wird der Verbrauch ungenau.",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Oil change": {
+  "ru": "Замена масла",
+  "de": "Ölwechsel",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Repair": {
+  "ru": "Ремонт",
+  "de": "Reparatur",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Enter a repair": {
+  "ru": "Записать ремонт",
+  "de": "Reparatur eintragen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Mileage, km": {
+  "ru": "Пробег, км",
+  "de": "Kilometerstand",
+  "files": [
+   "auto.js",
+   "fahrzeuge.js",
+   "nachlass-plus.js"
+  ]
+ },
+ "Paid, €": {
+  "ru": "Сколько заплатили, €",
+  "de": "Bezahlt, €",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "What was done": {
+  "ru": "Что сделали",
+  "de": "Was wurde gemacht",
+  "files": [
+   "auto.js",
+   "fahrzeuge.js",
+   "kauf-gesund.js"
+  ]
+ },
+ "Saved": {
+  "ru": "Сохранено",
+  "de": "Gespeichert",
+  "files": [
+   "auto.js",
+   "behoerden.js",
+   "briefe.js",
+   "business.js",
+   "fahrzeuge.js",
+   "kalender-nz.js",
+   "kontakte-neu.js",
+   "nachlass-plus.js",
+   "seiten.js",
+   "steuer-plus.js",
+   "steuerzentrum.js",
+   "stimme-gespraech.js",
+   "werkzeuge.js"
+  ]
+ },
+ "Delete entry?": {
+  "ru": "Удалить запись?",
+  "de": "Eintrag löschen?",
+  "files": [
+   "auto.js",
+   "passwoerter.js"
+  ]
+ },
+ "Car costs": {
+  "ru": "Расходы на машину",
+  "de": "Kosten für das Auto",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Average per month": {
+  "ru": "В среднем в месяц",
+  "de": "Im Schnitt pro Monat",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "%n per year": {
+  "ru": "%n в год",
+  "de": "%n im Jahr",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "%n cents per kilometre": {
+  "ru": "%n центов за километр",
+  "de": "%n Cent je Kilometer",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Fuel": {
+  "ru": "Топливо",
+  "de": "Kraftstoff",
+  "files": [
+   "auto.js",
+   "vertraege-abos.js"
+  ]
+ },
+ "From your refuelling": {
+  "ru": "По Вашим заправкам",
+  "de": "Aus Ihren Tankfüllungen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "From your expenses": {
+  "ru": "Из раздела «Расходы»",
+  "de": "Aus Ihren Ausgaben",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "From the contract": {
+  "ru": "Из договора",
+  "de": "Aus dem Vertrag",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Oil, tyres, repairs": {
+  "ru": "Масло, шины, ремонт",
+  "de": "Öl, Reifen, Reparaturen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Last 12 months": {
+  "ru": "За последние 12 месяцев",
+  "de": "Letzte 12 Monate",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Add a cost": {
+  "ru": "Добавить расход",
+  "de": "Ausgabe hinzufügen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Kind of cost": {
+  "ru": "На что",
+  "de": "Wofür",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Car tax": {
+  "ru": "Налог на машину",
+  "de": "Kfz-Steuer",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Parking or garage": {
+  "ru": "Парковка или гараж",
+  "de": "Parken oder Garage",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Loan or leasing": {
+  "ru": "Кредит или лизинг",
+  "de": "Kredit oder Leasing",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Car wash": {
+  "ru": "Мойка",
+  "de": "Autowäsche",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Motoring club": {
+  "ru": "Автоклуб",
+  "de": "Automobilclub",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "How often": {
+  "ru": "Как часто",
+  "de": "Wie oft",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Every month": {
+  "ru": "Каждый месяц",
+  "de": "Jeden Monat",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Every 3 months": {
+  "ru": "Раз в 3 месяца",
+  "de": "Alle 3 Monate",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Every half year": {
+  "ru": "Раз в полгода",
+  "de": "Halbjährlich",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Once a year": {
+  "ru": "Раз в год",
+  "de": "Einmal im Jahr",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Every 2 years": {
+  "ru": "Раз в 2 года",
+  "de": "Alle 2 Jahre",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Still empty. Add the first cost or refuelling.": {
+  "ru": "Пока пусто. Добавьте первый расход или заправку.",
+  "de": "Noch leer. Fügen Sie die erste Ausgabe oder Tankfüllung hinzu.",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Which car does this belong to?": {
+  "ru": "К какой машине относится?",
+  "de": "Zu welchem Auto gehört das?",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Make": {
+  "ru": "Марка",
+  "de": "Marke",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Model": {
+  "ru": "Модель",
+  "de": "Modell",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Year": {
+  "ru": "Год выпуска",
+  "de": "Baujahr",
+  "files": [
+   "auto.js",
+   "business-plus.js",
+   "business.js",
+   "finanzen2.js",
+   "kalender-nz.js",
+   "karriere2.js"
+  ]
+ },
+ "Number plate": {
+  "ru": "Номер машины",
+  "de": "Kennzeichen",
+  "files": [
+   "auto.js",
+   "nachlass-plus.js"
+  ]
+ },
+ "Stated consumption per 100 km": {
+  "ru": "Расход по паспорту, на 100 км",
+  "de": "Verbrauch laut Hersteller, je 100 km",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Petrol": {
+  "ru": "Бензин",
+  "de": "Benzin",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Diesel": {
+  "ru": "Дизель",
+  "de": "Diesel",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Electric": {
+  "ru": "Электро",
+  "de": "Elektro",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Hybrid": {
+  "ru": "Гибрид",
+  "de": "Hybrid",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Gas": {
+  "ru": "Газ",
+  "de": "Gas",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "%n km or 1 year": {
+  "ru": "%n км или 1 год",
+  "de": "%n km oder 1 Jahr",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "%n km or 2 years": {
+  "ru": "%n км или 2 года",
+  "de": "%n km oder 2 Jahre",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Please enter make or model": {
+  "ru": "Впишите марку или модель",
+  "de": "Bitte Marke oder Modell eintragen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Other make": {
+  "ru": "Другая марка",
+  "de": "Andere Marke",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Car is sold": {
+  "ru": "Машина продана",
+  "de": "Auto ist verkauft",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Really sold? Tap again": {
+  "ru": "Точно продана? Нажмите ещё раз",
+  "de": "Wirklich verkauft? Nochmals tippen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "More details": {
+  "ru": "Ещё данные",
+  "de": "Weitere Angaben",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Choose": {
+  "ru": "Выбрать",
+  "de": "Auswählen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Starting point": {
+  "ru": "Откуда",
+  "de": "Von",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Destination": {
+  "ru": "Куда",
+  "de": "Nach",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "One way": {
+  "ru": "В одну сторону",
+  "de": "Einfache Fahrt",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Return": {
+  "ru": "Туда и обратно",
+  "de": "Hin und zurück",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Back after … days": {
+  "ru": "Вернусь через, дней",
+  "de": "Zurück nach … Tagen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Work it out": {
+  "ru": "Посчитать",
+  "de": "Ausrechnen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Working it out …": {
+  "ru": "Считаю …",
+  "de": "Ich rechne …",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Not found: %n. Please check the spelling.": {
+  "ru": "Не нашёл: %n. Проверьте, как написан город.",
+  "de": "Nicht gefunden: %n. Bitte die Schreibweise prüfen.",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "This place is not in my list. Searching needs the internet.": {
+  "ru": "Этого города нет в моём списке, а для поиска нужен интернет.",
+  "de": "Dieser Ort fehlt in meiner Liste. Für die Suche braucht es Internet.",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "I cannot work out the way there.": {
+  "ru": "Туда я не могу посчитать дорогу.",
+  "de": "Dorthin kann ich den Weg nicht berechnen.",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Change distance, consumption and price": {
+  "ru": "Поправить километры, расход и цену",
+  "de": "Kilometer, Verbrauch und Preis ändern",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "The trip costs about": {
+  "ru": "Поездка обойдётся примерно в",
+  "de": "Die Fahrt kostet etwa",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Distance": {
+  "ru": "Дорога",
+  "de": "Strecke",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Kilometres (can be changed)": {
+  "ru": "Километры (можно поправить)",
+  "de": "Kilometer (änderbar)",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "about %n h at the wheel": {
+  "ru": "около %n ч за рулём",
+  "de": "etwa %n Std. am Steuer",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Price per litre, €": {
+  "ru": "Цена за литр, €",
+  "de": "Preis je Liter, €",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Price per kWh, €": {
+  "ru": "Цена за кВт·ч, €",
+  "de": "Preis je kWh, €",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Consumption per 100 km": {
+  "ru": "Расход на 100 км",
+  "de": "Verbrauch je 100 km",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Tolls": {
+  "ru": "Платные дороги",
+  "de": "Maut",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "No tolls": {
+  "ru": "Платных дорог нет",
+  "de": "Keine Maut",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "%n-day vignette": {
+  "ru": "виньетка на %n дн.",
+  "de": "Vignette für %n Tage",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "annual vignette": {
+  "ru": "виньетка на год",
+  "de": "Jahresvignette",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "toll sections": {
+  "ru": "платные участки",
+  "de": "Mautstrecken",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Tolls are possible here too, please check: %n": {
+  "ru": "Здесь тоже бывает плата за дороги, проверьте: %n",
+  "de": "Auch hier kann Maut anfallen, bitte prüfen: %n",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Distances and prices are approximate, for cars up to 3.5 t. As of 29 Dec 2026. Tap a country to open the official site.": {
+  "ru": "Километры и цены примерные, для машины до 3,5 т. Цены на 29.12.2026. Нажмите на страну, откроется официальный сайт.",
+  "de": "Kilometer und Preise sind ungefähr, für Autos bis 3,5 t. Stand 29.12.2026. Tippen Sie auf ein Land, dann öffnet sich die offizielle Seite.",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Open the route in maps": {
+  "ru": "Открыть дорогу в картах",
+  "de": "Route in der Karte öffnen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "After the trip": {
+  "ru": "После поездки",
+  "de": "Nach der Fahrt",
+  "files": [
+   "auto.js",
+   "reisen.js"
+  ]
+ },
+ "Oil good for another %n km": {
+  "ru": "Масла хватит ещё на %n км",
+  "de": "Öl reicht noch %n km",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Better change the oil before the trip": {
+  "ru": "Масло лучше поменять до поездки",
+  "de": "Besser vor der Fahrt Öl wechseln",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Tyres good for another %n km": {
+  "ru": "Шин хватит ещё на %n км",
+  "de": "Reifen reichen noch %n km",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "Better check the tyres before the trip": {
+  "ru": "Шины лучше проверить до поездки",
+  "de": "Reifen besser vor der Fahrt prüfen",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "l": {
+  "ru": "л",
+  "de": "l",
+  "files": [
+   "auto.js"
+  ]
+ },
+ "km": {
+  "ru": "км",
+  "de": "km",
+  "files": [
+   "auto.js"
   ]
  },
  "Looks like a letter from: %o": {
@@ -3721,21 +4970,6 @@
    "behoerden-termine.js"
   ]
  },
- "in %n days": {
-  "ru": "через %n дн.",
-  "de": "in %n Tagen",
-  "files": [
-   "behoerden-termine.js",
-   "fahrzeuge.js",
-   "kalender-nz.js",
-   "kontakte-post.js",
-   "raum.js",
-   "scan-ergebnis.js",
-   "start-glas.js",
-   "start.js",
-   "suche-smart.js"
-  ]
- },
  "past": {
   "ru": "прошло",
   "de": "vorbei",
@@ -3835,14 +5069,6 @@
    "behoerden-termine.js",
    "briefe.js",
    "werkzeuge.js"
-  ]
- },
- "Next date": {
-  "ru": "Следующий срок",
-  "de": "Nächste Frist",
-  "files": [
-   "behoerden-termine.js",
-   "fahrzeuge.js"
   ]
  },
  "Repeat": {
@@ -4446,24 +5672,6 @@
   "de": "Auf die Startseite",
   "files": [
    "behoerden.js"
-  ]
- },
- "Saved": {
-  "ru": "Сохранено",
-  "de": "Gespeichert",
-  "files": [
-   "behoerden.js",
-   "briefe.js",
-   "business.js",
-   "fahrzeuge.js",
-   "kalender-nz.js",
-   "kontakte-neu.js",
-   "nachlass-plus.js",
-   "seiten.js",
-   "steuer-plus.js",
-   "steuerzentrum.js",
-   "stimme-gespraech.js",
-   "werkzeuge.js"
   ]
  },
  "Please enter a name": {
@@ -6659,15 +7867,6 @@
    "briefe.js"
   ]
  },
- "there": {
-  "ru": "есть",
-  "de": "vorhanden",
-  "files": [
-   "briefe.js",
-   "nachlass-plus.js",
-   "vorsorge.js"
-  ]
- },
  "missing": {
   "ru": "не хватает",
   "de": "fehlt",
@@ -6978,17 +8177,6 @@
    "ueberblick.js"
   ]
  },
- "Year": {
-  "ru": "Год",
-  "de": "Jahr",
-  "files": [
-   "business-plus.js",
-   "business.js",
-   "finanzen2.js",
-   "kalender-nz.js",
-   "karriere2.js"
-  ]
- },
  "Create PDF": {
   "ru": "Создать PDF",
   "de": "PDF erstellen",
@@ -7215,20 +8403,6 @@
   "de": "offen",
   "files": [
    "business.js"
-  ]
- },
- "overdue": {
-  "ru": "просрочен",
-  "de": "überfällig",
-  "files": [
-   "business.js",
-   "fahrzeuge.js",
-   "fristen-ampel.js",
-   "kalender-nz.js",
-   "scan-ergebnis.js",
-   "start-einfach.js",
-   "start-glas.js",
-   "start.js"
   ]
  },
  "cancelled": {
@@ -10650,13 +11824,6 @@
    "kauf-gesund.js"
   ]
  },
- "Tyres": {
-  "ru": "Шины",
-  "de": "Reifen",
-  "files": [
-   "fahrzeuge.js"
-  ]
- },
  "Mileage & history": {
   "ru": "Пробег и история",
   "de": "Kilometer & Verlauf",
@@ -10678,28 +11845,12 @@
    "fahrzeuge.js"
   ]
  },
- "Mileage, km": {
-  "ru": "Пробег, км",
-  "de": "Kilometerstand",
-  "files": [
-   "fahrzeuge.js",
-   "nachlass-plus.js"
-  ]
- },
  "Amount, €": {
   "ru": "Сумма, €",
   "de": "Betrag, €",
   "files": [
    "fahrzeuge.js",
    "finanzen.js"
-  ]
- },
- "What was done": {
-  "ru": "Что сделано",
-  "de": "Was wurde gemacht",
-  "files": [
-   "fahrzeuge.js",
-   "kauf-gesund.js"
   ]
  },
  "Next MOT set in 24 months": {
@@ -10918,22 +12069,6 @@
  "No documents yet. Tap «Add» and scan.": {
   "ru": "Пока нет документов. Нажмите «Добавить» и отсканируйте.",
   "de": "Noch keine Dokumente. Tippen Sie auf «Hinzufügen» und scannen Sie.",
-  "files": [
-   "familie-dok.js"
-  ]
- },
- "Photo": {
-  "ru": "Фото",
-  "de": "Foto",
-  "files": [
-   "familie-dok.js",
-   "klar.js",
-   "post.js"
-  ]
- },
- "Take a photo": {
-  "ru": "Снять камерой",
-  "de": "Mit der Kamera",
   "files": [
    "familie-dok.js"
   ]
@@ -11298,13 +12433,6 @@
  "New insurance": {
   "ru": "Новая страховка",
   "de": "Neue Versicherung",
-  "files": [
-   "finanz-mappe.js"
-  ]
- },
- "New contract": {
-  "ru": "Новый договор",
-  "de": "Neuer Vertrag",
   "files": [
    "finanz-mappe.js"
   ]
@@ -12959,13 +14087,6 @@
  "Education & certificates": {
   "ru": "Образование и аттестаты",
   "de": "Ausbildung & Abschlüsse",
-  "files": [
-   "karriere2.js"
-  ]
- },
- "Other papers": {
-  "ru": "Другие документы",
-  "de": "Weitere Unterlagen",
   "files": [
    "karriere2.js"
   ]
@@ -16288,13 +17409,6 @@
    "mappen.js"
   ]
  },
- "Inspection report": {
-  "ru": "Отчёт о техосмотре",
-  "de": "HU-Bericht (TÜV)",
-  "files": [
-   "mappen.js"
-  ]
- },
  "latest, still valid": {
   "ru": "последний, действующий",
   "de": "letzter, noch gültig",
@@ -17325,13 +18439,6 @@
  "Rental income per month, €": {
   "ru": "Доход от аренды в месяц, €",
   "de": "Mieteinnahmen pro Monat, €",
-  "files": [
-   "nachlass-plus.js"
-  ]
- },
- "Number plate": {
-  "ru": "Номерной знак",
-  "de": "Kennzeichen",
   "files": [
    "nachlass-plus.js"
   ]
@@ -18521,13 +19628,6 @@
    "passwoerter.js"
   ]
  },
- "Delete entry?": {
-  "ru": "Удалить запись?",
-  "de": "Eintrag löschen?",
-  "files": [
-   "passwoerter.js"
-  ]
- },
  "Hidden again in %n s": {
   "ru": "Скроется через %n с",
   "de": "Wird in %n s wieder versteckt",
@@ -19314,14 +20414,6 @@
    "reisen.js"
   ]
  },
- "Driving licence": {
-  "ru": "Водительские права",
-  "de": "Führerschein",
-  "files": [
-   "reisen.js",
-   "wallet.js"
-  ]
- },
  "European health card (EHIC)": {
   "ru": "Европейская медкарта (EHIC)",
   "de": "Europäische Krankenkarte (EHIC)",
@@ -19563,13 +20655,6 @@
  "Glasses / sunglasses": {
   "ru": "Очки / солнечные очки",
   "de": "Brille / Sonnenbrille",
-  "files": [
-   "reisen.js"
-  ]
- },
- "After the trip": {
-  "ru": "После поездки",
-  "de": "Nach der Reise",
   "files": [
    "reisen.js"
   ]
@@ -23725,13 +24810,6 @@
  "Groceries": {
   "ru": "Продукты",
   "de": "Lebensmittel",
-  "files": [
-   "vertraege-abos.js"
-  ]
- },
- "Fuel": {
-  "ru": "Бензин",
-  "de": "Tanken",
   "files": [
    "vertraege-abos.js"
   ]

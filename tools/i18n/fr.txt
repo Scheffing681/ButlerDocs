@@ -3509,3 +3509,153 @@
 3507	Supprimer le contact
 3508	Encore vide. Ajoutez le premier contact.
 3509	par mois
+3510	Ma voiture
+3511	Ajouter une voiture
+3512	Une autre voiture
+3513	Saisissez votre voiture et Butler calcule les frais, l’huile, les pneus et les trajets.
+3514	Photo de la voiture
+3515	De préférence de côté
+3516	Choisir dans la galerie
+3517	Une photo déjà dans le téléphone
+3518	Ou un dessin
+3519	Berline
+3520	Break
+3521	SUV
+3522	Citadine
+3523	Fourgon
+3524	Coupé
+3525	Me coûte par mois
+3526	détails
+3527	Calculer les frais
+3528	Trajet
+3529	Données de la voiture
+3530	Tout va bien. La prochaine échéance s’affichera ici.
+3531	Saisissez d’abord le kilométrage, je calculerai ensuite l’huile et les pneus.
+3532	Ajouter un document pour la voiture
+3533	Tous les documents de cette rubrique
+3534	Certificat d’immatriculation, partie I
+3535	Le papier qui reste dans la voiture
+3536	Certificat d’immatriculation, partie II
+3537	Le papier qui reste à la maison
+3538	Factures du garage
+3539	Contrat d’achat
+3540	Choisir un fichier
+3541	Associer un document existant
+3542	Le document est déjà dans l’application
+3543	Assurance, crédit ou leasing
+3544	Le prochain document ira dans «Ma voiture»
+3545	Ajouté à la voiture
+3546	Huile
+3547	Vidange dans %n km
+3548	La vidange est à faire
+3549	Quand a eu lieu la dernière vidange ?
+3550	Vidange faite
+3551	Vidange tous les
+3552	ou avant le %d
+3553	Dernier changement : %d
+3554	montés
+3555	rangés
+3556	Encore bons pour %n km
+3557	Il faut de nouveaux pneus
+3558	Pneus de plus de %n ans, à vérifier
+3559	Noter des pneus
+3560	Passer à : %k
+3561	Quels pneus
+3562	Achetés le
+3563	Kilométrage à l’achat
+3564	Durent environ … km
+3565	En général 40 000 km. Vous pouvez le modifier.
+3566	Montés actuellement
+3567	Supprimer ces pneus
+3568	Contrôle technique réussi
+3569	Saisir la prochaine date
+3570	Consommation
+3571	Consommation réelle d’après vos pleins
+3572	Notez deux pleins complets et Butler calcule la consommation réelle
+3573	selon le constructeur %n
+3574	Plein
+3575	Recharge
+3576	Litres
+3577	Kilowattheures
+3578	Faites le plein complet, sinon le résultat sera inexact.
+3579	Vidange
+3580	Réparation
+3581	Noter une réparation
+3582	Payé, €
+3583	Frais de voiture
+3584	Moyenne par mois
+3585	%n par an
+3586	%n centimes par kilomètre
+3587	D’après vos pleins
+3588	D’après vos dépenses
+3589	D’après le contrat
+3590	Huile, pneus, réparations
+3591	12 derniers mois
+3592	Ajouter un frais
+3593	Taxe automobile
+3594	Parking ou garage
+3595	Crédit ou leasing
+3596	Lavage
+3597	Club automobile
+3598	À quelle fréquence
+3599	Tous les mois
+3600	Tous les 3 mois
+3601	Tous les six mois
+3602	Une fois par an
+3603	Tous les 2 ans
+3604	Encore vide. Ajoutez le premier frais ou plein.
+3605	À quelle voiture cela se rapporte-t-il ?
+3606	Marque
+3607	Modèle
+3608	Consommation annoncée aux 100 km
+3609	Essence
+3610	Diesel
+3611	Électrique
+3612	Hybride
+3613	Gaz
+3614	%n km ou 1 an
+3615	%n km ou 2 ans
+3616	Veuillez saisir la marque ou le modèle
+3617	Autre marque
+3618	Voiture vendue
+3619	Vraiment vendue ? Touchez encore
+3620	Autres données
+3621	Choisir
+3622	Aller simple
+3623	Aller-retour
+3624	Retour après … jours
+3625	Calculer
+3626	Calcul en cours …
+3627	Introuvable : %n. Vérifiez l’orthographe.
+3628	Ce lieu n’est pas dans ma liste. La recherche nécessite Internet.
+3629	Je ne peux pas calculer ce trajet.
+3630	Modifier distance, consommation et prix
+3631	Le trajet coûte environ
+3632	Distance
+3633	Kilomètres (modifiables)
+3634	environ %n h au volant
+3635	Prix au litre, €
+3636	Prix du kWh, €
+3637	Consommation aux 100 km
+3638	Péages
+3639	Pas de péage
+3640	vignette %n jours
+3641	vignette annuelle
+3642	tronçons à péage
+3643	Des péages sont possibles ici aussi, à vérifier : %n
+3644	Distances et prix approximatifs, pour voitures jusqu’à 3,5 t. État au 29.12.2026. Touchez un pays pour ouvrir le site officiel.
+3645	Ouvrir l’itinéraire dans la carte
+3646	Huile bonne pour encore %n km
+3647	Mieux vaut faire la vidange avant le départ
+3648	Pneus bons pour encore %n km
+3649	Mieux vaut vérifier les pneus avant le départ
+3650	l
+3651	km
+3652	Entretien
+3653	Pneus d’été
+3654	Pneus d’hiver
+3655	Pneus toutes saisons
+3656	Contrôle technique
+3657	Type de frais
+3658	Départ
+3659	Arrivée

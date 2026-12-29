@@ -3509,3 +3509,153 @@
 3507	Borrar contacto
 3508	Aún vacío. Añada el primer contacto.
 3509	al mes
+3510	Mi coche
+3511	Añadir un coche
+3512	Otro coche
+3513	Introduzca su coche y Butler calculará los gastos, el aceite, los neumáticos y los viajes.
+3514	Foto del coche
+3515	Mejor de lado
+3516	Elegir de la galería
+3517	Una foto que ya está en el teléfono
+3518	O un dibujo
+3519	Berlina
+3520	Familiar
+3521	Todoterreno
+3522	Utilitario
+3523	Furgoneta
+3524	Cupé
+3525	Me cuesta al mes
+3526	detalles
+3527	Calcular los gastos
+3528	Viaje
+3529	Datos del coche
+3530	Todo en orden. Aquí aparecerá la próxima fecha.
+3531	Introduzca primero los kilómetros y calcularé el aceite y los neumáticos.
+3532	Añadir un documento del coche
+3533	Todos los documentos de esta sección
+3534	Permiso de circulación, parte I
+3535	El papel que se lleva en el coche
+3536	Permiso de circulación, parte II
+3537	El papel que se guarda en casa
+3538	Facturas del taller
+3539	Contrato de compra
+3540	Elegir un archivo
+3541	Vincular uno existente
+3542	El documento ya está en la aplicación
+3543	Seguro, crédito o leasing
+3544	El próximo documento irá a «Mi coche»
+3545	Añadido al coche
+3546	Aceite
+3547	Faltan %n km para el cambio
+3548	Hay que cambiar el aceite
+3549	¿Cuándo fue el último cambio?
+3550	Aceite cambiado
+3551	Cambiar el aceite cada
+3552	o antes del %d
+3553	Último cambio: %d
+3554	montados
+3555	guardados
+3556	Duran %n km más
+3557	Hacen falta neumáticos nuevos
+3558	Neumáticos con más de %n años, revíselos
+3559	Anotar neumáticos
+3560	Cambiar a: %k
+3561	Qué neumáticos
+3562	Comprados el
+3563	Kilómetros al comprarlos
+3564	Duran unos … km
+3565	Normalmente 40.000 km. Puede cambiarlo.
+3566	Montados ahora
+3567	Eliminar estos neumáticos
+3568	Inspección superada
+3569	Introduzca la próxima fecha
+3570	Consumo
+3571	Consumo real según sus repostajes
+3572	Anote dos llenados completos y Butler calculará el consumo real
+3573	según el fabricante %n
+3574	Repostaje
+3575	Recarga
+3576	Litros
+3577	Kilovatios hora
+3578	Llene el depósito por completo; si no, el dato no será exacto.
+3579	Cambio de aceite
+3580	Reparación
+3581	Anotar una reparación
+3582	Pagado, €
+3583	Gastos del coche
+3584	Media al mes
+3585	%n al año
+3586	%n céntimos por kilómetro
+3587	Según sus repostajes
+3588	De sus gastos
+3589	Del contrato
+3590	Aceite, neumáticos, reparaciones
+3591	Últimos 12 meses
+3592	Añadir un gasto
+3593	Impuesto del coche
+3594	Aparcamiento o garaje
+3595	Crédito o leasing
+3596	Lavado
+3597	Club automovilístico
+3598	Con qué frecuencia
+3599	Cada mes
+3600	Cada 3 meses
+3601	Cada seis meses
+3602	Una vez al año
+3603	Cada 2 años
+3604	Aún está vacío. Añada el primer gasto o repostaje.
+3605	¿A qué coche corresponde?
+3606	Marca
+3607	Modelo
+3608	Consumo oficial por 100 km
+3609	Gasolina
+3610	Diésel
+3611	Eléctrico
+3612	Híbrido
+3613	Gas
+3614	%n km o 1 año
+3615	%n km o 2 años
+3616	Introduzca la marca o el modelo
+3617	Otra marca
+3618	Coche vendido
+3619	¿Seguro que está vendido? Toque otra vez
+3620	Más datos
+3621	Elegir
+3622	Solo ida
+3623	Ida y vuelta
+3624	Vuelta tras … días
+3625	Calcular
+3626	Calculando …
+3627	No encontrado: %n. Compruebe la ortografía.
+3628	Este lugar no está en mi lista. Para buscarlo hace falta internet.
+3629	No puedo calcular el camino hasta allí.
+3630	Cambiar distancia, consumo y precio
+3631	El viaje cuesta unos
+3632	Distancia
+3633	Kilómetros (se puede cambiar)
+3634	unas %n h al volante
+3635	Precio por litro, €
+3636	Precio por kWh, €
+3637	Consumo por 100 km
+3638	Peajes
+3639	Sin peajes
+3640	viñeta de %n días
+3641	viñeta anual
+3642	tramos de peaje
+3643	Aquí también puede haber peajes, compruébelo: %n
+3644	Distancias y precios aproximados, para coches de hasta 3,5 t. A fecha de 29.12.2026. Toque un país para abrir la página oficial.
+3645	Abrir la ruta en el mapa
+3646	El aceite dura %n km más
+3647	Mejor cambie el aceite antes del viaje
+3648	Los neumáticos duran %n km más
+3649	Mejor revise los neumáticos antes del viaje
+3650	l
+3651	km
+3652	Taller
+3653	Neumáticos de verano
+3654	Neumáticos de invierno
+3655	Neumáticos para todo el año
+3656	Inspección técnica
+3657	Tipo de gasto
+3658	Origen
+3659	Destino

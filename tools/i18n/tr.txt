@@ -3508,3 +3508,153 @@
 3507	Kişiyi sil
 3508	Henüz boş. İlk kişiyi ekleyin.
 3509	ayda
+3510	Arabam
+3511	Araba ekle
+3512	Bir araba daha
+3513	Arabanızı girin; Butler masrafları, yağı, lastikleri ve yolculukları hesaplasın.
+3514	Arabanın fotoğrafı
+3515	En iyisi yandan çekmek
+3516	Galeriden seç
+3517	Telefonda bulunan bir fotoğraf
+3518	Veya hazır bir çizim
+3519	Sedan
+3520	Station vagon
+3521	SUV
+3522	Küçük araba
+3523	Panelvan
+3524	Coupé
+3525	Aylık masrafım
+3526	ayrıntılar
+3527	Masrafları hesapla
+3528	Yolculuk
+3529	Araba bilgileri
+3530	Her şey yolunda. Bir sonraki tarih burada görünür.
+3531	Önce kilometreyi girin, sonra yağı ve lastikleri hesaplarım.
+3532	Araba için belge ekle
+3533	Bu bölümdeki tüm belgeler
+3534	Ruhsat, 1. bölüm
+3535	Arabada taşınan belge
+3536	Ruhsat, 2. bölüm
+3537	Evde saklanan belge
+3538	Servis faturaları
+3539	Satış sözleşmesi
+3540	Dosya seç
+3541	Mevcut belgeyi bağla
+3542	Belge zaten uygulamada
+3543	Sigorta, kredi veya leasing
+3544	Sonraki belgeyi «Arabam» bölümüne koyacağım
+3545	Arabaya eklendi
+3546	Yağ
+3547	Değişime %n km kaldı
+3548	Yağ değişimi zamanı geldi
+3549	Yağ en son ne zaman değişti?
+3550	Yağ değiştirildi
+3551	Yağ değişim aralığı
+3552	veya en geç %d
+3553	Son değişim: %d
+3554	takılı
+3555	depoda
+3556	Yaklaşık %n km daha gider
+3557	Yeni lastik zamanı geldi
+3558	Lastikler %n yaşından büyük, lütfen kontrol edin
+3559	Lastik kaydet
+3560	Değiştir: %k
+3561	Hangi lastikler
+3562	Satın alma tarihi
+3563	Alındığındaki kilometre
+3564	Kaç km dayanır
+3565	Genelde 40.000 km. Değiştirebilirsiniz.
+3566	Şu anda takılı
+3567	Bu lastikleri sil
+3568	Muayeneden geçti
+3569	Sonraki tarihi girin
+3570	Yakıt tüketimi
+3571	Yakıt kayıtlarınıza göre gerçek tüketim
+3572	İki kez tam depo kaydedin, Butler gerçek tüketimi hesaplasın
+3573	üretici verisi %n
+3574	Yakıt alımı
+3575	Şarj
+3576	Litre
+3577	Kilovat saat
+3578	Depoyu tam doldurun, yoksa sonuç doğru olmaz.
+3579	Yağ değişimi
+3580	Tamir
+3581	Tamir kaydet
+3582	Ödenen, €
+3583	Araba masrafları
+3584	Aylık ortalama
+3585	yılda %n
+3586	kilometre başına %n sent
+3587	Yakıt kayıtlarınızdan
+3588	Harcamalarınızdan
+3589	Sözleşmeden
+3590	Yağ, lastik, tamir
+3591	Son 12 ay
+3592	Masraf ekle
+3593	Araç vergisi
+3594	Park yeri veya garaj
+3595	Kredi veya leasing
+3596	Araba yıkama
+3597	Otomobil kulübü
+3598	Ne sıklıkta
+3599	Her ay
+3600	3 ayda bir
+3601	6 ayda bir
+3602	Yılda bir
+3603	2 yılda bir
+3604	Henüz boş. İlk masrafı veya yakıt alımını ekleyin.
+3605	Bu hangi arabaya ait?
+3606	Marka
+3607	Model
+3608	Üretici tüketimi, 100 km’de
+3609	Benzin
+3610	Dizel
+3611	Elektrikli
+3612	Hibrit
+3613	Gaz
+3614	%n km veya 1 yıl
+3615	%n km veya 2 yıl
+3616	Lütfen marka veya model girin
+3617	Başka marka
+3618	Araba satıldı
+3619	Gerçekten satıldı mı? Tekrar dokunun
+3620	Diğer bilgiler
+3621	Seçin
+3622	Tek yön
+3623	Gidiş dönüş
+3624	Kaç gün sonra dönüş
+3625	Hesapla
+3626	Hesaplanıyor …
+3627	Bulunamadı: %n. Lütfen yazımı kontrol edin.
+3628	Bu yer listemde yok. Aramak için internet gerekir.
+3629	Oraya giden yolu hesaplayamıyorum.
+3630	Kilometre, tüketim ve fiyatı değiştir
+3631	Yolculuğun yaklaşık maliyeti
+3632	Mesafe
+3633	Kilometre (değiştirilebilir)
+3634	direksiyonda yaklaşık %n saat
+3635	Litre fiyatı, €
+3636	kWh fiyatı, €
+3637	100 km’de tüketim
+3638	Otoyol ücretleri
+3639	Otoyol ücreti yok
+3640	%n günlük vinyet
+3641	yıllık vinyet
+3642	ücretli yollar
+3643	Burada da yol ücreti olabilir, lütfen kontrol edin: %n
+3644	Mesafeler ve fiyatlar yaklaşıktır, 3,5 tona kadar arabalar için. Tarih: 29.12.2026. Resmî siteyi açmak için ülkeye dokunun.
+3645	Yolu haritada aç
+3646	Yağ %n km daha yeter
+3647	Yağı yolculuktan önce değiştirmek daha iyi
+3648	Lastikler %n km daha yeter
+3649	Lastikleri yolculuktan önce kontrol etmek daha iyi
+3650	l
+3651	km
+3652	Servis
+3653	Yaz lastikleri
+3654	Kış lastikleri
+3655	Dört mevsim lastikleri
+3656	Araç muayenesi
+3657	Masraf türü
+3658	Nereden
+3659	Nereye

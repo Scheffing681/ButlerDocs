@@ -1711,18 +1711,30 @@ check('v190: Turkish says Butler (not Uşak/Kâhya) and «son tarih»; Spanish s
  Tt.R('kon');Tt.v();await W(300);const row=q('[data-act=kpopen][data-k="c:k191"]');o.photo=!!row&&!!row.querySelector('.fdav.ph');o.head=!!q('.knh');
  q('[data-act=knnew]').click();await W(200);q('[data-kf=n]').value='Anna Nachbar191';q('[data-kf=tel]').value='0171 191';q('[data-kb=g]').click();await W(100);q('[data-kno]').click();q('[data-knt]').value='Haus191';q('[data-knk]').click();await W(100);q('[data-kb=save]').click();await W(400);
  const p=G.contacts.find(c=>c.last==='Nachbar191');o.saved=!!p&&p.phone==='0171 191';o.group=[...document.querySelectorAll('.knh')].some(h=>/Haus191/.test(h.textContent));
- q('[data-act=knsort]').click();await W(100);q('[data-knv=az]').click();await W(200);const N=[...document.querySelectorAll('.kntx b')].map(b=>b.textContent);o.az=G.kon.sort==='az'&&N.length>1;
+ q('.kngrow [data-k=all]').click();await W(200);q('[data-act=knsort]').click();await W(100);q('[data-knv=az]').click();await W(200);const N=[...document.querySelectorAll('.kntx b')].map(b=>b.textContent);o.az=G.kon.sort==='az'&&N.length>1;
  Tt.R('fdoc');Tt.v();await W(300);q('[data-act=fmdnew]').click();await W(200);q('[data-act=fmdrel]').click();await W(150);q('[data-kno]').click();q('[data-knt]').value='Patentante191';q('[data-knk]').click();q('.fdin[data-fd=name]').value='Eva191';q('[data-act=fmdsave]').click();await W(400);
  const e=G.contacts.find(c=>c.first==='Eva191');o.own=!!e&&e.fam.relTxt==='Patentante191'&&/Patentante191/.test(q('.screen').innerText);
  G.contacts=JSON.parse(C0);G.kon=JSON.parse(K0);Tt.m().fdp=null;Tt.save();Tt.R('home');Tt.v();await W(300);return o});
 check('v191: contacts have photo, new contact, own group and sorting; a relation in the family can be written by hand',Object.values(r).every(x=>x===true),JSON.stringify(r))}
 /* v192: «Связать имеющийся документ» also works for a paper that hangs on a contract */
 {const r=await T(async()=>{const Tt=window.__T,W=ms=>new Promise(z=>setTimeout(z,ms)),q=s=>document.querySelector(s),it=Tt.Ke().items,l0=Tt.g().lang,o={};Tt.g().lang='ru';document.querySelectorAll('.dtsheet').forEach(x=>x.remove());
- it.push({id:'l192',title:'Papier 192',insId:'x192',files:[],pages:[],ts:Date.now()});Tt.R('archive');Tt.v();await W(300);const b=document.createElement('button');b.dataset.act='zlopen';b.dataset.k='fz';q('.screen').append(b);b.click();await W(400);
+ it.push({id:'l192',title:'Papier 192',insId:'x192',files:[],pages:[],ts:Date.now()});Tt.R('archive');Tt.v();await W(300);const b=document.createElement('button');b.dataset.act='zlopen';b.dataset.k='immo';q('.screen').append(b);b.click();await W(400);
  q('.zlfab').click();await W(200);q('.dtsheet [data-za=link]').click();await W(200);const c=q('[data-vd=l192]');o.offered=!!c;if(c){c.checked=true;q('[data-vds]').click();await W(400)}o.shown=/Papier 192/.test(q('.screen').innerText);
  q('.zlfab').click();await W(200);q('.dtsheet [data-za=link]').click();await W(200);o.once=!q('[data-vd=l192]');document.querySelectorAll('.dtsheet').forEach(x=>x.remove());
  it.splice(it.findIndex(d=>d.id==='l192'),1);Tt.g().lang=l0;Tt.save();Tt.R('home');Tt.v();await W(300);return o});
 check('v192: a linked paper appears in the section at once, also one that belongs to a contract',Object.values(r).every(x=>x===true),JSON.stringify(r))}
+/* v193: «Mein Auto» – new car, costs, oil, linked paper, trip with tolls; contact groups as a row */
+{const r=await T(async()=>{const Tt=window.__T,W=ms=>new Promise(z=>setTimeout(z,ms)),q=s=>document.querySelector(s),G=Tt.g(),l0=G.lang,o={};G.lang='de';document.querySelectorAll('.dtsheet').forEach(x=>x.remove());G.fin=G.fin||{};const A0=G.fin.assets||[];G.fin.assets=[];
+ Tt.Ke().items.push({id:'l193',title:'Papier 193',insId:'x',files:[],pages:[],ts:1});Tt.R('archive');Tt.v();await W(300);const b=document.createElement('button');b.dataset.act='zlopen';b.dataset.k='fz';q('.screen').append(b);b.click();await W(400);
+ q('.mycar [data-act=mcgo][data-k=new]').click();await W(200);q('[data-mi=modell]').value='Test 193';q('[data-mi=km]').value='50.000';q('[data-mi=l100]').value='6';q('[data-act=mcsave]').click();await W(300);const a=G.fin.assets[0];o.car=!!a&&a.vk==='fz'&&a.x.km==='50000'&&document.querySelectorAll('.mcr-3 button').length===3;
+ q('.mcr-3 [data-k=serv]').click();await W(200);q('[data-act=mcform][data-k=oil]').click();await W(100);q('[data-mf=eur]').value='120';q('[data-msv]').click();await W(300);o.oil=/15\.000 km/.test(q('.mycar').innerText)&&!!a.dl.oel&&G.events.some(e=>e.vnx===a.id+':oel');
+ q('.mycar .bgcb,.mycar [data-act=mcback]').click();await W(300);o.cost=/10 €/.test(q('.mcr-m').innerText);
+ q('.mcr-3 [data-k=docs]').click();await W(200);q('[data-act=mcadd][data-k=z1]').click();await W(150);o.last=[...document.querySelectorAll('[data-mz]')].pop().dataset.mz==='ctr';q('[data-mz=link]').click();await W(150);q('[data-vd=l193]').checked=true;q('[data-vds]').click();await W(300);o.doc=a.docs.includes('l193')&&!!q('.mcr-r.ok [class],.mcr-r.ok b')&&Tt.Ke().items.find(d=>d.id==='l193').fzK==='z1';
+ q('.mycar .bgcb,.mycar [data-act=mcback]').click();await W(300);q('.mcr-3 [data-k=trip]').click();await W(200);q('[data-mi=from]').value='Frankfurt';q('[data-mi=to]').value='Загреб';q('[data-act=mccalc]').click();await W(500);const t=q('.mycar').innerText;o.trip=/Österreich/.test(t)&&/Slowenien/.test(t)&&/Kroatien/.test(t)&&/9\d\d km/.test(t);
+ q('.mycar .bgcb,.mycar [data-act=mcback]').click();await W(200);G.events=G.events.filter(e=>!String(e.vnx||'').startsWith(a.id));G.fin.assets=A0;const it=Tt.Ke().items;it.splice(it.findIndex(d=>d.id==='l193'),1);
+ Tt.R('kon');Tt.v();await W(300);const g1=document.querySelectorAll('.kngrow button');if(g1.length){q('.kngrow [data-k=all]').click();await W(200);o.row=q('.kngrow [data-k=all]').className==='sel'}
+ G.lang=l0;Tt.save();Tt.R('home');Tt.v();await W(300);return o});
+check('v193: my car – costs, oil change, linked paper, trip with tolls; contact groups in a row',Object.values(r).every(x=>x===true),JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

@@ -1000,7 +1000,7 @@
 999	Akt urodzenia dziecka
 1000	do zasiłku rodzicielskiego – z USC
 1001	Numer podatkowy
-1002	Pana/Pani i dziecka
+1002	Twój i dziecka
 1003	Dane bankowe
 1004	IBAN – wyciąg lub karta
 1005	Chip sprawdzony
@@ -2081,7 +2081,7 @@
 2080	Samochód i transport
 2081	Rejestracja pojazdu, przegląd, prawo jazdy
 2082	Mieszkanie i energia
-2083	wynajmujący, Stadtwerke, opłata RTV
+2083	wynajmujący, prąd i woda, opłata RTV
 2084	OC, mienie domowe, ubezpieczenie auta
 2085	Edukacja i rodzina
 2086	szkoła, przedszkole, urząd ds. młodzieży
@@ -3238,7 +3238,7 @@
 3236	Powiadomienia działają.
 3237	Dotknij pióra, aby napisać, lub sfotografuj papierowy list.
 3238	Szukaj w poczcie
-3239	Pan/Pani
+3239	Ty
 3240	Listy bez adresata
 3241	jeszcze %n dni
 3242	Zobacz list
@@ -3251,7 +3251,7 @@
 3249	Adres skopiowany. Proszę wkleić go do e-maila.
 3250	Ten telefon nie może stąd wysyłać plików
 3251	Proszę mówić w swoim języku
-3252	Butler napisze z tego uprzejmy list po niemiecku. Zobaczy go Pan/Pani przed wysłaniem.
+3252	Butler napisze z tego uprzejmy list po niemiecku. Zobaczysz go przed wysłaniem.
 3253	Proszę podyktować list
 3254	Powiedziano
 3255	Butler pisze list …
@@ -3287,11 +3287,11 @@
 3285	Kolor papieru
 3286	PDF jest gotowy
 3287	Nie udało się utworzyć PDF
-3288	tyle godzin wcześniej, ile Pan/Pani chce
+3288	tyle godzin wcześniej, ile chcesz
 3289	Termin za %n godz.
 3290	Termin za godzinę
-3291	Dziś ma Pan/Pani termin
-3292	Jutro ma Pan/Pani termin
+3291	Dziś masz termin
+3292	Jutro masz termin
 3293	Termin za %n dni
 3294	W powiadomieniu nigdy nie ma, czego dotyczy. Serwer zna tylko datę i godzinę, nigdy tytuł.
 3295	Inny odbiorca
@@ -3340,7 +3340,7 @@
 3338	Nowy prosty widok
 3339	Dokumenty na wypadek nagły
 3340	Portfel
-3341	Pana/Pani portfel jest gotowy
+3341	Twój portfel jest gotowy
 3342	Dotknij, aby otworzyć
 3343	Znaleziono kart: %n
 3344	Butler znalazł je w dokumentach. Czego nie wkładać, wystarczy dotknąć.
@@ -3404,14 +3404,14 @@
 3402	W podróży
 3403	Na zakupach
 3404	W urzędzie
-3405	Proszę powiedzieć, dokąd Pan/Pani idzie
+3405	Powiedz, dokąd idziesz
 3406	Brakuje jeszcze: %l
 3407	Nie zrozumiano. Proszę wybrać.
 3408	Bezpieczna kopia
 3409	Dla kogo jest kopia?
 3410	np. zarządca budynku Meier
 3411	Zakryj numer
-3412	Butler zakryje go, jeśli go znajdzie. Potem Pan/Pani sprawdza i zakrywa resztę palcem.
+3412	Butler zakryje go, jeśli go znajdzie. Potem sprawdzasz i zakrywasz resztę palcem.
 3413	Zrób kopię
 3414	Tworzenie kopii …
 3415	Oryginał zostaje w telefonie.
@@ -3434,9 +3434,9 @@
 3432	Nie znaleziono terminu
 3433	Proszę samemu sprawdzić w liście
 3434	Do zapłaty: %a €
-3435	Otrzyma Pan/Pani: %a €
+3435	Otrzymasz: %a €
 3436	Folder „%f”
-3437	tam go Pan/Pani znajdzie
+3437	tam go znajdziesz
 3438	Tak, zapisz
 3439	Zmień coś
 3440	Jeszcze jedna strona
@@ -3450,7 +3450,7 @@
 3448	Jest w portfelu
 3449	Zdjęcie z telefonu
 3450	Pokaż wszystkie foldery
-3451	Tu pojawią się Pana/Pani dokumenty. Proszę zacząć od pierwszego.
+3451	Tu pojawią się Twoje dokumenty. Zacznij od pierwszego.
 3452	Nowe dokumenty: %n
 3453	Butler prosi o rzut oka
 3454	Butler znalazł te karty w dokumentach. Niepotrzebne proszę wyłączyć.
@@ -3459,7 +3459,7 @@
 3457	Nowy, prosty widok
 3458	Wysłać brakujące dokumenty do %d.
 3459	Urząd prosi o dokumenty.
-3460	Czego Pan/Pani szuka?
+3460	Czego szukasz?
 3461	Przeczytane (%n)
 3462	Ukryj przeczytane
 3463	Spotkania: %n

@@ -1,5 +1,5 @@
-0	Resmi daireden mektup
-1	Şuradan gelen bir mektup gibi görünüyor: %o
+0	Kurumdan gelen mektup
+1	Şu kurumdan gelmiş gibi görünüyor: %o
 2	%k / %d
 3	%e – yaklaşık %f tarihine kadar: mektup tarihi + 4 gün teslim + 1 ay. Lütfen mektubu kontrol edin.
 4	Mektuptaki son tarih: %f
@@ -93,12 +93,12 @@
 92	Tamam
 93	Geri al
 94	Hazır: %a / %b
-95	%n gün içinde
+95	%n gün sonra
 96	bugün
 97	yarın
 98	geçti
-99	%d – süresi doluyor %w
-100	Yenileyen: %o. Erken randevu alın – bekleme haftalar sürebilir.
+99	%d – %w süresi doluyor
+100	Yenileyen kurum: %o. Erken randevu alın – bekleme haftalarca sürebilir.
 101	Randevu al
 102	Aç
 103	“%o” ekle
@@ -183,7 +183,7 @@
 182	Numara
 183	gizli
 184	En üste sabitle
-185	Ana ekranda
+185	Ana sayfada
 186	İptal
 187	Kaydedildi
 188	Lütfen bir ad girin
@@ -228,7 +228,7 @@
 227	✓ bağlantı
 228	? tanınmadı – lütfen kontrol edin
 229	Daha fazla (isteğe bağlı)
-230	adres · saatler · numaralar · simge · grup · düğmeler · ana ekran
+230	adres · saatler · numaralar · simge · grup · düğmeler · ana sayfa
 231	Bağlantı
 232	Grup yok
 233	Yaz
@@ -242,10 +242,10 @@
 241	“%n” içine ekle
 242	Başka bir kurum – yeni oluştur
 243	“%n” içine eklendi ✓
-244	İşim
+244	İşletmem
 245	Eğitim
 246	💼 Kendi işim var
-247	Faturalar, makbuzlar, şirket evrakları, son tarihler – «İşim»
+247	Faturalar, makbuzlar, şirket evrakları, son tarihler – «İşletmem»
 248	Şirket bilgileri henüz girilmedi
 249	Doldurmak için dokunun
 250	Normal KDV
@@ -264,7 +264,7 @@
 263	Giderler
 264	Kâr
 265	Basitleştirilmiş: gelir, ödendiği gün sayılır. Lütfen kontrol edin.
-266	📎 Mali müşavir için: liste + makbuzlar (PDF/CSV)
+266	📎 Vergi danışmanı için: liste + makbuzlar (PDF/CSV)
 267	Faturalar %y
 268	Giderler %y
 269	Henüz fatura yok
@@ -282,10 +282,10 @@
 281	yok
 282	aylık
 283	üç aylık
-284	Mali müşavirim var
+284	Vergi danışmanım var
 285	Banka
 286	Fatura numarası ön eki
-287	«İşim» bölümünü gizle
+287	«İşletmem» bölümünü gizle
 288	Veriler kalır; burada tekrar açabilirsiniz.
 289	Diğer
 290	Müşteriler
@@ -310,8 +310,8 @@
 309	＋ Kalem
 310	Net
 311	Toplam
-312	KDV muafiyeti cümlesi (§ 19) faturaya kendiliğinden eklenir. Zorunlu bilgiler (ad, adres, vergi no., tarih, no.) «İşim» bölümünden gelir.
-313	Net fiyatları girin; KDV hesaplanır. Zorunlu bilgiler «İşim» bölümünden gelir.
+312	KDV muafiyeti cümlesi (§ 19) faturaya kendiliğinden eklenir. Zorunlu bilgiler (ad, adres, vergi no., tarih, no.) «İşletmem» bölümünden gelir.
+313	Net fiyatları girin; KDV hesaplanır. Zorunlu bilgiler «İşletmem» bölümünden gelir.
 314	Faturadaki not (isteğe bağlı)
 315	Ödeme tarihi
 316	Boş = henüz açık. Ödeme tarihi o yılın gelirine sayılır.
@@ -330,7 +330,7 @@
 329	Merhaba,\n\n%s tutarındaki %n numaralı fatura ektedir.\n\nSaygılarımla\n%f
 330	PDF indirildi – lütfen e-postaya ekleyin.
 331	Ödemeyi kontrol et: %n · %c
-332	Vergi beyannamesi %y son tarih %d
+332	%y vergi beyannamesi – son tarih %d
 333	Makbuz / gider
 334	Tutar € (brüt)
 335	Kategori
@@ -371,15 +371,15 @@
 370	buradan kaldır (belge kalır)
 371	＋ Daha fazla
 372	%n numaralı faturanın vadesi
-373	Vergi beyannamesi %y
-374	mali müşavir olmadan
-375	mali müşavirle
+373	%y vergi beyannamesi
+374	vergi danışmanı olmadan
+375	vergi danışmanıyla
 376	%y makbuz ve faturalarını sakla
 377	8 yıl (2025'ten beri) – lütfen kontrol edin
 378	%d tarihine kadar
 379	Açık son tarih yok
 380	Genel kurallar, vergi danışmanlığı değildir. Lütfen vergi dairesi veya bir danışmanla kontrol edin.
-381	Mali müşavir için
+381	Vergi danışmanı için
 382	Yıl
 383	%a fatura · %b makbuz
 384	Liste (CSV, Excel için)
@@ -395,8 +395,8 @@
 394	Tüm zorunlu bilgileriyle PDF faturalar
 395	Yıllık makbuzlar, gelir, giderler ve kâr
 396	Şirket evrakları ve son tarihler
-397	Mali müşavir için liste (PDF/CSV)
-398	«İşim» bölümünü aç
+397	Vergi danışmanı için liste (PDF/CSV)
+398	«İşletmem» bölümünü aç
 399	İşiniz yok mu? Kapalı bırakın – hiçbir şey değişmez.
 400	hemen
 401	Hazırlanıyor …
@@ -405,7 +405,7 @@
 404	Vergi dosyası, masraflar
 405	Vergi dosyası %y
 406	%n makbuz · %a
-407	Vergi beyannamesi %y son tarih %z (danışmansız – lütfen kontrol edin)
+407	%y vergi beyannamesi – son tarih %z (danışmansız – lütfen kontrol edin)
 408	Bunun işçilik kısmı, €
 409	Banka havalesiyle ödendi
 410	Nakit ödendi – genellikle kabul edilmez. Malzeme sayılmaz.
@@ -423,7 +423,7 @@
 422	Lütfen bir tutar girin
 423	Tüm kategoriler
 424	Bankalar artık “Kurumlar ve hizmetler” içinde
-425	İş (iş giderleri)
+425	İş
 426	Yol, iş araçları, kurslar
 427	Ustalar ve ev hizmetleri
 428	Yalnızca işçilik sayılır
@@ -435,7 +435,7 @@
 434	Ustalar: işçilik masrafının %20'si, vergiden en fazla 1.200 € indirim. Malzeme sayılmaz. Nakit değil, havaleyle ödeyin.
 435	Sağlık masrafları yalnızca gelire bağlı “makul yük” sınırının üstünde sayılır. Makbuzları yine de saklayın.
 436	2025'ten itibaren: masrafların %80'i, 14 yaşına kadar çocuk başına en fazla 4.800 €.
-437	300 €'ya kadar çoğu zaman banka dökümü bağış makbuzunun yerini tutar.
+437	300 €'ya kadar çoğu zaman hesap özeti bağış makbuzunun yerini tutar.
 438	Çoğu zaten maaşınızla bildirilir. Özel sigortalar ayrıca girilir.
 439	Genel kurallar, vergi danışmanlığı değildir – lütfen kontrol edin.
 440	Kart
@@ -445,17 +445,17 @@
 444	Sözleşmeler için ödüyorum
 445	%a / ay
 446	Yılda %a · %n sözleşme
-447	%n – %d tarihine kadar feshedilebilir (%k gün içinde)
+447	%n – %d tarihine kadar feshedilebilir (%k gün kaldı)
 448	%k: %n benzer sözleşme – mükerrer mi? Lütfen kontrol edin.
-449	Tutarsız: %n – toplam doğru olsun diye ekleyin
+449	Tutarı girilmemiş: %n – toplam doğru olsun diye ekleyin
 450	%y'den beri · fiyatı kontrol et
 451	%d tarihine kadar fesih
 452	Henüz sözleşme yok. “＋ Sözleşme”ye dokunun – sigorta, elektrik, telefon, internet, spor salonu …
 453	＋ Sözleşme
 454	Fiyat artışından sonra genellikle erken fesih mümkündür – sağlayıcının mektubunda yazar.
 455	Genel kurallar, danışmanlık değildir – lütfen kontrol edin.
-456	İş ve kendi işim
-457	İş, kendi işim, eğitim
+456	İş ve işletmem
+457	İş, kendi işletmem, eğitim
 458	İşverenlerinizi ekleyin – sözleşmeler, referanslar ve projeler yıllarca elinizin altında kalır.
 459	＋ İşveren
 460	Özgeçmiş listesi (PDF)
@@ -549,7 +549,7 @@
 548	4 – yeterli
 549	5 – zayıf
 550	6 – yetersiz
-551	Sözleşme süreleri
+551	Sözleşme son tarihleri
 552	＋ Süreler: deneme, fesih, belirli süre
 553	Deneme süresi bitişi
 554	Belirli süre bitişi
@@ -597,7 +597,7 @@
 596	Başka nerede?
 597	İşveren
 598	Hangi yer?
-599	Uygun yer yok. «İş ve kendi işim» içinde bir işveren ekleyin.
+599	Uygun yer yok. «İş ve işletmem» içinde bir işveren ekleyin.
 600	Vasiyet ve vekâletler
 601	%n belge %c ile eşleşiyor
 602	Zaten «Belgeler»de – bağlansın mı?
@@ -758,8 +758,8 @@
 757	Kendi arabanız yoksa yılda en fazla 4.500 €. Lütfen kontrol edin.
 758	var · %c
 759	İşveren bunu %z Şubat sonuna kadar gönderir
-760	Lütfen önce işvereni «İş ve kendi işim» içine ekleyin – onun yeri orası.
-761	«İş ve kendi işim»i aç
+760	Lütfen önce işvereni «İş ve işletmem» içine ekleyin – onun yeri orası.
+761	«İş ve işletmem» bölümünü aç
 762	Hangi işveren?
 763	Henüz gelmedi
 764	İtiraz son tarihi %d
@@ -768,8 +768,8 @@
 767	Tebliğ sayılır: %a · itiraz son tarihi: %b
 768	Mektup, tarihinden 4 gün sonra tebliğ edilmiş sayılır (2025'ten beri), sonra itiraz için 1 ay. İtiraz ücretsizdir – ELSTER veya mektupla. Lütfen kontrol edin.
 769	Mektup (fotoğraf veya dosya)
-770	Vergi kararını %y kontrol et – itiraz son tarihi %d
-771	Ücret vergisi belgesini %y tara
+770	%y vergi kararını kontrol et – itiraz son tarihi %d
+771	%y ücret vergisi belgesini tara
 772	Girilmedi – tüm bankalar için en fazla 1.000 €
 773	Birlikte beyan (evli) – 2.000 €
 774	＋ Banka
@@ -800,21 +800,21 @@
 799	Kontrol ediliyor …
 800	Uygulama artık kaydedemiyor. Lütfen telefonda yer açın ve uygulamayı yeniden açın.
 801	Telefon bu uygulamanın verilerini silebilir. Lütfen Safari'den değil, ana ekrandan açın – ve bir yedek kaydedin.
-802	Uygulama depolaması neredeyse dolu (%p %). Lütfen bir yedek kaydedin ve gereksiz fotoğrafları silin.
+802	Uygulama depolaması neredeyse dolu (%%p). Lütfen bir yedek kaydedin ve gereksiz fotoğrafları silin.
 803	Fotoğraf deposu açılamıyor. Lütfen telefonu yeniden başlatın; işe yaramazsa yedekten geri yükleyin.
 804	%n sayfanın fotoğrafı yok. Yedeğiniz varsa «Profil»de kontrol edin.
 805	Profili aç
 806	Anladım
-807	Vasiyet ve önlemler
+807	Vasiyet ve vekâletler
 808	Vasiyet
-809	Önleyici vekâletname
-810	Hasta iradesi beyanı
-811	Bakım vekili talimatı
+809	İleriye dönük vekâletname
+810	Hasta talimatı
+811	Vesayet talimatı
 812	Cenaze istekleri
 813	el yazısıyla veya noterde
 814	sizin yerinize kim karar verir
 815	tedaviyle ilgili istekler
-816	bakıcınız kim olmalı
+816	vasiniz kim olsun
 817	cenaze için istekler
 818	Aslı nerede?
 819	Aslı: %o
@@ -828,7 +828,7 @@
 827	Vasiyet yerel mahkemeye bırakılabilir; vekâletname Merkezi Sicile kaydedilebilir. Genel bilgiler – hukuki danışmanlık değildir, lütfen kontrol edin.
 828	“Finans ve hukuk” içindeki tüm belgeler ›
 829	Aile için özet (PDF)
-830	Vasiyet ve önlemler – özet
+830	Vasiyet ve vekâletler – özet
 831	eksik
 832	var
 833	%a / %b · asıllar nerede
@@ -838,7 +838,7 @@
 837	Vatandaşlığa geçiş
 838	Makbuzlar
 839	İlaç listesi
-840	Yazılar / evraklar
+840	Mektuplar ve evraklar
 841	Pzt–Cum 8–12, Per 14–18
 842	Vergi kimlik no., müşteri no., dosya no. …
 843	data-act="go" data-to="bsv"
@@ -850,13 +850,13 @@
 849	Şahıs şirketi
 850	Serbest meslek
 851	UG (sınırlı sorumlu)
-852	KDV %r %
+852	KDV %%r
 853	İşyeri kaydı
 854	Vergi numarası (vergi dairesi)
 855	İşletme sorumluluk sigortası
 856	Ticaret sicili / Ticaret Odası
 857	Ön ödeme
-858	Vergi dairesine ön ödeme %s
+858	Vergi ön ödemesi %s
 859	data-act="go" data-to="archive"
 860	data-act="dccat" data-v="personal"
 861	data-act="go" data-to="mycal"
@@ -882,8 +882,8 @@
 881	--h236vh
 882	İşe gidiş indirimi
 883	Evden çalışma indirimi
-884	Ücret vergisi belgesi %y
-885	Vergi kararı %y
+884	%y ücret vergisi belgesi
+885	%y vergi kararı
 886	Faiz muafiyet talimatları
 887	Emeklilik bilgilendirmesi
 888	sulh mahkemesi
@@ -928,7 +928,7 @@
 927	Şablondaki gibi
 928	Sette sayfası olan belge yok.
 929	Kime
-930	örn. site yönetimi Müller
+930	ör. site yönetimi Müller
 931	Dosya no / ilan
 932	Konu
 933	Gönderen
@@ -955,7 +955,7 @@
 954	Bilgiler aktarıldı
 955	Pasaport
 956	Kimlik kartı
-957	Oturum izni
+957	Oturma izni
 958	Daire kiralama
 959	İş başvurusu
 960	Vatandaşlık
@@ -971,13 +971,13 @@
 970	ücretsiz: meineschufa.de (veri kopyası)
 971	Kira borcu yoktur belgesi
 972	önceki ev sahibinden
-973	Hesap dökümü
+973	Hesap özeti
 974	3 aydan eski olmayan
 975	Özgeçmiş
 976	tarih ve imzalı
 977	Ön yazı
 978	bu iş için
-979	İş referansları
+979	Bonservisler
 980	önceki işverenlerden
 981	Diplomalar ve belgeler
 982	okul, meslek eğitimi, üniversite
@@ -988,21 +988,21 @@
 987	Evlilik belgesi
 988	evliyseniz
 989	İkamet belgesi
-990	Vatandaşlık dairesinden
+990	nüfus ve vatandaşlık dairesinden
 991	Emeklilik sigortası dökümü
 992	Dil sertifikası (B1)
 993	Vatandaşlık testi
 994	«Leben in Deutschland»
 995	Sağlık sigortası
-996	kart veya kasa belgesi
-997	Vergi tahakkuku
+996	kart veya sigorta belgesi
+997	Vergi kararı
 998	son
 999	Çocuğun doğum belgesi
-1000	Ebeveyn parası için – nüfus dairesinden
+1000	ebeveyn parası için – nüfus müdürlüğünden
 1001	Vergi kimlik no
 1002	sizin ve çocuğun
 1003	Banka bilgileri
-1004	IBAN – döküm veya kart
+1004	IBAN – hesap özeti veya kart
 1005	Çip kontrol edildi
 1006	Çip (uygulamada)
 1007	Çipi okumak (NFC) yalnızca App Store / Google Play uygulamasında çalışır. Tarayıcıda telefon NFC’ye izin vermez.
@@ -1028,14 +1028,14 @@
 1027	Ekle
 1028	Tara · Fotoğraf · Dosya · Yazıcı
 1029	Yapay zekâ yardımı
-1030	Mektubu açıkla, süre bul
+1030	Mektubu açıkla, son tarih bul
 1031	Sizin için önemli
-1032	Her şey yolunda: önümüzdeki 60 günde süre yok
+1032	Her şey yolunda: önümüzdeki 60 günde son tarih yok
 1033	%n tane daha
 1034	Tamamlanma
 1035	önemli belgeler
 1036	Belge setlerim
-1037	Önlem
+1037	Vasiyet ve vekâlet
 1038	%n yakında
 1039	%n gecikmiş
 1040	Belge ekle
@@ -1049,7 +1049,7 @@
 1048	Kimlik çipini oku
 1049	uygulamada
 1050	Bu, App Store ve Google Play’deki uygulamayla gelir: tarayıcı yazıcıya ve çipe erişemez.
-1051	Butler türü, tarihleri ve süreleri kendisi tanır – siz yalnızca onaylarsınız.
+1051	Butler türü, tarihleri ve son tarihleri kendisi tanır – siz yalnızca onaylarsınız.
 1052	Önemli belgeler
 1053	Almanya’da genellikle gerekenler. İşaretli = «Belgeler»de zaten var.
 1054	Sağlık sigortası kartı
@@ -1070,13 +1070,13 @@
 1069	%n hazır belgeyi onayla
 1070	Onaylandı: %n
 1071	Gelen kutusu boş. Eklediğiniz her şey önce burada görünür.
-1072	Tüm süreler tek yerde: belgeler, sözleşmeler, kurumlar ve görevler.
+1072	Tüm son tarihler tek yerde: belgeler, sözleşmeler, kurumlar ve görevler.
 1073	Görevler
 1074	Gecikmiş
 1075	Bu hafta
 1076	Bu ay
-1077	Süre yok
-1078	Süre veya görev
+1077	Son tarih yok
+1078	Son tarih veya görev
 1079	Takvim
 1080	Tamamlandı ✓
 1081	%n gün önce yedeklendi
@@ -1091,36 +1091,36 @@
 1090	%n süresi doluyor
 1091	%n süresi doldu
 1092	Başlayalım – en önemli 3 belge
-1093	Böylece Butler süreleri bilir ve acil durumda her şey hazır olur.
+1093	Böylece Butler son tarihleri bilir ve acil durumda her şey hazır olur.
 1094	Daha fazla
 1095	Gelen mektuplar
 1096	Vergi
 1097	Sözleşmeler ve sigortalar
 1098	Klasörleri yönet
 1099	Merhaba, ben Butler.
-1100	Belgelerinizi ve sürelerinizi biliyorum – ve internetsiz yanıt veriyorum.
+1100	Belgelerinizi ve son tarihlerinizi biliyorum – ve internetsiz yanıt veriyorum.
 1101	Ya da aşağıda kendi sözlerinizle sorun.
 1102	Bir mektubu açıkla
-1103	Hangi süreler yaklaşıyor?
+1103	Hangi son tarihler yaklaşıyor?
 1104	Banka için belgeleri hazırla
 1105	Eksik belgeleri bul
 1106	internetsiz
 1107	YZ · sonra
-1108	Önümüzdeki 30 günde: %n süre.
-1109	Önümüzdeki 30 günde: %n süre, %l tanesi gecikmiş.
-1110	Önümüzdeki 30 günde süre yok. Her şey yolunda.
-1111	Tüm süreler
+1108	Önümüzdeki 30 günde: %n son tarih.
+1109	Önümüzdeki 30 günde: %n son tarih, %l tanesi gecikmiş.
+1110	Önümüzdeki 30 günde son tarih yok. Her şey yolunda.
+1111	Tüm son tarihler
 1112	8 önemli belgeden %k tanesi sizde var.
 1113	8 önemli belgenin hepsi var.
 1114	Tüm liste
 1115	tara
 1116	Kredi için banka genellikle %n belge ister. Bunların %k tanesi sizde var.
 1117	«Kredi / banka» setini oluştur
-1118	Mektubun fotoğrafını çekin: Butler gönderen, tarih ve süreyi bulur – internetsiz. Mektubu kendi sözleriyle açıklamak için çevrimiçi YZ gerekir; bu daha sonra ve yalnızca sizin onayınızla gelir.
+1118	Mektubun fotoğrafını çekin: Butler göndereni, tarihi ve son tarihi bulur – internetsiz. Mektubu kendi sözleriyle açıklamak için çevrimiçi YZ gerekir; bu daha sonra ve yalnızca sizin onayınızla gelir.
 1119	Mektubu fotoğrafla
 1120	Tüm klasörler, arama, tarayıcı
 1121	Pasaport, kimlik, ehliyet, kartlar
-1122	Tüm süreler tek yerde
+1122	Tüm son tarihler tek yerde
 1123	Randevular, numaralar, mektuplar
 1124	Vergi, sözleşmeler, giderler
 1125	İş, kendi işiniz, eğitim
@@ -1137,16 +1137,16 @@
 1136	Kişi ekle
 1137	Şifreler, PIN’ler, erişimler – şifreli
 1138	Sayfaları düzenle
-1139	%n sayfa · orijinal yalnızca «Bitti» ile değişir
+1139	%n sayfa · orijinal yalnızca «Tamam» ile değişir
 1140	%n sayfa · orijinal değişmeden kalır
 1141	Seçmek için sayfalara dokunun.
 1142	%n seçildi
-1143	Önce
+1143	Daha önce
 1144	Döndür
 1145	Böl
 1146	Birleştir
 1147	Yeni sürüm
-1148	%n sayfa «Bitti» ile ayrı bir belge olur
+1148	%n sayfa «Tamam» ile ayrı bir belge olur
 1149	Ayrı belge: %n sayfa
 1150	geri al
 1151	Bir belgeden sayfa ekle
@@ -1194,7 +1194,7 @@
 1193	Önceki görünüm
 1194	Uygulamanın eski görünümünü geri getir
 1195	Konuş
-1196	Süre / not
+1196	Son tarih / not
 1197	Butler'a sorun…
 1198	Gönder
 1199	Örneğin
@@ -1207,9 +1207,9 @@
 1206	Bir gün önce ve günün kendisinde 9:00’da hatırlatmalı
 1207	Tamamlandı olarak işaretlendi
 1208	%d tarihine kadar gizlendi
-1209	Her şey yolunda: önümüzdeki 14 günde süre yok
+1209	Her şey yolunda: önümüzdeki 14 günde son tarih yok
 1210	Tara · Fotoğraf
-1211	%n kontrol
+1211	%n kontrol edilecek
 1212	hepsi kontrol edildi
 1213	Takvim dosyası açıldı – takvimde «Ekle»ye dokunun.
 1214	Nasıl yardımcı olabilirim?
@@ -1218,12 +1218,12 @@
 1217	açık
 1218	kapalı
 1219	Sohbeti temizle
-1220	Belgeler ve süreler kalır
+1220	Belgeler ve son tarihler kalır
 1221	Önemli belgeler
 1222	Fotoğraflar
 1223	Diğer yollar
-1224	%d tarihindeki süreler
-1225	Bu gün süre yok
+1224	%d tarihindeki son tarihler
+1225	Bu gün son tarih yok
 1226	Henüz boş – 3 ilk adım
 1227	Böylece gerektiğinde her şey bir arada olur.
 1228	ekle
@@ -1232,11 +1232,11 @@
 1231	fotoğraf veya dosya
 1232	Maaş bordrosu
 1233	sonuncusu yeterli
-1234	Nüfus dairesini ekle
+1234	Nüfus ve vatandaşlık dairesini ekle
 1235	Adres, saatler, randevu
 1236	Vergi dairesi
 1237	Vergi numarasını girin
-1238	fotoğrafını çekin – süre bulunur
+1238	fotoğrafını çekin – son tarih bulunur
 1239	Ön ve arka yüz
 1240	Aşı kartı
 1241	kayıtlı tüm sayfalar
@@ -1251,7 +1251,7 @@
 1250	Antetli, zarflı – PDF, e-posta veya SMS
 1251	Mektup geldi
 1252	Posta kutusundan mektup
-1253	fotoğrafını çekin – Butler süreyi bulur
+1253	fotoğrafını çekin – Butler son tarihi bulur
 1254	Fotoğraf
 1255	E-posta ile mektup
 1256	«Mail»de metni kopyalayıp buraya yapıştırın
@@ -1276,7 +1276,7 @@
 1275	yazıcıda «E-postaya / iCloud’a tara» – veya yazıcı uygulamasında «Dosyalar’a Kaydet»
 1276	eke basılı tutun → «Dosyalar’a Kaydet»
 1277	Sonra burada
-1278	«Hazır olanı al» – Butler türü, tarihi ve süreyi okur
+1278	«Hazır olanı al» – Butler türü, tarihi ve son tarihi okur
 1279	Gerçek tarayıcı gibi: «Dosyalar» → ⋯ → «Belgeleri Tara», sonra «Hazır olanı al».
 1280	Son
 1281	Henüz bir şey taranmadı
@@ -1286,7 +1286,7 @@
 1285	Sıfırla
 1286	Kutucuğu sürükleyin
 1287	Alt çubuk
-1288	Bir yere dokunun, sonra oraya ne konacağını seçin. Ortadaki Butler ve «Daha fazla» her zaman kalır.
+1288	Bir yere dokunun, sonra oraya ne konacağını seçin. Ortadaki Butler ve «Diğer» her zaman kalır.
 1289	Alt çubuk kaydedildi
 1290	her zaman
 1291	Oraya ne konabilir
@@ -1312,7 +1312,7 @@
 1311	Tümü %n
 1312	Sözleşmeler %n
 1313	Abonelikler %n
-1314	Abone
+1314	Abonelik
 1315	her zaman feshedilebilir
 1316	%y yılından beri
 1317	＋ Sözleşme veya abonelik
@@ -1334,7 +1334,7 @@
 1333	Hatırlatmalar eklendi
 1334	Tamam, sözleşme kalıyor
 1335	%n: fesih hakkında karar ver (%d tarihine kadar)
-1336	Lütfen sağlayıcının mektubundaki süreyi kontrol edin. Butler hukuki danışmanlık vermez.
+1336	Lütfen sağlayıcının mektubundaki son tarihi kontrol edin. Butler hukuki danışmanlık vermez.
 1337	Fesih
 1338	Sarı: Butler'ın verilerinizden eklediği. Değiştirmek için metne dokunun.
 1339	Kendi e-postamla gönder
@@ -1344,7 +1344,7 @@
 1343	Metni kopyala
 1344	iletişim formu için
 1345	Metin kopyalandı
-1346	Gönderdikten sonra Butler 14 gün içinde onayı kontrol etmenizi hatırlatır.
+1346	Gönderdikten 14 gün sonra Butler onayı kontrol etmenizi hatırlatır.
 1347	%n: fesih onayını kontrol et
 1348	Not edildi: fesih gönderildi
 1349	Harcamalar · %m
@@ -1353,7 +1353,7 @@
 1352	＋ Harcama
 1353	Son girilenler
 1354	otomatik
-1355	Banka ekstresi yükle (CSV) – isteğe bağlı
+1355	Hesap özeti yükle (CSV) – isteğe bağlı
 1356	Yalnızca harcamalar; gelir yok, banka bağlantısı yok. Her şey bu telefonda kalır.
 1357	Bu ay henüz bir şey girilmedi. “＋ Harcama” – tutar, kategori, bitti.
 1358	Yeni harcama
@@ -1374,7 +1374,7 @@
 1373	Boş zaman
 1374	Sözleşmeler ve abonelikler
 1375	Abonelik olarak say
-1376	“Finanslar”da sözleşmelerden ayrı gösterilir
+1376	“Finans”ta sözleşmelerden ayrı gösterilir
 1377	Sözleşmeler ve abonelikler
 1378	Metinde “%t”
 1379	Son aramalar
@@ -1407,7 +1407,7 @@
 1406	Kayıtlı araç sözleşmesi yok.
 1407	Her fatura ve kayıt yalnızca bir kez sayılır.
 1408	En yeni belge
-1409	Sonraki süre
+1409	Sonraki son tarih
 1410	Hesaplama: %t
 1411	girdileriniz + sözleşmelerin sabit giderleri
 1412	araç sözleşmeleri + harcamalardan “Yakıt” ve “Araba”
@@ -1448,7 +1448,7 @@
 1447	Yeni fiyatı sözleşmeye gir
 1448	%d itibarıyla %a → Butler artışı gösterir
 1449	Görev oluştur
-1450	7 gün içinde “%t”
+1450	7 gün sonra “%t”
 1451	Onayınız olmadan hiçbir şey olmaz. Her şey geri alınabilir.
 1452	Belgeyi aç
 1453	Yapıldı: %n
@@ -1466,7 +1466,7 @@
 1465	Öde: %t (%a)
 1466	Halledilecek: %t
 1467	“%t” ile aynı numara ve tutar
-1468	%n süre
+1468	%n son tarih
 1469	Sözleşme · No. %n
 1470	Sözleşme
 1471	%d tarihinden beri
@@ -1515,7 +1515,7 @@
 1514	Çeyrek
 1515	Özelleştir
 1516	Randevular ve görevler
-1517	%m'a göre
+1517	%m ayına göre
 1518	kaynak: %t
 1519	harcamalar + %n sözleşme
 1520	Gelen kutusunda
@@ -1534,27 +1534,27 @@
 1533	sözleşme ekleyin
 1534	yakınlarınızı “Kişiler”e ekleyin
 1535	araç ruhsatı veya kira sözleşmesi ekleyin
-1536	her şey sakin ✓
+1536	her şey yolunda ✓
 1537	Dönem
-1538	Start'ta “Haftanız”
+1538	Ana sayfada “Haftanız”
 1539	Her sayı nereden geldiğini gösterir. Veri eksikse Butler bunu söyler.
 1540	Yakınlar
 1541	Danışman için dosya
 1542	Vergi danışmanı
 1543	Finans danışmanı
-1544	Yıllık bordro vergi belgesi
+1544	Ücret vergisi belgesi
 1545	Ustalar ve yan giderler
 1546	Vergi kararları
-1547	Banka ekstreleri
+1547	Hesap özetleri
 1548	Krediler
 1549	Kira ve ev
 1550	Kimlik belgeleri
-1551	Vekaletnameler
+1551	Vekâletnameler
 1552	1 belge
 1553	Açılışta erişim kodu
 1554	profilde → “Erişim koruması”
 1555	Sözleşmelere genel bakış
-1556	tutar ve sürelerle %n sözleşme
+1556	tutar ve son tarihlerle %n sözleşme
 1557	ZIP olarak
 1558	tüm orijinaller + içindekiler
 1559	Tek PDF olarak
@@ -1565,7 +1565,7 @@
 1564	Belge seçilmedi
 1565	İçindekiler
 1566	%d tarihinde oluşturuldu
-1567	için: %p
+1567	%p için
 1568	Güvenlik ve veriler
 1569	Koruma
 1570	Kendi kodlu kasa
@@ -1574,11 +1574,11 @@
 1573	App Store sürümüyle gelecek
 1574	Hatırlatmalar
 1575	İlk hatırlatma
-1576	bir süre “Sizin için önemli”de bu kadar erken görünür
+1576	son tarih “Sizin için önemli” bölümünde bu kadar önce görünür
 1577	%n gün önce
 1578	1 gün önce
 1579	Anlık bildirimler
-1580	Bugün: her sürede “iPhone takvimine ekle”
+1580	Bugün: her son tarihte “iPhone takvimine ekle”
 1581	şifreli dosya – iCloud Drive, USB veya “Dosyalar”a
 1582	Gizlilik
 1583	ne nerede saklanıyor
@@ -1586,7 +1586,7 @@
 1585	Aileye dosya gönder
 1586	AirDrop veya posta ile – ortak depolama yok
 1587	Acil durum dosyası
-1588	“Önlem”de: dosya + güvendiğiniz kişi için kâğıtta şifre
+1588	“Vasiyet ve vekâlet”te: dosya + güvendiğiniz kişi için kâğıtta şifre
 1589	Planlar
 1590	bugün olan her şey
 1591	App Store üzerinden
@@ -1633,7 +1633,7 @@
 1632	Teslim edildi
 1633	Cevap bekleniyor
 1634	Cevap alındı
-1635	Ek soru gerekli
+1635	Takip gerekli
 1636	Arşivlendi
 1637	“Teslim edildi” yalnızca kanıtla. Lütfen makbuz veya onay bağlayın.
 1638	Kiminle
@@ -1643,7 +1643,7 @@
 1642	Talep / şikâyet
 1643	Karar / belge
 1644	Durum
-1645	kadar
+1645	son tarih
 1646	Beklenen cevap tarihi
 1647	Ekler
 1648	＋ Ek
@@ -1658,7 +1658,7 @@
 1657	Dosyayı sil
 1658	Gerçekten silinsin mi? Tekrar dokunun (belgeler kalır)
 1659	%d tarihinde gönderildi
-1660	Sor
+1660	Takip et
 1661	Bu mektuptan dosya oluştur
 1662	“%t” dosyasına cevap mı?
 1663	aynı dosya numarası
@@ -1666,7 +1666,7 @@
 1665	Henüz dosya yok. Bir mektuptan veya aşağıdan oluşturun.
 1666	Lütfen bir konu girin
 1667	Dosyalar ve başvurular
-1668	durum, süreler, beklenen cevaplar
+1668	durum, son tarihler, beklenen cevaplar
 1669	Tüm kişiler
 1670	kişiler, kurumlar, firmalar – geçmişiyle
 1671	Evet
@@ -1680,7 +1680,7 @@
 1679	Vergi kontrolü
 1680	Eksik
 1681	%a tamam · %b kontrol · %c eksik
-1682	Yıllık bordro vergi belgesi
+1682	Ücret vergisi belgesi
 1683	Sigorta ve emeklilik
 1684	Özel giderler
 1685	Olağanüstü yükler (sağlık)
@@ -1697,13 +1697,13 @@
 1696	%d tarihine kadar itiraz – lütfen kararda kontrol edin
 1697	İtirazı hazırla
 1698	Yıl CSV olarak (Excel)
-1699	ELSTER: uygulamalar için açık arayüz yok. Butler hazırlar – siz ELSTER hesabınıza girersiniz.
+1699	ELSTER: uygulamalar için açık arayüz yok. Butler hazırlar – bilgileri ELSTER hesabınıza siz girersiniz.
 1700	Vergi merkezini aç
 1701	Liste
 1702	ör. “5.12. saat 15 ev sahibiyle görüşme”
 1703	Oluşturulacak: %t
-1704	Bu saatte zaten “%t” var. %h boş.
-1705	%h al
+1704	Bu saatte zaten “%t” var. Boş saat: %h.
+1705	%h saatini seç
 1706	Yine de kaydet
 1707	Tarih bulunamadı – ör. “5.12.” veya “yarın”
 1708	Hatırlat
@@ -1715,7 +1715,7 @@
 1714	Bu günlerde bir şey yok
 1715	Yarın
 1716	Bildirimler
-1717	Bugün: %a süre · %b ödeme · %c randevu
+1717	Bugün: %a son tarih · %b ödeme · %c randevu
 1718	yüksek
 1719	orta
 1720	düşük
@@ -1729,7 +1729,7 @@
 1728	Gelen kutusunda: %n
 1729	Cevap yok: %t
 1730	30 günden eski yedek
-1731	Her şey sakin ✓
+1731	Her şey yolunda ✓
 1732	ST
 1733	Satın alımlar ve garanti
 1734	Aktif
@@ -1848,24 +1848,24 @@
 1847	Yeni telefona nasıl geçerim?
 1848	Yedek dosyası oluşturun, kendinize gönderin ve yeni telefonda “Geri yükle”yi seçin.
 1849	Butler bankaya veya e-postaya bağlanır mı?
-1850	Hayır. Dökümleri ve mektupları kendiniz eklersiniz (tarama, dosya, CSV). Böylece veriler telefondan çıkmaz.
+1850	Hayır. Hesap özetlerini ve mektupları kendiniz eklersiniz (tarama, dosya, CSV). Böylece veriler telefondan çıkmaz.
 1851	Garanti ve yasal garanti – fark nedir?
 1852	Yasal garanti: kanunen, satın almadan itibaren 2 yıl, satıcı sorumludur. Garanti: üreticinin gönüllü vaadi, koşullar belgede.
 1853	Butler beyannameyi ELSTER’e gönderir mi?
-1854	Hayır. Butler fişleri ve danışman klasörünü toplar; gönderimi siz ELSTER veya danışmanınız üzerinden yaparsınız.
+1854	Hayır. Butler fişleri ve danışman dosyasını hazırlar; gönderimi siz ELSTER veya danışmanınız üzerinden yaparsınız.
 1855	Hatırlatmalar nasıl çalışır?
-1856	Süreler ana sayfadaki zildedir. Push, App Store sürümüyle gelir; şimdiden bir süreyi telefon takvimine ekleyebilirsiniz (.ics).
+1856	Son tarihler ana sayfadaki zilde görünür. Anlık bildirimler App Store sürümüyle gelir; şimdiden bir son tarihi telefon takvimine ekleyebilirsiniz (.ics).
 1857	Butler hukuki veya tıbbi tavsiye verir mi?
-1858	Hayır. Butler düzenler, süreleri hesaplar ve taslak hazırlar. Kararı siz, avukat veya doktor verir.
+1858	Hayır. Butler düzenler, son tarihleri hesaplar ve taslak hazırlar. Kararı siz, avukat veya doktor verir.
 1859	Uygulamayı nasıl korurum?
 1860	Profilde kilit kodu, önemli belgeler için kasa, “Sağlık” için ayrı kod.
 1861	Ertelenenler
 1862	Sonra hatırlat
-1863	Bir hafta içinde
+1863	Bir hafta sonra
 1864	Geri getir
 1865	Hangi bildirimler gösterilsin
 1866	kapatılan alanlar zilde görünmez
-1867	Push bildirimleri App Store sürümüyle gelecek. O zamana kadar her şey zilde.
+1867	Anlık bildirimler App Store sürümüyle gelecek. O zamana kadar her şey zilde.
 1868	Adresler
 1869	Ev adresi
 1870	Posta adresi (farklıysa)
@@ -1912,7 +1912,7 @@
 1911	“Yanıtla” görevi oluştur (7 gün içinde)
 1912	Dosya aç
 1913	dosya
-1914	Şu an eşleşirdi: %n (%t). Mevcut belgeler değiştirilmez.
+1914	Şu an uyan: %n (%t). Mevcut belgeler değiştirilmez.
 1915	Henüz eşleşen belge yok.
 1916	duraklatıldı
 1917	Duraklat
@@ -1939,7 +1939,7 @@
 1938	Reform Günü
 1939	Tüm Azizler Günü
 1940	Tövbe ve Dua Günü
-1941	“%n” dosyası zaten var – açıldı
+1941	“%n” klasörü zaten var – açıldı
 1942	Güncel
 1943	%d tarihine kadar süreli
 1944	Önceki
@@ -1984,8 +1984,8 @@
 1983	%m ayında çalışılan
 1984	Hedef (iş günü × hedef/5)
 1985	%y iş günleri: %n
-1986	Yol masrafı indirimi için aktar
-1987	Vergi klasörüne aktarıldı: %n gün
+1986	İşe gidiş indirimi için aktar
+1987	Vergi dosyasına aktarıldı: %n gün
 1988	Vardiya girilen günler sayılır (izin ve hastalık hariç). Beyandan önce kontrol edin.
 1989	Ritim (değiştirmek için güne dokunun)
 1990	Başlangıç günü
@@ -2004,7 +2004,7 @@
 2003	Belgede tutar bulunamadı – lütfen kendiniz girin
 2004	Ortalama net: %a
 2005	%y brüt: %a
-2006	ücret vergi belgesiyle karşılaştırın
+2006	ücret vergisi belgesiyle karşılaştırın
 2007	Henüz ay yok. Kendiniz girin veya bordrodan alın.
 2008	＋ Ay
 2009	İzin %y
@@ -2033,7 +2033,7 @@
 2032	Teklif
 2033	İhtarname
 2034	faturaya dönüştürüldü
-2035	İşiniz için daha fazlası
+2035	İşletmeniz için daha fazlası
 2036	Teklifler: %n
 2037	gelir sayılmaz
 2038	Ürünler ve hizmetler
@@ -2048,7 +2048,7 @@
 2047	Ödeme hatırlatması
 2048	1. ihtar
 2049	2. ihtar
-2050	Yeni süre
+2050	Yeni son tarih
 2051	İhtar ücreti (anlaşıldıysa)
 2052	Ücret yalnızca izinli ve makulse – lütfen kontrol edin. Butler hiçbir şey göndermez.
 2053	Şimdiye kadar: %h
@@ -2058,7 +2058,7 @@
 2057	＋ Ürün / hizmet
 2058	Stokta
 2059	Minimum
-2060	Stok tut
+2060	Stok takibi
 2061	fatura kaydedilince stok düşer
 2062	Henüz boş
 2063	PDF oluştur
@@ -2071,7 +2071,7 @@
 2070	Merhaba,\n\nekte %s tutarındaki %n numaralı teklifimizi bulabilirsiniz.\n\nSaygılarımızla\n%f
 2071	Şehir ve vatandaş hizmetleri
 2072	Finans ve vergiler
-2073	Vergi dairesi, aile kasası, banka
+2073	Vergi dairesi, çocuk parası dairesi, banka
 2074	Çalışma ve sosyal
 2075	İş merkezi, iş ajansı, emeklilik
 2076	Sağlık ve bakım
@@ -2081,7 +2081,7 @@
 2080	Araç ve trafik
 2081	Araç tescil, muayene, ehliyet
 2082	Konut ve enerji
-2083	ev sahibi, Stadtwerke, yayın katkı payı
+2083	ev sahibi, elektrik-su-gaz, yayın katkı payı
 2084	sorumluluk, ev eşyası, araç sigortası
 2085	Eğitim ve aile
 2086	okul, kreş, gençlik dairesi
@@ -2110,15 +2110,15 @@
 2109	Vergi beyannamesi
 2110	Ücret vergisi ve maaş
 2111	Çocuk parası
-2112	Kimlik ve oturum
+2112	Kimlik ve oturma izni
 2113	Adres kaydı
-2114	Bulgular ve doktor mektupları
+2114	Sonuçlar ve doktor raporları
 2115	Reçeteler
 2116	Poliçeler
 2117	Araç
 2118	Karneler ve belgeler
-2119	Yakınlarınızın ihtiyaç duyacağı her şey: vasiyetler, varlıklar ve talimatlarınız. Yalnızca bu telefonda.
-2120	Vasiyetlerim – genel bakış
+2119	Yakınlarınızın ihtiyaç duyacağı her şey: vasiyet ve vekâletler, varlıklar ve talimatlarınız. Yalnızca bu telefonda.
+2120	Vasiyet ve vekâletlerim – genel bakış
 2121	Varlıklarım – genel bakış
 2122	Vasiyet, ekler ve kişisel istekler
 2123	Vefat durumu paketi
@@ -2126,21 +2126,21 @@
 2125	Şifreler, PIN’ler, erişimler ve gizli bilgiler
 2126	Talimatlarım
 2127	Önemli notlar, kişiler ve adımlar
-2128	Vasiyet durumu
+2128	Vasiyet ve vekâletlerin durumu
 2129	Varlık durumu
 2130	İhtiyacınız olan %b alandan %a hazır
 2131	Neye ihtiyacım var?
 2132	Kendiniz için gerekenleri işaretleyin. Eksik bir belge hata değil, yalnızca bir ipucudur.
 2133	Sonraki kontrol
-2134	Önerilen: vasiyetlerinizi yılda bir kontrol edin.
-2135	Vasiyetleri kontrol et
+2134	Önerilen: vasiyet ve vekâletlerinizi yılda bir kontrol edin.
+2135	Vasiyet ve vekâletleri kontrol et
 2136	Vekillerin iletişim bilgileri hâlâ güncel mi?
 2137	Asıllar hâlâ yazılan yerde mi?
 2138	Belgelerin yeni sürümleri var mı?
 2139	Güvenilen kişiler aynı mı?
 2140	Hepsi kontrol edildi – sonraki bir yıl sonra
 2141	Kontrol: %d
-2142	Vasiyetleri kontrol et
+2142	Vasiyet ve vekâletleri kontrol et
 2143	henüz kontrol edilmedi
 2144	kodla korunuyor
 2145	Önemli kişiler
@@ -2152,7 +2152,7 @@
 2151	Yeni talimat
 2152	Bilinmesi ve yapılması gerekenler
 2153	Sorumlu kişi
-2154	örn. oğlu Andrej, 0171 …
+2154	ör. oğlum Andrej, 0171 …
 2155	Gizli – yalnızca seçersem pakete
 2156	Bağlı belgeler
 2157	＋ belge
@@ -2162,11 +2162,11 @@
 2161	gizli
 2162	Hesaplar ve finans
 2163	Değerli eşyalar
-2164	İştirakler
+2164	Ortaklık payları
 2165	Diğer varlıklar
 2166	Evler, daireler, arsalar
 2167	Otomobil, motosiklet, karavan
-2168	Hesaplar, depolar, birikimler
+2168	Hesaplar, yatırım hesapları, birikimler
 2169	Takı, saat, sanat, koleksiyon
 2170	Şirketler, paylar, firmalar
 2171	Diğer değerler ve eşyalar
@@ -2183,7 +2183,7 @@
 2182	Alan, m²
 2183	Oda
 2184	Yapım yılı
-2185	Kredi kalan borç, €
+2185	Kalan kredi borcu, €
 2186	Aylık giderler, €
 2187	Aylık kira geliri, €
 2188	Plaka
@@ -2212,12 +2212,12 @@
 2211	Belge bağla
 2212	Sözleşme bağla
 2213	Henüz sözleşme yok
-2214	Varlık pasaportuna
+2214	Varlık pasaportunda
 2215	PIN, şifre ve erişimler kasaya aittir.
 2216	Tahmin bir piyasa fiyatı veya garanti değildir.
 2217	Tarihler takvime eklendi
-2218	belgesiz
-2219	değersiz
+2218	belge yok
+2219	değer girilmemiş
 2220	saklama yeri eksik
 2221	Tam
 2222	Kısa
@@ -2228,16 +2228,16 @@
 2227	Yalnızca ad ve değer
 2228	Alış fiyatları olmadan; belgeler ve yerler
 2229	Değerler, seri numaraları, garantiler
-2230	Neler var ve belgeler nerede – tutarsız
+2230	Neler var ve belgeler nerede – tutarlar olmadan
 2231	Eksik veya kontrol edilmeli
 2232	Tarih: %d
 2233	Bilgiler sahibi tarafından girildi; değerler tahminidir. Hukuki belge değildir.
 2234	Pakete neler girsin
 2235	Paket kendiliğinden gönderilmez – kime ve ne zaman vereceğinize siz karar verirsiniz.
-2236	Vasiyetler ve asılların yeri
+2236	Vasiyet ve vekâletler, asılların yeri
 2237	Varlık özeti
 2238	gizli talimatlar dahil
-2239	Vasiyet belgelerinin sayfalarını ekle
+2239	Vasiyet ve vekâlet belgelerinin sayfalarını ekle
 2240	Diğer belgeler paket olarak ›
 2241	Yakınlarım için bilgiler
 2242	Kontrol et ve PDF oluştur
@@ -2247,7 +2247,7 @@
 2246	Tüm varlıklar
 2247	Varlıklar: %n kayıt, belirtilen %v. %c
 2248	Hâlâ açık: %l.
-2249	Gerekli tüm vasiyetler mevcut.
+2249	Gerekli tüm vasiyet ve vekâletler mevcut.
 2250	Vasiyetin aslı: %o
 2251	Vasiyetin aslının nerede olduğu henüz girilmedi.
 2252	Talimatlar: %n
@@ -2264,9 +2264,9 @@
 2263	Bu filtreye uyan bir şey yok.
 2264	Henüz hiçbir şeye bağlı değil.
 2265	Alan
-2266	Hangi alana?
+2266	Hangi alan?
 2267	Varlık
-2268	Vasiyet
+2268	Vasiyet / vekâlet
 2269	Talimat
 2270	Satın alma
 2271	Klasör seti
@@ -2307,7 +2307,7 @@
 2306	Dört mevsim
 2307	Bu yıl
 2308	Toplam
-2309	“Alles zum Auto”dan sözleşmeler ve giderler
+2309	“Araba hakkında her şey” bölümünden sözleşmeler ve giderler
 2310	Satıldı / arşivle
 2311	Tekrar aktif
 2312	%d tarihinde satıldı
@@ -2379,7 +2379,7 @@
 2378	alanlar açık / kapalı
 2379	Tüm verileri sil
 2380	çift onayla
-2381	Bu telefondaki tüm belgeler, süreler ve ayarlar silinecek. Bu geri alınamaz.
+2381	Bu telefondaki tüm belgeler, son tarihler ve ayarlar silinecek. Bu geri alınamaz.
 2382	Önce yedek kaydet
 2383	Onay için SİL yazın
 2384	Gizlilik politikası
@@ -2410,7 +2410,7 @@
 2409	Klasör hazır
 2410	Yalnızca bağlantılar – asıllar yerinde kalır.
 2411	%n belge · az önce
-2412	Nerede: Belgeler → Dosyalar (üstte) ve ana ekranda.
+2412	Nerede: Belgeler → Klasör setleri (üstte) ve ana sayfada.
 2413	bulundu
 2414	%n bulundu – hangisi?
 2415	bulunamadı
@@ -2441,7 +2441,7 @@
 2440	işveren için
 2441	Resmi kurum
 2442	Ev sahibi
-2443	“%n” klasörü %p kaydedildi. PDF konusunda yazacak.
+2443	“%n” klasörü %p kaydedildi. PDF’in konu satırında bu yazacak.
 2444	PDF → Dosyalar, iCloud, AirDrop
 2445	🔒 “Sağlık”ta %n – alan kodla kilitli, alınmadı
 2446	Klasör oluşturuldu
@@ -2464,7 +2464,7 @@
 2463	Dokunun: sorun veya ekleyin. Basılı tutun: hızlı işlemler.
 2464	Mikrofon hâlâ meşguldü. Daireye bir kez daha dokunun – ya da yazın.
 2465	Diğer alanlar
-2466	En önemlisi
+2466	Önemli noktalar
 2467	Ödenecek
 2468	%d tarihine kadar %a € ödeyin.
 2469	Kararı kontrol edin. %d tarihine kadar itiraz edilebilir.
@@ -2476,66 +2476,66 @@
 2475	%y vergisi için sayılır – vergi kontrolünde görünür.
 2476	%o size yazdı.
 2477	Bu bir fatura: %a € ödemeniz isteniyor.
-2478	Bu bir vergi kararı: vergi dairesi vergini hesapladı.
+2478	Bu bir vergi kararı: vergi dairesi verginizi hesapladı.
 2479	%a € geri alıyorsunuz.
 2480	%a € ek ödeme yapmanız gerekiyor.
 2481	Önemli: %d tarihine kadar.
 2482	Kararın yanlış olduğunu düşünüyorsanız %d tarihine kadar itiraz edebilirsiniz.
 2483	Bu bir ihtar: önceki bir ödeme açık. Yanıt verilmezse ücret eklenebilir.
 2484	Ödenmezse genellikle ücretli bir ihtar gelir.
-2485	Butler ne bir süre ne de bir tutar buldu – genellikle mektubu kaydetmek yeterlidir.
+2485	Butler ne bir son tarih ne de bir tutar buldu – genellikle mektubu kaydetmek yeterlidir.
 2486	Butler yalnızca metni okur – lütfen aslıyla karşılaştırın.
-2487	Kaydet ve süreyi ekle
+2487	Kaydet ve son tarihi ekle
 2488	Başlangıç planınız
-2489	%p % hazırsınız
+2489	Kurulumun %%p kadarı tamam
 2490	İlk mektubu tarayın
-2491	Butler süreyi ve tutarı kendisi bulur
+2491	Butler son tarihi ve tutarı kendisi bulur
 2492	Acil durum belgeleri
-2493	İlk süreyi ekleyin
+2493	İlk son tarihi ekleyin
 2494	Ya da bir mektuptan – kendiliğinden
 2495	Vergi %y
 2496	%b belgeden %a
 2497	Başla
-2498	Henüz süre yok. Bir mektup tarayın – Butler süreyi bulur ve size hatırlatır.
+2498	Henüz son tarih yok. Bir mektup tarayın – Butler son tarihi bulur ve size hatırlatır.
 2499	«%t» %d tarihinde sona eriyor – zamanında yenileyin.
 2500	%c zam yaptı – özel fesih hakkını kontrol edin.
-2501	%y ücret vergisi belgesi geldi mi? Hemen tarayın – vergi kontrolüne aittir.
+2501	%y ücret vergisi belgesi geldi mi? Hemen tarayın – vergi kontrolü için gerekli.
 2502	%y vergi beyannamesi: son gün 31 Temmuz %n (danışmansız).
 2503	Mektup veya belge tarayın
-2504	Butler göndereni, tutarı ve süreyi okur
+2504	Butler göndereni, tutarı ve son tarihi okur
 2505	Tümü ›
 2506	Sonraki adımlar
 2507	Alanlarınız
 2508	hazır
-2509	%n gün içinde süre
-2510	Süre bugün
-2511	Süre yarın
-2512	Süre geçti
+2509	Son tarihe %n gün var
+2510	Son tarih bugün
+2511	Son tarih yarın
+2512	Son tarih geçti
 2513	önümüzdeki 14 gün içinde
 2514	Ödeme
 2515	%n yeni – kontrol et
 2516	Yeni bir şey yok
 2517	%o %a – son gün %d
-2518	Ara: belge, süre, kurum …
+2518	Ara: belge, son tarih, kurum …
 2519	Butler önerir:
 2520	“%t” %d tarihinde bitiyor.
 2521	“%t” %d tarihinde sona erdi. Yenilensin mi?
 2522	Henüz boş – ilk belgeyi tarayın.
 2523	Bu alanda her şey yolunda.
 2524	kaydır ›
-2525	Süre yok. Bir belgenin bitiş tarihi olunca süre burada görünür.
+2525	Son tarih yok. Bir belgenin bitiş tarihi olunca son tarih burada görünür.
 2526	süresi doldu
 2527	Butler’a sor
 2528	Ara
 2529	“%k” için her şey tek yerde.
 2530	Yazdır
 2531	Sor
-2532	Kaydır: süreyi ekle
-2533	Süre eklendi ✓
+2532	Kaydır: son tarihi ekle
+2533	Son tarih eklendi ✓
 2534	%n kontrol et
 2535	Gelen kutusu · yeni belgeler
 2536	Verileriniz sizde kalır
-2537	Butler belgelerinizi yalnızca bu telefonda saklar. Siz bir şey yapmadan hiçbir şey gönderilmez. Tam metin «Daha fazla → Güvenlik» altında.
+2537	Butler belgelerinizi yalnızca bu telefonda saklar. Siz bir şey yapmadan hiçbir şey gönderilmez. Tam metin «Diğer → Güvenlik» altında.
 2538	Tamamını oku
 2539	Kamera
 2540	Günaydın.
@@ -2548,20 +2548,20 @@
 2547	Rengi değiştir
 2548	Giriş rengi
 2549	Önemli
-2550	Her şey sakin. Yapılacak bir şey olunca Butler haber verir.
+2550	Her şey yolunda. Yapılacak bir şey olunca Butler haber verir.
 2551	Son eklenenler
 2552	Henüz belge yok – «Kamera» veya «Dosya»ya dokunun.
 2553	Henüz kişi yok: sağlık sigortası, doktor, kurum – ilkini ekleyin.
 2554	Kişi ekle
-2555	Belge süreleri
-2556	İş referansı
+2555	Belge son tarihleri
+2556	Bonservis
 2557	Tema · düzen · hız · titreşim
 2558	Kod · Face ID · hızlı erişim
 2559	Veriler
 2560	Yedek · taşıma · gizlilik
 2561	Haklar · geçmiş · kurallar
 2562	Dil
-2563	Tarife
+2563	Abonelik
 2564	Tanıtım
 2565	Güncellemeler
 2566	şimdi yedekle ›
@@ -2577,7 +2577,7 @@
 2576	Sayfaya dokunun – büyük açılır.
 2577	Diğer işlemler
 2578	Dosya oluştur
-2579	adımlar, süreler, mektuplar
+2579	adımlar, son tarihler, mektuplar
 2580	yalnızca bu belge, siz seçersiniz
 2581	“Vergi için” işaretle
 2582	Belgeyi sil
@@ -2590,7 +2590,7 @@
 2589	%n g.
 2590	daralt ▴
 2591	%n göster ▾
-2592	Burada bir şey yok – her şey sakin.
+2592	Burada bir şey yok – her şey yolunda.
 2593	Seyahat kontrolü
 2594	%a / %b hazır
 2595	Yanına al
@@ -2600,7 +2600,7 @@
 2599	Avrupa sağlık kartı (EHIC)
 2600	sağlık kartının arka yüzü
 2601	Seyahat sağlık sigortası
-2602	ör. eve dönüş nakli
+2602	ör. eve dönüş uçuşunu öder
 2603	Biletler / biniş kartları
 2604	Otel rezervasyonu
 2605	Vize / giriş izni
@@ -2614,7 +2614,7 @@
 2613	priz evdeki gibi
 2614	adaptör gerekli (tip %p)
 2615	Giriş kuralları değişebilir – Alman Dışişleri'nden kontrol edin ›
-2616	14 gün, 7 gün ve bir gece önce – «Süreler»de görünür
+2616	14 gün, 7 gün ve bir gece önce – «Son tarihler»de görünür
 2617	%p: pasaport ve kimliği kontrol et
 2618	%p: eksikleri tamamla
 2619	%p: seyahat dosyasını aç, bavulu hazırla
@@ -2633,7 +2633,7 @@
 2632	Yara bandı
 2633	Gözlük / güneş gözlüğü
 2634	Seyahatten sonra
-2635	%c artık küre üzerinde altın
+2635	%c artık kürede altın renginde
 2636	Seyahat dönemindeki makbuzlar
 2637	Henüz yok – otel, araç … makbuzlarını tarayın
 2638	Seyahat dosyası
@@ -2643,10 +2643,10 @@
 2642	Yakında · Butler hatırlatır
 2643	Henüz kimse yok. Çocukları, ebeveynleri, büyükanne ve büyükbabaları ekleyin.
 2644	Butler hatırlatmaları
-2645	süreler «Süreler»de görünür
+2645	son tarihler «Son tarihler»de görünür
 2646	kapalı – belgeler sadece saklanır
 2647	Hatıra
-2648	süre ve hatırlatma yok, bir yadigâr gibi
+2648	son tarih ve hatırlatma yok, bir yadigâr gibi
 2649	Henüz belge yok. «Ekle»ye dokunup tarayın.
 2650	Fotoğraf çek
 2651	Galeriden seç
@@ -2664,8 +2664,8 @@
 2663	Anne
 2664	Erkek kardeş
 2665	Kız kardeş
-2666	Oğul
-2667	Kız
+2666	Erkek çocuk
+2667	Kız çocuk
 2668	Büyükbaba
 2669	Büyükanne
 2670	Büyük dede
@@ -2684,7 +2684,7 @@
 2683	Ailenizin telefon ve adresleri – «Kişiler» altında ›
 2684	1 sözleşme
 2685	Sigortalar toplamı
-2686	sonraki süre %d
+2686	sonraki son tarih %d
 2687	✓ Poliçe · %n belge
 2688	Poliçe yok · tara
 2689	%m sözleşmeden %n tanesinde poliçe yok
@@ -2695,18 +2695,18 @@
 2694	Yeni sözleşme
 2695	Firma, tür, prim, başlangıç, fesih süresi
 2696	＋ Yeni sigorta
-2697	Henüz sigorta yok. „＋ Yeni sigorta“ya dokunun.
-2698	„%n“ poliçesini tarayın – hemen sözleşmeye eklenir.
-2699	„%n“ sözleşmesine eklendi
+2697	Henüz sigorta yok. “＋ Yeni sigorta”ya dokunun.
+2698	“%n” poliçesini tarayın – hemen sözleşmeye eklenir.
+2699	“%n” sözleşmesine eklendi
 2700	Tüm sözleşmeler
 2701	%n sözleşme · %p
 2702	Değiştirmek mantıklı mı?
-2703	%y yılından beri „%n“ · şimdiye kadar ≈ %a ödendi
-2704	Prim başlangıçtan beri %p % arttı
+2703	%y yılından beri “%n” · şimdiye kadar ≈ %a ödendi
+2704	Prim başlangıçtan beri %%p arttı
 2705	Değişim mümkün: %d tarihine kadar feshedin (%k gün kaldı)
-2706	Fesih süresi eksik – lütfen „Düzenle“de girin.
-2707	İpucu: süreden 2–3 ay önce 2–3 teklifi karşılaştırın (ör. Stiftung Warentest, Verbraucherzentrale). Karar sizin.
-2708	Dikkat: „%k“ %o’da da var – belki iki kez sigortalı.
+2706	Fesih süresi eksik – lütfen “Düzenle”de girin.
+2707	İpucu: son tarihten 2–3 ay önce 2–3 teklifi karşılaştırın (ör. Stiftung Warentest, Verbraucherzentrale). Karar sizin.
+2708	Dikkat: “%k” %o’da da var – belki iki kez sigortalı.
 2709	8 hafta önce hatırlat
 2710	%d için görev eklendi
 2711	%n: teklifleri karşılaştır – %d tarihine kadar feshedilebilir
@@ -2719,8 +2719,8 @@
 2718	Henüz sürüm yok – ilki bugün oluşturulur.
 2719	%d belge · %c sözleşme · %t görev
 2720	geri yüklemeden önce
-2721	Veriler „%w“ durumuna geri alınsın mı? Mevcut durum önce saklanır ve o da geri getirilebilir.
-2722	„%w“ durumu geri yüklendi
+2721	Veriler “%w” durumuna geri alınsın mı? Mevcut durum önce saklanır ve o da geri getirilebilir.
+2722	“%w” durumu geri yüklendi
 2723	Olmadı – hiçbir şey değişmedi
 2724	Güçlendirilmiş koruma
 2725	açık · her şey şifreli, açılışta kod
@@ -2773,7 +2773,7 @@
 2772	Adres hazır: %a
 2773	Mektuplar sunucuda bu telefon için şifrelenir ve alındıktan sonra orada silinir.
 2774	QR KODUM
-2775	E-postasız yükleme için: muayenehane kodu tarar ve dosyayı doğrudan size gönderir.
+2775	E-postasız yükleme için: kurum veya muayenehane kodu tarar ve dosyayı doğrudan size gönderir.
 2776	Yeni QR kodu
 2777	Eski kod artık çalışmayacak. Yenisi oluşturulsun mu?
 2778	Yeni QR kodu hazır
@@ -2790,7 +2790,7 @@
 2789	Mektubun tamamını göster
 2790	Silmek için tekrar dokunun
 2791	Mektup silindi
-2792	%n gün içinde kendiliğinden silinir
+2792	%n gün sonra kendiliğinden silinir
 2793	Hiçbir şey seçilmedi – mektup burada kalır ve okunduktan 30 gün sonra kendiliğinden silinir.
 2794	Kaydedildi: %f
 2795	Belgeyi aç
@@ -2816,20 +2816,20 @@
 2815	Butler buldu: %d
 2816	Ne
 2817	Takvime
-2818	«Süreler»e eklendi
+2818	«Son tarihler»e eklendi
 2819	Doktor
 2820	Avukat
 2821	Özel
 2822	QR yükleme
 2823	Bilinmeyen · kontrol et
-2824	Süre bulundu
+2824	Son tarih bulundu
 2825	(konu yok)
 2826	alıcı
 2827	Adresinize gelen mektuplar
 2828	Bu mektup başka bir anahtar için şifrelenmiş ve açılamıyor.
 2829	Mektup ekle
 2830	Doktor, avukat veya sigortadan gelen mektuplar buraya kendiliğinden gelir
-2831	Henüz mektup yok. Bir kâğıt mektubu fotoğraflayın veya adresinizi kurun – Butler süreyi ve sonraki adımları bulur.
+2831	Henüz mektup yok. Bir kâğıt mektubu fotoğraflayın veya adresinizi kurun – Butler son tarihi ve sonraki adımları bulur.
 2832	kâğıt
 2833	yapıştırıldı
 2834	e-posta
@@ -2877,7 +2877,7 @@
 2876	İlet
 2877	Şuna gönder …
 2878	Alıcının e-postası
-2879	%n gün içinde silinir
+2879	%n gün sonra silinir
 2880	Taslaklar
 2881	Tümü okundu
 2882	alıcı: ben (%a)
@@ -2957,9 +2957,9 @@
 2956	Geri alındı: %a
 2957	✉ Postada aç
 2958	Mektup hazır – kontrol edip Posta’da “Gönder”e dokunun
-2959	Bugün: %n yeni mektup, yarına kadar %f süre, %c randevu.
+2959	Bugün: %n yeni mektup, yarına kadar %f son tarih, %c randevu.
 2960	Mektubu kaydet
-2961	Mektup için süre ekle
+2961	Mektup için son tarih ekle
 2962	Mektubu yanıtla
 2963	Anlıyorum …
 2964	Bitirince daireye dokunun
@@ -2970,8 +2970,8 @@
 2969	klasör
 2970	İhtiyacım olanlar
 2971	Butler · durum
-2972	Süre %d – %n gün kaldı
-2973	Süre %d – bugün!
+2972	Son tarih %d – %n gün kaldı
+2973	Son tarih %d – bugün!
 2974	Mevcut
 2975	🎙 Butler’a sor
 2976	📷 Mektup tara
@@ -2982,7 +2982,7 @@
 2981	📂 “%m” klasöründe
 2982	“%m” klasörüne kondu
 2983	＋ Yeni klasör …
-2984	Ad, ör. “Arbeitsagentur – ALG I”
+2984	Ad, ör. “İş Ajansı”
 2985	Oluştur
 2986	🎩 Butler kontrol eder: ne isteniyor, ne eksik?
 2987	Butler mektubu okuyor …
@@ -2996,12 +2996,12 @@
 2995	Konu kapatıldı
 2996	Posta’daki mektuplar
 2997	Mektup yok
-2998	%m: süre %d. %x
+2998	%m: son tarih %d. %x
 2999	Eksik: %x.
 3000	Klasörü aç
 3001	Butler’ın hatırladıkları
 3002	Henüz bir şey yok. Örneğin: “Hatırla: sözleşme, kira sözleşmem demek”.
-3003	🧠 Hatırlandı: “%t” → %d
+3003	🧠 Aklımda: “%t” → %d
 3004	“%d” belgesi bulunamadı
 3005	Hangisi?
 3006	Mektubu fotoğraflayın – “%m” klasörüne gider
@@ -3060,7 +3060,7 @@
 3059	Her seferinde Face ID veya kodla açın.
 3060	Çok fazla deneme – 30 sn bekleyin
 3061	Şifreleri koru
-3062	4–8 haneli bir kod seçin. Şifreleri o şifreler.
+3062	4–8 haneli bir kod seçin. Şifreleriniz bu kodla şifrelenir.
 3063	Kodu tekrarla
 3064	Anladım: kod unutulursa şifreleri kimse açamaz (bu telefondaki Face ID hariç).
 3065	Kodlar eşleşmiyor
@@ -3079,7 +3079,7 @@
 3078	Kart PIN’i ve TAN kodları buraya yazılmaz.
 3079	🔒 Bu telefonda şifreli · Butler YZ bu kayıtları asla görmez
 3080	Şifre ayarları
-3081	“Daha fazla”da kutucuğu göster
+3081	“Diğer”de kutucuğu göster
 3082	Her seferinde Face ID
 3083	Şifreyi gizle:
 3084	Kodu değiştir
@@ -3089,16 +3089,15 @@
 3088	Yeni kod
 3089	Nadir ama önemli şifreler için çekmece – kod veya Face ID
 3090	Face ID “Güvenlik”te ayarlı değil.
-
 3091	Ne yapmanız gerekiyor
 3092	Butler mektubu okuyor …
 3093	Öde
 3094	İtiraz et
 3095	Takvime
-3096	Bu mektuptaki süreler
-3097	%n gün içinde
+3096	Bu mektuptaki son tarihler
+3097	%n gün sonra
 3098	geçti
-3099	✓ Zaten “Süreler”de · takvimde 7, 3 ve 1 gün önce hatırlatma
+3099	✓ Zaten “Son tarihler”de · takvimde 7, 3 ve 1 gün önce hatırlatma
 3100	Hepsini takvime
 3101	Yeniden oku
 3102	Taslak
@@ -3133,7 +3132,7 @@
 3131	Butler'ınız postanızı okur
 3132	Ayda 5 mektup
 3133	Butler'a 20 soru
-3134	Klasörler, süreler, tarama
+3134	Klasörler, son tarihler, tarama
 3135	Standart YZ (Llama)
 3136	Ayda 200 mektup
 3137	ilk 3 ay, sonra 150
@@ -3199,21 +3198,21 @@
 3197	Butler, süresi dolmadan haber verir.
 3198	Kimliği fotoğrafla
 3199	Bir mektup
-3200	Butler onu açıklar ve süreyi aklında tutar.
+3200	Butler onu açıklar ve son tarihi aklında tutar.
 3201	Bir sözleşme
 3202	Böylece maliyeti ve fesih süresini görürsünüz.
 3203	Sözleşmeyi fotoğrafla
 3204	%n yeni belge yedeklenmedi
 3205	Telefon kaybolursa onlar da gider.
 3206	Şimdi yedekle
-3207	Parolanızla şifrelenir. En iyisi iCloud Drive.
+3207	Şifrenizle korunur. En iyisi iCloud Drive.
 3208	Butler size haber verebilir mi?
 3209	Uygulama kapalıyken de.
 3210	Yeni mektuplar
 3211	bir şey gelir gelmez
 3212	7, 3 ve 1 gün önce
 3213	ayda bir
-3214	Bildirimde konunun ne olduğu asla yazmaz. Sunucu yalnızca sürenin tarihini bilir, başlığını asla.
+3214	Bildirimde konunun ne olduğu asla yazmaz. Sunucu yalnızca tarihi bilir, başlığı asla.
 3215	Evet, lütfen
 3216	Hayır, teşekkürler
 3217	Bildirimleri aç
@@ -3228,9 +3227,9 @@
 3226	Butler sunucusu henüz güncellenmedi. Bildirimler şimdilik çalışmıyor.
 3227	Yeni bir mektup geldi
 3228	Dokunun, Butler açıklasın.
-3229	%n gün içinde bir süre doluyor
-3230	Yarın bir süre doluyor
-3231	%n süre yaklaşıyor
+3229	Son tarihe %n gün kaldı
+3230	Son tarih yarın
+3231	%n son tarih yaklaşıyor
 3232	Görmek için dokunun.
 3233	Yedekleme zamanı
 3234	Tek dokunuş, her şey güvende.
@@ -3269,7 +3268,7 @@
 3267	Butler adresi oluştur
 3268	Klasik görünüm
 3269	Posta sohbet olarak
-3270	İşlemler ve başvurular
+3270	Dosyalar ve başvurular
 3271	Tümü okundu
 3272	Sohbeti sil
 3273	Gerçekten silinsin mi? %n mektup
@@ -3296,7 +3295,7 @@
 3294	Bildirimde konunun ne olduğu asla yazmaz. Sunucu yalnızca tarihi ve saati bilir, başlığı asla.
 3295	Başka alıcı
 3296	Şimdi önemli
-3297	Her şey sakin
+3297	Her şey yolunda
 3298	Yapılacak bir şey olunca Butler haber verir.
 3299	Kaldır
 3300	Daha az
@@ -3308,7 +3307,7 @@
 3306	En fazla üç belge seçin
 3307	En fazla üç
 3308	Lütfen önce bir belge ekleyin
-3309	Başlangıcı düzenle
+3309	Ana sayfayı düzenle
 3310	Basılı tutup taşıyın
 3311	Hızlı düğmeler
 3312	sıradaki üç
@@ -3321,20 +3320,20 @@
 3319	1 saat önce
 3320	%n saat önce
 3321	Ne zaman hatırlatalım?
-3322	Kart o zaman Başlangıç’ta görünür. Bildirimler açıksa bildirim de gelir.
+3322	Kart o zaman ana sayfada görünür. Bildirimler açıksa bildirim de gelir.
 3323	Şimdi
 3324	%n saat sonra
 3325	%n dk sonra
-3326	süre bugün doluyor
-3327	süre yarın doluyor
+3326	son gün bugün
+3327	son gün yarın
 3328	%n yeni, kontrol edin
 3329	Daha az göster
 3330	Gizli: %l
 3331	Belgeler kalır, arama onları bulur.
 3332	Yeniden göster
-3333	Başlangıca koy
-3334	Başlangıçtan kaldır
-3335	Başlangıca üç klasör sığar
+3333	Ana sayfaya koy
+3334	Ana sayfadan kaldır
+3335	Ana sayfaya üç klasör sığar
 3336	%n klasör daha
 3337	Önceki görünüm
 3338	Yeni sade görünüm
@@ -3383,12 +3382,12 @@
 3381	Cüzdana
 3382	Banka kartlarını buraya koymamak daha iyidir
 3383	Numara veya fotoğraf gerekli
-3384	%n gün içinde süresi doluyor.
+3384	%n gün sonra süresi doluyor.
 3385	Süresi dolmuş.
 3386	Şimdi ne yapmalı:
 3387	Randevu gir
 3388	Şehrimin sayfasını bul
-3389	Vatandaşlık dairesinden randevu
+3389	Nüfus ve vatandaşlık dairesinden randevu
 3390	Ehliyet dairesine başvurun
 3391	Yabancılar dairesinden randevu
 3392	Kartı veren yere sorun
@@ -3422,13 +3421,13 @@
 3420	Deste olarak
 3421	kontrol edildi
 3422	Kutucuklu yeni görünüm
-3423	Önlem
+3423	Vasiyet ve vekâlet
 3424	Mektup, kart veya fiş. Butler kendisi tanır.
 3425	Sayfa %n. Sadece fotoğraf çekin.
 3426	Doğru mu?
 3427	Butler metni okuyamadı. Belgeye “Bir şeyi değiştir” ile bir ad verin.
 3428	Son tarih: %d
-3429	İtiraz: %d tarihine kadar
+3429	%d tarihine kadar itiraz edin
 3430	%d tarihine kadar ödeyin
 3431	Butler size önceden hatırlatır
 3432	Son tarih bulunamadı
@@ -3475,9 +3474,9 @@
 3473	Sağa kaydır: tamam. Sola kaydır: sonra.
 3474	Butler hatırlatacak: %d
 3475	Sonra (%n)
-3476	Bugün her şey sakin
+3476	Bugün her şey yolunda
 3477	Yeni “Krem” görünümü
-3478	Kayıt, yabancılar dairesi, nüfus müdürlüğü
+3478	Adres kaydı, yabancılar dairesi, nüfus müdürlüğü
 3479	Sağlık sigortası
 3480	Sigorta şirketi
 3481	Alman emeklilik sigortası

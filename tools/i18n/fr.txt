@@ -1081,7 +1081,7 @@
 1080	Fait ✓
 1081	Sauvegarde il y a %n jours
 1082	Sauvegarde aujourd’hui
-1083	%n docs
+1083	%n doc.
 1084	Pas encore de sauvegarde
 1085	Chercher : nom, texte, numéro …
 1086	Fichier
@@ -2081,7 +2081,7 @@
 2080	Voiture et transport
 2081	Immatriculation, contrôle technique, permis
 2082	Logement et énergie
-2083	bailleur, Stadtwerke, redevance
+2083	bailleur, eau et énergie, redevance
 2084	responsabilité civile, habitation, assurance auto
 2085	Éducation et famille
 2086	école, crèche, service de la jeunesse

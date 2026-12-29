@@ -10,7 +10,7 @@ line:['Линейные','Linien','Line','Liniowe','Çizgi','Ligne','Línea'],fi
 goal:['Вид целей','Ziel-Anzeige','Goals view','Widok celów','Hedef görünümü','Affichage des objectifs','Vista de metas'],
 bar:['Полоса','Balken','Bar','Pasek','Çubuk','Barre','Barra'],ring:['Кольцо','Ring','Ring','Pierścień','Halka','Anneau','Anillo'],
 mid:['Средняя кнопка','Mittlere Taste','Centre button','Środkowy przycisk','Orta düğme','Bouton central','Botón central'],
-but:['Дворецкий','Butler','Butler','Kamerdyner','Kâhya','Majordome','Mayordomo'],
+but:['Дворецкий','Butler','Butler','Kamerdyner','Butler','Majordome','Mayordomo'],
 hero:['Картинка сверху','Bild oben','Top picture','Obraz u góry','Üst görsel','Image du haut','Imagen superior'],
 h_none:['Нет','Keins','None','Brak','Yok','Aucune','Ninguna'],h_hills:['Холмы','Hügel','Hills','Wzgórza','Tepeler','Collines','Colinas'],h_arc:['Дуга','Bogen','Arc','Łuk','Yay','Arc','Arco'],h_sun:['Рассвет','Sonnenaufgang','Sunrise','Świt','Gün doğumu','Aurore','Amanecer'],h_shield:['Щит','Schild','Shield','Tarcza','Kalkan','Bouclier','Escudo'],h_orb:['Сфера','Kugel','Orb','Kula','Küre','Sphère','Esfera'],
 blocks:['Блоки главного экрана','Blöcke der Startseite','Home blocks','Bloki ekranu głównego','Ana ekran blokları','Blocs de l’accueil','Bloques de inicio'],

@@ -1029,7 +1029,7 @@
 1028	Escáner · Foto · Archivo · Impresora
 1029	Ayuda IA
 1030	Explicar una carta, encontrar un plazo
-1031	Importante para ti
+1031	Importante para usted
 1032	Todo en orden: sin plazos en los próximos 60 días
 1033	%n más
 1034	Completo
@@ -1049,7 +1049,7 @@
 1048	Leer el chip del documento
 1049	en la app
 1050	Esto llegará con la app de App Store y Google Play: un navegador puede no comunicarse con la impresora o el chip.
-1051	Butler reconoce solo el tipo, las fechas y los plazos – tú solo confirmas.
+1051	Butler reconoce solo el tipo, las fechas y los plazos – usted solo confirma.
 1052	Documentos clave
 1053	Lo que suele necesitarse en Alemania. Marca = ya en «Documentos».
 1054	Tarjeta del seguro médico
@@ -1058,7 +1058,7 @@
 1057	Perfil
 1058	Butler
 1059	Bandeja de entrada
-1060	Los documentos nuevos llegan primero aquí. Revisa lo que Butler reconoció y confirma.
+1060	Los documentos nuevos llegan primero aquí. Revise lo que Butler reconoció y confirme.
 1061	Revisar
 1062	Listo
 1063	revisar
@@ -1081,7 +1081,7 @@
 1080	Hecho ✓
 1081	Copia hace %n días
 1082	Copia de hoy
-1083	%n docs
+1083	%n doc.
 1084	Aún no hay copia
 1085	Buscar: nombre, texto, número …
 1086	Archivo
@@ -1098,8 +1098,8 @@
 1097	Contratos y seguros
 1098	Gestionar carpetas
 1099	Hola, soy Butler.
-1100	Conozco tus documentos y plazos – y respondo sin internet.
-1101	O pregunta abajo con tus palabras.
+1100	Conozco sus documentos y plazos – y respondo sin internet.
+1101	O pregunte abajo con sus palabras.
 1102	Explicar una carta
 1103	¿Qué plazos se acercan?
 1104	Preparar papeles para el banco
@@ -1110,13 +1110,13 @@
 1109	En los próximos 30 días: %n plazos, %l de ellos vencidos.
 1110	Ningún plazo en los próximos 30 días. Todo en orden.
 1111	Todos los plazos
-1112	De 8 papeles clave tienes %k.
+1112	De 8 papeles clave tiene %k.
 1113	Los 8 papeles clave están aquí.
 1114	Lista completa
 1115	escanear
 1116	Para un préstamo el banco suele pedir %n papeles. Tienes %k.
 1117	Crear la carpeta «Préstamo / banco»
-1118	Fotografía la carta: Butler encuentra remitente, fecha y plazo – sin internet. Explicar la carta con sus propias palabras necesita la IA en línea; llegará más tarde y solo con tu permiso.
+1118	Fotografíe la carta: Butler encuentra remitente, fecha y plazo – sin internet. Explicar la carta con sus propias palabras necesita la IA en línea; llegará más tarde y solo con su permiso.
 1119	Fotografiar la carta
 1120	Todas las carpetas, búsqueda, escáner
 1121	Pasaporte, DNI, carné, tarjetas
@@ -1132,14 +1132,14 @@
 1131	Caja fuerte
 1132	Familia y allegados
 1133	Personas importantes
-1134	Añade pareja, hijos, padres – Butler recuerda los cumpleaños y sabe a quién llamar en una emergencia.
-1135	Médico, notario, asesor fiscal, banco, casero – todos los que necesitas para tus asuntos.
+1134	Añada pareja, hijos, padres – Butler recuerda los cumpleaños y sabe a quién llamar en una emergencia.
+1135	Médico, notario, asesor fiscal, banco, casero – todos los que necesita para sus asuntos.
 1136	Añadir una persona
 1137	Contraseñas, PIN, accesos – cifrados
 1138	Editar páginas
 1139	%n págs. · el original cambia solo con «Listo»
 1140	%n págs. · el original no cambia
-1141	Toca las páginas para seleccionarlas.
+1141	Toque las páginas para seleccionarlas.
 1142	%n seleccionadas
 1143	Antes
 1144	Girar
@@ -1157,10 +1157,10 @@
 1156	Debe quedar al menos una página
 1157	Un momento …
 1158	Para escaneos y fotos. Cortar PDF terminados – más tarde.
-1159	Protege tu copia
+1159	Proteja su copia
 1160	Todo está solo en este teléfono. Una copia lo recupera todo – tras una pérdida, un daño o en un teléfono nuevo.
-1161	Butler cifra cada copia con tu contraseña: sin ella nadie puede abrir el archivo – ni siquiera nosotros.
-1162	Escribe la contraseña en papel y guárdala con tus papeles importantes. Contraseña olvidada = copia perdida.
+1161	Butler cifra cada copia con su contraseña: sin ella nadie puede abrir el archivo – ni siquiera nosotros.
+1162	Escriba la contraseña en papel y guárdela con sus papeles importantes. Contraseña olvidada = copia perdida.
 1163	Contraseña (al menos 8 caracteres)
 1164	Repite la contraseña
 1165	Por ejemplo tres palabras: Tilo-Puerto-Café
@@ -1177,7 +1177,7 @@
 1176	Contraseña actual
 1177	La contraseña actual es incorrecta
 1178	Contraseña cambiada. Las copias antiguas se abren con la contraseña antigua.
-1179	Las copias se cifran con tu contraseña
+1179	Las copias se cifran con su contraseña
 1180	Aspecto
 1181	Claro
 1182	Marfil y verde
@@ -1199,7 +1199,7 @@
 1198	Enviar
 1199	Por ejemplo
 1200	Este es Butler
-1201	Toca: pregunta o añade. Mantén: escanea al instante.
+1201	Toque: pregunte o añada. Mantenga: escanee al instante.
 1202	Recordar mañana
 1203	En 3 días
 1204	La próxima semana
@@ -1211,7 +1211,7 @@
 1210	Escáner · Foto
 1211	%n por revisar
 1212	todo revisado
-1213	Archivo de calendario abierto – toca «Añadir» en el calendario.
+1213	Archivo de calendario abierto – toque «Añadir» en el calendario.
 1214	¿En qué puedo ayudar?
 1215	Más opciones
 1216	Leer las respuestas en voz alta
@@ -1254,7 +1254,7 @@
 1253	fotografíala – Butler encuentra el plazo
 1254	Foto
 1255	Carta por e‑mail
-1256	Copia el texto en «Mail» y pégalo
+1256	Copie el texto en «Mail» y péguelo
 1257	Mis cartas
 1258	Aún no hay cartas
 1259	recibida
@@ -1274,7 +1274,7 @@
 1273	Desde una impresora o el correo
 1274	Impresora
 1275	en la impresora «Escanear a e‑mail / iCloud» – o en la app de la impresora «Guardar en Archivos»
-1276	mantén pulsado el adjunto → «Guardar en Archivos»
+1276	mantenga pulsado el adjunto → «Guardar en Archivos»
 1277	Luego aquí
 1278	«Usar uno listo» – Butler lee tipo, fecha y plazo
 1279	Perfecto como un escáner real: en «Archivos» → ⋯ → «Escanear documentos», luego «Usar uno listo».
@@ -1286,7 +1286,7 @@
 1285	Restablecer
 1286	Arrastra un mosaico
 1287	Barra inferior
-1288	Toca un lugar y luego lo que debe ir allí. Butler en el centro y «Más» se quedan siempre.
+1288	Toque un lugar y luego lo que debe ir allí. Butler en el centro y «Más» se quedan siempre.
 1289	Barra inferior guardada
 1290	siempre
 1291	Qué puede ir allí
@@ -1316,8 +1316,8 @@
 1315	baja en cualquier momento
 1316	desde %y
 1317	＋ Contrato o suscripción
-1318	Todo se queda solo en este teléfono. Butler solo muestra – tú decides.
-1319	Aún no hay contratos. Toca «＋ Contrato o suscripción» – seguro, luz, teléfono, internet, gimnasio, Netflix …
+1318	Todo se queda solo en este teléfono. Butler solo muestra – usted decide.
+1319	Aún no hay contratos. Toque «＋ Contrato o suscripción» – seguro, luz, teléfono, internet, gimnasio, Netflix …
 1320	Subida de precio
 1321	Coste extra
 1322	al mes / al año
@@ -1326,25 +1326,25 @@
 1325	quedan %n días
 1326	Contrato desde
 1327	N.º
-1328	¿Qué quieres hacer?
-1329	Una carta lista, tú revisas y envías
+1328	¿Qué quiere hacer?
+1329	Una carta lista, usted la revisa y la envía
 1330	Recordarme
 1331	el %a y el %b
 1332	se acepta el nuevo precio
 1333	Recordatorios añadidos
 1334	Bien, el contrato se queda
 1335	%n: decidir sobre la baja (hasta el %d)
-1336	Comprueba el plazo en la carta del proveedor. Butler no da asesoramiento legal.
+1336	Compruebe el plazo en la carta del proveedor. Butler no da asesoramiento legal.
 1337	Baja
-1338	En amarillo: completado por Butler con tus datos. Toca el texto para cambiarlo.
+1338	En amarillo: completado por Butler con sus datos. Toque el texto para cambiarlo.
 1339	Enviar con mi correo
-1340	abre tu app de correo
+1340	abre su app de correo
 1341	Guardar como PDF
 1342	para imprimir o subir
 1343	Copiar texto
 1344	para el formulario de contacto
 1345	Texto copiado
-1346	Tras enviarla, Butler te recuerda en 14 días comprobar la confirmación.
+1346	Tras enviarla, Butler le recordará en 14 días comprobar la confirmación.
 1347	%n: comprobar la confirmación de baja
 1348	Anotado: baja enviada
 1349	Gastos · %m
@@ -1360,7 +1360,7 @@
 1359	Gasto
 1360	Importe
 1361	¿Dónde? (opcional) – p. ej. REWE
-1362	Escribe el importe, toca una categoría, listo.
+1362	Escriba el importe, toque una categoría, listo.
 1363	%n gastos importados (%k duplicados omitidos)
 1364	No se encontraron gastos en el archivo
 1365	Supermercado
@@ -1409,7 +1409,7 @@
 1408	Documento más reciente
 1409	Próximo plazo
 1410	Cálculo: %t
-1411	tus entradas + costes fijos de los contratos
+1411	sus entradas + costes fijos de los contratos
 1412	contratos del coche + «Combustible» y «Coche» de los gastos
 1413	También encontrado por palabras parecidas: %w
 1414	este mes
@@ -1449,7 +1449,7 @@
 1448	%a desde el %d → Butler muestra la subida
 1449	Crear una tarea
 1450	«%t» en 7 días
-1451	No pasa nada sin tu confirmación. Todo se puede deshacer.
+1451	No pasa nada sin su confirmación. Todo se puede deshacer.
 1452	Abrir documento
 1453	Hecho: %n
 1454	Ayer
@@ -1462,7 +1462,7 @@
 1461	Tarea: %t
 1462	Confirmado: %t
 1463	Archivado: %t
-1464	confirmado por ti
+1464	confirmado por usted
 1465	Pagar: %t (%a)
 1466	Resolver: %t
 1467	mismo número e importe que «%t»
@@ -1503,8 +1503,8 @@
 1502	＋ Añadir un documento
 1503	No corresponde
 1504	ITV hasta el %d
-1505	Aún no se encontró nada. Añade un documento (permiso de circulación, seguro, ITV) – Butler reúne el resto.
-1506	Tu semana
+1505	Aún no se encontró nada. Añada un documento (permiso de circulación, seguro, ITV) – Butler reúne el resto.
+1506	Su semana
 1507	Resumen
 1508	Pagos · %a
 1509	Pagos
@@ -1530,13 +1530,13 @@
 1529	Cumpleaños: %n
 1530	Documentos de la familia que vencen
 1531	sin datos – %t
-1532	introduce gastos
-1533	añade contratos
-1534	añade a tus allegados en «Contactos»
-1535	añade un permiso de circulación o un contrato de alquiler
+1532	introduzca los gastos
+1533	añada contratos
+1534	añada a sus allegados en «Contactos»
+1535	añada un permiso de circulación o un contrato de alquiler
 1536	todo tranquilo ✓
 1537	Periodo
-1538	«Tu semana» en Inicio
+1538	«Su semana» en Inicio
 1539	Cada cifra muestra de dónde viene. Si faltan datos, Butler lo dice.
 1540	Allegados
 1541	Carpeta para un asesor
@@ -1574,7 +1574,7 @@
 1573	llega con la versión de App Store
 1574	Recordatorios
 1575	Primer recordatorio
-1576	así de pronto aparece un plazo en «Importante para ti»
+1576	así de pronto aparece un plazo en «Importante para usted»
 1577	%n días antes
 1578	1 día antes
 1579	Notificaciones push
@@ -1591,12 +1591,12 @@
 1590	todo lo que hay hoy
 1591	a través de App Store
 1592	más tarde
-1593	Todo se queda en este teléfono. Butler no tiene servidor y nunca ve tus datos.
+1593	Todo se queda en este teléfono. Butler no tiene servidor y nunca ve sus datos.
 1594	Compartir con una IA …
 1595	¿Compartir el documento con una IA?
-1596	«%t» saldrá entonces de este teléfono e irá a la app que elijas (p. ej. Claude). Butler nunca envía nada por sí mismo.
+1596	«%t» saldrá entonces de este teléfono e irá a la app que elija (p. ej. Claude). Butler nunca envía nada por sí mismo.
 1597	Elegir una app
-1598	Este navegador no puede compartir archivos. Abre el documento y usa «Compartir».
+1598	Este navegador no puede compartir archivos. Abra el documento y use «Compartir».
 1599	El documento no tiene archivo
 1600	Face ID, recordatorios, copia, planes
 1601	para un asesor fiscal o financiero, como ZIP o PDF
@@ -1622,7 +1622,7 @@
 1621	Contactar: %n
 1622	Tarea creada
 1623	Expedientes
-1624	Aún vacío. Añade una llamada, reunión o nota – el historial queda aquí.
+1624	Aún vacío. Añada una llamada, reunión o nota – el historial queda aquí.
 1625	Abrir la ficha
 1626	＋ Nuevo expediente
 1627	Cartas y solicitudes
@@ -1649,22 +1649,22 @@
 1648	＋ Anexo
 1649	p. ej. copia del DNI
 1650	Falta: %n
-1651	compruébalo tú – no es una revisión legal
+1651	compruébelo usted – no es una revisión legal
 1652	Expediente creado
 1653	Estado: %s
 1654	Documento: %t
 1655	Siguiente paso: %t
 1656	Todo el expediente en ZIP
 1657	Eliminar expediente
-1658	¿Eliminar de verdad? Toca otra vez (los documentos se quedan)
+1658	¿Eliminar de verdad? Toque otra vez (los documentos se quedan)
 1659	enviado el %d
 1660	Reclamar respuesta
 1661	Crear un expediente con esta carta
 1662	¿Respuesta al expediente «%t»?
 1663	mismo número de expediente
 1664	mismo remitente
-1665	Aún no hay expedientes. Crea uno desde una carta o abajo.
-1666	Escribe un asunto
+1665	Aún no hay expedientes. Cree uno desde una carta o abajo.
+1666	Escriba un asunto
 1667	Expedientes y solicitudes
 1668	estado, plazos, respuestas esperadas
 1669	Todos los contactos
@@ -1676,7 +1676,7 @@
 1675	En preparación
 1676	Faltan documentos
 1677	Presentada
-1678	El estado lo pones tú – Butler no lo adivina.
+1678	El estado lo pone usted – Butler no lo adivina.
 1679	Revisión fiscal
 1680	Falta
 1681	%a completo · %b revisar · %c falta
@@ -1697,7 +1697,7 @@
 1696	Recurso hasta el %d – compruébalo en la resolución
 1697	Preparar un recurso
 1698	Año como CSV (Excel)
-1699	ELSTER: no hay interfaz abierta para apps. Butler prepara – tú lo introduces en su cuenta ELSTER.
+1699	ELSTER: no hay interfaz abierta para apps. Butler prepara – usted introduce los datos en su cuenta ELSTER.
 1700	Abrir el centro fiscal
 1701	Lista
 1702	p. ej. «Cita con el casero 5.12. 15:00»
@@ -2081,7 +2081,7 @@
 2080	Coche y transporte
 2081	Matriculación, ITV, carné
 2082	Vivienda y energía
-2083	casero, Stadtwerke, tasa de radiodifusión
+2083	casero, luz y agua, tasa de radiodifusión
 2084	responsabilidad civil, hogar, seguro de coche
 2085	Educación y familia
 2086	colegio, guardería, oficina de juventud
@@ -2459,10 +2459,10 @@
 2458	Creando la carpeta
 2459	No le entendí. Inténtelo de nuevo o escriba.
 2460	Plazo
-2461	Desliza hacia una o toca
+2461	Deslice hacia una o toque
 2462	Cerrar
-2463	Toca: pregunta o añade. Mantén pulsado: acciones rápidas.
-2464	El micrófono aún estaba ocupado. Toca el círculo otra vez – o escribe.
+2463	Toque: pregunte o añada. Mantenga pulsado: acciones rápidas.
+2464	El micrófono aún estaba ocupado. Toque el círculo otra vez – o escriba.
 2465	Más áreas
 2466	Lo más importante
 2467	A pagar
@@ -2754,11 +2754,11 @@
 2753	%n nuevas
 2754	1 nueva
 2755	Desconocidos
-2756	Aún no hay cartas. Da tu dirección a tu médico, abogado o aseguradora: las cartas aparecerán aquí.
-2757	Tu propia dirección para cartas
-2758	Tu médico, abogado o aseguradora escribe a esa dirección: la carta llega directamente a Butler, cifrada solo para este teléfono.
+2756	Aún no hay cartas. Dé su dirección a su médico, abogado o aseguradora: las cartas aparecerán aquí.
+2757	Su propia dirección para cartas
+2758	Su médico, abogado o aseguradora escribe a esa dirección: la carta llega directamente a Butler, cifrada solo para este teléfono.
 2759	Configurar la dirección
-2760	TU NOMBRE (UNA VEZ)
+2760	SU NOMBRE (UNA VEZ)
 2761	p. ej. scheffing.aleksandr
 2762	Minúsculas, cifras, punto o guion; de 3 a 40 caracteres.
 2763	comprobando …
@@ -2773,7 +2773,7 @@
 2772	Dirección lista: %a
 2773	Las cartas se cifran en el servidor para este teléfono y se borran allí al recogerlas.
 2774	MI CÓDIGO QR
-2775	Para enviar sin e-mail: en la consulta escanean el código y te mandan el archivo directamente.
+2775	Para enviar sin e-mail: en la consulta escanean el código y le mandan el archivo directamente.
 2776	Nuevo código QR
 2777	El código antiguo dejará de funcionar. ¿Crear uno nuevo?
 2778	Nuevo código QR listo
@@ -2788,7 +2788,7 @@
 2787	En resumen
 2788	Adjuntos
 2789	Mostrar la carta completa
-2790	Toca otra vez para borrar
+2790	Toque otra vez para borrar
 2791	Carta borrada
 2792	se borra en %n días
 2793	No has elegido nada: la carta se queda aquí y se borra sola 30 días después de leerla.
@@ -2825,11 +2825,11 @@
 2824	Plazo encontrado
 2825	(sin asunto)
 2826	para
-2827	Cartas a tu dirección
+2827	Cartas a su dirección
 2828	Esta carta se cifró para otra clave y no se puede abrir.
 2829	Añadir una carta
 2830	Las cartas del médico, abogado o aseguradora llegan aquí solas
-2831	Aún no hay cartas. Fotografía una carta en papel o configura tu dirección: Butler encuentra el plazo y los siguientes pasos.
+2831	Aún no hay cartas. Fotografíe una carta en papel o configure su dirección: Butler encuentra el plazo y los siguientes pasos.
 2832	papel
 2833	pegado
 2834	e-mail
@@ -2854,18 +2854,18 @@
 2853	Es mi dirección
 2854	No es mi dirección
 2855	Bloquear remitente
-2856	Las cartas de %a ya no llegarán al correo; las existentes se eliminan. Toca de nuevo para confirmar.
+2856	Las cartas de %a ya no llegarán al correo; las existentes se eliminan. Toque de nuevo para confirmar.
 2857	Remitente bloqueado
 2858	Remitentes bloqueados
 2859	Desbloquear
 2860	Firma oculta
 2861	Para: %a
-2862	Se envía con tu app de correo (p. ej. Gmail). El envío directo desde %a llegará más adelante.
+2862	Se envía con su app de correo (p. ej. Gmail). El envío directo desde %a llegará más adelante.
 2863	Como borrador
 2864	Borrador guardado
 2865	El %d, %n escribió:
-2866	Tu respuesta …
-2867	↓ Desliza = actualizar (también carga solo)
+2866	Su respuesta …
+2867	↓ Deslice = actualizar (también carga solo)
 2868	Conocido
 2869	A carpeta
 2870	¿A qué carpeta?
@@ -2891,18 +2891,18 @@
 2890	Butler Docs · recibido vía %a
 2891	Página %n / %m
 2892	---------- Mensaje reenviado ----------
-2893	Los adjuntos no van así – usa «Compartir» o «Como PDF».
+2893	Los adjuntos no van así – use «Compartir» o «Como PDF».
 2894	Carta en papel
 2895	Transferir %a
 2896	Transferencia
 2897	Destinatario
 2898	Copiar todo
-2899	GiroCode – escanéalo con tu app bancaria (o abre una captura en la app).
-2900	Butler nunca envía dinero por sí mismo – revisa los datos en tu app bancaria.
+2899	GiroCode – escanéelo con su app bancaria (o abra una captura en la app).
+2900	Butler nunca envía dinero por sí mismo – revise los datos en su app bancaria.
 2901	Traducir
 2902	Leer en voz alta
 2903	Página completa
-2904	Toca = página completa
+2904	Toque = página completa
 2905	Traducido del alemán → %l
 2906	Original
 2907	La traducción no está integrada en este iPhone. ¿Abrir en Google Traductor? El texto de la carta se envía a Google.
@@ -2920,7 +2920,7 @@
 2919	La carta sale de la bandeja hasta entonces y vuelve arriba.
 2920	Conversación
 2921	IA de Butler (prueba)
-2922	IA gratuita a través de nuestro servidor (Cloudflare Workers AI, tus datos no se usan para entrenar). Más débil que la de pago – para probar.
+2922	IA gratuita a través de nuestro servidor (Cloudflare Workers AI, sus datos no se usan para entrenar). Más débil que la de pago – para probar.
 2923	Activado
 2924	Desactivado
 2925	Hoy: %n de %m consultas
@@ -2932,17 +2932,17 @@
 2931	Probando …
 2932	✓ La IA responde: «%t»
 2933	El servidor no conoce la dirección de correo – revísala
-2934	El servidor aún ejecuta el código antiguo – pega el nuevo y toca «Deploy»
+2934	El servidor aún ejecuta el código antiguo – pegue el nuevo y toque «Deploy»
 2935	Sin conexión con butlerx.de
-2936	Desactivado – toca para activar
-2937	Activado – toca para desactivar
-2938	Toca el círculo para seguir hablando
-2939	Di p. ej.: «Abre mi calendario», «Nueva tarea …», «Muestra cartas de la AOK»
+2936	Desactivado – toque para activar
+2937	Activado – toque para desactivar
+2938	Toque el círculo para seguir hablando
+2939	Diga p. ej.: «Abre mi calendario», «Nueva tarea …», «Muestra cartas de la AOK»
 2940	Escuchando de nuevo …
 2941	«Gracias, listo» o ✕ termina
 2942	✓ Abierto: %a
 2943	Pensando …
-2944	Di «sí» o «no».
+2944	Diga «sí» o «no».
 2945	Hecho.
 2946	Cancelado.
 2947	Nuevo contacto – compruébalo
@@ -2956,17 +2956,17 @@
 2955	Nada que deshacer
 2956	Deshecho: %a
 2957	✉ Abrir en Mail
-2958	Carta lista: revísala y toca «Enviar» en Mail
+2958	Carta lista: revísela y toque «Enviar» en Mail
 2959	Hoy: %n cartas nuevas, %f plazos hasta mañana, %c citas.
 2960	Guardar la carta
 2961	Añadir un plazo para la carta
 2962	Responder a la carta
 2963	Entendiendo …
-2964	Toca el círculo cuando termines
+2964	Toque el círculo cuando termine
 2965	El reconocimiento del servidor aún no está activo: uso el del iPhone
 2966	Límite diario de voz alcanzado
 2967	Sin acceso al micrófono
-2968	Toca el círculo para hablar
+2968	Toque el círculo para hablar
 2969	carpeta
 2970	Lo que necesito
 2971	Butler · estado del asunto
@@ -2976,7 +2976,7 @@
 2975	🎙 Preguntar a Butler
 2976	📷 Escanear carta
 2977	＋ Desde Correo
-2978	Aquí llegan las cartas de este asunto. Escanea una carta en papel o añádela desde Correo.
+2978	Aquí llegan las cartas de este asunto. Escanee una carta en papel o añádala desde Correo.
 2979	📂 Guardar en carpeta
 2980	¿Guardar en «%m»?
 2981	📂 En la carpeta «%m»
@@ -3000,15 +3000,15 @@
 2999	Falta: %x.
 3000	Abrir carpeta
 3001	Lo que Butler recuerda
-3002	Nada aún. Di p. ej.: «Recuerda: contrato es mi contrato de alquiler».
+3002	Nada aún. Diga p. ej.: «Recuerda: contrato es mi contrato de alquiler».
 3003	🧠 Recordado: «%t» → %d
 3004	No se encontró el documento «%d»
 3005	¿Cuál?
-3006	Fotografía la carta: irá a «%m»
+3006	Fotografíe la carta: irá a «%m»
 3007	La carta se borrará. Butler conserva lo marcado en «Documentos»:
 3008	No funcionó
 3009	año
-3010	Aún no hay primas registradas en tus seguros.
+3010	Aún no hay primas registradas en sus seguros.
 3011	El más caro: %n – %y al año.
 3012	El más barato: %n – %y al año.
 3013	1 carpeta
@@ -3025,17 +3025,17 @@
 3024	Los formularios necesitan la IA de Butler: Correo → dirección → la IA de Butler.
 3025	Butler está leyendo el formulario …
 3026	Normalmente 10–30 segundos.
-3027	No se pudo leer. Haz la foto más recta y con más luz.
+3027	No se pudo leer. Haga la foto más recta y con más luz.
 3028	%n campos
 3029	Lo que Butler ya sabe
 3030	Butler rellena %n campos
-3031	Revisa %n campos con cuidado
-3032	%n campos solo tú
+3031	Revise %n campos con cuidado
+3032	%n campos solo usted
 3033	Campo por campo →
 3034	Un consejo de Butler, no asesoría jurídica.
 3035	Campo %i de %n
 3036	✓ de: %s
-3037	Solo tú lo sabes.
+3037	Solo usted lo sabe.
 3038	‹ Atrás
 3039	Correcto · Siguiente ›
 3040	Siguiente ›
@@ -3060,12 +3060,12 @@
 3059	Desbloquea con Face ID o código, cada vez.
 3060	Demasiados intentos: espera 30 s
 3061	Proteger contraseñas
-3062	Elige un código de 4–8 cifras. Cifra las contraseñas.
+3062	Elija un código de 4–8 cifras. Cifra las contraseñas.
 3063	Repite el código
 3064	Entiendo: si olvido el código nadie podrá abrirlas (salvo Face ID en este teléfono).
 3065	Los códigos no coinciden
 3066	Abrir también con Face ID
-3067	Vacío. Toca ＋, p. ej. banca en línea o ELSTER.
+3067	Vacío. Toque ＋, p. ej. banca en línea o ELSTER.
 3068	Administración
 3069	Casa y ordenador
 3070	Usuario

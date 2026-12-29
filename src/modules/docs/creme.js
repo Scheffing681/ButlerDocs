@@ -77,7 +77,7 @@ document.addEventListener('touchcancel',stop,{passive:!0});
 document.addEventListener('click',e=>{if(m.crSw&&Date.now()-m.crSw<450&&e.target.closest&&e.target.closest('.crn')){e.preventDefault();e.stopImmediatePropagation()}},!0)}
 Hooks.on('save',()=>{crC=null});
 /* two short words where the bottom bar has no room for the long ones */
-const CR_NAV={tr:{fristen:'Süreler',mehr:'Diğer'}};
+const CR_NAV={tr:{fristen:'Son tarihler',mehr:'Diğer'}};
 Hooks.on('render',()=>{try{const N=crOn()&&CR_NAV[g.lang];if(N)for(const k in N){const e=document.querySelector(`.bdnav [data-k="${k}"]>span:last-child`);if(e&&e.textContent!==N[k])e.textContent=N[k]}}catch(e){Hooks.err('crnav',e)}});
 Hooks.on('route',r=>{if(r!=='nz'){m.crA=m.crO=m.crS=0;m.crG={}}});
 Hooks.on('render',()=>{try{crLk();const on=crOn(),tc=document.querySelector('meta[name="theme-color"]');if(!on)return;if(tc){const c=document.documentElement.dataset.bd==='dunkel'?'#12180e':'#fcfbf3';if(tc.content!==c)tc.content=c}

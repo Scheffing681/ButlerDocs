@@ -2670,6 +2670,7 @@
   "files": [
    "auto.js",
    "familie-dok.js",
+   "hinzu.js",
    "persoenlich.js"
   ]
  },
@@ -6587,6 +6588,7 @@
    "butler-stimme.js",
    "design.js",
    "dokumente-butler.js",
+   "hinzu.js",
    "kacheln.js",
    "screens-glas.js",
    "start-einfach.js"
@@ -13705,8 +13707,7 @@
   "ru": "Чек",
   "de": "Beleg",
   "files": [
-   "finanzen-neu.js",
-   "hinzu.js"
+   "finanzen-neu.js"
   ]
  },
  "Enter by hand": {
@@ -14795,106 +14796,8 @@
    "start.js"
   ]
  },
- "Add something": {
-  "ru": "Добавить",
-  "de": "Hinzufügen",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "Tap and say it": {
-  "ru": "Нажмите и скажите",
-  "de": "Tippen und sagen",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "Butler puts everything in its place": {
-  "ru": "Butler сам разложит по местам",
-  "de": "Butler legt alles an seinen Platz",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "or write here …": {
-  "ru": "или напишите здесь …",
-  "de": "oder hier schreiben …",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "Put it in": {
-  "ru": "Записать",
-  "de": "Eintragen",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "Photo of a paper": {
-  "ru": "Фото",
-  "de": "Foto",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "A file": {
-  "ru": "Файл",
-  "de": "Datei",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "Letter received": {
-  "ru": "Письмо",
-  "de": "Brief",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "You can say": {
-  "ru": "Можно сказать так",
-  "de": "Zum Beispiel",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "Filled up for 60 euros": {
-  "ru": "Заправился на 60 евро",
-  "de": "Getankt für 60 Euro",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "Dentist on 12 January at 10": {
-  "ru": "Зубной 12 января в 10",
-  "de": "Zahnarzt am 12. Januar um 10",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "Bought winter tyres for 480 euros": {
-  "ru": "Купил зимнюю резину за 480 евро",
-  "de": "Winterreifen gekauft für 480 Euro",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "Buy milk tomorrow": {
-  "ru": "Завтра купить молоко",
-  "de": "Morgen Milch kaufen",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "Say everything in a row, for example: “Filled up for 60 euros, and dentist on 12 January at 10”.": {
-  "ru": "Скажите всё подряд, например: «Заправился на 60 евро, и зубной 12 января в 10».",
-  "de": "Sagen Sie alles hintereinander, zum Beispiel: „Getankt für 60 Euro, und Zahnarzt am 12. Januar um 10“.",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "Written down": {
-  "ru": "Записано",
+ "Written down for you": {
+  "ru": "Записал",
   "de": "Eingetragen",
   "files": [
    "hinzu.js"
@@ -14903,27 +14806,6 @@
  "Undo it": {
   "ru": "Отменить",
   "de": "Rückgängig",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "Tap a line to change it.": {
-  "ru": "Нажмите на строку, чтобы поправить.",
-  "de": "Zum Ändern auf die Zeile tippen.",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "Add more": {
-  "ru": "Добавить ещё",
-  "de": "Noch etwas",
-  "files": [
-   "hinzu.js"
-  ]
- },
- "All done": {
-  "ru": "Готово",
-  "de": "Fertig",
   "files": [
    "hinzu.js"
   ]
@@ -14959,6 +14841,42 @@
  "Into the tasks": {
   "ru": "В список дел",
   "de": "Zu den Aufgaben",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Write …": {
+  "ru": "Написать …",
+  "de": "Schreiben …",
+  "files": [
+   "hinzu.js",
+   "post-gespraech.js"
+  ]
+ },
+ "Say or ask": {
+  "ru": "Скажите или спросите",
+  "de": "Sagen oder fragen",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Undo: %t": {
+  "ru": "Отменить: %t",
+  "de": "Rückgängig: %t",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "It is a receipt: %a into spending": {
+  "ru": "Это чек: %a в расходы",
+  "de": "Kassenbon: %a zu den Ausgaben",
+  "files": [
+   "hinzu.js"
+  ]
+ },
+ "Attach a file": {
+  "ru": "Приложить файл",
+  "de": "Datei anhängen",
   "files": [
    "hinzu.js"
   ]
@@ -22064,13 +21982,6 @@
  "Reply …": {
   "ru": "Ответить …",
   "de": "Antworten …",
-  "files": [
-   "post-gespraech.js"
-  ]
- },
- "Write …": {
-  "ru": "Написать …",
-  "de": "Schreiben …",
   "files": [
    "post-gespraech.js"
   ]

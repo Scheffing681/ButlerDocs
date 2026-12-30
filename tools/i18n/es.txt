@@ -3955,3 +3955,8 @@
 3953	Día
 3954	Hora
 3955	Carta
+3956	Anotado
+3957	Diga o pregunte
+3958	Deshacer: %t
+3959	Es un tique: %a a gastos
+3960	Adjuntar un archivo

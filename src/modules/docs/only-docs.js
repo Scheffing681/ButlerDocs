@@ -67,7 +67,7 @@ const OD_NOTE=/заметк|notiz|\bnote|notatk|\bnot\b|\bnota\b/i;
 function odPrune(){try{if(!odOn())return;
  const off=b=>{if(b.matches('.sub-hdr .iconbtn,.iconbtn[aria-label]')&&b.closest('.sub-hdr,.hdr,header,.screen>div:first-child')){b.dataset.act='odback';delete b.dataset.to;delete b.dataset.id;return}b.hidden=!0;b.classList.add('odoff')};
  document.querySelectorAll('[data-to]:not(.odoff)').forEach(b=>{const t=String(b.dataset.to||'').split(':')[0];if(!t||OD_OK.has(t)||OD_TO[t]||t==='cat')return;off(b)});
- document.querySelectorAll('[data-act="cat"][data-id]:not(.odoff),[data-act="opencat"][data-id]:not(.odoff)').forEach(b=>{OD_CAT.has(b.dataset.id)||off(b)});
+ document.querySelectorAll('[data-act="cat"][data-id]:not(.odoff),[data-act="opencat"][data-id]:not(.odoff)').forEach(b=>{OD_CAT.has(b.dataset.id)||b.dataset.id[0]==='@'||off(b)});
  document.querySelectorAll('.chip[data-act="ask"][data-q]:not(.odoff)').forEach(b=>{OD_NOTE.test(b.dataset.q)&&off(b)});
  const sr=document.getElementById('sres');if(sr){sr.querySelectorAll('.list').forEach(l=>{const vis=[...l.children].some(c=>!c.classList.contains('odoff'));l.classList.toggle('odoff',!vis);const h=l.previousElementSibling;if(h&&h.matches('h3'))h.classList.toggle('odoff',!vis)});
   const any=[...sr.children].some(c=>!c.classList.contains('odoff')&&!c.classList.contains('odnone'));let e=sr.querySelector('.odnone');if(!any&&!sr.querySelector('.empty')&&!e){e=document.createElement('p');e.className='empty odnone';e.textContent=odt('nf');sr.appendChild(e)}else if(any&&e)e.remove()}

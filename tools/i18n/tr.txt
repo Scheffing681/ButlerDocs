@@ -3954,3 +3954,8 @@
 3953	Gün
 3954	Saat
 3955	Mektup
+3956	Kaydedildi
+3957	Söyleyin veya sorun
+3958	Geri al: %t
+3959	Bu bir fiş: %a harcamalara ekle
+3960	Dosya ekle

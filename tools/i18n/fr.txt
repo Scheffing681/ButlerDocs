@@ -3955,3 +3955,8 @@
 3953	Jour
 3954	Heure
 3955	Courrier
+3956	C’est noté
+3957	Dites ou demandez
+3958	Annuler : %t
+3959	C’est un ticket : %a dans les dépenses
+3960	Joindre un fichier

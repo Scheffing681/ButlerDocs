@@ -525,9 +525,9 @@ function scOpen(opt){const multi=!!opt.multi;let kind=opt.kind||(['doc','book','
  /* --- 7. the card: what the butler understood --- */
  const types=fid=>{const gs=Eg[fid]||gd.map(q2=>q2[0]);return gd.filter(q2=>gs.includes(q2[0])).flatMap(q2=>q2[1].map(t2=>t2[0])).filter(k2=>k2!=='free')};
  const cardView=()=>{if(!card){card=scClassify(ocr.map(o=>o.text).join('\n\n'));if(opt.folder&&Vs(opt.folder)){card.folder=opt.folder;const T6=types(opt.folder);if(!T6.includes(card.type))card.type=T6.includes('cert')?'cert':T6[0]||'cert'}}if(!title.trim())title=card.title;const F=Ke().folders.filter(f2=>!f2.sp);
-  const easyP=()=>{ov.innerHTML=klScCard({card,title,n:pages.length,img:pages[0]&&pages[0].out?pages[0].out.toDataURL('image/jpeg',.5):''});
+  const easyP=()=>{const bon=pages.length===1&&typeof adnIsBon==='function'?adnIsBon(ocr.map(o=>o.text).join('\n')):null;ov.innerHTML=klScCard({card,title,bon,n:pages.length,img:pages[0]&&pages[0].out?pages[0].out.toDataURL('image/jpeg',.5):''});
    ov.onclick=async e=>{const b=e.target.closest('[data-a]');if(!b||busy)return;const a=b.dataset.a;
-    if(a==='x'){if(confirmClose())close();return}if(a==='add'){card=null;title='';ocr=null;camView();return}if(a==='edit'){full=!0;paint();return}
+    if(a==='x'){if(confirmClose())close();return}if(a==='add'){card=null;title='';ocr=null;camView();return}if(a==='edit'){full=!0;paint();return}if(a==='bon'&&bon){const cv=pages[0].out;close();adnBon(cv,bon);return}
     if(a==='saveA'){b.disabled=!0;busy=!0;try{const d=await saveArchive({pages,title,ocr,card,quiet:1});busy=!1;d.ok=1;$();klScDone(ov,d,card,close)}catch(err){busy=!1;T(String(err&&err.message||err));b.disabled=!1}}}};
   const paint=()=>{if(easy&&!items&&!full)return easyP();const T4=types(card.folder);if(!T4.includes(card.type))T4.unshift(card.type);const want=(Ct[card.type]||[])[1]||[];
    ov.innerHTML=`<div class="sc9top"><button type="button" class="sc9b" data-a="back">${scIco.back}</button><b>${i(sct('cardT'))}</b>${items?`<span class="sc9cnt">${ci+1}/${items.length}</span>`:'<span class="sc9b" style="visibility:hidden"></span>'}</div>

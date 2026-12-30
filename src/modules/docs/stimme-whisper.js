@@ -34,7 +34,7 @@ async function bxwListen(){const w=bxvEl;if(!w)return;if(bxwS){const S=bxwEnd();
   if(rms>thr){S.speech=1;S.quiet=0}else if(S.speech)S.quiet+=dt;
   S.chunks.push(new Float32Array(d));if(!S.speech&&S.chunks.length>8)S.chunks.shift();/* keep ~0.7 s before speech */
   try{orb.style.transform='scale('+(1+Math.min(.18,rms*3))+')'}catch{}
-  if(S.speech&&S.quiet>1100){bxwEnd();bxwSend(S)}else if(!S.speech&&S.len>8000){bxwEnd();try{if(typeof bxcSilent==='function'&&bxcSilent())return}catch{}h.textContent=bxvt('heard');hint.textContent=''}};
+  if(S.speech&&S.quiet>(typeof bxcPend!=='undefined'&&bxcPend?1100:1700)){bxwEnd();bxwSend(S)}else if(!S.speech&&S.len>8000){bxwEnd();try{if(typeof bxcSilent==='function'&&bxcSilent())return}catch{}h.textContent=bxvt('heard');hint.textContent=''}};
  src.connect(proc);proc.connect(bxwCtx.destination);
  S.tmax=setTimeout(()=>{if(bxwS===S){bxwEnd();if(S.speech)bxwSend(S)}},20000)}
 const bxwOldListen=bxvListen;

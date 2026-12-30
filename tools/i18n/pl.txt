@@ -3955,3 +3955,8 @@
 3953	Dzień
 3954	Godzina
 3955	List
+3956	Zapisane
+3957	Powiedz lub zapytaj
+3958	Cofnij: %t
+3959	To paragon: %a do wydatków
+3960	Dołącz plik

@@ -3960,3 +3960,44 @@
 3958	Cofnij: %t
 3959	To paragon: %a do wydatków
 3960	Dołącz plik
+3961	Nazwisko
+3962	Inne lub własne
+3963	%d kończy %n. Butler przypomni na czas.
+3964	Nie znam roku
+3965	%d kończy %n
+3966	urodziny %d
+3967	dziś ma urodziny
+3968	Dodaj coś od siebie
+3969	Co zapamiętać?
+3970	Życzenie lub prezent
+3971	„Chce nowy telefon”
+3972	Ulubione
+3973	Jedzenie, kwiaty, hobby
+3974	Ważny dzień
+3975	Butler przypomni co roku
+3976	Notatka
+3977	Cokolwiek, własnymi słowami
+3978	Własny nagłówek
+3979	Jak chcesz
+3980	Życzenia
+3981	Na przykład: nowy telefon
+3982	Na przykład: piwonie, sernik
+3983	Na przykład: rocznica ślubu
+3984	Napisz, co ważne
+3985	Na przykład: rozmiar butów
+3986	Na przykład: 38
+3987	Zapamiętaj
+3988	Podarowano %d
+3989	Zostaw
+3990	Usuń
+3991	Podarowane wcześniej
+3992	Usunięto
+3993	Podarowane
+3994	Chce: %t
+3995	Rodzina, życzenia
+3996	Rodzina, ulubione
+3997	Rodzina, Butler przypomni
+3998	Rodzina, podarowane
+3999	%n, życzenia: %t.
+4000	%n, ulubione: %t.
+4001	%n: urodziny %d.

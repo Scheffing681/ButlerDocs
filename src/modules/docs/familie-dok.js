@@ -73,17 +73,13 @@ function fdOverview() {
 const rsAddFd = (iso, n) => { const d = new Date(iso + 'T12:00:00'); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); };
 function fdPerson(p) {
   const D = fdDocs(p.id).sort((a, b) => (b.ts || 0) - (a.ts || 0)), on = fdRemOn(p);
-  return `<div class="fdhero"><button type="button" class="fdphb" data-act="fmdph" data-id="${i(p.id)}">${fdAv(p, 78)}<i class="fdcam">${fdSv('cam', 14)}</i></button><div class="fdtx"><h2>${i(fdName(p))}</h2><small>${i([fdRelL(p), p.fdYears].filter(Boolean).join(' · '))} · ${i(fdt('docs', { n: D.length }))}</small>${p.fdMem ? `<span class="fdmb">✦ ${i(fdt('mem'))}</span>` : ''}</div></div>`
-    + (p.fdMem ? '' : `<button type="button" class="fdtg" data-act="fmdrem" data-id="${i(p.id)}">${fdSv('bell', 20)}<span class="fdtx"><b>${i(fdt('rem'))}</b><small>${i(on ? fdt('rem_on') : fdt('rem_off'))}</small></span><span class="pgtg${on ? ' on' : ''}"><i></i></span></button>`)
+  return `<div class="fdhero"><button type="button" class="fdphb" data-act="fmdph" data-id="${i(p.id)}">${fdAv(p, 78)}<i class="fdcam">${fdSv('cam', 14)}</i></button><div class="fdtx"><h2>${i(fdName(p))}</h2><small>${i([fdRelL(p), p.fdYears, mshSub(p)].filter(Boolean).join(' · '))} · ${i(fdt('docs', { n: D.length }))}</small>${p.fdMem ? `<span class="fdmb">✦ ${i(fdt('mem'))}</span>` : ''}</div></div>`
     + `<div class="fdbar"><button type="button" class="dkk" data-act="fmdscan" data-id="${i(p.id)}"><span>${fdSv('cam', 21)}</span><b>${i(fdt('addDoc'))}</b></button><button type="button" class="dkk" data-act="fmdph" data-id="${i(p.id)}"><span>${fdSv('gal', 21)}</span><b>${i(fdt('photo'))}</b></button><button type="button" class="dkk" data-act="fmdmem" data-id="${i(p.id)}"><span>${fdSv('star', 21)}</span><b>${i(fdt('mem'))}</b></button><button type="button" class="dkk" data-act="fmdedit" data-id="${i(p.id)}"><span>${fdSv('pen', 21)}</span><b>${i(fdt('edit'))}</b></button></div>`
-    + `<h3 class="fdsec">${i(fdt('pdocs'))}</h3><div class="dhcard fdlst">${D.length ? D.map(d => fdDocRow(d)).join('') : `<p class="fdnone">${i(fdt('nodocs'))}</p>`}</div>`;
+    + mshCards(p) + `<div class="mshb">${mshPlus(p.id)}</div>`
+    + `<h3 class="fdsec">${i(fdt('pdocs'))}</h3><div class="dhcard fdlst">${D.length ? D.map(d => fdDocRow(d)).join('') : `<p class="fdnone">${i(fdt('nodocs'))}</p>`}</div>`
+    + (p.fdMem ? '' : `<button type="button" class="fdtg mshb" data-act="fmdrem" data-id="${i(p.id)}">${fdSv('bell', 20)}<span class="fdtx"><b>${i(fdt('rem'))}</b><small>${i(on ? fdt('rem_on') : fdt('rem_off'))}</small></span><span class="pgtg${on ? ' on' : ''}"><i></i></span></button>`);
 }
-function fdForm(p) {
-  const rel = m.fdRelPick || '', rn = m.fdRelOwn || (rel && rel !== 'other' ? fdt('r_' + rel) : '');
-  return `<div class="dhcard fdform"><h3 class="fdsec">${i(p ? fdName(p) : fdt('newp'))}</h3><label>${i(fdt('who'))}</label><button type="button" class="field knsel fdrel" data-act="fmdrel"><b class="${rn ? '' : 'no'}">${i(rn || kxnL('pick'))}</b><em>▾</em></button>
-<label>${i(fdt('name'))}</label><input class="field fdin" data-fd="name" value="${i(p ? fdName(p) : '')}" autocomplete="off"><label>${i(fdt('years'))}</label><input class="field fdin" data-fd="years" value="${i(p ? p.fdYears || '' : '')}" placeholder="1931 – 2009" autocomplete="off">
-<div class="fdbtns">${p ? `<button type="button" class="fddel" data-act="fmddel" data-id="${i(p.id)}">${i(fdt('del'))}</button>` : `<button type="button" class="fdcan" data-act="fmdcancel">${i(fdt('cancel'))}</button>`}<button type="button" class="fdsave" data-act="fmdsave" data-id="${i(p ? p.id : '')}">${i(fdt('save'))}</button></div></div>`;
-}
+const fdForm = p => mshForm(p); /* v203: mensch.js */
 function fdScreen() {
   const P = fdPpl(), p = m.fdp && P.find(x => x.id === m.fdp);
   let body = m.fdForm ? fdForm(m.fdForm === 'new' ? null : p) : p ? fdPerson(p) : fdOverview();
@@ -94,21 +90,21 @@ function fdScreen() {
 const fdP = id => fdPpl().find(x => x.id === id);
 Hooks.act('fmdopen', d => { m.fdp = d.id; m.fdForm = null; if (m.route !== 'fdoc') R('fdoc'); else v(); });
 Hooks.act('fmdback', () => { if (m.fdForm) { m.fdForm = null; v(); return; } if (m.fdp) { m.fdp = null; v(); return; } try { back(); } catch { R('home'); } });
-Hooks.act('fmdnew', () => { m.fdForm = 'new'; m.fdRelPick = ''; m.fdRelOwn = ''; if (m.route !== 'fdoc') R('fdoc'); else v(); });
-Hooks.act('fmdedit', d => { m.fdp = d.id; m.fdForm = 'edit'; const p = fdP(d.id); m.fdRelPick = p ? fdRel(p) : ''; m.fdRelOwn = p && p.fam && m.fdRelPick === 'other' ? p.fam.relTxt || '' : ''; v(); });
+Hooks.act('fmdnew', () => { m.fdForm = 'new'; m.fdRelPick = ''; m.fdRelOwn = ''; m.fdDr = { own: [] }; m.mshDel = null; if (m.route !== 'fdoc') R('fdoc'); else v(); });
+Hooks.act('fmdedit', d => { m.fdp = d.id; m.fdForm = 'edit'; const p = fdP(d.id); m.fdDr = p ? { name: p.first || '', last: p.last || '', bday: mshBd(p), ny: p.bdNY ? 1 : 0, years: p.fdYears || '', own: [] } : { own: [] }; m.fdRelPick = p ? fdRel(p) : ''; m.fdRelOwn = p && p.fam && m.fdRelPick === 'other' ? p.fam.relTxt || '' : ''; if (m.route !== 'fdoc') R('fdoc'); else v(); });
 Hooks.act('fmdcancel', () => { m.fdForm = null; v(); });
-Hooks.act('fmdrel', () => kxnPickR(m.fdRelOwn ? '' : m.fdRelPick, m.fdRelOwn, (r, t) => { m.fdRelPick = t ? 'other' : r; m.fdRelOwn = t; const b = document.querySelector('.fdrel b'); if (b) { b.textContent = t || fdt('r_' + r); b.className = ''; } }));
+Hooks.act('fmdrel', () => { mshKeep(); kxnPickR(m.fdRelOwn ? '' : m.fdRelPick, m.fdRelOwn, (r, t) => { mshKeep(); m.fdRelPick = t ? 'other' : r; m.fdRelOwn = t; v(); }); });
 Hooks.act('fmdsave', d => {
   try {
-    const val = k => (document.querySelector(`.fdin[data-fd="${k}"]`) || {}).value || '';
-    const name = val('name').trim(); if (!name) { const f = document.querySelector('.fdin[data-fd="name"]'); f && f.focus(); return; }
-    const parts = name.split(/\s+/); const rel = m.fdRelPick || 'other';
+    const D = mshKeep(), val = k => String(D[k] || '').trim(), name = val('name'), last = val('last'); if (!name && !last) { const f = document.querySelector('.fdin[data-fd="name"]'); f && f.focus(); return; }
+    const parts = name.split(/\s+/), two = !last && parts.length > 1, first = two ? parts.slice(0, -1).join(' ') : name, ln = two ? parts[parts.length - 1] : last, rel = m.fdRelPick || 'other';
     let p = d.id && fdP(d.id);
-    if (!p) { p = { id: V(), first: parts.length > 1 ? parts.slice(0, -1).join(' ') : name, last: parts.length > 1 ? parts[parts.length - 1] : '', cat: 'family', imp: 'h', status: 'active', notes: [], hist: [], files: [], v2: 1 }; Va().push(p); }
-    else { p.first = parts.length > 1 ? parts.slice(0, -1).join(' ') : name; p.last = parts.length > 1 ? parts[parts.length - 1] : ''; }
-    p.fam = Object.assign({}, p.fam || {}, { rel, relTxt: rel === 'other' ? m.fdRelOwn || '' : '', circle: (p.fam && p.fam.circle) || 'kin' }); p.fdYears = val('years').trim();
+    if (!p) { p = { id: V(), first, last: ln, cat: 'family', imp: 'h', status: 'active', notes: [], hist: [], files: [], v2: 1, msh: D.own || [] }; Va().push(p); }
+    else { p.first = first; p.last = ln; }
+    if (D.ph) p.photo = D.ph; delete p.birthday; delete p.dob; if (mshIso(D.bday)) p.bday = D.bday; else delete p.bday; if (D.ny && p.bday) p.bdNY = 1; else delete p.bdNY;
+    p.fam = Object.assign({}, p.fam || {}, { rel, relTxt: rel === 'other' ? m.fdRelOwn || '' : '', circle: (p.fam && p.fam.circle) || 'kin' }); p.fdYears = val('years');
     if (/[–-]\s*\d{4}/.test(p.fdYears) && p.fdMem === undefined) p.fdMem = true;
-    m.fdp = p.id; m.fdForm = null; $(); v(); try { T(fdt('saved')); } catch { }
+    m.fdp = p.id; m.fdForm = null; m.fdDr = null; mshSync(); $(); v(); try { T(fdt('saved')); } catch { }
   } catch (e) { Hooks.err('fdsave', e); }
 });
 Hooks.act('fmddel', d => { try { if (!confirm(fdt('delQ'))) return; const p = fdP(d.id); if (!p) return; p.fam = null; if (p.cat === 'family') p.cat = 'other'; m.fdp = null; m.fdForm = null; $(); v(); } catch (e) { Hooks.err('fddel', e); } });
@@ -134,10 +130,10 @@ document.addEventListener('click', e => {
   if (k === 'del') { delete p.photo; $(); sh.remove(); v(); }
 }, true);
 document.addEventListener('change', e => {
-  const inp = e.target; if (!inp.matches || !inp.matches('.fdfile,.fdfilec')) return; const f = inp.files && inp.files[0], p = fdP(inp.dataset.pid); if (!f || !p) return;
+  const inp = e.target; if (!inp.matches || !inp.matches('.fdfile,.fdfilec')) return; const f = inp.files && inp.files[0], p = m.fdForm ? mshDr() : fdP(inp.dataset.pid); if (!f || !p) return;
   const img = new Image(), url = URL.createObjectURL(f);
   img.onload = () => { try { const S = 320, c = document.createElement('canvas'); c.width = c.height = S; const x = c.getContext('2d'), k = Math.max(S / img.width, S / img.height), w = img.width * k, h = img.height * k;
-    x.drawImage(img, (S - w) / 2, (S - h) / 2, w, h); p.photo = c.toDataURL('image/jpeg', .82); URL.revokeObjectURL(url); $(); v(); } catch (er) { Hooks.err('fdphoto', er); } };
+    x.drawImage(img, (S - w) / 2, (S - h) / 2, w, h); p[m.fdForm ? 'ph' : 'photo'] = c.toDataURL('image/jpeg', .82); URL.revokeObjectURL(url); $(); v(); } catch (er) { Hooks.err('fdphoto', er); } };
   img.src = url;
 }, true);
 /* the next scan after «Hinzufügen» in a person's folder belongs to that person */

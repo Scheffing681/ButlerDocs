@@ -183,4 +183,5 @@ docs/namen.js
 docs/persoenlich.js
 docs/finanzen-neu.js
 docs/hinzu.js
+docs/mensch.js
 docs/zurueck.js

@@ -1812,6 +1812,20 @@ check('v200: Finanzen – four tabs, one number, paper to contract, tax list, sp
  const n=G.aus.e.length+(G.events||[]).length;await say('Когда у меня зубной?');await W(1500);o.question=G.aus.e.length+(G.events||[]).length===n;const X=q('.bxv [data-v=x]');X&&X.click();await W(200);
  Tt.R('home');G.aus=a0;G.chat=c0;G.events=e0;G.tasks=t0;G.lang=l0;G.stOld=s0;Tt.save();Tt.v();await W(300);return o});
 check('v202: Butler writes it down himself – spending, calendar, task; undo; asks when unclear; a question stays a question; «Scan» tile',Object.values(r).every(x=>x===true)&&Object.keys(r).length===10,JSON.stringify(r))}
+/* v203: a person: name, surname, birthday → calendar; «add your own»; a wish is ticked, kept or taken away and brought back; Butler understands «Anna wants …» */
+{const r=await T(async()=>{const Tt=window.__T,G=Tt.g(),W=ms=>new Promise(z=>setTimeout(z,ms)),q=s=>document.querySelector(s),A=s=>[...document.querySelectorAll(s)],o={},l0=G.lang,C0=G.contacts,e0=(G.events||[]).slice(),c0=G.chat;
+ window.__bxvNoSR=1;G.lang='ru';G.contacts=[];G.events=[];G.chat=[];Tt.m().fdp=null;Tt.save();Tt.R('fdoc');Tt.v();await W(400);q('[data-act=fmdnew]').click();await W(300);
+ const set=(k,x)=>{const e=q('.mshf [data-fd='+k+']');e.value=x;e.dispatchEvent(new Event('input',{bubbles:true}))};set('name','Анна');set('last','Петрова');set('bday','1987-03-12');o.hint=/12 марта/.test(q('.mshbd').textContent)&&!q('.mshbd').hidden;
+ const add=async(k,t,d)=>{q('.mshpl').click();await W(150);q('[data-mk='+k+']').click();await W(150);q('.knsh [data-a=t]').value=t;if(d)q('.knsh [data-a=d]').value=d;q('.knsh [data-ms="1"]').click();await W(200)};
+ q('[data-act=mshrel][data-k=mother]').click();await W(200);o.kept=q('.mshf [data-fd=name]').value==='Анна'&&q('.mshf [data-fd=bday]').value==='1987-03-12';await add('wish','Новый телефон');q('[data-act=fmdsave]').click();await W(400);
+ const p=G.contacts[0]||{};o.saved=p.first==='Анна'&&p.last==='Петрова'&&p.bday==='1987-03-12'&&(p.fam||{}).rel==='mother'&&(p.msh||[]).length===1;const ev=()=>G.events.filter(e=>e.msh);o.cal=ev().length===1&&ev()[0].yearly&&ev()[0].type==='birthday'&&/Новый телефон/.test(ev()[0].note)&&ev()[0].rh.includes(168);
+ await add('day','Годовщина','2010-06-05');o.day=ev().length===2;
+ q('[data-act=mshtick]').click();await W(200);o.tick=!!p.msh[0].done&&!!q('[data-act=mshkeep]')&&!ev().some(e=>e.note);q('[data-act=mshdrop]').click();await W(200);o.drop=!p.msh.some(e=>e.k==='wish');q('[data-act=mshback]').click();await W(200);o.back=p.msh[0].k==='wish'&&!p.msh[0].done;
+ q('[data-act=mshtick]').click();await W(200);q('[data-act=mshkeep]').click();await W(200);o.keep=!!q('.mshold')&&!q('[data-act=mshtick]')&&p.msh[0].old===1;
+ q('.bdorb').click();await W(500);const say=async x=>{const f=q('.bxvin');f.elements.q.value=x;f.requestSubmit();await W(600)};await say('Анна хочет духи');o.hear=p.msh.some(e=>e.t==='Духи'&&!e.done);await say('Что подарить Анне?');o.answer=/Духи/.test(A('.bxcb.bot').pop()?.textContent||'');q('.bxv [data-v=x]').click();await W(200);
+ q('[data-act=fmdedit]').click();await W(200);q('.mshf [data-fd=bday]').value='';q('[data-act=fmdsave]').click();await W(300);o.off=!p.bday&&ev().length===1;
+ G.contacts=C0;G.events=e0;G.chat=c0;G.lang=l0;Tt.m().fdp=null;Tt.save();Tt.R('home');Tt.v();await W(300);return o});
+check('v203: a person with birthday, wishes and special days; tick → keep / take away / bring back; calendar follows; Butler writes a wish down and answers',Object.values(r).every(x=>x===true)&&Object.keys(r).length===12,JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

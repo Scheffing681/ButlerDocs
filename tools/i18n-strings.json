@@ -1677,6 +1677,7 @@
    "fahrzeuge.js",
    "finanzen.js",
    "kontakte-post.js",
+   "mensch.js",
    "notizen.js",
    "vertraege-abos.js",
    "wallet.js"
@@ -1732,6 +1733,7 @@
    "finanzen2.js",
    "formular.js",
    "kauf-gesund.js",
+   "mensch.js",
    "nachlass-plus.js",
    "passwoerter.js",
    "seiten.js",
@@ -2654,6 +2656,7 @@
    "auto.js",
    "familie-dok.js",
    "klar.js",
+   "mensch.js",
    "post.js"
   ]
  },
@@ -10858,7 +10861,8 @@
   "de": "Zurückholen",
   "files": [
    "creme.js",
-   "kalender-nz.js"
+   "kalender-nz.js",
+   "mensch.js"
   ]
  },
  "count only what matters": {
@@ -15150,7 +15154,8 @@
   "ru": "День рождения",
   "de": "Geburtstag",
   "files": [
-   "kalender-nz.js"
+   "kalender-nz.js",
+   "mensch.js"
   ]
  },
  "Nothing on these days": {
@@ -19162,6 +19167,317 @@
    "mappen.js"
   ]
  },
+ "First name": {
+  "ru": "Имя",
+  "de": "Vorname",
+  "files": [
+   "mensch.js",
+   "persoenlich.js"
+  ]
+ },
+ "Last name": {
+  "ru": "Фамилия",
+  "de": "Nachname",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Another or your own": {
+  "ru": "Другое или своё",
+  "de": "Andere oder eigene",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Turns %n on %d. Butler reminds you in time.": {
+  "ru": "%d исполнится %n. Butler напомнит заранее.",
+  "de": "Wird am %d %n. Butler erinnert rechtzeitig.",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Butler reminds you in time.": {
+  "ru": "Butler напомнит заранее.",
+  "de": "Butler erinnert rechtzeitig.",
+  "files": [
+   "mensch.js",
+   "scan-ergebnis.js"
+  ]
+ },
+ "Year unknown": {
+  "ru": "Год не знаю",
+  "de": "Jahr unbekannt",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "turns %n on %d": {
+  "ru": "%d исполнится %n",
+  "de": "wird am %d %n",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "birthday on %d": {
+  "ru": "день рождения %d",
+  "de": "Geburtstag am %d",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "birthday today": {
+  "ru": "сегодня день рождения",
+  "de": "hat heute Geburtstag",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Add something of your own": {
+  "ru": "Добавить своё",
+  "de": "Eigenes hinzufügen",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "What would you like to remember?": {
+  "ru": "Что запомнить?",
+  "de": "Was möchten Sie sich merken?",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Wish or gift": {
+  "ru": "Пожелание или подарок",
+  "de": "Wunsch oder Geschenk",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "“Would like a new phone”": {
+  "ru": "«Хочет новый телефон»",
+  "de": "„Wünscht sich ein neues Telefon“",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Favourite things": {
+  "ru": "Любимое",
+  "de": "Lieblingssachen",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Food, flowers, hobbies": {
+  "ru": "Еда, цветы, увлечения",
+  "de": "Essen, Blumen, Hobbys",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Special day": {
+  "ru": "Особый день",
+  "de": "Besonderer Tag",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Butler reminds you every year": {
+  "ru": "Butler напомнит каждый год",
+  "de": "Butler erinnert jedes Jahr",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "A note": {
+  "ru": "Заметка",
+  "de": "Notiz",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Anything in your own words": {
+  "ru": "Что угодно своими словами",
+  "de": "Alles in Ihren Worten",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Your own heading": {
+  "ru": "Своё название",
+  "de": "Eigene Überschrift",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Just as you like": {
+  "ru": "Как захотите",
+  "de": "Ganz wie Sie möchten",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Wishes": {
+  "ru": "Пожелания",
+  "de": "Wünsche",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "For example: a new phone": {
+  "ru": "Например: новый телефон",
+  "de": "Zum Beispiel: ein neues Telefon",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "For example: peonies, cheesecake": {
+  "ru": "Например: пионы, торт «Наполеон»",
+  "de": "Zum Beispiel: Pfingstrosen, Käsekuchen",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "For example: wedding anniversary": {
+  "ru": "Например: годовщина свадьбы",
+  "de": "Zum Beispiel: Hochzeitstag",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Write what matters": {
+  "ru": "Напишите, что важно",
+  "de": "Schreiben Sie, was wichtig ist",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "For example: shoe size": {
+  "ru": "Например: размер обуви",
+  "de": "Zum Beispiel: Schuhgröße",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "For example: 38": {
+  "ru": "Например: 38",
+  "de": "Zum Beispiel: 38",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Remember it": {
+  "ru": "Записать",
+  "de": "Merken",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Given on %d": {
+  "ru": "Подарено %d",
+  "de": "Geschenkt am %d",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Keep it": {
+  "ru": "Оставить",
+  "de": "Behalten",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Take away": {
+  "ru": "Убрать",
+  "de": "Entfernen",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Given before": {
+  "ru": "Подарено раньше",
+  "de": "Früher geschenkt",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Taken away": {
+  "ru": "Убрано",
+  "de": "Entfernt",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Given": {
+  "ru": "Подарено",
+  "de": "Geschenkt",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Birthday: %n": {
+  "ru": "День рождения: %n",
+  "de": "Geburtstag: %n",
+  "files": [
+   "mensch.js",
+   "ueberblick.js"
+  ]
+ },
+ "Would like: %t": {
+  "ru": "Хочет: %t",
+  "de": "Wünscht sich: %t",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Family, wishes": {
+  "ru": "Семья, пожелания",
+  "de": "Familie, Wünsche",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Family, favourite things": {
+  "ru": "Семья, любимое",
+  "de": "Familie, Lieblingssachen",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Family, Butler reminds you": {
+  "ru": "Семья, Butler напомнит",
+  "de": "Familie, Butler erinnert",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "Family, given": {
+  "ru": "Семья, подарено",
+  "de": "Familie, geschenkt",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "%n would like: %t.": {
+  "ru": "%n, пожелания: %t.",
+  "de": "%n wünscht sich: %t.",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "%n likes: %t.": {
+  "ru": "%n, любимое: %t.",
+  "de": "%n mag: %t.",
+  "files": [
+   "mensch.js"
+  ]
+ },
+ "%n has a birthday on %d.": {
+  "ru": "%n: день рождения %d.",
+  "de": "%n hat am %d Geburtstag.",
+  "files": [
+   "mensch.js"
+  ]
+ },
  "or": {
   "ru": "или",
   "de": "oder",
@@ -21108,13 +21424,6 @@
  "Whose documents as well?": {
   "ru": "Чьи ещё документы?",
   "de": "Wessen Dokumente noch?",
-  "files": [
-   "persoenlich.js"
-  ]
- },
- "First name": {
-  "ru": "Имя",
-  "de": "Name",
   "files": [
    "persoenlich.js"
   ]
@@ -23087,13 +23396,6 @@
  "This is a payment reminder! Please pay soon or contact the sender.": {
   "ru": "Это напоминание об оплате! Оплатите быстро или свяжитесь с отправителем.",
   "de": "Das ist eine Mahnung! Bitte schnell zahlen oder beim Absender melden.",
-  "files": [
-   "scan-ergebnis.js"
-  ]
- },
- "Butler reminds you in time.": {
-  "ru": "Батлер напомнит вовремя.",
-  "de": "Butler erinnert Sie rechtzeitig.",
   "files": [
    "scan-ergebnis.js"
   ]
@@ -26350,13 +26652,6 @@
  "Home since January": {
   "ru": "Жильё с января",
   "de": "Wohnung seit Januar",
-  "files": [
-   "ueberblick.js"
-  ]
- },
- "Birthday: %n": {
-  "ru": "День рождения: %n",
-  "de": "Geburtstag: %n",
   "files": [
    "ueberblick.js"
   ]

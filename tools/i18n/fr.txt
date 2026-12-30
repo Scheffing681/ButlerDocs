@@ -3960,3 +3960,44 @@
 3958	Annuler : %t
 3959	C’est un ticket : %a dans les dépenses
 3960	Joindre un fichier
+3961	Nom
+3962	Autre ou à votre façon
+3963	Fêtera ses %n ans le %d. Butler vous le rappellera à temps.
+3964	Année inconnue
+3965	fête ses %n ans le %d
+3966	anniversaire le %d
+3967	c’est son anniversaire aujourd’hui
+3968	Ajouter quelque chose
+3969	Que souhaitez-vous retenir ?
+3970	Souhait ou cadeau
+3971	« Aimerait un nouveau téléphone »
+3972	Ce qu’il ou elle aime
+3973	Plats, fleurs, loisirs
+3974	Jour particulier
+3975	Butler vous le rappelle chaque année
+3976	Note
+3977	Avec vos propres mots
+3978	Votre propre titre
+3979	Comme vous voulez
+3980	Souhaits
+3981	Par exemple : un nouveau téléphone
+3982	Par exemple : pivoines, tarte aux pommes
+3983	Par exemple : anniversaire de mariage
+3984	Écrivez ce qui compte
+3985	Par exemple : pointure
+3986	Par exemple : 38
+3987	Retenir
+3988	Offert le %d
+3989	Garder
+3990	Retirer
+3991	Déjà offerts
+3992	Retiré
+3993	Offert
+3994	Souhaite : %t
+3995	Famille, souhaits
+3996	Famille, ce qui plaît
+3997	Famille, Butler vous le rappelle
+3998	Famille, offert
+3999	%n, souhaits : %t.
+4000	%n aime : %t.
+4001	%n : anniversaire le %d.

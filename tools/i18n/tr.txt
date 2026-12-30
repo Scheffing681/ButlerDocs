@@ -3959,3 +3959,44 @@
 3958	Geri al: %t
 3959	Bu bir fiş: %a harcamalara ekle
 3960	Dosya ekle
+3961	Soyadı
+3962	Başka veya kendi yazınız
+3963	%d tarihinde %n yaşına giriyor. Butler zamanında hatırlatır.
+3964	Yılı bilmiyorum
+3965	%d tarihinde %n yaşına giriyor
+3966	doğum günü %d
+3967	bugün doğum günü
+3968	Kendiniz ekleyin
+3969	Neyi hatırlamak istersiniz?
+3970	Dilek veya hediye
+3971	«Yeni bir telefon istiyor»
+3972	Sevdikleri
+3973	Yemek, çiçek, hobiler
+3974	Özel gün
+3975	Butler her yıl hatırlatır
+3976	Not
+3977	Kendi sözlerinizle
+3978	Kendi başlığınız
+3979	Nasıl isterseniz
+3980	Dilekler
+3981	Örneğin: yeni bir telefon
+3982	Örneğin: şakayık, peynirli kek
+3983	Örneğin: evlilik yıl dönümü
+3984	Önemli olanı yazın
+3985	Örneğin: ayakkabı numarası
+3986	Örneğin: 38
+3987	Kaydet
+3988	%d tarihinde verildi
+3989	Kalsın
+3990	Kaldır
+3991	Daha önce verilenler
+3992	Kaldırıldı
+3993	Verildi
+3994	İsteği: %t
+3995	Aile, dilekler
+3996	Aile, sevdikleri
+3997	Aile, Butler hatırlatır
+3998	Aile, verildi
+3999	%n, dilekler: %t.
+4000	%n, sevdikleri: %t.
+4001	%n: doğum günü %d.

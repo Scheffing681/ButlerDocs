@@ -3960,3 +3960,44 @@
 3958	Deshacer: %t
 3959	Es un tique: %a a gastos
 3960	Adjuntar un archivo
+3961	Apellido
+3962	Otro o escribir uno propio
+3963	Cumple %n el %d. Butler se lo recordará a tiempo.
+3964	No sé el año
+3965	cumple %n el %d
+3966	cumpleaños el %d
+3967	hoy es su cumpleaños
+3968	Añadir algo propio
+3969	¿Qué desea recordar?
+3970	Deseo o regalo
+3971	«Quiere un teléfono nuevo»
+3972	Lo que le gusta
+3973	Comida, flores, aficiones
+3974	Día especial
+3975	Butler se lo recuerda cada año
+3976	Nota
+3977	Lo que quiera, con sus palabras
+3978	Su propio título
+3979	Como usted quiera
+3980	Deseos
+3981	Por ejemplo: un teléfono nuevo
+3982	Por ejemplo: peonías, tarta de queso
+3983	Por ejemplo: aniversario de boda
+3984	Escriba lo importante
+3985	Por ejemplo: talla de zapatos
+3986	Por ejemplo: 38
+3987	Guardar
+3988	Regalado el %d
+3989	Conservar
+3990	Quitar
+3991	Regalado antes
+3992	Quitado
+3993	Regalado
+3994	Desea: %t
+3995	Familia, deseos
+3996	Familia, lo que le gusta
+3997	Familia, Butler se lo recuerda
+3998	Familia, regalado
+3999	%n, deseos: %t.
+4000	%n, lo que le gusta: %t.
+4001	%n: cumpleaños el %d.

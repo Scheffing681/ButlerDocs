@@ -57,11 +57,11 @@ function adnKind(t) {
   const c = FNZ_VX.some(z => z[1].test(t)) || vaGuess(t) !== 'sonst'; if ((mon || /\d/.test(t)) && (c || X.pay.test(t))) return 'mon';
   if (w.d && w.d >= vaIso(0) && w.t && !mon) return 'cal'; return '';
 }
-const adnTopic = t => { const X = ADN_X; return X.birth.test(t) ? 'b' : X.tyre.test(t) ? 'ty' : X.oil.test(t) ? 'o' : X.hu.test(t) ? 'h' : X.rep.test(t) ? 'r' : X.tank.test(t) ? 't' : X.app.test(t) ? 'a' : X.task.test(t) ? 'k' : (FNZ_VX.find(z => z[1].test(t)) || [''])[0] || (vaGuess(t) !== 'sonst' ? vaGuess(t) : X.pay.test(t) ? 'p' : ''); };
+let adnTopic = t => { const X = ADN_X; return X.birth.test(t) ? 'b' : X.tyre.test(t) ? 'ty' : X.oil.test(t) ? 'o' : X.hu.test(t) ? 'h' : X.rep.test(t) ? 'r' : X.tank.test(t) ? 't' : X.app.test(t) ? 'a' : X.task.test(t) ? 'k' : (FNZ_VX.find(z => z[1].test(t)) || [''])[0] || (vaGuess(t) !== 'sonst' ? vaGuess(t) : X.pay.test(t) ? 'p' : ''); };
 function adnSplit(text) {
   const t = String(text || '').replace(/[«»„“”"]/g, ' ').replace(/\s+/g, ' ').trim(); if (!t) return []; try { const r = psParse(t); if (r.k && (r.num || r.valid) && !adnHasMon(t)) return [t]; } catch { }
   const P = t.split(/(?:[,;]\s+(?:(?:и|і|й|а|ещё|еще|також|та|und|and|ve|et|y|i)\s+)?|(?<!\d)[.!?]\s+(?=\p{Lu})|\s+(?:и|і|й|i|а также|а ещё|а еще|потом|та|und|dann|and|then|ve|sonra|potem|et|puis|y|luego)\s+)/iu).map(s => s.trim()).filter(Boolean), out = [];
-  for (const p of P) { const c = out[out.length - 1], tp = adnTopic(p); if (!c) { out.push({ s: p, k: tp }); continue; } const full = /\d/.test(c.s) && (adnHasMon(c.s) || adnWhen(c.s).d || /за\s+\d|für\s+\d|for\s+\d/iu.test(c.s)), own = tp && (tp !== c.k || full && (/\d/.test(p) || tp === 'k')); if (own && !(c.k === 'k' && !/\d/.test(p) && tp !== 'a' && !ADN_X.task.test(p) && !ADN_X.pay.test(p)) && (c.k || full)) out.push({ s: p, k: tp }); else { c.s += /^\d{1,2}$/.test(p) ? ' ' + p : ', ' + p; c.k = c.k || tp; } }
+  for (const p of P) { const c = out[out.length - 1], tp = adnTopic(p); if (!c) { out.push({ s: p, k: tp }); continue; } const full = /\d/.test(c.s) && (adnHasMon(c.s) || adnWhen(c.s).d || /за\s+\d|für\s+\d|for\s+\d/iu.test(c.s)), own = tp && (tp !== c.k || full && (/\d/.test(p) || tp === 'k')); if (own && !((c.k === 'k' || c.k === 'w') && !/\d/.test(p) && tp !== 'a' && !ADN_X.task.test(p) && !ADN_X.pay.test(p)) && (c.k || full)) out.push({ s: p, k: tp }); else { c.s += /^\d{1,2}$/.test(p) ? ' ' + p : ', ' + p; c.k = c.k || tp; } }
   return out.map(z => z.s);
 }
 /* ---------- put it where it belongs; every entry can take itself back ---------- */

@@ -185,3 +185,4 @@ docs/finanzen-neu.js
 docs/hinzu.js
 docs/mensch.js
 docs/zurueck.js
+docs/feinschliff.js

@@ -627,12 +627,12 @@ const check=(name,ok,detail)=>{results.push([ok?'PASS':'FAIL',name,detail||'']);
  check('the PDF is saved ONCE in Dokumente and the unpaid invoice is a task on its due date',iv.doc===1&&iv.tk,JSON.stringify(iv));
  await clk('[data-act=bzxpdf]',1500);check('making the PDF again does not make a second document',await T(()=>window.__T.Ke().items.filter(d=>/Rechnung RE-/.test(d.title||'')).length===1));
  await T(()=>{const q=document.querySelector('[data-bf=paid]');q.value=((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(new Date()))});await clk('[data-act=bzxisave]',400);
- check('«Bezahlt am» counts as income of the year and ends the task',await T(()=>{const B=window.__T.g().bzx,v=B.inv[0],y=+new Date().toISOString().slice(0,4);return window.__bzx.year(y).inc===20000&&!B.tk['i'+v.id]}));
+ check('«Bezahlt am» counts as income of the year and ends the task',await T(()=>{const B=window.__T.g().bzx,v=B.inv[0],y=+new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,4);return window.__bzx.year(y).inc===20000&&!B.tk['i'+v.id]}));
  check('Regelbesteuerung: net + USt per rate',await T(()=>{const S=window.__bzx.sum({klein:false,items:[{q:1,p:10000,r:19},{q:2,p:1000,r:7}]});return S.net===12000&&S.tv===2040&&S.gross===14040&&S.vat.length===2}));
  check('Steuererklärung deadline is in the future and moved off a weekend',await T(()=>{const e=window.__bzx.est(),d=new Date(e.d+'T12:00:00');return e.d>=((z=>z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0'))(new Date()))&&d.getDay()>0&&d.getDay()<6}));
  await clk('[data-act=bzxback]',400);await clk('.bzqa [data-act=bzxexp]',400);await T(()=>{const s=document.querySelector('.dtsheet');s.querySelector('[data-ef=amt]').value='12,50';s.querySelector('[data-ef=t]').value='Papier';s.querySelector('[data-esave]').click()});await p.waitForTimeout(400);
- check('a Beleg is an expense of the year; profit = income − expenses',await T(()=>{const y=+new Date().toISOString().slice(0,4),Y=window.__bzx.year(y);return Y.ex===1250&&Y.gew===18750}));
- check('CSV for the Steuerberater lists invoice and Beleg with sums',await T(()=>{const c=window.__bzx.csv(+new Date().toISOString().slice(0,4));return/RE-\d{4}-001/.test(c)&&/Papier/.test(c)&&/Gewinn/.test(c)&&c.split('\r\n')[0].split(';').length===11}));
+ check('a Beleg is an expense of the year; profit = income − expenses',await T(()=>{const y=+new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,4),Y=window.__bzx.year(y);return Y.ex===1250&&Y.gew===18750}));
+ check('CSV for the Steuerberater lists invoice and Beleg with sums',await T(()=>{const c=window.__bzx.csv(+new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,4));return/RE-\d{4}-001/.test(c)&&/Papier/.test(c)&&/Gewinn/.test(c)&&c.split('\r\n')[0].split(';').length===11}));
  await clk('.bzqa [data-act=bzxunt]',500);check('«Unterlagen» shows six firm places and the deadlines incl. 8-year retention',await rt()==='bzunt'&&await T(()=>document.querySelectorAll('[data-act=bzxslot]').length===6&&/8/.test(document.querySelector('.bzfrl').innerText)));
  await T(()=>{const W=window.__T;W.Ke().items.push({id:'bz1',title:'Gewerbeanmeldung ТЕСТ',files:[],pages:[],ts:Date.now()});W.save()});await clk('[data-act=bzxslot][data-k=gew]',400);
  await T(()=>document.querySelector('.kradd [data-kh=bz1]').click());await p.waitForTimeout(400);check('a paper is linked to a firm place, not copied',await T(()=>window.__T.g().bzx.dk.bz1==='gew'&&window.__T.Ke().items.filter(d=>/Gewerbeanmeldung ТЕСТ/.test(d.title)).length===1&&document.querySelector('[data-act=bzxslot][data-k=gew]').classList.contains('ok')));
@@ -652,7 +652,7 @@ check('saving the Steuerbescheid makes a task a week before the end of the Einsp
  await T(()=>document.querySelector('.dtsheet [data-fs]').click());await p.waitForTimeout(300);
  check('the Lohnsteuerbescheinigung is added at the employer (no copy)',await T(()=>{document.querySelector('[data-act=sqxlst]').click();return true})&&await T(()=>!!document.querySelector('.kradd'))&&await T(()=>{const W=window.__T,G=W.g();document.querySelectorAll('.dtsheet').forEach(x=>x.remove());W.Ke().items.push({id:'lsq',title:'Lohnsteuerbescheinigung 2026 Firma ТЕСТ',files:[],pages:[],ts:Date.now()});G.kar.jobs[0].docs=['lsq'];G.kar.jobs[0].dk={lsq:'lst'};W.save();W.v();return document.querySelector('.sqxmi').classList.contains('ok')}));
  await clk('[data-act=fzadd]',400);await T(()=>{const s=document.querySelector('.dtsheet');s.querySelector('[data-fzc=hand]').click();s.querySelector('[data-fzf=amt]').value='850';s.querySelector('[data-fzf=lab]').value='600';s.querySelector('[data-fzf=t]').value='Maler';s.querySelector('[data-fzsave]').click()});await p.waitForTimeout(400);
- check('Handwerker receipt keeps the labour share and «per Überweisung»',await T(()=>{const r=window.__T.g().fzm.y['2026'].find(z=>z.cat==='hand');return r&&r.lab===60000&&r.ueb===true}));
+ check('Handwerker receipt keeps the labour share and «per Überweisung»',await T(()=>{const r=window.__T.g().fzm.y[String(new Date().getFullYear())].find(z=>z.cat==='hand');return r&&r.lab===60000&&r.ueb===true}));
  await T(()=>{const W=window.__T,G=W.g();W.Ke().items=W.Ke().items.filter(d=>d.id!=='lsq');G.tasks=(G.tasks||[]).filter(t=>!Object.values(G.sqx.tk).includes(t.id));delete G.sqx;G.kar.jobs=G.kar.jobsBak||[];delete G.kar.jobsBak;G.fzm=G.fzmBak;delete G.fzmBak;W.save();W.R('home')});await p.waitForTimeout(300)}
  where='linkup';{const W0=()=>window.__T;
  await T(()=>{const W=window.__T,G=W.g();document.querySelectorAll('.dtsheet,.lnqbar').forEach(x=>x.remove());G.kar=G.kar||{};G.kar.jobsBak=G.kar.jobs;G.kar.jobs=[{id:'jl1',co:'Linkfirma ТЕСТ GmbH',from:'01.2020',to:'',docs:[],proj:[]}];
@@ -1314,7 +1314,7 @@ check('saving the Steuerbescheid makes a task a week before the end of the Einsp
   await T(()=>{window.__T.R('tlxr')});await p.waitForTimeout(400);await T(()=>document.querySelector('[data-act=tlxradd][data-id=rh]').click());await p.waitForTimeout(300);
   check('the editor shows which documents would match',await T(()=>/1/.test(document.querySelector('[data-tlxpv]').textContent)));
   await T(()=>document.querySelectorAll('.bsvsh').forEach(x=>x.remove()));
-  await T(()=>{const G=window.__T.g();G.kauf=[{id:'kh',n:'Toaster H',d:new Date().toISOString().slice(0,8)+'01',docs:[],rep:[]}];window.__T.m().ublP='m';window.__T.save();window.__T.R('ubl')});await p.waitForTimeout(500);
+  await T(()=>{const G=window.__T.g();G.kauf=[{id:'kh',n:'Toaster H',d:new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,8)+'01',docs:[],rep:[]}];window.__T.m().ublP='m';window.__T.save();window.__T.R('ubl')});await p.waitForTimeout(500);
   check('the overview has Käufe & Garantie',await T(()=>/Toaster H/.test(document.querySelector('.ubs').textContent)));
   const rep=await T(()=>window.__T.ub.rep());check('the report takes the blocks with their sources',rep.L2.some(x=>x.h)&&rep.L2.some(x=>x.src),JSON.stringify(rep).slice(0,200));
   check('…and becomes a PDF',(await T(()=>window.__T.ub.pdf()))>1000);
@@ -1849,6 +1849,14 @@ check('v205: office names in the contacts are Turkish in Turkish and German in G
  const h=document.querySelector('.screen').innerText;o.tr=(h.match(/Bugün yapılacaklar/g)||[]).length===1&&!/Сегодня сделать/i.test(h)||h.slice(0,900);const b=[...document.querySelectorAll('.screen button')].find(q=>/Bugün yapılacaklar/.test(q.textContent));if(b)b.click();await W(500);o.open=Tt.m().route==='nzed';
  G.notes=N0;G.tasks=t0;G.events=e0;G.lang=l0;Tt.save();Tt.R('home');Tt.v();await W(400);return o});
 check('v206: a dated note point stands once, in Turkish, and opens its note',Object.values(r).every(x=>x===true)&&Object.keys(r).length===3,JSON.stringify(r))}
+/* v207: look – tab bars centred and not squashed, list texts use the width, the date of a note point is a round chip */
+{const r=await T(async()=>{const Tt=window.__T,G=Tt.g(),W=ms=>new Promise(z=>setTimeout(z,ms)),q=s=>document.querySelector(s),o={},N0=G.notes,t0=G.tasks,go=async x=>{Tt.R(x);Tt.v();await W(400)};
+ const mid=e=>{if(!e)return false;const R=document.createRange();R.selectNodeContents(e);const a=R.getBoundingClientRect(),b=e.getBoundingClientRect();return Math.abs((a.left-b.left)-(b.right-a.right))<8};
+ await go('eing');o.eing=mid(q('.egtabs button.on,.eitabs button.on'));await go('ges');o.ges=mid(q('.eitabs button.on'));await go('fzg');o.fzg=mid(q('.fzgtabs button.on'))&&q('.fzgtabs').offsetHeight>36;
+ await go('dvors');{const e=q('.krslot .krst');o.dvors=!!e&&e.offsetWidth>180}
+ G.notes=[{id:'n207',text:'',d:Date.now(),u:Date.now(),fld:'',tags:[],ck:[{id:'c1',t:'X1',due:'2026-12-30'}],docs:[],lk:[]}].concat(N0||[]);Tt.save();Tt.R('notiz');Tt.v();Tt.L.nzqopen({id:'n207'});await W(500);{const e=q('.nzqdue.on');o.date=!!e&&parseFloat(getComputedStyle(e).borderRadius)>=15&&mid(e)}
+ G.notes=N0;G.tasks=t0;Tt.save();Tt.R('home');Tt.v();await W(300);return o});
+check('v207: tab bars centred, lists use the width, round date chip in a note',Object.values(r).every(x=>x===true)&&Object.keys(r).length===5,JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

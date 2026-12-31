@@ -75,7 +75,7 @@ function bsxScr(){const o=bsxD(),last=g.bkLast||0,days=last?Math.floor((Date.now
  <div class="dhcard odl">${bsxRow('doc','#3F9FA3',bsxt('ds'),bsxt('dsS',{d:bsxDate(BSX_DSV)}),'','data-act="go" data-to="bsxds"')}</div></div>`}
 const bsxDate=k=>{try{return new Date(k+'T00:00:00').toLocaleDateString(he(),{day:'2-digit',month:'2-digit',year:'numeric'})}catch{return k}};
 function bsxLogScr(){const L=(g.secLog||[]).slice(0,40);let f=x=>{try{return new Date(x).toLocaleString(he(),{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}catch{return''}};
- return`<div class="screen dhome bsxs">${bsvHdr(bsxt('log'),'bsvback')}${L.length?`<div class="dhcard odl">${L.map(x=>`<div class="odr zlr">${iknF('list','#5B7BB5','s')}<span><b>${i(x.t||x.k)}</b><small>${i(f(x.ts))}</small></span></div>`).join('')}</div>`:`<div class="dhcard"><p class="dhnone">${i(bsxt('logNo'))}</p></div>`}</div>`}
+ return`<div class="screen dhome bsxs">${bsvHdr(bsxt('log'),'bsvback')}${L.length?`<div class="dhcard odl">${L.map(x=>`<div class="odr zlr">${iknF('list','#5B7BB5','s')}<span><b>${i(typeof tlxLogTxt==='function'?tlxLogTxt(x):x.t||x.k)}</b><small>${i(f(x.ts))}</small></span></div>`).join('')}</div>`:`<div class="dhcard"><p class="dhnone">${i(bsxt('logNo'))}</p></div>`}</div>`}
 
 /* --- actions --- */
 Hooks.act('bsxext',d=>{const o=bsxD();o.ext[d.k]=o.ext[d.k]?0:1;try{tlxLog('ext',bsxt('e_'+d.k)+': '+(o.ext[d.k]?bsxt('on'):bsxt('off')))}catch{}$();v()});

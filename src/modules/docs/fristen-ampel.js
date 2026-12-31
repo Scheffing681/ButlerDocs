@@ -20,7 +20,7 @@ frScreen = function () {
   const keys = `<div class="faamp">${['w', 'b', 's'].map(k => `<button type="button" class="fak fa${k}${sel === k ? ' on' : ''}" data-act="frg" data-k="${k}" style="--c:${FA_C[k]}"><b>${G[k].length}</b><span>${i(fat(k))}</span>${k === 'b' ? `<small>${i(fat('b30'))}</small>` : ''}</button>`).join('')}</div>`;
   const segs = [['all', fat('all')], ['doc', stt('a_docs')], ['gov', stt('a_gov')], ['task', egt('f_task')]].filter(([k]) => k === 'all' || k === f || cnt(k));
   const seg = segs.length > 1 ? `<div class="faseg">${segs.map(([k, l]) => `<button type="button" class="${f === k ? 'on' : ''}" data-act="frf" data-k="${k}">${i(l)}${k === 'all' ? '' : ' ' + cnt(k)}</button>`).join('')}</div>` : '';
-  const ring = (n, c, big) => { const p = n < 0 ? 100 : Math.max(8, Math.min(100, 100 - n / 3.65)); return `<span class="faring${big ? ' big' : ''}" style="--c:${c};--p:${p}"><b>${n < 0 ? '!' : n}</b><small>${i(n < 0 ? fat('late') : n === 1 ? fat('day1') : fat('days'))}</small></span>`; };
+  const ring = (n, c, big) => { const p = n < 0 ? 100 : Math.max(8, Math.min(100, 100 - n / 3.65)); return `<span class="faring${big ? ' big' : ''}" style="--c:${c};--p:${p}"><b>${n < 0 ? '!' : n}</b>${n < 0 ? '' : `<small>${i(n === 1 ? fat('day1') : fat('days'))}</small>`}</span>`; };
   const ck = t => t.src === 'task' ? `<button type="button" class="frck fack" data-act="frdone" data-id="${i(t.tid)}" aria-label="✓"></button>` : '';
   const sub = t => [stDate(t.k), t.w].filter(Boolean).join(' · ');
   const row = t => { const n = stDays(t.k), c = FA_C[faGrp(n)];
@@ -31,7 +31,7 @@ frScreen = function () {
   else if (!list.length) body = `<div class="dhcard"><p class="dhnone">${i(fat('noneG'))}</p></div>`;
   else {
     const top = list[0], n0 = stDays(top.k);
-    body = `<h3 class="fagh odh"><b>${i(sel ? fat(sel) : fat('first'))}</b></h3><div class="frr fahero"><button type="button" class="frm fam" data-sg="1" ${top.act || ''}>${ring(n0, FA_C[faGrp(n0)], 1)}<span class="fatx"><b>${i(top.t)}</b><small>${i(sub(top))}</small></span></button>${ck(top)}</div>`;
+    body = `<h3 class="fagh odh"><b>${i(sel ? fat(sel) : fat('first'))}</b></h3><div class="frr fahero"><button type="button" class="frm fam" data-sg="1" ${top.act || ''}>${ring(n0, FA_C[faGrp(n0)], 1)}<span class="fatx"><b>${i(top.t)}</b><small>${i((n0 < 0 ? fat('late') + ' · ' : '') + sub(top))}</small></span></button>${ck(top)}</div>`;
     const rest = list.slice(1);
     if (rest.length) {
       if (sel) body += `<h3 class="fagh odh"><b>${i(fat('next'))}</b></h3><div class="dhcard falst">${rest.map(row).join('')}</div>`;

@@ -88,11 +88,125 @@ IBAN для налога на автомобиль|IBAN für die Kfz-Steuer|IBAN
 Перерегистрация автомобиля|Ummeldung Fahrzeug|Vehicle re-registration|Przerejestrowanie pojazdu|Araç devri|Changement d’immatriculation|Cambio de matrícula|Reimmatricolazione|Перереєстрація авто|Transcriere auto|Пререгистрация на автомобил|Пререгистрација возила|Preregistracija vozila
 Семейная страховка|Familienversicherung|Family insurance|Ubezpieczenie rodzinne|Aile sigortası|Assurance familiale|Seguro familiar|Assicurazione familiare|Сімейне страхування|Asigurare de familie|Семейна застраховка|Породично осигурање|Obiteljsko osiguranje
 Оплата расходов кассой|Kostenübernahme|Cost coverage|Pokrycie kosztów|Masrafların karşılanması|Prise en charge|Cobertura de gastos|Copertura dei costi|Оплата витрат касою|Acoperirea costurilor|Поемане на разходите|Покриће трошкова|Pokriće troškova
-Ведомство по делам жителей|Bürgeramt|Citizens’ office|Urząd obywatelski|Nüfus ve vatandaşlık dairesi|Bureau des citoyens|Oficina de atención al ciudadano|Ufficio anagrafe|Відомство у справах мешканців|Biroul pentru cetățeni|Служба за граждани|Грађанска служба|Građanski ured
+Ведомство по делам жителей|Bürgeramt|Citizens’ office|Urząd obywatelski|Nüfus ve vatandaşlık dairesi|Bureau des citoyens|Oficina de atención al ciudadano|Ufficio anagrafe|Відомство у справах мешканців|Biroul pentru cetățeni|Служба за граждани|Грађанска служба|Građanski ured||Bürgerbüro
 Ведомство по делам иностранцев|Ausländerbehörde|Immigration office|Urząd ds. cudzoziemców|Yabancılar dairesi|Office des étrangers|Oficina de extranjería|Ufficio immigrazione|Відомство у справах іноземців|Biroul pentru străini|Служба за чужденци|Служба за странце|Ured za strance
 Налоговая служба|Finanzamt|Tax office|Urząd skarbowy|Vergi dairesi|Service des impôts|Hacienda|Ufficio imposte|Податкова служба|Administrația fiscală|Данъчна служба|Пореска управа|Porezna uprava
 Центр занятости|Jobcenter|Job centre|Urząd pracy|İş merkezi|Centre pour l’emploi|Oficina de empleo|Centro per l’impiego|Центр зайнятості|Centrul pentru ocupare|Бюро по труда|Биро за запошљавање|Zavod za zapošljavanje
-ЗАГС|Standesamt|Registry office|Urząd stanu cywilnego|Nüfus müdürlüğü|État civil|Registro civil|Ufficio di stato civile|РАЦС|Starea civilă|Гражданско състояние|Матична служба|Matični ured`.split('\n').map(r=>{const[a,b]=r.split('||');return{l:a.split('|'),x:(b||'').split('|').filter(Boolean)}});
+ЗАГС|Standesamt|Registry office|Urząd stanu cywilnego|Nüfus müdürlüğü|État civil|Registro civil|Ufficio di stato civile|РАЦС|Starea civilă|Гражданско състояние|Матична служба|Matični ured
+Семейная касса|Familienkasse|Family benefits office|Kasa rodzinna|Aile yardımı dairesi|Caisse d’allocations familiales|Caja de prestaciones familiares|~|Сімейна каса|~|~|~|~
+Пенсионное страхование|Deutsche Rentenversicherung|German Pension Insurance|Ubezpieczenie emerytalne|Emeklilik sigortası kurumu|Assurance retraite|Seguro de pensiones|~|Пенсійне страхування|~|~|~|~||Rentenversicherung|DRV
+Больничная касса|Krankenkasse|Health insurance fund|Kasa chorych|Sağlık sigortası kurumu|Caisse d’assurance maladie|Seguro médico|~|Лікарняна каса|~|~|~|~
+Полиция|Polizei|Police|Policja|Polis|Police|Policía|~|Поліція|~|~|~|~||Polizeiinspektion|Polizeistation|Polizeirevier
+Регистрация автомобилей|Kfz-Zulassungsstelle|Vehicle registration office|Wydział rejestracji pojazdów|Araç tescil dairesi|Service des immatriculations|Oficina de matriculación|~|Реєстрація автомобілів|~|~|~|~||Kfz-Zulassung|Zulassungsstelle|Zulassungsbehörde
+Отдел водительских прав|Führerscheinstelle|Driving licence office|Wydział praw jazdy|Sürücü belgesi dairesi|Service des permis de conduire|Oficina de permisos de conducir|~|Відділ водійських посвідчень|~|~|~|~||Fahrerlaubnisbehörde
+Служба порядка|Ordnungsamt|Public order office|Urząd porządkowy|Zabıta dairesi|Service de l’ordre public|Oficina de orden público|~|Служба порядку|~|~|~|~
+Дорожное ведомство|Straßenverkehrsamt|Road traffic office|Urząd ruchu drogowego|Trafik dairesi|Service de la circulation|Oficina de tráfico|~|Дорожнє відомство|~|~|~|~||Straßenverkehrsbehörde
+Служба порядка и дорожное ведомство|Ordnungs- & Straßenverkehrsamt|Public order and traffic office|Urząd porządkowy i ruchu drogowego|Zabıta ve trafik dairesi|Ordre public et circulation|Orden público y tráfico|~|Служба порядку та дорожнє відомство|~|~|~|~
+Районная администрация|Landratsamt|District office|Starostwo powiatowe|İlçe idaresi|Administration du district|Administración del distrito|~|Районна адміністрація|~|~|~|~||Kreisverwaltung|Kreishaus|Landkreis
+Ратуша|Rathaus|Town hall|Ratusz|Belediye binası|Mairie|Ayuntamiento|~|Ратуша|~|~|~|~
+Администрация города|Stadtverwaltung|City administration|Urząd miasta|Belediye|Administration municipale|Administración municipal|~|Міська адміністрація|~|~|~|~||Stadt
+Администрация общины|Gemeindeverwaltung|Municipal office|Urząd gminy|Belde belediyesi|Administration communale|Oficina municipal|~|Адміністрація громади|~|~|~|~||Gemeinde
+Отдел прописки|Einwohnermeldeamt|Residents’ registration office|Biuro meldunkowe|İkamet kayıt dairesi|Bureau de déclaration de domicile|Oficina de empadronamiento|~|Відділ реєстрації мешканців|~|~|~|~||Meldebehörde|Meldeamt
+Служба по делам молодёжи|Jugendamt|Youth welfare office|Urząd ds. młodzieży|Gençlik dairesi|Service de la jeunesse|Oficina de menores|~|Служба у справах молоді|~|~|~|~
+Социальная служба|Sozialamt|Social welfare office|Urząd pomocy społecznej|Sosyal yardım dairesi|Service social|Oficina de asistencia social|~|Соціальна служба|~|~|~|~
+Отдел жилищных пособий|Wohngeldstelle|Housing benefit office|Biuro dodatków mieszkaniowych|Kira yardımı dairesi|Service des aides au logement|Oficina de ayuda a la vivienda|~|Відділ житлових допомог|~|~|~|~||Wohngeldbehörde
+Служба здравоохранения|Gesundheitsamt|Public health office|Urząd zdrowia|Sağlık dairesi|Service de santé publique|Oficina de salud pública|~|Служба охорони здоров’я|~|~|~|~
+Служба по делам инвалидов|Versorgungsamt|Disability office|Urząd ds. niepełnosprawnych|Engelli hakları dairesi|Service du handicap|Oficina de discapacidad|~|Служба у справах осіб з інвалідністю|~|~|~|~
+Отдел штрафов|Bußgeldstelle|Fines office|Biuro mandatów|Para cezası dairesi|Service des amendes|Oficina de multas|~|Відділ штрафів|~|~|~|~||Zentrale Bußgeldstelle
+Поземельная книга, ведомство|Grundbuchamt|Land registry|Wydział ksiąg wieczystych|Tapu dairesi|Bureau du livre foncier|Registro de la propiedad|~|Земельний реєстр|~|~|~|~
+Регистрация предприятий|Gewerbeamt|Trade office|Urząd działalności gospodarczej|Ticaret kayıt dairesi|Bureau des entreprises|Oficina de actividades económicas|~|Реєстрація підприємств|~|~|~|~
+Суд по наследству|Nachlassgericht|Probate court|Sąd spadkowy|Miras mahkemesi|Tribunal des successions|Juzgado de sucesiones|~|Суд у справах спадщини|~|~|~|~
+Семейный суд|Familiengericht|Family court|Sąd rodzinny|Aile mahkemesi|Tribunal de la famille|Juzgado de familia|~|Сімейний суд|~|~|~|~
+Земельный суд|Landgericht|Regional court|Sąd krajowy|Eyalet mahkemesi|Tribunal régional|Tribunal regional|~|Земельний суд|~|~|~|~
+Суд по трудовым спорам|Arbeitsgericht|Labour court|Sąd pracy|İş mahkemesi|Tribunal du travail|Juzgado de lo laboral|~|Суд з трудових спорів|~|~|~|~
+Социальный суд|Sozialgericht|Social court|Sąd socjalny|Sosyal mahkeme|Tribunal social|Juzgado de lo social|~|Соціальний суд|~|~|~|~
+Административный суд|Verwaltungsgericht|Administrative court|Sąd administracyjny|İdare mahkemesi|Tribunal administratif|Juzgado administrativo|~|Адміністративний суд|~|~|~|~
+Таможня|Hauptzollamt|Customs office|Urząd celny|Gümrük dairesi|Bureau des douanes|Aduana|~|Митниця|~|~|~|~||Zoll|Zollamt
+Ведомство по делам миграции и беженцев|Bundesamt für Migration und Flüchtlinge|Federal Office for Migration and Refugees|Federalny Urząd ds. Migracji i Uchodźców|Federal Göç ve Mülteciler Dairesi|Office fédéral des migrations et des réfugiés|Oficina Federal de Migración y Refugiados|~|Відомство у справах міграції та біженців|~|~|~|~
+Отдел родительских пособий|Elterngeldstelle|Parental allowance office|Biuro zasiłków rodzicielskich|Ebeveyn parası dairesi|Service de l’allocation parentale|Oficina de prestación parental|~|Відділ батьківської допомоги|~|~|~|~
+Страхование от несчастных случаев на работе|Berufsgenossenschaft|Occupational accident insurance|Ubezpieczenie od wypadków przy pracy|İş kazası sigortası kurumu|Assurance accidents du travail|Mutua de accidentes laborales|~|Страхування від нещасних випадків на роботі|~|~|~|~
+Касса налоговой|Finanzkasse|Tax payment office|Kasa urzędu skarbowego|Vergi veznesi|Caisse du fisc|Caja de Hacienda|~|Каса податкової|~|~|~|~
+Радиосбор|Rundfunkbeitrag|Broadcasting fee|Abonament radiowo-telewizyjny|Radyo ve TV ücreti|Redevance audiovisuelle|Canon de radio y televisión|~|Збір за телерадіо|~|~|~|~||Beitragsservice|ARD ZDF Deutschlandradio Beitragsservice|GEZ
+Семейный врач|Hausarzt|Family doctor|Lekarz rodzinny|Aile hekimi|Médecin traitant|Médico de cabecera|~|Сімейний лікар|~|~|~|~||Hausärztin
+Зубной врач|Zahnarzt|Dentist|Dentysta|Diş hekimi|Dentiste|Dentista|~|Стоматолог|~|~|~|~||Zahnärztin|Zahnarztpraxis
+Детский врач|Kinderarzt|Paediatrician|Pediatra|Çocuk doktoru|Pédiatre|Pediatra|~|Дитячий лікар|~|~|~|~||Kinderärztin
+Больница|Krankenhaus|Hospital|Szpital|Hastane|Hôpital|Hospital|~|Лікарня|~|~|~|~||Klinikum
+Школа / детский сад|Schule / Kita|School / nursery|Szkoła / przedszkole|Okul / anaokulu|École / crèche|Escuela / guardería|~|Школа / дитячий садок|~|~|~|~
+Клуб или общество|Verein|Club or association|Stowarzyszenie|Dernek|Association|Asociación|~|Клуб або товариство|~|~|~|~
+Народный университет|Volkshochschule|Adult education centre|Uniwersytet ludowy|Halk eğitim merkezi|Université populaire|Universidad popular|~|Народний університет|~|~|~|~||VHS
+Арендодатель|Vermieter|Landlord|Wynajmujący|Ev sahibi|Propriétaire|Arrendador|~|Орендодавець|~|~|~|~||Vermieterin
+Управляющая компания|Hausverwaltung|Property management|Zarządca budynku|Bina yönetimi|Gestion immobilière|Administración de fincas|~|Управителька будинку|~|~|~|~
+Работодатель|Arbeitgeber|Employer|Pracodawca|İşveren|Employeur|Empleador|~|Роботодавець|~|~|~|~
+Адвокат|Rechtsanwalt|Lawyer|Adwokat|Avukat|Avocat|Abogado|~|Адвокат|~|~|~|~||Rechtsanwältin|Anwalt|Rechtsanwaltskanzlei
+Налоговый консультант|Steuerberater|Tax adviser|Doradca podatkowy|Vergi danışmanı|Conseiller fiscal|Asesor fiscal|~|Податковий консультант|~|~|~|~||Steuerberaterin|Steuerkanzlei
+Нотариус|Notar|Notary|Notariusz|Noter|Notaire|Notario|~|Нотаріус|~|~|~|~||Notarin|Notariat
+Консульство|Konsulat|Consulate|Konsulat|Konsolosluk|Consulat|Consulado|~|Консульство|~|~|~|~||Generalkonsulat
+Посольство|Botschaft|Embassy|Ambasada|Büyükelçilik|Ambassade|Embajada|~|Посольство|~|~|~|~
+Пожарная служба|Feuerwehr|Fire brigade|Straż pożarna|İtfaiye|Pompiers|Bomberos|~|Пожежна служба|~|~|~|~
+Экстренный вызов|Notruf|Emergency call|Numer alarmowy|Acil çağrı|Appel d’urgence|Emergencias|~|Екстрений виклик|~|~|~|~
+Помощь при отравлениях|Giftnotruf|Poison helpline|Pomoc przy zatruciach|Zehir danışma hattı|Centre antipoison|Emergencias por intoxicación|~|Допомога при отруєннях|~|~|~|~
+Телефон доверия|Telefonseelsorge|Crisis helpline|Telefon zaufania|Destek hattı|Écoute et soutien|Teléfono de la esperanza|~|Телефон довіри|~|~|~|~
+Дежурный врач|Ärztlicher Bereitschaftsdienst|Out-of-hours doctor|Lekarz dyżurny|Nöbetçi doktor|Médecin de garde|Médico de guardia|~|Черговий лікар|~|~|~|~
+Блокировка карт|Sperr-Notruf|Card blocking line|Blokowanie kart|Kart kapatma hattı|Opposition carte|Bloqueo de tarjetas|~|Блокування карток|~|~|~|~
+Страховка автомобиля|Kfz-Versicherung|Car insurance|Ubezpieczenie samochodu|Araç sigortası|Assurance auto|Seguro del coche|~|Страхування авто|~|~|~|~||Autoversicherung|Kfz-Haftpflichtversicherung
+Страхование ответственности|Haftpflichtversicherung|Liability insurance|Ubezpieczenie OC|Sorumluluk sigortası|Assurance responsabilité civile|Seguro de responsabilidad civil|~|Страхування відповідальності|~|~|~|~||Privathaftpflichtversicherung|Privathaftpflicht|Haftpflicht
+Страхование имущества|Hausratversicherung|Household insurance|Ubezpieczenie mieszkania|Ev eşyası sigortası|Assurance habitation|Seguro del hogar|~|Страхування майна|~|~|~|~
+Страхование правовой защиты|Rechtsschutzversicherung|Legal protection insurance|Ubezpieczenie ochrony prawnej|Hukuki koruma sigortası|Assurance protection juridique|Seguro de defensa jurídica|~|Страхування правового захисту|~|~|~|~||Rechtsschutz
+Страхование жизни|Lebensversicherung|Life insurance|Ubezpieczenie na życie|Hayat sigortası|Assurance vie|Seguro de vida|~|Страхування життя|~|~|~|~
+Медицинская страховка|Krankenversicherung|Health insurance|Ubezpieczenie zdrowotne|Sağlık sigortası|Assurance maladie|Seguro de salud|~|Медичне страхування|~|~|~|~
+Страхование от несчастных случаев|Unfallversicherung|Accident insurance|Ubezpieczenie od wypadków|Kaza sigortası|Assurance accident|Seguro de accidentes|~|Страхування від нещасних випадків|~|~|~|~
+Страховка на случай нетрудоспособности|Berufsunfähigkeitsversicherung|Occupational disability insurance|Ubezpieczenie od niezdolności do pracy|İş göremezlik sigortası|Assurance invalidité professionnelle|Seguro de incapacidad laboral|~|Страхування від непрацездатності|~|~|~|~
+Договор на электричество|Stromvertrag|Electricity contract|Umowa na prąd|Elektrik sözleşmesi|Contrat d’électricité|Contrato de electricidad|~|Договір на електрику|~|~|~|~
+Договор на газ|Gasvertrag|Gas contract|Umowa na gaz|Doğal gaz sözleşmesi|Contrat de gaz|Contrato de gas|~|Договір на газ|~|~|~|~
+Договор на интернет|Internetvertrag|Internet contract|Umowa na internet|İnternet sözleşmesi|Contrat internet|Contrato de internet|~|Договір на інтернет|~|~|~|~
+Договор на мобильную связь|Mobilfunkvertrag|Mobile phone contract|Umowa na telefon|Cep telefonu sözleşmesi|Contrat mobile|Contrato de móvil|~|Договір на мобільний зв’язок|~|~|~|~||Handyvertrag
+Штраф|Bußgeldbescheid|Fine notice|Mandat karny|Para cezası bildirimi|Avis d’amende|Notificación de multa|~|Штраф|~|~|~|~
+Решение о детском пособии|Kindergeldbescheid|Child benefit decision|Decyzja o zasiłku na dziecko|Çocuk parası kararı|Décision d’allocations familiales|Resolución de ayuda por hijo|~|Рішення про допомогу на дитину|~|~|~|~
+Решение о назначении|Bewilligungsbescheid|Approval notice|Decyzja przyznająca|Onay kararı|Avis d’octroi|Resolución de concesión|~|Рішення про призначення|~|~|~|~
+Решение|Bescheid|Official decision|Decyzja|Resmî karar|Décision|Resolución|~|Рішення|~|~|~|~
+Судебный приказ об оплате|Mahnbescheid|Court payment order|Nakaz zapłaty|Ödeme emri|Injonction de payer|Requerimiento judicial de pago|~|Судовий наказ про сплату|~|~|~|~
+Налог на землю|Grundsteuerbescheid|Property tax notice|Decyzja o podatku od nieruchomości|Emlak vergisi bildirimi|Avis de taxe foncière|Recibo del impuesto inmobiliario|~|Податок на землю|~|~|~|~
+Подтверждение расторжения|Kündigungsbestätigung|Cancellation confirmation|Potwierdzenie wypowiedzenia|Fesih onayı|Confirmation de résiliation|Confirmación de baja|~|Підтвердження розірвання|~|~|~|~
+Подтверждение заказа|Auftragsbestätigung|Order confirmation|Potwierdzenie zamówienia|Sipariş onayı|Confirmation de commande|Confirmación de pedido|~|Підтвердження замовлення|~|~|~|~
+Сертификат|Zertifikat|Certificate|Certyfikat|Sertifika|Certificat|Certificado|~|Сертифікат|~|~|~|~
+Языковой сертификат|Sprachzertifikat|Language certificate|Certyfikat językowy|Dil sertifikası|Certificat de langue|Certificado de idioma|~|Мовний сертифікат|~|~|~|~
+Справка об участии|Teilnahmebescheinigung|Certificate of attendance|Zaświadczenie o udziale|Katılım belgesi|Attestation de participation|Certificado de asistencia|~|Довідка про участь|~|~|~|~
+Справка о зачислении|Immatrikulationsbescheinigung|Enrolment certificate|Zaświadczenie o studiach|Öğrenci belgesi|Certificat de scolarité|Certificado de matrícula|~|Довідка про зарахування|~|~|~|~
+Залог за квартиру|Mietkaution|Rent deposit|Kaucja za mieszkanie|Kira depozitosu|Dépôt de garantie|Fianza del alquiler|~|Застава за квартиру|~|~|~|~
+Акт передачи квартиры|Übergabeprotokoll|Handover report|Protokół przekazania|Teslim tutanağı|État des lieux|Acta de entrega|~|Акт передачі квартири|~|~|~|~||Wohnungsübergabeprotokoll
+Договор субаренды|Untermietvertrag|Sublease|Umowa podnajmu|Alt kira sözleşmesi|Contrat de sous-location|Contrato de subarriendo|~|Договір суборенди|~|~|~|~
+Повышение аренды|Mieterhöhung|Rent increase|Podwyżka czynszu|Kira artışı|Hausse de loyer|Subida del alquiler|~|Підвищення оренди|~|~|~|~
+Выписка из поземельной книги|Grundbuchauszug|Land register extract|Odpis z księgi wieczystej|Tapu kaydı|Extrait du livre foncier|Nota del registro de la propiedad|~|Витяг із земельної книги|~|~|~|~
+Справка о несудимости|Führungszeugnis|Criminal record certificate|Zaświadczenie o niekaralności|Adli sicil belgesi|Extrait de casier judiciaire|Certificado de antecedentes penales|~|Довідка про несудимість|~|~|~|~
+План лечения у зубного|Heil- und Kostenplan|Treatment and cost plan|Plan leczenia i kosztów|Tedavi ve maliyet planı|Plan de traitement et devis|Plan de tratamiento y costes|~|План лікування і витрат|~|~|~|~
+Доверенность на счёт|Kontovollmacht|Bank account authorisation|Pełnomocnictwo do konta|Hesap vekâleti|Procuration bancaire|Autorización bancaria|~|Довіреність на рахунок|~|~|~|~
+Возражение|Widerspruch|Objection|Sprzeciw|İtiraz|Contestation|Recurso|~|Заперечення|~|~|~|~||Einspruch
+Подтверждение продления вида на жительство|Fiktionsbescheinigung|Provisional residence certificate|Tymczasowe zaświadczenie o pobycie|Geçici oturma belgesi|Attestation provisoire de séjour|Certificado provisional de residencia|~|Тимчасова посвідка на проживання|~|~|~|~
+Интеграционный курс|Integrationskurs|Integration course|Kurs integracyjny|Uyum kursu|Cours d’intégration|Curso de integración|~|Інтеграційний курс|~|~|~|~
+Виза|Visum|Entry visa|Wiza|Vize|Visa d’entrée|Visado|~|Віза|~|~|~|~
+Счёт за электричество|Stromrechnung|Electricity bill|Rachunek za prąd|Elektrik faturası|Facture d’électricité|Factura de la luz|~|Рахунок за електрику|~|~|~|~
+Счёт за телефон|Telefonrechnung|Phone bill|Rachunek za telefon|Telefon faturası|Facture de téléphone|Factura del teléfono|~|Рахунок за телефон|~|~|~|~
+Счёт за газ|Gasrechnung|Gas bill|Rachunek za gaz|Doğal gaz faturası|Facture de gaz|Factura del gas|~|Рахунок за газ|~|~|~|~
+Счёт за ремонт|Handwerkerrechnung|Tradesman’s bill|Rachunek za naprawę|Tamir faturası|Facture d’artisan|Factura de reparación|~|Рахунок за ремонт|~|~|~|~
+Техосмотр|HU / TÜV|Vehicle inspection|Przegląd techniczny|Araç muayenesi|Contrôle technique|ITV|~|Техогляд|~|~|~|~||Hauptuntersuchung|HU/TÜV|TÜV
+Замена масла|Ölwechsel|Oil change|Wymiana oleju|Yağ değişimi|Vidange|Cambio de aceite|~|Заміна оливи|~|~|~|~
+Замена шин|Reifenwechsel|Tyre change|Wymiana opon|Lastik değişimi|Changement de pneus|Cambio de neumáticos|~|Заміна шин|~|~|~|~
+Предложение|Angebot|Offer|Oferta|Teklif|Offre|Oferta|~|Пропозиція|~|~|~|~
+Письмо|Brief|Letter|List|Mektup|Lettre|Carta|~|Лист|~|~|~|~
+Регистрация|Anmeldung|Registration|Zgłoszenie|Kayıt|Inscription|Inscripción|~|Реєстрація|~|~|~|~
+Снятие с учёта|Abmeldung|Deregistration|Wymeldowanie|Kayıt silme|Radiation|Baja|~|Зняття з обліку|~|~|~|~
+Заявление|Antrag|Application|Wniosek|Başvuru|Demande|Solicitud|~|Заява|~|~|~|~
+Отпуск по уходу за ребёнком|Elternzeit|Parental leave|Urlop rodzicielski|Ebeveyn izni|Congé parental|Permiso parental|~|Відпустка для догляду за дитиною|~|~|~|~
+Заявление на работу|Bewerbung|Job application|Podanie o pracę|İş başvurusu|Candidature|Solicitud de empleo|~|Заява на роботу|~|~|~|~||Bewerbungsschreiben
+Сопроводительное письмо|Anschreiben|Cover letter|List motywacyjny|Ön yazı|Lettre de motivation|Carta de presentación|~|Супровідний лист|~|~|~|~
+Доплата|Nachzahlung|Additional payment|Dopłata|Ek ödeme|Paiement complémentaire|Pago adicional|~|Доплата|~|~|~|~
+Прививка|Impfung|Vaccination|Szczepienie|Aşı|Vaccination|Vacunación|~|Щеплення|~|~|~|~
+Чистка зубов|Zahnreinigung|Dental cleaning|Czyszczenie zębów|Diş temizliği|Détartrage|Limpieza dental|~|Чищення зубів|~|~|~|~
+Отпуск|Urlaub|Holiday|Urlop|İzin|Congés|Vacaciones|~|Відпустка|~|~|~|~
+Сервисная служба|Kundendienst|Customer service|Obsługa klienta|Müşteri hizmetleri|Service client|Servicio al cliente|~|Сервісна служба|~|~|~|~||Kundenservice
+Утренняя смена|Frühschicht|Early shift|Poranna zmiana|Sabah vardiyası|Équipe du matin|Turno de mañana|~|Рання зміна|~|~|~|~||Frühdienst
+Вечерняя смена|Spätschicht|Late shift|Popołudniowa zmiana|Akşam vardiyası|Équipe du soir|Turno de tarde|~|Вечірня зміна|~|~|~|~||Spätdienst
+Ночная смена|Nachtschicht|Night shift|Nocna zmiana|Gece vardiyası|Équipe de nuit|Turno de noche|~|Нічна зміна|~|~|~|~||Nachtdienst`.split('\n').map(r=>{const[a,b]=r.split('||');return{l:a.split('|').map(q=>q==='~'?'':q),x:(b||'').split('|').filter(Boolean)}});
 const dnKey=s=>String(s||'').trim().toLowerCase().replace(/['’`]/g,'’').replace(/\s+/g,' ');
 /* which spelling belongs to which row: German first, then the rest (the first row wins) */
 const DN_X=new Map();DN_T.forEach((r,n)=>{DN_X.set(dnKey(r.l[1]),n)});DN_T.forEach((r,n)=>[...r.x,...r.l].forEach(s=>{const k=dnKey(s);if(k&&!DN_X.has(k))DN_X.set(k,n)}));
@@ -102,12 +216,18 @@ const DN_FR=/^(Tax|Driver|International|Health|Social)/;/* other spellings that 
 const dnI=()=>{const k=cv5LG.indexOf(g.lang);return k<0?2:k};
 const dnClean=s=>s.replace(/ \((document|documento|dokument|act|curriculum|France)\)$/,'');
 /* one name → its row number, or -1 (nothing to do when it already is in the app language) */
-function dnRow(s){const k=dnKey(s),n=DN_X.get(k);if(n==null)return-1;const L=dnI(),r=DN_T[n];if(L===1&&/[a-zäöü]/.test(k)&&r.x.some(q=>dnKey(q)===k&&!DN_FR.test(q)))return-1;if(dnKey(dnClean(r.l[L]))===k||L!==1&&DN_T.some(q=>dnKey(dnClean(q.l[L]))===k))return-1;if(DN_ONLY.has(n)&&k!==dnKey(r.l[1])&&!r.x.some(q=>dnKey(q)===k))return-1;return n}
+function dnRow(s){const k=dnKey(s),n=DN_X.get(k);if(n==null)return-1;const L=dnI(),r=DN_T[n];if(!r.l[L])return-1;if(L===1&&/[a-zäöü]/.test(k)&&r.x.some(q=>dnKey(q)===k&&!DN_FR.test(q)))return-1;if(dnKey(dnClean(r.l[L]))===k||L!==1&&DN_T.some(q=>dnKey(dnClean(q.l[L]))===k))return-1;if(DN_ONLY.has(n)&&k!==dnKey(r.l[1])&&!r.x.some(q=>dnKey(q)===k))return-1;return n}
 const DN_PAR=new Set();/* v189: one language on the screen – no German in brackets, no small German word */
 const dnIn=n=>dnClean(DN_T[n].l[dnI()])+(DN_PAR.has(n)&&dnI()!==1?' ('+DN_T[n].l[1]+')':'');
+/* v205: «Stadt …», «Landkreis …», «Kopie» behind a name: ru de en pl tr fr es it uk */
+const DN_PLW={stadt:['город','Stadt','city','miasto','şehir','ville','ciudad','città','місто'],landkreis:['район','Landkreis','district','powiat','ilçe','district','distrito','distretto','район'],kopie:['копия','Kopie','copy','kopia','kopya','copie','copia','copia','копія'],'rückseite':['оборот','Rückseite','back','tył','arka yüz','verso','reverso','retro','зворот'],vorderseite:['лицевая сторона','Vorderseite','front','przód','ön yüz','recto','anverso','fronte','лицьовий бік']};
+/* only offices take a town or a person behind them; «Zahnarzt Rechnung» is the user's own wording and stays whole */
+const DN_OFF=DN_X.get(dnKey('Finanzkasse')),DN_NSF=/^ (?:Termin|Rechnung|Brief|Antrag|Bescheid|Unterlagen|Vertrag|Schreiben|Anruf|Frist|Angebot|Mahnung|Beleg)(?!\p{L})/u;
+const dnSuf=(n,p)=>/^ \(?\d/.test(p)||!DN_NSF.test(p)&&(n<=DN_OFF||/^ (?:Dr\.|Kopie|Rückseite|Vorderseite)/.test(p));
+const dnPl=p=>{const L=dnI();if(L===1)return p;const w=x=>(DN_PLW[x.toLowerCase()]||[])[L];const a=/^(Stadt|Landkreis) (.+)$/.exec(p.trim());if(a&&w(a[1]))return' '+a[2]+' ('+w(a[1])+')';const b=w(p.trim());return b?' '+b:p};
 /* a name, also with a year, a first name or in brackets behind it */
 function dnSeg(s){const t=s.trim().replace(/^[^\p{L}]+/u,'');if(t.length<3)return null;const w0=dnW(t);if(w0)return{t:s.replace(t,()=>w0),n:0,part:1};if(t.length>70)return null;let n=dnRow(t);if(n>=0)return{t:s.replace(t,dnIn(n)),n};
- const m1=/^(.{3,60}?)( (?:20\d\d|19\d\d|\d\d[.\/](?:\d\d[.\/])?20\d\d|\p{Lu}[\p{L}.’-]{1,24}(?: \p{Lu}[\p{L}.’-]{1,24})?))$/u.exec(t);if(m1&&(n=dnRow(m1[1]))>=0&&!DN_PAR.has(n))return{t:s.replace(t,dnIn(n)+(/^ \p{L}/u.test(m1[2])?' ·':'')+m1[2]),n};const m2=/^(.{3,60})( \p{Lu}[\p{L}.’-]{1,24})$/u.exec(t);if(m2&&(n=dnRow(m2[1]))>=0&&!DN_PAR.has(n))return{t:s.replace(t,dnIn(n)+' ·'+m2[2]),n};return null}
+ const m1=/^(.{3,60}?)( (?:20\d\d|19\d\d|\d\d[.\/](?:\d\d[.\/])?20\d\d|\p{Lu}[\p{L}.’-]{1,24}(?: \p{Lu}[\p{L}.’-]{1,24})?))$/u.exec(t);if(m1&&(n=dnRow(m1[1]))>=0&&!DN_PAR.has(n)&&dnSuf(n,m1[2]))return{t:s.replace(t,dnIn(n)+(/^ \p{L}/u.test(m1[2])?' ·':'')+dnPl(m1[2])),n};const m2=/^(.{3,60})( \p{Lu}[\p{L}.’-]{1,24})$/u.exec(t);if(m2&&(n=dnRow(m2[1]))>=0&&!DN_PAR.has(n)&&dnSuf(n,m2[2]))return{t:s.replace(t,dnIn(n)+' ·'+dnPl(m2[2])),n};return null}
 let dnBusy=0;const dnMapOf=()=>{dnIdx();if(dnMap)return dnMap;dnBusy=1;try{return dnStored()}catch(e){Hooks.err('dnstored',e);return dnMap=new Map}finally{dnBusy=0}};
 /* a whole text: split at the marks Butler itself uses; every known part is replaced */
 function dnTx(s){if(!s||s.length>160||!/\p{L}{3}/u.test(s))return null;if(!dnBusy&&dnI()!==1&&/[а-яё]/i.test(s)){const b=dnBare(s);if(b!==s){const q=dnTx(b);return q||{t:b,n:0,part:1}}}{const M=dnBusy?null:dnMapOf(),k=s.trim(),q=M&&M.get(k);if(q)return{t:s.replace(k,()=>q),n:0,part:1};if(M&&M.size)for(const sep of[' · ',': ',' — ']){const c=k.indexOf(sep);if(c>0&&M.get(k.slice(c+sep.length)))return{t:s.replace(k.slice(c+sep.length),()=>M.get(k.slice(c+sep.length))),n:0,part:1}}

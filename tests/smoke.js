@@ -1834,6 +1834,13 @@ check('v203: a person with birthday, wishes and special days; tick → keep / ta
  Tt.R('ax5week');Tt.v();await W(300);const h=document.querySelector('.screen').innerText;o.words=/Gece vardiyası/.test(h)&&/Süre: /.test(h)&&/12 Oca/.test(h)&&/Öde: /.test(h);Tt.R('bsxds');Tt.v();await W(300);o.policy=/Gizlilik politikası/.test(document.querySelector('.screen').innerText)&&!/Your data stays/.test(document.querySelector('.screen').innerText);
  G.tasks=t0;G.events=e0;G.lang=l0;Tt.save();Tt.R('home');Tt.v();await W(400);return o});
 check('v204: stored Russian lines follow the language (tasks, week, calendar), privacy policy in Turkish',Object.values(r).every(x=>x===true)&&Object.keys(r).length===6,JSON.stringify(r))}
+/* v205: names of offices in the contacts follow the language, also with a town behind them */
+{const r=await T(async()=>{const Tt=window.__T,G=Tt.g(),W=ms=>new Promise(z=>setTimeout(z,ms)),l0=G.lang,C0=G.contacts;
+ G.contacts=['Familienkasse','Jobcenter Stadt Aschaffenburg','Landratsamt Aschaffenburg','Deutsche Rentenversicherung Nordbayern','AOK Bayern'].map((n,j)=>({id:'k5'+j,first:n,last:'',cat:'office',imp:'n',status:'active',v2:1,notes:[],hist:[],files:[]}));G.lang='tr';Tt.save();Tt.R('home');Tt.v();for(let k=0;k<60&&!(window.I18N&&window.I18N.tr);k++)await W(200);
+ Tt.R('kon');Tt.v();await W(600);const h=document.querySelector('.screen').innerText,o={fk:/Aile yardımı dairesi/.test(h)&&!/Familienkasse/.test(h),jc:/İş merkezi · Aschaffenburg \(şehir\)/.test(h),lra:/İlçe idaresi · Aschaffenburg/.test(h),drv:/Emeklilik sigortası kurumu · Nordbayern/.test(h),brand:/AOK Bayern/.test(h)};
+ G.lang='de';Tt.save();Tt.R('home');Tt.R('kon');Tt.v();await W(500);o.de=/Familienkasse/.test(document.querySelector('.screen').innerText)&&/Jobcenter Stadt Aschaffenburg/.test(document.querySelector('.screen').innerText);
+ G.contacts=C0;G.lang=l0;Tt.save();Tt.R('home');Tt.v();await W(300);return o});
+check('v205: office names in the contacts are Turkish in Turkish and German in German',Object.values(r).every(x=>x===true)&&Object.keys(r).length===6,JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

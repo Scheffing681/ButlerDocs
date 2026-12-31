@@ -206,7 +206,8 @@ IBAN для налога на автомобиль|IBAN für die Kfz-Steuer|IBAN
 Сервисная служба|Kundendienst|Customer service|Obsługa klienta|Müşteri hizmetleri|Service client|Servicio al cliente|~|Сервісна служба|~|~|~|~||Kundenservice
 Утренняя смена|Frühschicht|Early shift|Poranna zmiana|Sabah vardiyası|Équipe du matin|Turno de mañana|~|Рання зміна|~|~|~|~||Frühdienst
 Вечерняя смена|Spätschicht|Late shift|Popołudniowa zmiana|Akşam vardiyası|Équipe du soir|Turno de tarde|~|Вечірня зміна|~|~|~|~||Spätdienst
-Ночная смена|Nachtschicht|Night shift|Nocna zmiana|Gece vardiyası|Équipe de nuit|Turno de noche|~|Нічна зміна|~|~|~|~||Nachtdienst`.split('\n').map(r=>{const[a,b]=r.split('||');return{l:a.split('|').map(q=>q==='~'?'':q),x:(b||'').split('|').filter(Boolean)}});
+Ночная смена|Nachtschicht|Night shift|Nocna zmiana|Gece vardiyası|Équipe de nuit|Turno de noche|~|Нічна зміна|~|~|~|~||Nachtdienst
+Сделать сегодня|Heute zu tun|To do today|Do zrobienia dziś|Bugün yapılacaklar|À faire aujourd’hui|Para hacer hoy|~|Зробити сьогодні|~|~|~|~||Сегодня сделать|Дела на сегодня|Heute erledigen|Heute machen`.split('\n').map(r=>{const[a,b]=r.split('||');return{l:a.split('|').map(q=>q==='~'?'':q),x:(b||'').split('|').filter(Boolean)}});
 const dnKey=s=>String(s||'').trim().toLowerCase().replace(/['’`]/g,'’').replace(/\s+/g,' ');
 /* which spelling belongs to which row: German first, then the rest (the first row wins) */
 const DN_X=new Map();DN_T.forEach((r,n)=>{DN_X.set(dnKey(r.l[1]),n)});DN_T.forEach((r,n)=>[...r.x,...r.l].forEach(s=>{const k=dnKey(s);if(k&&!DN_X.has(k))DN_X.set(k,n)}));

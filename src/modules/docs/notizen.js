@@ -59,8 +59,11 @@ const nzqGet=id=>nzqD().find(n=>n&&n.id===id);
 function nzqOpen(){const out=[];nzqLive().forEach(n=>(n.ck||[]).forEach(c=>{if(!c.done)out.push({n,c,due:c.due||''})}));
  (g.tasks||[]).forEach(t=>{if(t&&!t.done&&!t.nz)out.push({t,due:t.due||''})});return out.sort((a,b)=>(a.due||'9999').localeCompare(b.due||'9999'))}
 /* --- a dated point ⇄ one task --- */
+/* v206: a point that is also the title of its note is written once, not «X · X» */
+const nzqTk=(c,n)=>{const a=String(c.t||'').trim(),b=nzqTitle(n);return!a?b:b==='—'||a.toLowerCase()===b.toLowerCase()?a:a+' · '+b};
+let nzqFixd=0;Hooks.on('render',()=>{if(nzqFixd)return;nzqFixd=1;try{let ch=0;(g.tasks||[]).forEach(t=>{const w=t&&t.nz&&/^(.+) · \1$/i.exec(String(t.t||'').trim());if(w){t.t=w[1];ch=1}});if(ch){$();setTimeout(()=>v(),0)}}catch(e){Hooks.err('nzqfix',e)}});
 function nzqSync(n){try{g.tasks=g.tasks||[];const ids=new Set();(n.ck||[]).forEach(c=>{let t=c.tk&&g.tasks.find(z=>z.id===c.tk);
-  if(c.due&&!n.del&&!n.arch){if(!t){t={id:V(),t:'',due:'',time:'',prio:1,proj:'',done:!1,nz:n.id};g.tasks.push(t);c.tk=t.id}t.t=c.t+' · '+nzqTitle(n);t.due=c.due;t.done=!!c.done;t.nz=n.id;ids.add(t.id)}
+  if(c.due&&!n.del&&!n.arch){if(!t){t={id:V(),t:'',due:'',time:'',prio:1,proj:'',done:!1,nz:n.id};g.tasks.push(t);c.tk=t.id}t.t=nzqTk(c,n);t.due=c.due;t.done=!!c.done;t.nz=n.id;ids.add(t.id)}
   else if(t){g.tasks=g.tasks.filter(z=>z!==t);delete c.tk}});
  g.tasks=g.tasks.filter(t=>!(t.nz===n.id&&!ids.has(t.id)))}catch(e){Hooks.err('nzqsync',e)}}
 /* a task ticked in the calendar ticks its point */

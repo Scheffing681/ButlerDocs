@@ -59,7 +59,7 @@ const stDays=k=>{try{const a=new Date();a.setHours(0,0,0,0);return Math.round((n
 function stDlAll(){let L2=[];const tag=(A,src)=>(A||[]).map(t=>Object.assign({src},t));
  try{if(typeof IZ==='function')L2=tag(IZ(),'doc')}catch{}
  try{if(typeof vDl==='function')L2=L2.concat(tag(vDl(),'doc'))}catch{}try{if(typeof bsvDl==='function')L2=L2.concat(tag(bsvDl(),'gov'))}catch{}try{if(typeof bsvDl3==='function')L2=L2.concat(tag(bsvDl3(),'gov'))}catch{}
- try{(g.tasks||[]).forEach(t=>{if(!t||t.done||t.knd==='w'||!t.due||!/^\d{4}-\d\d-\d\d$/.test(t.due))return;L2.push({src:'task',tid:t.id,k:t.due,t:t.t||'—',w:t.time||'',act:'data-act="go" data-to="tasks"'})})}catch{}
+ try{(g.tasks||[]).forEach(t=>{if(!t||t.done||t.knd==='w'||!t.due||!/^\d{4}-\d\d-\d\d$/.test(t.due))return;L2.push({src:'task',tid:t.id,k:t.due,t:t.t||'—',w:t.time||'',act:t.nz?`data-act="nzqopen" data-id="${i(t.nz)}"`:'data-act="go" data-to="tasks"'})})}catch{}
  const seen=new Set();return L2.filter(t=>t&&/^\d{4}-\d\d-\d\d$/.test(t.k||'')).filter(t=>{const key=t.k+'|'+t.t;if(seen.has(key))return!1;seen.add(key);return!0}).sort((a,b)=>a.k<b.k?-1:a.k>b.k?1:0)}
 /* «important»: overdue up to 60 days back and everything in the next 60 days */
 const stImp=()=>stDlAll().filter(t=>{const n=stDays(t.k);return n>=-60&&n<=60});

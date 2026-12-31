@@ -1841,6 +1841,14 @@ check('v204: stored Russian lines follow the language (tasks, week, calendar), p
  G.lang='de';Tt.save();Tt.R('home');Tt.R('kon');Tt.v();await W(500);o.de=/Familienkasse/.test(document.querySelector('.screen').innerText)&&/Jobcenter Stadt Aschaffenburg/.test(document.querySelector('.screen').innerText);
  G.contacts=C0;G.lang=l0;Tt.save();Tt.R('home');Tt.v();await W(300);return o});
 check('v205: office names in the contacts are Turkish in Turkish and German in German',Object.values(r).every(x=>x===true)&&Object.keys(r).length===6,JSON.stringify(r))}
+/* v206: a dated point that is also the title of its note stands once on the start page, follows the language and opens the note */
+{const r=await T(async()=>{const Tt=window.__T,G=Tt.g(),W=ms=>new Promise(z=>setTimeout(z,ms)),o={},l0=G.lang,N0=G.notes,t0=G.tasks,e0=G.events,x=new Date(Date.now()-864e5),d=[x.getFullYear(),String(x.getMonth()+1).padStart(2,'0'),String(x.getDate()).padStart(2,'0')].join('-');
+ G.events=[];G.tasks=[];G.notes=[{id:'n206',text:'',d:Date.now(),u:Date.now(),fld:'',tags:[],ck:[{id:'c1',t:'Сегодня сделать',due:''}],docs:[],lk:[]}];G.lang='ru';Tt.save();Tt.R('home');Tt.v();await W(300);
+ Tt.L.nzqopen({id:'n206'});await W(500);document.querySelector('[data-act=nzqdue]').click();await W(300);{const s=document.querySelector('.dtsheet');s.querySelector('[data-dd]').value=d;s.querySelector('[data-ds]').click()}await W(400);
+ const tk=G.tasks.find(t=>t.nz==='n206');o.once=!!tk&&tk.t==='Сегодня сделать';G.lang='tr';Tt.save();Tt.R('home');Tt.v();for(let k=0;k<60&&!(window.I18N&&window.I18N.tr);k++)await W(200);Tt.v();await W(700);
+ const h=document.querySelector('.screen').innerText;o.tr=(h.match(/Bugün yapılacaklar/g)||[]).length===1&&!/Сегодня сделать/i.test(h)||h.slice(0,900);const b=[...document.querySelectorAll('.screen button')].find(q=>/Bugün yapılacaklar/.test(q.textContent));if(b)b.click();await W(500);o.open=Tt.m().route==='nzed';
+ G.notes=N0;G.tasks=t0;G.events=e0;G.lang=l0;Tt.save();Tt.R('home');Tt.v();await W(400);return o});
+check('v206: a dated note point stands once, in Turkish, and opens its note',Object.values(r).every(x=>x===true)&&Object.keys(r).length===3,JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

@@ -1445,7 +1445,7 @@ check('saving the Steuerbescheid makes a task a week before the end of the Einsp
   check('an app code is stored only as a hash',await T(()=>{const o=window.__T.bsx.D();return!!o.pin&&o.pin.length===64&&!JSON.stringify(window.__T.g()).includes('"4711"')}));
   await T(()=>window.__T.R('bsxds'));await p.waitForTimeout(400);
   const ds=await T(()=>({r:window.__T.m().route,h:document.querySelectorAll('.bsxtext h4').length,l:document.querySelectorAll('.dsx .zlchips button').length,e:window.__T.bsx.err()}));
-  check('the Datenschutzerklärung has 8 sections and three languages',ds.r==='bsxds'&&ds.h===8&&ds.l===3,JSON.stringify(ds));
+  check('the Datenschutzerklärung has 8 sections; in German no language buttons (v204: only the binding German text and the app language)',ds.r==='bsxds'&&ds.h===8&&ds.l===0,JSON.stringify(ds));
   await T(()=>{const o=window.__T.bsx.D();delete o.pin;delete o.dsv;window.__T.save()});
  }
 
@@ -1826,6 +1826,14 @@ check('v202: Butler writes it down himself – spending, calendar, task; undo; a
  q('[data-act=fmdedit]').click();await W(200);q('.mshf [data-fd=bday]').value='';q('[data-act=fmdsave]').click();await W(300);o.off=!p.bday&&ev().length===1;
  G.contacts=C0;G.events=e0;G.chat=c0;G.lang=l0;Tt.m().fdp=null;Tt.save();Tt.R('home');Tt.v();await W(300);return o});
 check('v203: a person with birthday, wishes and special days; tick → keep / take away / bring back; calendar follows; Butler writes a wish down and answers',Object.values(r).every(x=>x===true)&&Object.keys(r).length===12,JSON.stringify(r))}
+/* v204: what Butler once wrote in Russian (tasks, calendar) is shown in the language of today, also inside «☑ …» and «📅 … · 10:00»; policy in Turkish */
+{const r=await T(async()=>{const Tt=window.__T,G=Tt.g(),W=ms=>new Promise(z=>setTimeout(z,ms)),o={},l0=G.lang,t0=(G.tasks||[]).slice(),e0=(G.events||[]).slice(),d=new Date(),iso=[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+ G.tasks=['Срок: Police — 12 янв.','Оплатить: Rechnung','Обжалование: проверить срок: X1','Письмо · AOK — ответить или оплатить'].map((t,j)=>({id:'q4'+j,t,due:iso,done:false}));G.events=['Ночная смена','Техосмотр'].map((t,j)=>({id:'q5'+j,title:t,date:iso,time:'1'+j+':00',type:'event'}));G.lang='tr';Tt.save();Tt.R('home');Tt.v();
+ for(let k=0;k<60&&!(window.I18N_BK&&window.I18N&&window.I18N.tr);k++)await W(200);
+ for(const x of['ax5week','tasks','kal','ax5now']){Tt.R(x);Tt.v();await W(400);o[x]=!/[а-я]{3}/i.test(document.querySelector('.screen').innerText)||document.querySelector('.screen').innerText.split('\n').filter(q=>/[а-я]{3}/i.test(q.replace('ТЕСТ',''))).join('|')||true}
+ Tt.R('ax5week');Tt.v();await W(300);const h=document.querySelector('.screen').innerText;o.words=/Gece vardiyası/.test(h)&&/Süre: /.test(h)&&/12 Oca/.test(h)&&/Öde: /.test(h);Tt.R('bsxds');Tt.v();await W(300);o.policy=/Gizlilik politikası/.test(document.querySelector('.screen').innerText)&&!/Your data stays/.test(document.querySelector('.screen').innerText);
+ G.tasks=t0;G.events=e0;G.lang=l0;Tt.save();Tt.R('home');Tt.v();await W(400);return o});
+check('v204: stored Russian lines follow the language (tasks, week, calendar), privacy policy in Turkish',Object.values(r).every(x=>x===true)&&Object.keys(r).length===6,JSON.stringify(r))}
  await b.close();srv.close();fs.rmSync(TMP,{recursive:true,force:true});
  const w=Math.max(...results.map(r=>r[1].length));for(const [s,n,d] of results)if(s==='FAIL'||process.env.VERBOSE)console.log(s,n.padEnd(w),d);
  console.log(`\n${results.length-failed} passed, ${failed} failed`);process.exit(failed?1:0)})().catch(e=>{console.error('SMOKE CRASHED',e);srv.close();process.exit(2)});

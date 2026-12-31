@@ -1,0 +1,363 @@
+So erscheint der Vertrag im Ordner|Так договір називатиметься в папці
+Haftpflicht|Відповідальність
+Der Butler liest ihn und füllt die Felder|Butler прочитає його й заповнить поля
+Datei hochladen|Завантажити файл
+Aus Fotos oder „Dateien“ – Bild oder PDF|З фото або «Файлів»: зображення чи PDF
+Was für ein Vertrag|Який це договір
+Risiko|Ризикове
+Kapitalbildend|Накопичувальне
+Nummern|Номери
+Versicherungs-/Vertragsnummer|Номер страхування або договору
+Kundennummer|Номер клієнта
+Versicherte Person|Застрахована особа
+Vertragspartner / Versicherungsnehmer|Сторона договору / страхувальник
+Laufzeit|Строк дії
+Beginn|Початок
+Datum wählen|Вибрати дату
+Ende|Кінець
+läuft|діє
+Unbefristet – läuft, bis gekündigt|Безстроковий: діє до розірвання
+# Mon.|# міс.
+Halbjahr|Півроку
+Telefon der Firma|Телефон фірми
+Schadensfall|Страховий випадок
+Zweck & Notizen|Мета й нотатки
+Wofür ich ihn abgeschlossen habe|Для чого я його уклав
+Watches|Годинники
+Jewellery|Прикраси
+Gold and precious metals|Золото й дорогоцінні метали
+Electronics|Електроніка
+Collections|Колекції
+Shares and funds|Акції та фонди
+Add a property|Додати нерухомість
+Add a vehicle|Додати автомобіль
+Fällig am|Термін
+Life chains|Життєві справи
+A big matter as a ready list of steps. A project is created; steps can be changed.|Велика справа як готовий список кроків. Створюється проєкт, кроки можна змінити.
+Moving home|Переїзд
+# steps|# кроків
+Buying a car|Купівля авто
+New job|Нова робота
+History by person|Історія за людьми
+Notes, meetings, tasks and events mentioning this person|Нотатки, зустрічі, завдання й події, де згадано цю людину
+Name …|Ім’я …
+Quick entry|Швидкий запис
+Voice|Голос
+Examples — tap to try:|Приклади (торкніться, щоб спробувати):
+Buy milk and bread|Купити молоко й хліб
+On Saturday at 18 dinner with mum|У суботу о 18 вечеря з мамою
+#.# café|#,# кафе
+Document from template|Документ за зразком
+Write or say anything: a task, an appointment, shopping, an expense, a thought …|Напишіть або скажіть що завгодно: завдання, зустріч, покупку, витрату, думку …
+New vehicle|Новий автомобіль
+Personal assets · Vehicles|Особисте майно · Автомобілі
+Engine|Двигун
+Gearbox|Коробка передач
+Mileage|Пробіг
+Purchase price|Ціна купівлі
+Last service|Останнє обслуговування
+Next service|Наступне обслуговування
+Inspection (HU/TÜV) until|Техогляд до
+Your own valuation|Ваша оцінка
+Leave empty and the butler will estimate it (≈).|Залиште порожнім, і Butler оцінить сам (≈).
+e.g. 2.0 Diesel (120 kW)|напр. 2.0 дизель (120 кВт)
+not set|не вказано
+Employer certificate|Довідка з роботи
+Resignation letter|Заява про звільнення
+Quick, no choice|Швидко, без вибору
+The photo is saved at once, the kind later|Фото зберігається одразу, вид можна вибрати потім
+Upload a file|Завантажити файл
+PDF, photos, files|PDF, фото, файли
+Write text|Написати текст
+Making the backup with photos…|Створюю копію з фото…
+Backup checked ✓ – it can be restored|Копію перевірено ✓, її можна відновити
+Std., Stk.|год, шт.
+Der Zugriff auf das Mikrofon wurde nicht erlaubt.|Доступ до мікрофона не дозволено.
+Geburtsstadt|Місто народження
+Geburtsland|Країна народження
+Graublau|Сіро-блакитні
+Grau|Сірі
+Graugrün|Сіро-зелені
+Haselnuss|Горіхові
+Braun|Карі
+Dunkelbraun|Темно-каштанове
+Hellbraun|Світло-каштанове
+Blond|Русяве
+Rot|Руде
+Keine Haare|Без волосся
+Nationalität|Національність
+Zum Beispiel: russisch-polnischer Herkunft|Наприклад: українсько-польського походження
+Russisch (Muttersprache), Deutsch, Polnisch|Українська (рідна), німецька, польська
+I understand: if I forget the code, nobody can recover the vault documents – not even Butler.|Я розумію: якщо забуду код, документи із сейфа ніхто не відновить, навіть Butler.
+Write the code down and keep it away from the phone.|Запишіть код і зберігайте його окремо від телефона.
+Turn the code on|Увімкнути код
+Repeat the code|Повторіть код
+Which document goes into the vault?|Який документ покласти в сейф?
+With deep respect and gratitude for your trust and our long friendship.|З глибокою повагою і вдячністю за довіру та нашу довгу дружбу.
+your own label|власний напис
+e.g. for Mr Hans Müller|напр. для пана Ганса Мюллера
+Seal inscription|Напис на печатці
+Dear Mr Müller|Шановний пане Мюллер
+Off — the letter gets no seal|Вимкнено: лист без печатки
+May this letter bring you as much joy as writing it brought me.|Нехай цей лист подарує вам стільки ж радості, скільки мені його написання.
+Basic Law|Основний закон
+Germany’s constitution: human dignity, equality, freedom of opinion and belief, protection of the family, access to courts. All other laws must comply with it.|Конституція Німеччини: гідність людини, рівність, свобода думки й віри, захист сім’ї, доступ до суду. Усі інші закони мають їй відповідати.
+Amtlicher Text|Офіційний текст
+Civil Code|Цивільний кодекс
+Contracts, purchases, renting, debts, family and inheritance. Warranty, returns, tenant rights and limitation periods are here.|Договори, покупки, оренда, борги, сім’я і спадщина. Тут гарантія, повернення, права орендаря й строки давності.
+Criminal Code|Кримінальний кодекс
+What counts as a crime and how it is punished: from theft and fraud to insult and drink-driving.|Що є злочином і як за нього карають: від крадіжки й шахрайства до образи та керування напідпитку.
+Arbeit|Праця
+Employment law|Трудове право
+Several laws: protection against dismissal (KSchG), working time (ArbZG), leave (BUrlG), sick pay (EntgFG), minimum wage (MiLoG).|Кілька законів: захист від звільнення (KSchG), робочий час (ArbZG), відпустка (BUrlG), оплата під час хвороби (EntgFG), мінімальна зарплата (MiLoG).
+Social Codes|Соціальні кодекси
+Twelve books: basic income support, unemployment, health and pension insurance, child and youth services, care, disability, social assistance.|Дванадцять книг: базове забезпечення, безробіття, медичне й пенсійне страхування, допомога дітям і молоді, догляд, інвалідність, соціальна допомога.
+Road Traffic Regulations|Правила дорожнього руху
+Speed, right of way, phones at the wheel, winter tyres. Fines are in the fines catalogue, alcohol in the Road Traffic Act (StVG).|Швидкість, пріоритет, телефон за кермом, зимові шини. Штрафи вказано в каталозі штрафів, алкоголь у законі про дорожній рух (StVG).
+Income tax, the Fiscal Code with its deadlines (AO), VAT (UStG). Tax returns, deductions, record-keeping periods.|Податок на доходи, податковий кодекс зі строками (AO), ПДВ (UStG). Декларації, відрахування, строки зберігання документів.
+The EU regulation: you may find out what data is held about you, have it corrected and deleted. Supplemented by the German BDSG.|Регламент ЄС: ви можете дізнатися, які дані про вас зберігають, виправити їх і видалити. Доповнений німецьким BDSG.
+Equal treatment|Рівне ставлення
+Bans discrimination by origin, sex, religion, disability, age or sexual identity – at work and in everyday dealings. Claims must be made within # months.|Забороняє дискримінацію за походженням, статтю, релігією, інвалідністю, віком чи сексуальною ідентичністю на роботі й у побуті. Вимоги треба заявити протягом # місяців.
+Was das Bundesland regelt|Що вирішує федеральна земля
+Polizei und öffentliche Ordnung, Schulen und Ferien, Bauen, Ladenöffnung, Feiertage, Landtagswahlen, viele Förderungen und Hilfen.|Поліція і громадський порядок, школи й канікули, будівництво, години роботи магазинів, свята, вибори до ландтагу, багато видів підтримки.
+Feiertage nur in diesem Land|Свята лише в цій землі
+Corpus Christi (June)|Свято Тіла Христового (червень)
+Landesrecht – amtliches Portal|Право землі: офіційний портал
+Kredite und Zuschüsse für Unternehmen und Wohnen|Кредити й дотації для підприємств і житла
+Titel des Buches|Назва книги
+Wofür ist dieses Buch|Для чого ця книга
+Einband|Обкладинка
+Schwarz mit Gold|Чорна із золотом
+Creme mit Blau|Кремова з синім
+Dunkelgrün|Темно-зелена
+Saphir|Сапфірова
+Glanz|Блиск
+Schriftgröße|Розмір шрифту
+Anlegen und losschreiben|Створити й почати писати
+z. B. „Meine Wünsche“|напр. «Мої побажання»
+Kurz: worüber Sie hier schreiben werden|Коротко: про що ви тут писатимете
+Autokorrektur|Автовиправлення
+Offizieller Brief – direkt auf das Blatt schreiben, er geht als PDF hinaus|Офіційний лист: пишіть просто на аркуші, він надсилається як PDF
+Design|Оформлення
+Cover text|Супровідний текст
+Über Mail senden (mit PDF)|Надіслати поштою (з PDF)
+Die Mail-App des Telefons öffnet sich: Brief als PDF-Anhang und Begleittext.|Відкриється пошта телефона: лист у PDF і супровідний текст.
+PDF für mich speichern|Зберегти PDF для себе
+Sheet # of #|Аркуш # з #
+Next → new sheet|Далі → новий аркуш
+# Zeichen · # SMS|# символів · # SMS
+Termin vorschlagen|Запропонувати час
+SMS senden|Надіслати SMS
+„Nachrichten“ öffnet sich mit Nummer und Text – dort auf den blauen Pfeil tippen. Die SMS geht von Ihrer Nummer.|Відкриються «Повідомлення» з номером і текстом. Торкніться там синьої стрілки. SMS піде з вашого номера.
+Gestaltet senden (Bild)|Надіслати оформленим (зображення)
+Bild mit Wappen, Angaben und Handschrift – über „Teilen“ → „Nachrichten“.|Зображення з гербом, даними й рукописним шрифтом: через «Поділитися» → «Повідомлення».
+Autokorrektur aus|Автовиправлення вимкнено
+Keine Fehler gefunden|Помилок не знайдено
+Latein schön|Красива латиниця
+Für heute sind # Aufgaben geplant – mehr, als realistisch zu schaffen ist. Wählen Sie die drei wichtigsten und verschieben Sie den Rest.|На сьогодні заплановано завдань: #. Це більше, ніж реально встигнути. Виберіть три найважливіші, а решту перенесіть.
+Aufgabe · heute|Завдання · сьогодні
+Erinnerung · heute at #:#|Нагадування · сьогодні о #:#
+Heute|Сьогодні
+Step # of #|Крок # з #
+Your faith and tradition|Ваша віра і традиція
+The calendar shows only its feasts and fasts — no other religions.|Календар показує лише її свята й пости, без інших релігій.
+No religion|Без релігії
+public holidays, Moon, Sun|державні свята, Місяць, Сонце
+Christianity|Християнство
+feasts, fasts, saints|свята, пости, святі
+Islam|Іслам
+prayer times, Ramadan, Hijri|час молитви, Рамадан, Хіджра
+Judaism|Юдаїзм
+Shabbat, holidays, Hebrew calendar|Шабат, свята, єврейський календар
+Wichtige Person|Важлива людина
+Allgemein|Загальне
+Im iPhone sichern (.vcf)|Зберегти в iPhone (.vcf)
+Firma / Organisation|Фірма / організація
+Titel (Dr., Prof.)|Титул (Dr., Prof.)
+Website / Link|Сайт / посилання
+Abteilung|Відділ
+Weitere Telefonnummern|Інші номери телефону
++ Telefon|+ Телефон
+Telefon|Телефон
+Weitere E-Mails|Інші адреси e-mail
+Wichtige Daten|Важливі дати
+Datum|Дата
+Soziale Netzwerke & Messenger|Соцмережі та месенджери
+Netzwerk|Мережа
+Verknüpfte Kontakte|Пов’язані контакти
+Verknüpfung|Зв’язок
+Notfallkontakt|Екстрений контакт
+Erscheint in der Persönlichen Akte unter „Im Notfall“ und im Notfall-PDF|Показується в особовій справі в розділі «Екстрений випадок» і в екстреному PDF
+Pronomen|Займенник
+Eigene Felder|Власні поля
+Feld|Поле
+Letzter Kontakt|Останній контакт
+Nächster Kontakt|Наступний контакт
+Wichtigkeit|Важливість
+Kennengelernt über|Познайомилися через
+z. B. über Marco Bianchi|напр. через Марка Б’янкі
+Used on this phone: #.# MB|Зайнято на цьому телефоні: #,# МБ
+The template lays out the stages – you only check the dates|Зразок розкладає етапи, вам треба лише перевірити дати
+Flat renovation|Ремонт квартири
+# stages|# етапів
+Moving house|Переїзд
+Wedding or celebration|Весілля або свято
+Start a business|Відкрити справу
+Big trip|Велика подорож
+Own project|Власний проєкт
+From a blank page|З чистого аркуша
+No finished projects yet|Завершених проєктів ще немає
+The app does not go online at all. The phone keeps its internet for other apps.|Застосунок зовсім не виходить в інтернет. Для інших програм інтернет на телефоні працює.
+Latest copy on this phone|Остання копія на цьому телефоні
+with a password|з паролем
+Restore this copy|Відновити цю копію
+Pick a copy file in Files…|Вибрати файл копії у «Файлах»…
+For a copy from another phone or an older one. It is called silentium-date.json.|Для копії з іншого телефона або старішої. Вона називається silentium-дата.json.
+none yet|ще немає
+Free|Безкоштовно
+# % of the day passed|# % дня минуло
+Capricorn|КОЗЕРІГ
+# h # min to sunset|# год # хв до заходу сонця
+Graphite|Графіт
+Deep green|Темно-зелений
+Bright emerald|Яскравий смарагд
+Night blue|Нічний синій
+Sapphire|Сапфір
+Sky blue|Небесно-блакитний
+Dark bordeaux|Темне бордо
+Purple|Пурпуровий
+Rose gold|Рожеве золото
+Bronze|Бронза
+Light gold|Світле золото
+Silver|Срібло
+Your own colour|Власний колір
+Digits|Цифри
+Glow|Сяйво
+Clock background|Тло годинника
+Butler’s glow|Сяйво Butler
+Glow strength|Сила сяйва
+Soft|М’яке
+Bright|Яскраве
+Build my own|Створити своє
+Line|Лінія
+Medallion|Медальйон
+Gold medals|Золоті медалі
+Enamel|Емаль
+Constellations|Сузір’я
+Paper|Папір
+Neon|Неон
+Monogram|Монограма
+sunrise and sunset, date, seconds, horizon, city, moon|схід і захід сонця, дата, секунди, горизонт, місто, місяць
+Constellation of the month|Сузір’я місяця
+Mountain and sun|Гора і сонце
+Day and night|День і ніч
+Day ring|Кільце дня
+Sun path|Шлях сонця
+Pocket watch|Кишеньковий годинник
+Letztes Viertel|Остання чверть
+Moon|Місяць
+Planets|Планети
+Radar|Радар
+Dots|Крапки
+In words|Словами
+Rings|Кільця
+Scale|Шкала
+Glass|Скло
+Kremlin chimes|Кремлівські куранти
+Big Ben|Біг-Бен
+Prague astronomical clock|Празький астрономічний годинник
+Station clock|Вокзальний годинник
+Museum window|Музейна вітрина
+Cuckoo clock|Годинник із зозулею
+Flower clock|Квітковий годинник
+Venetian clock|Венеційський годинник
+Sundial|Сонячний годинник
+Hourglass|Пісковий годинник
+Marine chronometer|Морський хронометр
+Jewel clock|Ювелірний годинник
+Mantel clock|Камінний годинник
+Pendulum clock|Маятниковий годинник
+Alarm clock|Будильник
+Candle clock|Свічковий годинник
+Water clock|Водяний годинник
+Barometer|Барометр
+Compass|Компас
+Flip clock|Перекидний годинник
+Nixie tubes|Газорозрядні лампи
+Pixel|Пікселі
+Departure board|Табло відправлень
+left #:#|залишилось #:#
+Chess clock|Шаховий годинник
+Speedometer|Спідометр
+World time|Світовий час
+Year progress|Перебіг року
+Bauhaus|Баугауз
+Colour blocks|Кольорові блоки
+Day and night map|Карта дня і ночі
+Orbit|Орбіта
+Ring of time|Кільце часу
+Study|Кабінет
+Astronomical|Астрономічний
+Marble hall|Мармурова зала
+Pearl|Перлина
+Butler with clock|Butler із годинником
+close|закрити
+tomorrow|завтра
+PDF для ELSTER / консультанта|PDF для ELSTER або податкового консультанта
+Папка для консультанта|Папка для податкового консультанта
+Дата заявки|Дата заявки
+Дата покупки|Дата купівлі
+Вести склад|Вести облік складу
+без консультанта|без податкового консультанта
+Файл (PDF, фото)|Файл (PDF, фото)
+Кредит / банк|Кредит / банк
+Сфотографируйте — дворецкий найдёт срок и что нужно|Сфотографуйте, і Butler знайде строк і що потрібно
+#. Фото письма|#. Фото листа
+Из фото или PDF|З фото або PDF
+#. Текст письма|#. Текст листа
+Вставить из буфера|Вставити з буфера
+Как быстро получить текст письма|Як швидко отримати текст листа
+iPhone: откройте фото письма, нажмите значок текста внизу справа → «Скопировать всё» → вставьте сюда.|iPhone: відкрийте фото листа, торкніться значка тексту внизу праворуч → «Скопіювати все» → вставте сюди.
+Android: откройте фото в Google Lens → «Текст» → «Выбрать всё» → «Копировать» → вставьте сюда.|Android: відкрийте фото в Google Lens → «Текст» → «Вибрати все» → «Копіювати» → вставте сюди.
+Автоматическое распознавание появится вместе с умным дворецким. Сейчас текст копируется с фото за пару секунд.|Автоматичне розпізнавання з’явиться пізніше. Зараз текст копіюється з фото за кілька секунд.
+Это подсказка, а не юридическая консультация. Важные письма проверьте у специалиста или в учреждении.|Це підказка, а не юридична консультація. Важливі листи перевірте у фахівця або в установі.
+Вставьте сюда текст письма…|Вставте сюди текст листа…
+Права · журнал · правила|Права · журнал · правила
+Покупки.csv|Покупки.csv
+то в папку|то до папки
+Мои путешествия|Мої подорожі
+Крутите глобус пальцем, нажмите на страну|Крутіть глобус пальцем, торкніться країни
+был|був
+стран|країн
+мира|світу
+континентов|континентів
+городов и мест|міст і місць
+дней в дороге|днів у дорозі
+лет путешествий|років подорожей
+Мечты|Мрії
+Пока ни одной поездки. Нажмите «+» и запишите первое путешествие — страна загорится на глобусе.|Поки жодної поїздки. Натисніть «+» і запишіть першу подорож: країна засвітиться на глобусі.
+Записать путешествие|Записати подорож
+Глобус: страны, где вы были|Глобус: країни, де ви були
+Город или место|Місто або місце
+Что там было|Що там було
+горы|гори
+большой город|велике місто
+активный отдых|активний відпочинок
+Как это было|Як це було
+Что понравилось|Що сподобалося
+Что не понравилось|Що не сподобалося
+например: Канкун|наприклад: Канкун
+Ваши воспоминания: что видели, кого встретили, что запомнилось…|Ваші спогади: що бачили, кого зустріли, що запам’яталося…
+Куда хотите поехать? Добавьте мечту — дворецкий посчитает примерную стоимость и подскажет, что подготовить.|Куди хочете поїхати? Додайте мрію, і Butler порахує приблизну вартість та підкаже, що підготувати.
+Мечта о поездке|Мрія про поїздку
+Что вам нравится|Що вам подобається
+Ставьте поездкам звёзды и метки — и дворецкий поймёт, что вам по душе.|Ставте поїздкам зірки й позначки, і Butler зрозуміє, що вам до душі.
+Förderbank des Landes: WIBank|Банк підтримки землі: WIBank
+Termin|Зустріч
+year #|рік #
+Geburtstag|День народження
+turns #|виповнюється #
+sent|надіслано
+The Silentium’s Butler|Дворецький Silentium
++ E-Mail|+ E-mail
+The Silentium's Butler|Дворецький Silentium

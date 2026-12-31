@@ -253,7 +253,7 @@ function brfSavedName(it){const s=it.saved;if(!s)return'';const f=s.f&&Vs(s.f),f
 const brfMLab=x=>{const t=[x.from,x.ref,(x.text||'').slice(0,400)].join(' ');let k='';for(const[q,rx]of BRF_LRX)if(q!=='up'&&rx.test(t)){k=q;break}return k};
 const brfInMail=()=>{try{return Bd().filter(x=>x&&!x.brf)}catch{return g.mail||[]}};
 function brfRowM(x){const k=brfMLab(x),done=x.status==='done',d=x.doc&&Ke().items.find(q=>q.id===x.doc),src=d&&(d.pages||[]).length?'📷 '+brfT('s_pap'):'📋 '+brfT('s_paste');
- const sum=brfSum('',x.text||'')||(x.kinds||[]).map(c=>{try{return ze('w_'+c)}catch{return''}}).filter(Boolean).join(' · ')||x.ref||'';
+ const sum=brfSum('',x.text||'')||(x.kinds||[]).map(c=>{try{return ze('w_'+c)}catch{return''}}).filter(q=>q&&!/^w_/.test(q)).join(' · ')||x.ref||'';
  const due=x.due&&!done?`<span class="brfl warn">⏰ ${i(vA(x.due))}</span>`:'';
  return`<button type="button" class="brfrow${done?' done':''}" data-bra="mopen" data-id="${i(x.id)}"><span class="brfav" style="background:${BRF_LC[k]||'#8A93A0'}">${i(brfIni({fromN:x.from||'?'}))}</span>
  <span class="brft"><span class="brff"><b>${i(x.from||brfT('letter'))}</b><small>${i(brfWhen(x.ts))}</small></span><span class="brfsj">${i(x.ref||brfT('letter'))}</span><span class="brfs">${i(sum)}</span><span class="brfls">${brfChip(k)}${due}<span class="brfl src">${i(src)}</span>${done?`<span class="brfl ok">✓ ${i(brfT('done'))}</span>`:''}</span></span></button>`}

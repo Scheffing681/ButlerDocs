@@ -11545,6 +11545,69 @@
    "dokumente-butler.js"
   ]
  },
+ "Translation of my entries": {
+  "ru": "Перевод моих записей",
+  "de": "Übersetzung meiner Einträge",
+  "files": [
+   "eigen-sprache.js"
+  ]
+ },
+ "Butler server: texts of notes and tasks, without names and numbers": {
+  "ru": "Сервер Butler: тексты заметок и дел, без имён и номеров",
+  "de": "Butler-Server: Texte aus Notizen und Aufgaben, ohne Namen und Nummern",
+  "files": [
+   "eigen-sprache.js"
+  ]
+ },
+ "Show your own entries in the language of the app too?": {
+  "ru": "Показывать и Ваши записи на языке приложения?",
+  "de": "Auch Ihre Einträge in der Sprache der App zeigen?",
+  "files": [
+   "eigen-sprache.js"
+  ]
+ },
+ "Butler translates notes, tasks and events written in another language. The original is kept. For this their text goes to the Butler server; names and numbers are replaced. The vault, health and letters are not sent.": {
+  "ru": "Butler переведёт заметки, дела и события, написанные на другом языке. Оригинал сохранится. Для перевода их текст уходит на сервер Butler; имена и номера заменяются метками. Сейф, здоровье и письма не отправляются.",
+  "de": "Butler übersetzt Notizen, Aufgaben und Termine, die in einer anderen Sprache geschrieben sind. Das Original bleibt erhalten. Dafür geht ihr Text an den Butler-Server; Namen und Nummern werden ersetzt. Tresor, Gesundheit und Briefe werden nicht gesendet.",
+  "files": [
+   "eigen-sprache.js"
+  ]
+ },
+ "Yes, translate": {
+  "ru": "Да, переводить",
+  "de": "Ja, übersetzen",
+  "files": [
+   "eigen-sprache.js"
+  ]
+ },
+ "No, leave as it is": {
+  "ru": "Нет, оставить как есть",
+  "de": "Nein, so lassen",
+  "files": [
+   "eigen-sprache.js"
+  ]
+ },
+ "Your Butler address is needed first: the translation uses the same server.": {
+  "ru": "Сначала нужен адрес Butler: перевод идёт через тот же сервер.",
+  "de": "Zuerst wird Ihre Butler-Adresse gebraucht: Die Übersetzung läuft über denselben Server.",
+  "files": [
+   "eigen-sprache.js"
+  ]
+ },
+ "Show the original": {
+  "ru": "Показать оригинал",
+  "de": "Original zeigen",
+  "files": [
+   "eigen-sprache.js"
+  ]
+ },
+ "Show the translation": {
+  "ru": "Показать перевод",
+  "de": "Übersetzung zeigen",
+  "files": [
+   "eigen-sprache.js"
+  ]
+ },
  "New documents land here first. Check what Butler recognised and confirm.": {
   "ru": "Новые документы сначала попадают сюда. Проверьте, что Батлер распознал, и подтвердите.",
   "de": "Neue Dokumente landen zuerst hier. Prüfen Sie, was Butler erkannt hat, und bestätigen Sie.",

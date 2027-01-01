@@ -4001,3 +4001,12 @@
 3999	%n, deseos: %t.
 4000	%n, lo que le gusta: %t.
 4001	%n: cumpleaños el %d.
+4002	Traducción de mis anotaciones
+4003	Servidor de Butler: textos de notas y tareas, sin nombres ni números
+4004	¿Mostrar también sus anotaciones en el idioma de la aplicación?
+4005	Butler traduce las notas, tareas y eventos escritos en otro idioma. El original se conserva. Para ello su texto va al servidor de Butler; los nombres y números se sustituyen. La caja fuerte, la salud y las cartas no se envían.
+4006	Sí, traducir
+4007	No, dejar así
+4008	Primero hace falta su dirección de Butler: la traducción usa el mismo servidor.
+4009	Mostrar el original
+4010	Mostrar la traducción

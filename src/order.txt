@@ -184,5 +184,6 @@ docs/persoenlich.js
 docs/finanzen-neu.js
 docs/hinzu.js
 docs/mensch.js
+docs/eigen-sprache.js
 docs/zurueck.js
 docs/feinschliff.js

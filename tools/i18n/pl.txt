@@ -4001,3 +4001,12 @@
 3999	%n, życzenia: %t.
 4000	%n, ulubione: %t.
 4001	%n: urodziny %d.
+4002	Tłumaczenie moich wpisów
+4003	Serwer Butler: teksty notatek i zadań, bez nazwisk i numerów
+4004	Pokazywać także Twoje wpisy w języku aplikacji?
+4005	Butler tłumaczy notatki, zadania i wydarzenia zapisane w innym języku. Oryginał zostaje. W tym celu ich tekst trafia na serwer Butler; nazwiska i numery są zastępowane. Sejf, zdrowie i listy nie są wysyłane.
+4006	Tak, tłumacz
+4007	Nie, zostaw
+4008	Najpierw potrzebny jest Twój adres Butler: tłumaczenie działa przez ten sam serwer.
+4009	Pokaż oryginał
+4010	Pokaż tłumaczenie

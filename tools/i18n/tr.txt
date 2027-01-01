@@ -4000,3 +4000,12 @@
 3999	%n, dilekler: %t.
 4000	%n, sevdikleri: %t.
 4001	%n: doğum günü %d.
+4002	Kayıtlarımın çevirisi
+4003	Butler sunucusu: ad ve numara olmadan not ve görev metinleri
+4004	Kendi kayıtlarınız da uygulamanın dilinde gösterilsin mi?
+4005	Butler, başka dilde yazılmış notları, görevleri ve etkinlikleri çevirir. Aslı saklanır. Bunun için metinleri Butler sunucusuna gider; adlar ve numaralar değiştirilir. Kasa, sağlık ve mektuplar gönderilmez.
+4006	Evet, çevir
+4007	Hayır, olduğu gibi kalsın
+4008	Önce Butler adresiniz gerekiyor: çeviri aynı sunucuyu kullanır.
+4009	Aslını göster
+4010	Çeviriyi göster
